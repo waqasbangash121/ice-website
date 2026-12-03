@@ -1,5 +1,6 @@
 import "server-only";
 import { createClient } from "@supabase/supabase-js";
+import { supabaseEnvironment } from "./server";
 
 export const databaseEnabled = () => process.env.ICE_STORAGE === "supabase";
 const scopedId = (id: string) => (process.env.ICE_STORAGE_SCOPE || "") + id;
@@ -17,7 +18,7 @@ export async function listDocuments<T>(namespace: string): Promise<{ id: string;
   }
 }
 export function privateDatabase() {
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const { url } = supabaseEnvironment();
   const key = process.env.SUPABASE_SECRET_KEY;
   if (!url || !key) throw new Error("Supabase server credentials are required.");
   return createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false }, global: { fetch: (input, init) => fetch(input, { ...init, cache: "no-store", signal: AbortSignal.timeout(15000) }) } });

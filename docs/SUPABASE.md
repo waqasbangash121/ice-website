@@ -5,6 +5,12 @@ Runtime uses the project URL and `SUPABASE_SECRET_KEY` server-side. `SUPABASE_DB
 is used only for SQL migration, not by public pages or the browser. Keep all secrets
 in ignored environment configuration and configure them separately on hosting.
 
+On Netlify, keep the existing Supabase project URL and publishable key available
+to Functions. The app reads them through a server-only runtime lookup so Next.js
+does not inline their values despite the historical `NEXT_PUBLIC_` names. The sole
+secret-scan exception is `ICE_STORAGE`, a non-secret backend selector whose value
+also occurs in source. Keep credential keys and build paths covered by scanning.
+
 ## Data and access
 
 `public.ice_documents` contains namespaced private JSON documents:
