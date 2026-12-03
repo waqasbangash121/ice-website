@@ -128,3 +128,7 @@ Final context migration: 20261126044145_domain_context_relationships.sql adds
 service FKs for pages/quote drafts and distinguishes built-in template contract
 FKs from workspace-local custom template FKs. Deferred relationships permit atomic
 backfill/workspace replacement; every relationship has a leading index.
+
+3 December follow-up: services are no longer limited to twelve static IDs. New catalogue records persist through ice_documents and ice_services; mutable name/summary/category and stable ID/slug, publication snapshots and history are retained. Business/geography/media remain outside the active service editor. Extended live service save/publication/projection regressions pass.
+
+3 December homepage follow-up: main workspace now includes homepage at /, reserved homepage-layout and five blocks including supported B03. Existing ice_pages/ice_templates/ice_blocks/placements/history projections persist them transactionally. Homepage content is now actively edited in Pages; image/brand/global settings remain outside these editors. Live homepage draft/publication/metadata isolation verified.

@@ -2,16 +2,16 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { services } from "@/data/services";
+import type { Service } from "@/types/content";
 import { site } from "@/config/site";
 import {
   emptyDetails, extraOptions, type QuoteDetails, type QuoteErrors, type SavedQuote,
 } from "@/lib/quote/schema";
 
 type SaveStatus = "loading" | "saving" | "saved" | "error";
-type Props = { serviceId?: string; location?: string; sourcePath: string };
+type Props = { services: Service[]; serviceId?: string; location?: string; sourcePath: string };
 
-export function QuoteForm({ serviceId, location, sourcePath }: Props) {
+export function QuoteForm({ services, serviceId, location, sourcePath }: Props) {
   const entryKey = serviceId || location ? [sourcePath, serviceId || "", location || ""].join("|") : "";
   const [details, setDetails] = useState<QuoteDetails>({ ...emptyDetails, extras: [] });
   const [loaded, setLoaded] = useState(false);

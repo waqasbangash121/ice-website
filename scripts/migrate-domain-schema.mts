@@ -37,6 +37,7 @@ try {
     if (!context.length) await tx.unsafe(await readFile("supabase/migrations/20261126044145_domain_context_relationships.sql","utf8"));
     await tx.unsafe("alter table public.ice_pages alter constraint ice_pages_service_fk deferrable initially deferred; alter table public.ice_quote_drafts alter constraint ice_quote_drafts_service_fk deferrable initially deferred;");
     // Reprojects current authoritative data, without changing revisions or values.
+    await tx.unsafe(await readFile("supabase/migrations/20261203044213_allow_incomplete_page_drafts.sql", "utf8"));
     await tx`update public.ice_documents set payload=payload`;
     const before = source.map(r=>[r.namespace,r.id,r.revision,JSON.stringify(r.payload)]);
     const after = await tx`select namespace,id,revision,payload from public.ice_documents order by namespace,id`;
@@ -47,6 +48,9 @@ try {
   const hash=createHash("sha256").update(await readFile(migration)).digest("hex");
   const contextHash=createHash("sha256").update(await readFile("supabase/migrations/20261126044145_domain_context_relationships.sql")).digest("hex");
   const throttleHash=createHash("sha256").update(await readFile("supabase/migrations/20261126043035_shared_login_throttle.sql")).digest("hex");
+  const draftMigration="supabase/migrations/20261203044213_allow_incomplete_page_drafts.sql";
+  const draftHash=createHash("sha256").update(await readFile(draftMigration)).digest("hex");
+  await writeFile(`.data/backups/page-draft-migration-receipt-${Date.now()}.json`,JSON.stringify({appliedAt:new Date().toISOString(),migration:draftMigration,checksum:draftHash}),{mode:0o600,flag:"wx"});
   await writeFile(`.data/backups/domain-schema-receipt-${Date.now()}.json`,JSON.stringify({appliedAt:new Date().toISOString(),migrations:{[migration]:hash,"supabase/migrations/20261126043035_shared_login_throttle.sql":throttleHash,"supabase/migrations/20261126044145_domain_context_relationships.sql":contextHash}}),{mode:0o600,flag:"wx"});
   console.log("Migration checksum:",hash);
 } catch(error) {

@@ -1,3 +1,4 @@
+import { homepageSeed } from "./homepage-seed";
 import { endOfLeaseContent } from "@/data/end-of-lease";
 import { sydney } from "@/data/locations";
 import { templateContracts, type BlockContent, type CompositionStore, type PageComposition, type Revision, type SupportedBlock } from "./schema";
@@ -35,5 +36,6 @@ export function seedCompositions(): CompositionStore {
     const refs: Record<string, string> = { B01: localPage ? "sydney-lease-introduction" : "lease-introduction", B02: "lease-key-facts", B04: "lease-locality-finder", B06: "lease-scope", B07: "lease-extras", B08: "lease-pricing", B10: "lease-process", B15: "lease-faqs", B16: localPage ? "sydney-lease-related" : "lease-related", B17: "lease-handoff", B40: "sydney-access" };
     return { id, template, path: localPage ? local : national, serviceId, ...(localPage ? { localityId: sydney.id } : {}), title: localPage ? "End-of-Lease Cleaning in Sydney" : "End-of-Lease Cleaning", description: localPage ? "Discuss your Sydney NSW 2000 property, access and handover requirements for an end-of-lease cleaning quote." : "Plan your end-of-lease cleaning requirements, discuss scope and extras, and prepare a quote with Instant Cleaning Experts.", intent: localPage ? "Help Sydney customers plan an end-of-lease clean and describe their property access requirements." : "Help customers understand end-of-lease scope and prepare a service-aware quote.", placements: templateContracts.find((t) => t.id === template)!.placements.map((slot) => ({ type: slot.block, ref: refs[slot.block] || "", enabled: Boolean(refs[slot.block]) })) };
   }
-  return { schemaVersion: 2, templates: {}, blocks: Object.fromEntries(blocks.map((item) => [item.id, revision(item)])), pages: Object.fromEntries([page("lease-national", "A03", false), page("lease-sydney", "A06", true)].map((item) => [item.id, revision(item)])) };
+  const home = homepageSeed();
+  return { schemaVersion: 2, templates: home.templates, blocks: { ...home.blocks, ...Object.fromEntries(blocks.map((item) => [item.id, revision(item)])) }, pages: { ...home.pages, ...Object.fromEntries([page("lease-national", "A03", false), page("lease-sydney", "A06", true)].map((item) => [item.id, revision(item)])) } };
 }

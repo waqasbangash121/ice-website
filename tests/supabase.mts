@@ -55,6 +55,22 @@ try {
   assert.ok(!(await (await request("/services")).text()).includes("Private database fixture"));
   const serviceProjection=await db.from("ice_services").select("version,name").eq("id",scope+"house-cleaning").single();
   assert.equal(serviceProjection.error,null);assert.equal(serviceProjection.data!.version,1);assert.equal(serviceProjection.data!.name,"QA service");
+  const newServiceId = "qa-created-service";
+  const newService = { action: "create", newId: newServiceId, version: "0", name: "Database-created service", summary: "Dynamic service database fixture", category: "Property and specialist", owner: "QA", source: "Isolated live test" };
+  assert.ok((await post("/api/admin/services/new", newService, cookie)).headers.get("location")?.includes("saved=1"));
+  assert.equal((await request(`/services/${newServiceId}`)).status, 404);
+  for (const [action, version] of [["review", "1"], ["approve", "2"], ["publish", "3"]]) assert.ok((await post(`/api/admin/services/${newServiceId}`, { action, version }, cookie)).headers.get("location")?.includes("saved=1"));
+  const servicePage = await request(`/services/${newServiceId}`);
+  assert.equal(servicePage.status, 200);
+  assert.ok((await servicePage.text()).includes(newService.summary));
+  assert.ok((await (await request("/services")).text()).includes(newService.summary));
+  assert.ok((await (await request(`/get-a-free-quote?service=${newServiceId}`)).text()).includes(newService.name));
+  const createdServiceProjection = await db.from("ice_services").select("record").eq("id", scope + newServiceId).single();
+  assert.equal(createdServiceProjection.error, null);
+  assert.equal(createdServiceProjection.data!.record.published.summary, newService.summary);
+  assert.ok((await post(`/api/admin/services/${newServiceId}`, { ...newService, action: "save", version: "4", summary: "PRIVATE later service draft" }, cookie)).headers.get("location")?.includes("saved=1"));
+  assert.ok(!(await (await request(`/services/${newServiceId}`)).text()).includes("PRIVATE later service draft"));
+  console.log("Passed database-backed service creation, publication, public URL/catalogue, quote choices and draft isolation.");
   const ws = await db.from("ice_documents").select("payload,revision").eq("namespace","workspace").eq("id",scope+"main").single();
   const block = ws.data!.payload.blocks["lease-faqs"];
   const edit = await post("/api/admin/composition/blocks/lease-faqs",{ action:"save",version:"0",owner:"QA",source:"Synthetic test",content:JSON.stringify({...block.draft,body:"Database composition fixture"}) },cookie);
@@ -63,6 +79,83 @@ try {
   assert.equal(persisted.data!.payload.blocks["lease-faqs"].draft.body,"Database composition fixture");
   const blockProjection=await db.from("ice_blocks").select("draft").eq("workspace_id",scope+"main").eq("id","lease-faqs").single();
   assert.equal(blockProjection.error,null);assert.equal(blockProjection.data!.draft.body,"Database composition fixture");
+  // Exercise new-record publication through the same HTTP API as Content Studio.
+  const compose = async (kind: string, id: string, values: Record<string, string>) => {
+    const response = await post(`/api/admin/composition/${kind}/${id}`, values, cookie);
+    assert.ok(response.headers.get("location")?.includes("saved=1"), `${kind}/${id}: ${values.action}: ${response.headers.get("location")}`);
+  };
+  const create = (kind: string, content: { id: string }) => compose(kind, "new", {
+    action: "create", guided: kind === "pages" ? "1" : "0", newId: content.id, owner: "QA", source: "Isolated publication test", content: JSON.stringify(content),
+  });
+  const advance = async (kind: string, id: string, version: number) => {
+    for (const action of ["review", "approve", "publish"]) await compose(kind, id, { action, version: String(version++) });
+  };
+  const template = { id: "qa-publishing-template", name: "QA publishing", description: "Isolated template", placements: [
+    { id: "intro", block: "B01", rule: "R", contract: "Introduction" },
+    { id: "body", block: "B21", rule: "R", contract: "Editorial content" },
+  ] };
+  const intro = { id: "qa-publishing-intro", type: "B01", title: "Database publication verification", eyebrow: "QA", body: "Isolated test introduction", items: [], links: [] };
+  const body = { ...intro, id: "qa-publishing-body", type: "B21", title: "Published section", body: "Public database marker " + scope };
+  await create("templates", template);
+  await advance("templates", template.id, 1);
+  for (const content of [intro, body]) {
+    await create("blocks", content);
+    await advance("blocks", content.id, 1);
+  }
+  const publicPath = "/guides/" + scope + "publication";
+  const page = { id: "qa-publishing-page", template: template.id, path: publicPath, title: "Database published page", description: "Isolated metadata verification", intent: "Verify publication", serviceId: "", localityId: "" };
+  await create("pages", page);
+  assert.equal((await request(publicPath)).status, 404, "new draft is private");
+  const incompleteReview = await post(`/api/admin/composition/pages/${page.id}`, { action: "review", version: "1" }, cookie);
+  assert.ok(incompleteReview.headers.get("location")?.includes("error="), "incomplete page cannot enter publication workflow");
+  const workspace = await db.from("ice_documents").select("payload").eq("namespace", "workspace").eq("id", scope + "main").single();
+  assert.equal(workspace.error, null);
+  const draft = workspace.data!.payload.pages[page.id].draft;
+  const partial = structuredClone(draft);
+  partial.placements[0].ref = intro.id;
+  await compose("pages", page.id, { action: "save", version: "1", owner: "QA", source: "Isolated publication test", content: JSON.stringify(partial) });
+  const partialStored = await db.from("ice_documents").select("payload").eq("namespace", "workspace").eq("id", scope + "main").single();
+  assert.equal(partialStored.error, null);
+  assert.equal(partialStored.data!.payload.pages[page.id].draft.placements[0].ref, intro.id);
+  assert.equal(partialStored.data!.payload.pages[page.id].draft.placements[1].ref, "");
+  assert.equal((await request(publicPath)).status, 404, "partial saved page stays private");
+  assert.ok((await post(`/api/admin/composition/pages/${page.id}`, { action:"review", version:"2" }, cookie)).headers.get("location")?.includes("error="));
+  draft.placements = draft.placements.map((slot: { type: string }) => ({ ...slot, ref: slot.type === "B01" ? intro.id : body.id }));
+  await compose("pages", page.id, { action: "save", version: "2", owner: "QA", source: "Isolated publication test", content: JSON.stringify(draft) });
+  await advance("pages", page.id, 3);
+  const published = await request(publicPath);
+  assert.equal(published.status, 200, "published page is available without rebuild");
+  const html = await published.text();
+  assert.ok(html.includes(body.body));
+  assert.ok(html.includes(page.title) && html.includes(page.description), "published metadata is visible");
+  for (const [table, id] of [["ice_templates", template.id], ["ice_blocks", body.id], ["ice_pages", page.id]]) {
+    const projection = await db.from(table).select("record").eq("workspace_id", scope + "main").eq("id", id).single();
+    assert.equal(projection.error, null, table);
+    assert.equal(projection.data!.record.status, "published", table);
+    assert.ok(projection.data!.record.publishedRevision > 0, table);
+  }
+  const changedBody = { ...body, body: "Later shared publication " + scope };
+  await compose("blocks", body.id, { action: "save", version: "4", owner: "QA", source: "Isolated publication test", content: JSON.stringify(changedBody) });
+  assert.ok(!(await (await request(publicPath)).text()).includes(changedBody.body), "later drafts remain private");
+  await advance("blocks", body.id, 5);
+  assert.ok((await (await request(publicPath)).text()).includes(changedBody.body), "shared publication updates existing page");
+  const homeState = await db.from("ice_documents").select("payload").eq("namespace", "workspace").eq("id", scope + "main").single();
+  assert.equal(homeState.error, null);
+  const homeHero = homeState.data!.payload.blocks["home-introduction"];
+  const homeMarker = "Isolated homepage publication " + scope;
+  await compose("blocks", "home-introduction", { action:"save",version:String(homeHero.version),owner:"QA",source:"Isolated homepage verification",content:JSON.stringify({...homeHero.draft,body:homeMarker}) });
+  assert.ok(!(await (await request("/")).text()).includes(homeMarker));
+  assert.ok((await (await request("/admin/preview/homepage",{headers:{cookie}})).text()).includes(homeMarker));
+  await advance("blocks", "home-introduction", homeHero.version + 1);
+  assert.ok((await (await request("/")).text()).includes(homeMarker));
+  const homePage=homeState.data!.payload.pages.homepage;
+  const homeTitle="Homepage metadata "+scope;
+  await compose("pages","homepage",{action:"save",version:String(homePage.version),owner:"QA",source:"Isolated homepage verification",content:JSON.stringify({...homePage.draft,title:homeTitle})});
+  assert.ok(!(await (await request("/")).text()).includes(homeTitle));
+  await advance("pages","homepage",homePage.version+1);
+  assert.ok((await (await request("/")).text()).includes(`<title>${homeTitle}</title>`));
+  console.log("Passed homepage database saves, private preview, draft isolation, publication and metadata at /.");
+  console.log("Passed database-backed block/template/page creation, publication, metadata, projections and draft isolation.");
   const details={serviceId:"end-of-lease-cleaning",location:"Sydney NSW 2000",property:"apartment",bedrooms:"2",bathrooms:"1",furnished:"unfurnished",condition:"standard",preferredDate:"2099-04-20",extras:[],otherDescription:"",requirements:""};
   const quote = (version:number,cookie="")=>request("/api/quote-draft",{method:"POST",headers:{origin:base,cookie,"content-type":"application/json"},body:JSON.stringify({details,version,complete:true,sourcePath:"/get-a-free-quote",entryKey:""})});
   const created=await quote(0); assert.equal(created.status,200); const quoteCookie=created.headers.get("set-cookie")!.split(";")[0];
@@ -82,6 +175,8 @@ try {
   const login2=await post("/api/admin/auth",{username:"qa-editor",password}); const cookie2=login2.headers.get("set-cookie")!.split(";")[0];
   await db.from("ice_documents").update({payload:{username:"qa-editor",passwordHash:salt+":"+scryptSync(password+"rotated",salt,64).toString("hex")}}).eq("namespace","staff").eq("id",scope+"operator");
   const revoked=await request("/admin/services",{headers:{cookie:cookie2}}); assert.ok(revoked.status===307 || (await revoked.text()).includes("/admin/login"));
+  const removeService = await db.from("ice_documents").delete().eq("namespace", "services").eq("id", scope + newServiceId);
+  assert.equal(removeService.error, null);
   const foundation = spawn(process.execPath, ["scripts/check-foundation.mjs", base], { stdio: "inherit" });
   const [foundationCode] = await once(foundation, "exit"); assert.equal(foundationCode, 0);
   if (/blocking-prerender|Next.js encountered uncached data/.test(serverLogs)) console.log(serverLogs.split("\n").filter(line => /Route |blocking-prerender|uncached data|at Page|at Layout|at Workspace|at Login/.test(line)).join("\n"));

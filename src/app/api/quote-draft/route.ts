@@ -1,5 +1,5 @@
 import { quoteSourcePaths } from "@/lib/quote/schema";
-import { services } from "@/data/services";
+import { getServices } from "@/lib/content";
 import { sydneyLabel } from "@/data/locations";
 import { NextRequest, NextResponse } from "next/server";
 import { cleanExpiredDrafts, DraftConflict, newToken, readDraft, removeDraft, saveDraft } from "@/lib/quote/store";
@@ -48,7 +48,8 @@ export async function POST(request: NextRequest) {
     if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) throw new Error();
     input = parsed as Record<string, unknown>;
   } catch { return json({ error: "Enter valid cleaning details." }, 400); }
-  const { details, errors } = validateDetails(input.details, input.complete === true);
+  let services; try { services = await getServices(); } catch { return json({ error: "Service catalogue unavailable. Please try again." }, 503); }
+  const { details, errors } = validateDetails(input.details, input.complete === true, services);
   if (Object.keys(errors).length) return json({ errors }, 422);
   if (!Number.isSafeInteger(input.version) || (input.version as number) < 0) return json({ error: "Reload your saved draft and try again." }, 400);
   const sourcePath = typeof input.sourcePath === "string" && sourcePaths.has(input.sourcePath) ? input.sourcePath : "/get-a-free-quote";

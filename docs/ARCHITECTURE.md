@@ -316,3 +316,21 @@ Source handoff, 26 November: retain the documented 26-table transaction/projecti
 boundary and separate active editors from seeded/future models. Resume B03/B05 via
 repositories rather than enabling unapproved evidence/pricing/contact persistence.
 No architecture or production-activation change is implied by repository push.
+
+3 December 2026: retain fail-closed database reads during endpoint outages. Read errors expose only HTTP status/network failure, never raw upstream error details. HTTP 521 reproduced independently of Next.js; recovery requires endpoint availability verification.
+
+3 December publication audit: creation and publication are separate; shared blocks resolve current published snapshots, templates do not create public URLs, and most existing layouts remain code-driven. New-page draft initialization conflicts with the projection's enabled-slot/block requirement; retain publication guards while resolving draft persistence. No production deployment was verified.
+
+3 December draft persistence decision: enabled draft slots may have null block assignments; non-null block FKs remain enforced. Published placements still require assigned blocks. Placeholder published placements are omitted from domain projections while publishedRevision=0; source snapshots are unchanged. Invoker trigger and private RLS/grants retained. Page validation/dependency approval remains the publication boundary.
+
+3 December service boundary: immutable service ID equals the slug on new records; service documents remain the authoritative persistence path with transactional ice_services projection. Discover saved records with pagination and scoped source-identity filtering. New drafts have no public fallback; original seeded review-build services retain their baseline behavior. Public generic service pages and quote catalogues use published snapshots; composed pages override generic service layouts and retain independent publication. Editor previews include unsaved service fields without making them public.
+
+3 December service editor UI: route pages delegate their heading/workspace to the shared ServiceEditor. Isolated service-editor.css uses distinct editor panel names to avoid public service-panel styles. Preview/device/mobile-view selections remain transient client state; existing service API, draft isolation and publication validation are unchanged.
+
+3 December existing-public-content reconciliation: original visible service baselines and A03/A06 composition snapshots now have explicit published database records after the user requested matching statuses. Reconciliation preserves visible data, records its actual operation rather than invented editorial approval events, and refuses differing drafts. This does not remove the legacy fallback in code or make static routes CMS-managed.
+
+3 December terminology: template slots reference block types; page placements reference actual saved block records. Service context is an explicit relationship/quote input, not automatic block text inheritance. The guide and form helper text now explain these boundaries and shared-block publication impact.
+
+3 December guided flow: query-marked guided UI reuses the existing page/block APIs and authoritative schema-2 workspace. UI readiness is stricter about latest block drafts; backend dependency guards remain authoritative. validatePage allows empty references only for Save draft; review/approval/publication retain completeness validation. Refreshed authenticated preview metadata can add new block records without dropping local edits. No schema or ownership boundary changes.
+
+3 December homepage boundary: / is now the explicit published homepage workspace composition, rendered through its existing homepage layout and shared block editor/preview. B03 resolves published service catalogue data supplied by server loaders, including authenticated previews. homepage-layout is a reserved custom layout, not a claim of complete A01 reference-family implementation. Root remains reserved from arbitrary page creation; missing publication does not silently fall back to code copy.

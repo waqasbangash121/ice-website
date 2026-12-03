@@ -39,6 +39,9 @@ test("staff authentication, publication isolation, concurrency and revocation", 
     assert.match(setCookie, /SameSite=strict/i);
     const cookie = setCookie.split(";")[0];
     assert.match(await (await request("/admin", { headers: { cookie } })).text(), /Ready for your attention/);
+    const setupWizard = await request("/admin/pages/new", { headers: { cookie } });
+    assert.equal(setupWizard.status, 200);
+    assert.match(await setupWizard.text(), /GUIDED PAGE CREATION/);
     const route = "/api/admin/services/end-of-lease-cleaning";
     const marker = "Private synthetic service revision " + randomBytes(8).toString("hex");
     const save = await post(route, { action: "save", version: "0", name: "End-of-Lease Cleaning", summary: marker, owner: "QA operator", source: "Synthetic QA fixture" }, cookie);
@@ -68,13 +71,16 @@ test("staff authentication, publication isolation, concurrency and revocation", 
     const faq = { id: "lease-faqs", type: "B15", title: "Before Your End-of-Lease Clean", eyebrow: "Your Questions", body: "", items: [{ title: "Shared fixture question?", text: sharedMarker }], links: [] };
     const saveContent = async (kind, id, content, version) => compose(kind, id, { action: "save", version: String(version), owner: "QA operator", source: "Synthetic block QA fixture", content: JSON.stringify(content) });
     assert.equal((await compose("blocks", "lease-faqs", { action: "save", version: "0" }, "")).status, 401);
-    for (const privatePath of ["/admin/blocks", "/admin/pages", "/admin/templates", "/admin/preview/lease-national", "/admin/preview/lease-national?embedded=1"]) {
+    for (const privatePath of ["/admin/guide", "/admin/blocks", "/admin/pages", "/admin/templates", "/admin/preview/lease-national", "/admin/preview/lease-national?embedded=1"]) {
       const response = await request(privatePath);
       const body = await response.text();
       assert.ok(response.status === 307 || body.includes("/admin/login"));
       assert.ok(!body.includes("Shared fixture question?"));
     }
     assert.ok((await saveContent("blocks", "lease-faqs", faq, 0)).headers.get("location").includes("saved=1"));
+    const guide = await request("/admin/guide", { headers: { cookie } });
+    assert.equal(guide.status, 200);
+    assert.match(await guide.text(), /A page assigns this saved block/);
     const legacy = await workspace();
     legacy.schemaVersion = 1;
     delete legacy.templates;
@@ -178,7 +184,12 @@ test("staff authentication, publication isolation, concurrency and revocation", 
       assert.ok((await create("blocks", content.id, content)).headers.get("location").includes("saved=1"));
       await advance("blocks", content.id, 1);
     }
-    assert.ok((await create("pages", newPage.id, newPage)).headers.get("location").includes("saved=1"));
+    const guidedCreate = await compose("pages", "new", { action: "create", newId: newPage.id, content: JSON.stringify(newPage), owner: "QA operator", source: "Synthetic guided flow", guided: "1" });
+    assert.ok(guidedCreate.headers.get("location").includes("guided=1"));
+    assert.ok(guidedCreate.headers.get("location").includes("saved=1"));
+    const guidedEditor = await request(`/admin/pages/${newPage.id}?guided=1`, { headers: { cookie } });
+    assert.equal(guidedEditor.status, 200);
+    assert.match(await guidedEditor.text(), /Guided page workflow/);
     assert.equal((await request(newPublicPath)).status, 404);
     for (const forbidden of [newPublicPath, "/admin/danger", "/services", "/guides/../admin", "/guides/UPPER", "/guides/trailing/"]) assert.ok((await create("pages", "qa-collision", { ...newPage, path: forbidden })).headers.get("location").includes("error="));
     const composedNew = (await workspace()).pages[newPage.id].draft;
@@ -204,6 +215,36 @@ test("staff authentication, publication isolation, concurrency and revocation", 
     await advance("blocks", createdBody.id, 5);
     assert.ok((await (await request(newPublicPath)).text()).includes(draftBody.body));
     assert.ok((await create("blocks", "qa-link-to-new-page", { id: "qa-link-to-new-page", type: "B16", title: "Related page", eyebrow: "", body: "", items: [], links: [{ label: "Created page", href: newPublicPath }] })).headers.get("location").includes("saved=1"));
+    const newServiceId = "qa-new-service";
+    const serviceValues = { action: "create", newId: newServiceId, version: "0", name: "QA new service", summary: "New service publication fixture", category: "Property and specialist", owner: "QA operator", source: "Synthetic service QA fixture" };
+    assert.equal((await post("/api/admin/services/new", serviceValues)).status, 401);
+    assert.ok((await post("/api/admin/services/new", serviceValues, cookie)).headers.get("location").includes(`/admin/services/${newServiceId}?saved=1`));
+    assert.ok((await post("/api/admin/services/new", serviceValues, cookie)).headers.get("location").includes("error="));
+    assert.equal((await request(`/services/${newServiceId}`)).status, 404);
+    assert.ok(!(await (await request("/services")).text()).includes(serviceValues.summary));
+    for (const [action, version] of [["review", "1"], ["approve", "2"], ["publish", "3"]]) assert.ok((await post(`/api/admin/services/${newServiceId}`, { action, version }, cookie)).headers.get("location").includes("saved=1"));
+    const servicePage = await request(`/services/${newServiceId}`);
+    assert.equal(servicePage.status, 200);
+    assert.ok((await servicePage.text()).includes(serviceValues.summary));
+    assert.ok((await (await request("/services")).text()).includes(serviceValues.summary));
+    assert.ok((await (await request(`/get-a-free-quote?service=${newServiceId}`)).text()).includes(serviceValues.name));
+    const newQuote = await request("/api/quote-draft", { method: "POST", headers: { origin: base, "content-type": "application/json" }, body: JSON.stringify({ details: { serviceId: newServiceId, location: "Sydney", property: "house", bedrooms: "", bathrooms: "", furnished: "", condition: "", preferredDate: "", extras: [], otherDescription: "", requirements: "" }, complete: true, version: 0, sourcePath: "/services", entryKey: `/services|${newServiceId}|` }) });
+    assert.equal(newQuote.status, 200, "new service is accepted by quote validation");
+    assert.ok((await post(`/api/admin/services/${newServiceId}`, { ...serviceValues, action: "save", version: "4", summary: "PRIVATE later service draft" }, cookie)).headers.get("location").includes("saved=1"));
+    assert.ok(!(await (await request(`/services/${newServiceId}`)).text()).includes("PRIVATE later service draft"));
+    const home = (await workspace()).blocks["home-introduction"];
+    const homeMarker = "Homepage draft fixture " + randomBytes(6).toString("hex");
+    assert.ok((await saveContent("blocks", "home-introduction", { ...home.draft, body: homeMarker }, home.version)).headers.get("location").includes("saved=1"));
+    assert.ok(!(await (await request("/")).text()).includes(homeMarker));
+    assert.ok((await (await request("/admin/preview/homepage", { headers: { cookie } })).text()).includes(homeMarker));
+    await advance("blocks", "home-introduction", home.version + 1);
+    assert.ok((await (await request("/")).text()).includes(homeMarker));
+    const homePage = (await workspace()).pages.homepage;
+    const homeTitle = "Homepage SEO fixture " + randomBytes(6).toString("hex");
+    assert.ok((await saveContent("pages", "homepage", { ...homePage.draft, title: homeTitle }, homePage.version)).headers.get("location").includes("saved=1"));
+    assert.ok(!(await (await request("/")).text()).includes(homeTitle));
+    await advance("pages", "homepage", homePage.version + 1);
+    assert.ok((await (await request("/")).text()).includes(`<title>${homeTitle}</title>`));
     assert.equal((await post("/api/admin/auth", { action: "logout" }, cookie)).status, 303);
     assert.equal((await post(route, { action: "review", version: "5" }, cookie)).status, 401);
     const relogin = await post("/api/admin/auth", { username: "test-editor", password });

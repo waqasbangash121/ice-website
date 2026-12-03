@@ -1,10 +1,11 @@
+import { homepageSeed } from "./homepage-seed";
 import { databaseEnabled, readDocument, writeDocument, StorageConflict } from "@/lib/supabase/storage";
 import "server-only";
 import { mkdir, readFile, writeFile, rename, rm } from "node:fs/promises";
 import { randomBytes } from "node:crypto";
 import path from "node:path";
 import { seedCompositions } from "./seeds";
-import { services } from "@/data/services";
+import { listManagedServices } from "@/lib/admin/content-store";
 import { sydney } from "@/data/locations";
 import { CompositionInputError, knownLinks, slotsFor, templatePublicationIssues, supportsBlock, templateContracts, validateBlock, validatePage, validatePublicPath, validateTemplate, type BlockContent, type CompositionStore, type ManagedTemplate, type PageComposition, type Revision } from "./schema";
 export type RecordKind = "blocks" | "pages" | "templates";
@@ -16,7 +17,7 @@ export async function readCompositions(dataRoot?: string): Promise<CompositionSt
       ? (await readDocument<CompositionStore>("workspace", "main"))?.payload
       : JSON.parse(await readFile(file(dataRoot), "utf8"));
     if (!store) throw new Error("Database workspace missing. Run migration before activation.");
-    if (store.schemaVersion === 1) return { ...store, schemaVersion: 2, templates: {} };
+    if (store.schemaVersion === 1) return { ...store, schemaVersion: 2, templates: homepageSeed().templates };
     if (store.schemaVersion !== 2) throw new Error("Unsupported composition storage version.");
     return store;
   } catch (error) {
@@ -95,12 +96,13 @@ export async function mutateComposition(kind: RecordKind, id: string, form: Form
       } else {
         const input = inputFrom(form);
         const template = required(input.template, "a template", 80);
+        if (template === "homepage-layout") throw new CompositionInputError("The homepage layout is reserved. Edit Homepage from Pages.");
         if (!["A03", "A06"].includes(template) && (!Object.hasOwn(store.templates, template) || !store.templates[template].publishedRevision)) throw new CompositionInputError("Choose a published custom template or an implemented service template.");
         const publicPath = validatePublicPath(input.path);
         if (Object.values(store.pages).some((page) => page.draft.path === publicPath || page.published.path === publicPath)) throw new CompositionInputError("This public URL is already reserved by another page.");
         const serviceId = typeof input.serviceId === "string" ? input.serviceId : "";
         const localityId = typeof input.localityId === "string" ? input.localityId : "";
-        if (serviceId && !services.some((service) => service.id === serviceId)) throw new CompositionInputError("Choose an existing service.");
+        if (serviceId && !(await listManagedServices()).some((service) => service.draft.id === serviceId)) throw new CompositionInputError("Choose an existing service.");
         if (localityId && localityId !== sydney.id) throw new CompositionInputError("Choose an existing locality.");
         const family = store.templates[template]?.published.referenceId || template;
         if (["A03", "A06"].includes(family) && !serviceId) throw new CompositionInputError(`${family} needs a service context.`);
@@ -118,9 +120,9 @@ export async function mutateComposition(kind: RecordKind, id: string, form: Form
     if (!Object.hasOwn(store[kind], id)) throw new CompositionInputError("Unknown content record.");
     const record: Revision<BlockContent | PageComposition | ManagedTemplate> = store[kind][id];
     if (!/^\d+$/.test(String(form.get("version"))) || Number(form.get("version")) !== record.version) throw new CompositionInputError("This record changed in another tab. Reload before editing.");
-    const validate = (input: unknown, publishedTemplate = false) => {
+    const validate = (input: unknown, publishedTemplate = false, allowIncomplete = false) => {
       if (kind === "blocks") return validateBlock(input, store.blocks[id].draft, publicLinks(store));
-      if (kind === "pages") return validatePage(input, store.pages[id].draft, store.blocks, store.templates, publishedTemplate);
+      if (kind === "pages") return validatePage(input, store.pages[id].draft, store.blocks, store.templates, publishedTemplate, allowIncomplete);
       const template = validateTemplate(input, store.templates[id].draft);
       const inUse = Object.values(store.pages).some((page) => page.draft.template === id || page.published.template === id);
       if (inUse && JSON.stringify(template.placements) !== JSON.stringify(store.templates[id].published.placements)) throw new CompositionInputError("Pages use this template. Create a new template for structural changes; its name and description remain editable.");
@@ -128,7 +130,7 @@ export async function mutateComposition(kind: RecordKind, id: string, form: Form
     };
     const action = form.get("action");
     if (action === "save") {
-      if (!creatingPage) record.draft = validate(inputFrom(form));
+      if (!creatingPage) record.draft = validate(inputFrom(form), false, kind === "pages");
       record.owner = required(form.get("owner"), "a responsible owner", 100);
       record.source = required(form.get("source"), "a source reference");
       record.status = "draft";

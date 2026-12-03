@@ -1,8 +1,8 @@
 # Project checkpoint
 
-Updated: 26 November 2026 (Asia/Karachi).
+Updated: 3 December 2026 (Asia/Karachi).
 Current phase: Phase 3 — Content administration.
-Status: Supabase content, quote and staff persistence migrated and active; block/template/page creation, previews and working publication delivered; full CMS acceptance
+Status: Supabase persistence, dynamic services, guided page creation and published homepage editing are active; full CMS acceptance
 remains open. Phase 2 review build remains complete with production activation deferred.
 
 ## Start here when resuming
@@ -10,10 +10,11 @@ remains open. Phase 2 review build remains complete with production activation d
 1. Read this file, ROADMAP.md, ARCHITECTURE.md, PHASE-2.md and PHASE-3.md.
 2. Run git status and inspect any uncommitted changes.
 3. Read the relevant installed Next.js documentation before editing.
-4. Next: review DATABASE-AUDIT.md and SUPABASE.md, then restart any existing dev server; read TEMPLATE-REFERENCE-AUDIT.md, implement B03/B05 and connect managed
-   homepage/directory families, then variant rules and checklist contents/printing.
+4. Next: review the guided page flow and Pages → Homepage, then read DATABASE-AUDIT.md,
+   SUPABASE.md and TEMPLATE-REFERENCE-AUDIT.md; continue B05/geography/directory wiring,
+   remaining homepage media/reference controls, variant rules and checklist printing.
 5. Do not enable CRM submission, publish prices or remove noindex automatically.
-   The user explicitly requested disabled delivery and draft content.
+   Delivery remains disabled; new content must follow review and publication.
 
 ## Source checkpoint and next session
 
@@ -384,3 +385,276 @@ TEMPLATE-REFERENCE-AUDIT.md; check git status; review the user's restarted admin
 against Supabase; then implement B03/B05 and managed homepage/directory wiring.
 CRM/contact submission, estimator and indexing remain disabled. Git publication
 is not website deployment. No reminder or automatic follow-up scheduled.
+
+## Database availability diagnosis — 3 December 2026
+
+Homepage read failure reproduced outside Next.js: both the public connection probe
+and a secret-key service revision read returned HTTP 521. An earlier request failed
+with DNS ENOTFOUND; subsequent project/public DNS checks passed. Endpoint availability
+remains unresolved; no credential, schema, policy or data changes were made.
+Storage read errors now report only HTTP status (or network failure), without upstream
+messages, credentials or payloads. No local fallback was enabled.
+Next: check the configured project's status in Supabase Dashboard, restore/resume it
+if needed, rerun pnpm verify:supabase and a private service read, then reload /.
+Phase 3 acceptance remains open. Lint/typecheck results are recorded below.
+Verification: pnpm lint and pnpm typecheck passed. Live connection/private service probes failed with HTTP 521; successful homepage recovery is not verified.
+
+## Content Studio publication/persistence review — 3 December 2026
+
+Active configuration verified: ICE_STORAGE=supabase, no scope or ADMIN_DATA_DIR
+override. Private workspace revision read returned HTTP 200 (one workspace),
+superseding the earlier availability failure for this check.
+
+Creation saves drafts. Separate review/approve/publish transitions select public
+snapshots. Blocks affect published pages that reference them; templates provide
+page structure and have no independent public URL. Custom pages use the public
+catch-all, publication gate and request-local reads without a rebuild. Only A03/A06
+reference families are connected; unsupported required renderers/families are held.
+Homepage layout and most directory/business/geography content remain code-driven.
+No evidence of deployment to the existing production WordPress site was established.
+
+New live regression added to tests/supabase.mts. Isolated DB-backed block/template
+creation and workflow succeeded, but pages/new create FAILED. Code review identifies
+the projection check `not enabled or block_id is not null` versus initial required
+slots created enabled with empty refs (both draft and initial published snapshot).
+The HTTP API hides the underlying database error, so the precise live constraint
+name was not captured. Do not claim new-page creation works with Supabase yet.
+The suite cleaned its QA workspace/documents; no user content was published.
+
+Saved CMS content uses ice_documents workspace/main, with transactional projections
+into ice_blocks/ice_templates/ice_pages, slots/placements and histories. Unsaved
+builder edits, UI preferences, static code/assets and disabled contact submission
+are not all database-managed. Page-builder multi-request saves can partially succeed.
+
+Checks: production build, local filesystem admin publication suite, builder tests,
+lint and typecheck passed. Extended live Supabase suite FAILED at new page creation;
+later public-200/metadata/shared-update assertions were not reached in that run.
+Exact next step: fix draft placement/projection compatibility while retaining
+publication validation, then rerun the extended live suite through public 404→200,
+projection equality, draft isolation, shared updates and cleanup. Phase 3 stays open.
+
+## Content Studio draft persistence fix — 3 December 2026
+
+Applied 20261203044213_allow_incomplete_page_drafts.sql through migrate:domains.
+Draft placements can reserve enabled slots with no assigned block. Published
+placements retain the enabled-block check; all non-null block references retain
+FK validation. The invoker projection omits placeholder published placements until
+publishedRevision > 0. Source snapshots remain intact. No RLS/grant changes.
+Migration runner backed up and verified all 17 existing source documents unchanged.
+
+Extended live Supabase suite passed: new blocks/template/page creation and saving,
+draft HTTP 404, incomplete-page workflow denial, review/approval/publication,
+public HTTP 200 with content/metadata without rebuild, actual domain projections,
+later draft isolation, shared-block updates, auth/privacy/concurrency/quote lifecycle
+and eight-page foundation. Owned QA rows/server cleaned up. Local admin/builder,
+lint/typecheck and production build passed. No production website deployment.
+Database audit initially overlapped live writes and failed snapshot equality;
+rerun after QA cleanup is being finalized below. No source-equality defect inferred
+from that concurrent snapshot check.
+
+Exact next step: user review of Create page → assign published blocks → save →
+review → approve → publish; then implement B03/B05 and managed homepage/directory
+wiring per TEMPLATE-REFERENCE-AUDIT.md. Full Phase 3/4 acceptance remains open.
+Final verification: database schema/privacy/FK/projection audit passed after live QA cleanup, including draft acceptance and published-slot rejection. Full source/projection equality verified; 26 private tables retained.
+
+## Dynamic services and immediate previews — 3 December 2026
+
+Services now supports creation with a stable unique lowercase ID/slug, editable
+name/summary/category, source/owner, revision conflicts and review/approve/publish.
+New services stay private until publication. Successful saves persist through the
+existing Supabase document/projection transaction; no schema change was needed.
+The service library discovers saved records instead of enumerating twelve seeds.
+Scoped QA documents are excluded from normal service listings by source identity.
+Original seed services retain their established review-build fallback snapshots.
+
+Replaced saved-only preview with immediate client-side card/service-information
+previews for creation and editing. Unsaved changes disable workflow advancement;
+JSON saves retain edits on failure. Fixed IDs/slugs prevent accidental URL changes.
+Published services get /services/{slug} routes with current metadata and quote CTA.
+Published composed pages take precedence over the basic service-information page;
+full composed layouts remain independently managed in Pages. Catalogue and homepage
+service links use real service URLs. Homepage intentionally displays six cards.
+Quote choices/context/server validation and page-creation service context now use
+saved catalogues. CRM/contact submission, estimator and indexing remain disabled.
+
+Verification: lint, typecheck, production build, local admin/builder regressions
+and extended isolated live Supabase suite passed. New-service checks cover private
+404, publication/public-200, catalogue/quote choices, actual ice_services projection,
+later-draft isolation and duplicate IDs. Local quote API accepts created services.
+Browser verified typing changes name/summary/category in both previews before save,
+creation/save, revision refresh and disabled review on unsaved edits; no observed
+console errors or horizontal overflow at 1280px. No mobile browser check claimed.
+Foundation follows dynamic URLs (19 public destinations checked, twelve baseline
+services after synthetic service cleanup). Initial foundation failure was its old
+fixed-route allowlist, corrected before final passing run. Owned QA rows/server
+cleaned up. No production site deployment, credential or policy changes.
+
+Exact next step: review Services → Create service in the user's running checkout;
+then B03/B05 and managed homepage/directory wiring, keeping composed page layouts
+and service catalogue publication distinct. Full Phase 3/4 acceptance stays open.
+
+## Service editor visual redesign — 3 December 2026
+
+Rebuilt create/edit Services as a dedicated workspace with breadcrumb/title/icon,
+clear save/unsaved state, grouped numbered details/ownership/publishing panels,
+character count, stable URL display, workflow progress and collapsible history.
+Added a dedicated sticky preview pane with page/card and wide/narrow controls,
+framed service-information previews, and mobile Edit/Preview switching that retains
+unsaved values. Reused the existing save hook/API and publication guards. Removed
+duplicate route headings. All styling lives in service-editor.css with independent
+editor panel classes to avoid the existing public .service-panel styles.
+
+Verified the final production build in an isolated filesystem QA server: desktop
+visual review; name/summary live preview; card/page and width controls; toolbar save;
+mobile edit/preview state retention; save and review; dirty workflow denial; no
+observed overflow at 390/900px and no browser console errors. Lint, typecheck, build
+and full admin regression passed. User's localhost:3000 link required sign-in in
+the agent browser, so no user's actual carpet-cleaning content was edited. Owned
+QA server stopped. No database/schema/policy or production website changes.
+
+Exact next step: refresh /admin/services/carpet-cleaning for user design review,
+then continue B03/B05 and managed homepage/directory wiring. Full Phase 3/4 acceptance
+remains open. Preview is service information; custom composed layouts stay in Pages.
+
+## Existing visible content status reconciliation — 3 December 2026
+
+At the user's explicit request, aligned database publication state with content
+already visible through the review-build fallback/routes. Dry run checked exact
+saved-draft equality with visible seed/service or published composition snapshots.
+One transaction marked 12 original services, 2 existing A03/A06 page compositions
+and their 13 used shared blocks published, preserving content and stable IDs/URLs.
+Added truthful publish-existing-visible history entries and dependency revisions;
+no review/approval events were invented. Existing owners/sources were preserved,
+with Website operator used only where ownership was previously empty.
+
+scripts/reconcile-visible-publication.mts defaults to a dry run, targets only the
+original seed service IDs/main workspace/two known public pages, refuses differing
+drafts, backs up selected documents under ignored .data/backups, locks source rows,
+updates revisions and verifies domain projections before commit. Rerun returned
+zero pending changes. No schema/grant/auth/indexing/CRM/deployment changes occurred.
+Six static pages still have no Content Studio publication record. Public URL count
+remains 19 (the national composition overlaps one of the twelve service URLs).
+Verification: database source/projection counts confirmed 12 services/2 pages/13
+blocks published; lint/typecheck passed. Public foundation result recorded below.
+Exact next step: refresh Content Studio to review the Published badges, then
+continue B03/B05 and managed homepage/directory wiring. Full phases stay open.
+Final check: localhost:3000 foundation passed for 19 public URLs, twelve catalogue services, links/anchors, metadata, robots and HTTP 404.
+
+## Content creation flow guidance — 3 December 2026
+
+Added authenticated /admin/guide with a four-part relationship diagram, definitions
+of block type versus saved block, a Carpet Cleaning example, dependency publication
+order, shared-block impact and basic-service versus composed-page URL behavior.
+Linked guidance from dashboard, service editor, resource builders and page creation.
+Page form now labels Page layout (published template), Related service and Page
+purpose, and explains that service selection provides context rather than copying
+text. Built-in service template names are human-readable; stored IDs unchanged.
+Guide CSS is responsive; service breadcrumbs wrap with their new guide link.
+No database, content, public URL, template model or publication gate changed.
+Lint/typecheck/build and existing admin suite passed; final build/admin run adds
+anonymous guide denial and authenticated guide content checks. Results below.
+Next: user review of /admin/guide and page creation, then consider a unified guided
+service-to-page wizard; remaining B03/B05 and homepage/directory work stays open.
+Final verification: production build and extended admin suite passed, including guide access protection and explanatory content. No physical browser inspection of the new guide was performed.
+
+## Guided page creation — 3 December 2026
+
+Create page now defaults to a five-step flow: choose service/general page, choose
+layout and details, fill sections, preview, and explicitly review/approve/publish.
+Advanced setup remains at /admin/pages/new?advanced=1. Guided creation redirects to
+/admin/pages/{id}?guided=1; existing pages can switch between guided and advanced
+editing without changing their saved models. Service/layout identity stays fixed
+after draft creation. Setup back-navigation preserves values for the same service.
+General pages require a compatible published custom template; the setup explains
+missing prerequisites and links to service/template creation in another tab.
+
+The composer shows clickable readiness checks for required slots, matching block
+records, unsaved edits, metadata/provenance and unpublished latest block revisions.
+Guided review/publication is disabled until those checks pass. Existing backend
+review/approval/dependency guards remain authoritative. Shared blocks still publish
+individually in their editors; no automatic editorial approval was added. New block
+records created in another tab can now arrive through authenticated canvas refresh
+and populate the library/inspector while retaining unsaved edits.
+
+Draft saves now permit unassigned enabled slots so work can be saved partway through.
+Required-slot structure and nonempty invalid references remain validated; review,
+approval and publication still reject incomplete pages. Existing draft-permitting
+DB projection is reused; no schema migration or user-content update performed.
+
+Browser verified isolated service selection, prefilled service handoff, back/forward
+setup retention, draft creation into guided editor, preview/publish steps and blocked
+incomplete review. At 390px, no observed horizontal overflow or browser console
+errors. Final readiness copy uses short section names; no post-copy visual change
+claimed. Unit readiness tests cover incomplete slots, dirty state and newer block
+drafts over an existing published revision. Lint/typecheck/build, builder and admin
+regressions passed; final live Supabase partial-save verification recorded below.
+Owned browser QA server stopped. No production content was created by browser QA.
+
+Exact next step: user review Create page guided flow; then B03/B05 and managed
+homepage/directory wiring. Inline creation of dependencies remains in separate tabs;
+full Phase 3/4 acceptance stays open.
+Final verification: isolated live Supabase suite passed, including guided page creation, partial draft persistence, incomplete-review denial, completed-page publication, projection equality, draft isolation and 19-URL foundation. Owned QA database records and servers were cleaned up.
+
+## Homepage connected to Pages — 3 December 2026
+
+The existing homepage is now a published Pages record (homepage, path /) with a
+published reserved homepage-layout template and five published content blocks:
+home-introduction B01, home-services B03, home-process B10, home-coverage B21 and
+home-about B17. Introduced B03 catalogue rendering with published service data;
+homepage keeps the existing six-card selection, brand/layout, image and stable
+services/how-it-works/coverage/about anchors. Current copy and SEO metadata were
+imported rather than invented. Homepage-specific styling/rendering uses the existing
+layout through the shared composer/iframe selection and preview interactions.
+
+Public / reads published page/block snapshots and metadata through the request-local
+loader; it does not use draft copy or a silent hardcoded fallback. Private previews
+use saved/unsaved drafts and current published service cards. Page library labels the
+record Homepage and links into guided editing. Homepage layout is excluded from new
+page choices and reserved by the creation API; the existing record edits normally.
+Seeded filesystem QA mirrors the managed records and legacy upgrade retains this
+layout. B03 is now supported; this is not completion of all A01 reference functions.
+
+scripts/connect-homepage.mts defaults to dry run, locks/backs up main workspace,
+refuses conflicting IDs/URLs, adds only the homepage records and verifies projections
+and exact preservation of all pre-existing records in one transaction. Applied to
+configured Supabase successfully. No schema/RLS/grant changes; source workspace is
+still authoritative. Existing homepage content was registered as published because
+it was already visible; no synthetic review/approval events were added.
+
+Passed lint/typecheck/build, builder/admin regressions, extended isolated live
+Supabase suite and localhost:3000 foundation (19 public URLs). Homepage regressions
+verify actual database draft saves, private preview, public draft isolation, shared
+block publication at / and SEO metadata publication. Browser checked Pages listing,
+opening homepage, live hero edits/save and guided dependency prompts, plus 390px
+mobile iframe without observed overflow/console errors. Owned QA rows/servers cleaned.
+
+Editable now: five section headings/eyebrows/body copy, process items, section order,
+compatible block selection and page SEO. Hero image/alt/caption, hero booking note,
+button labels and global header/footer/contact branding remain layout/config fields;
+no media uploader or global settings editor is claimed. Existing service cards are
+edited in Services. User content was preserved; no hosting deployment or indexing,
+pricing or CRM activation occurred.
+
+Exact next step: user review Pages → Homepage; then B05/geography/directory wiring
+and remaining homepage/reference/media controls as requested. Full Phase 3/4 remains
+open; homepage path is now managed, five other static public routes remain outside
+Pages publication records.
+
+
+## Source publication checkpoint — 3 December 2026
+
+User requested committing and pushing the current code to the repository. Checkpoint
+includes database-read diagnostics, incomplete-draft projection fix, dynamic service
+creation/public URLs/quotes, redesigned live service editor, existing-visible-content
+status reconciliation, content-flow guide, guided page creation and CMS homepage.
+Includes migration/setup helpers, regression coverage and session handoff documents.
+Private environment/data/backups and generated build output remain ignored.
+
+Latest verification: lint/typecheck/production build, admin and builder regressions,
+isolated live Supabase saves/publication/projection/draft isolation/partial saves,
+homepage preview/publication/SEO, and 19-URL localhost foundation passed. Browser
+checked redesigned service editor, guided setup and homepage live editing with mobile
+preview. Known scope limits and exact next work are recorded above. No additional
+website deployment, CRM/price/indexing activation or phase-completion claim.
+Exact next session: review Pages → Homepage and guided creation; continue B05 and
+managed directories/geography, then remaining homepage/media/reference controls.

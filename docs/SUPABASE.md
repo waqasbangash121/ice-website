@@ -74,3 +74,9 @@ independent source. pnpm migrate:domains creates/backfills the domain schema; pn
 test:database checks schema/data/grants/indexes; live app tests check actual saves.
 Staff throttling is now shared/atomic in ice_login_throttles, superseding the earlier
 process-local limiter limitation. Hosted Advisors still need a Management API token.
+
+3 December 2026: migrate:domains includes 20261203044213_allow_incomplete_page_drafts.sql. Draft placements permit unassigned slots; published placements retain completeness checks and all non-null block references retain foreign keys. Unpublished placeholder snapshots do not produce published placement rows. Live creation/publication regression now covers blocks, templates and pages end to end.
+
+3 December dynamic service creation uses existing services documents and ice_services trigger projections; no additional schema migration is required. Service catalogue listing is paginated and filters integration scopes by document/payload identity. Extended live tests cover creating/publishing new services and later draft isolation.
+
+3 December homepage setup: pnpm exec tsx scripts/connect-homepage.mts performs a dry run; --apply backs up and imports only the existing visible homepage into main workspace, verifies projections and existing records unchanged, and preserves an already-managed homepage on rerun. Run this before serving the CMS-backed root on an existing pre-homepage database. No new tables or grants needed.

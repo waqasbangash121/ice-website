@@ -1,6 +1,7 @@
+import type { Service } from "@/types/content";
 import Link from "next/link";
 import Image from "next/image";
-import { Container, PageIntro, Section } from "@/components/ui/primitives";
+import { ButtonLink, Container, PageIntro, Section } from "@/components/ui/primitives";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { QuoteLink } from "@/components/quote/quote-link";
 import { LocationFinder } from "@/components/content/location-finder";
@@ -26,7 +27,8 @@ function EditorSection({ children, editor, slot, pageId, title, pinned }: { chil
     if (event.key === "ArrowUp" || event.key === "ArrowDown") { event.preventDefault(); editor.onCommand({ action: "move", slot, delta: event.key === "ArrowUp" ? -1 : 1 }); }
   }}><BuilderIcon name={pinned ? "layers" : "grip"}/></button><button type="button" aria-label={`Edit ${title}`} onClick={() => editor.onCommand({ action: "select", slot })}>{title}</button></div>{children}</div>;
 }
-export function ComposedServicePage({ page, blocks, editor }: { page: PageComposition; blocks: BlockContent[]; editor?: CanvasEditor }) {
+export function ComposedServicePage({ page, blocks, editor, services = [] }: { page: PageComposition; blocks: BlockContent[]; editor?: CanvasEditor; services?: Service[] }) {
+  if (page.id === "homepage" && page.path === "/") return <HomepageComposition page={page} blocks={blocks} editor={editor} services={services}/>;
   const local = Boolean(page.localityId);
   const lease = page.serviceId === "end-of-lease-cleaning";
   const quoteLabel = lease ? "Get My End-of-Lease Quote" : "Get a Free Quote";
@@ -37,6 +39,7 @@ export function ComposedServicePage({ page, blocks, editor }: { page: PageCompos
     if (block.type === "B01") return <EditorSection key={`${block.id}-${position}`} editor={editor} slot={editor?.slots[position] || ""} pageId={page.id} title={block.title} pinned><Section className="tinted"><PageIntro eyebrow={block.eyebrow} title={block.title}><p>{block.body}</p>{page.serviceId && <div className="actions"><QuoteLink {...context}>{quoteLabel}</QuoteLink>{blocks.some((item) => item.type === "B06") && <Link href="#scope">Discuss the Scope</Link>}</div>}</PageIntro></Section></EditorSection>;
     return <EditorSection key={`${block.id}-${position}`} editor={editor} slot={editor?.slots[position] || ""} pageId={page.id} title={block.title} pinned={block.type === "B17"}><Section id={sectionId} className={["B07", "B15"].includes(block.type) ? "tinted" : block.type === "B17" ? "green" : undefined}>
       {block.eyebrow && <p className="eyebrow">{block.eyebrow}</p>}<h2>{block.title}</h2>{block.body && <p className="intro-copy block-copy">{block.body}</p>}
+      {block.type === "B03" && <ServiceCards services={services}/>}
       {block.type === "B04" && <LocationFinder />}
       {block.type === "B15" ? <div className="faq-list">{block.items.map((item, index) => <details key={index}><summary>{item.title}</summary><p>{item.text}</p></details>)}</div>
         : block.type === "B10" ? <ol className="steps">{block.items.map((item, index) => <li key={index}><span className="step-number" aria-hidden="true">{index + 1}</span><div><h3>{item.title}</h3><p>{item.text}</p></div></li>)}</ol>
@@ -47,5 +50,24 @@ export function ComposedServicePage({ page, blocks, editor }: { page: PageCompos
       {block.links.length > 0 && <ul className="block-links">{block.links.map((link) => <li key={link.href}><Link href={link.href}>{link.label}</Link></li>)}</ul>}
       {block.type === "B17" && <div className="actions"><QuoteLink {...context}>{quoteLabel}</QuoteLink><a href={site.phoneHref}>Call {site.phone}</a></div>}
     </Section></EditorSection>;
+  })}</>;
+}
+
+
+function ServiceCards({ services }: { services: Service[] }) {
+  return <div className="service-grid">{services.slice(0,6).map(service=><article className="service-card" key={service.id}><span className="service-category">{service.category}</span><h3>{service.name}</h3><p>{service.summary}</p><Link href={`/services/${service.slug}`}>Explore {service.name}</Link></article>)}{!services.length && <p>Published services will appear here.</p>}</div>;
+}
+function HomepageComposition({ page, blocks, editor, services }: { page: PageComposition; blocks: BlockContent[]; editor?: CanvasEditor; services: Service[] }) {
+  return <>{blocks.map((block,index)=>{
+    let content: ReactNode;
+    if(block.type === "B01") {
+      const split=block.title.indexOf(". ");
+      content=<section className="hero"><Container className="hero-grid"><div><p className="eyebrow">{block.eyebrow}</p><h1>{split<0 ? block.title : <>{block.title.slice(0,split+1)}<span>{block.title.slice(split+2)}</span></>}</h1><p className="intro-copy">{block.body}</p><div className="actions"><ButtonLink href="/get-a-free-quote">Get a Free Quote</ButtonLink><ButtonLink href="/services" variant="secondary">Explore Our Services</ButtonLink></div><p className="hero-note">Tell us what you need. Our team confirms the scope, price and availability before booking.</p></div><figure className="hero-photo"><Image src="/images/cleaning-kitchen.jpg" alt="Person holding cleaning tools in a kitchen" width={1000} height={667} sizes="(max-width: 900px) 100vw, 45vw" priority/><figcaption><strong>Cleaning Around Your Needs</strong><span>Home, moving and specialist services.</span></figcaption></figure></Container></section>;
+    } else if(block.type === "B03") content=<Section id="services"><div className="section-heading"><div><p className="eyebrow">{block.eyebrow}</p><h2>{block.title}</h2></div><p>{block.body}</p></div><ServiceCards services={services}/><div className="actions"><ButtonLink href="/services" variant="secondary">View All Cleaning Services</ButtonLink></div></Section>;
+    else if(block.type === "B10") content=<Section id="how-it-works" className="tinted"><div className="split"><div><p className="eyebrow">{block.eyebrow}</p><h2>{block.title}</h2><p className="intro-copy">{block.body}</p></div><ol className="steps">{block.items.map((item,i)=><li key={i}><span className="step-number" aria-hidden="true">{i+1}</span><div><h3>{item.title}</h3><p>{item.text}</p></div></li>)}</ol></div></Section>;
+    else if(block.type === "B21") content=<Section id="coverage"><div className="split"><div><p className="eyebrow">{block.eyebrow}</p><h2>{block.title}</h2></div><div>{block.body.split(/\n\n+/).map((text,i)=><p key={i} className={i===0 ? "intro-copy" : "coverage-note"}>{text}</p>)}<ButtonLink href="/get-a-free-quote">Discuss My Location</ButtonLink></div></div></Section>;
+    else if(block.type === "B17") content=<Section id="about" className="green"><div className="split"><div><p className="eyebrow">{block.eyebrow}</p><h2>{block.title}</h2></div><div><p className="intro-copy">{block.body}</p><div className="actions"><ButtonLink href="/get-a-free-quote">Get a Free Quote</ButtonLink><ButtonLink href={site.phoneHref} variant="secondary">Call {site.phone}</ButtonLink></div></div></div></Section>;
+    else return null;
+    return <EditorSection key={`${block.id}-${index}`} editor={editor} slot={editor?.slots[index] || ""} pageId={page.id} title={block.title} pinned={["B01","B17"].includes(block.type)}>{content}</EditorSection>;
   })}</>;
 }

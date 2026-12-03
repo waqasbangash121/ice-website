@@ -20,6 +20,7 @@ export async function POST(request: Request, context: { params: Promise<{ kind: 
     if (kind === "blocks" && id === "new" && typeof form.get("copyFrom") === "string" && Object.hasOwn(store.blocks, String(form.get("copyFrom")))) destination.pathname = `/admin/blocks/${form.get("copyFrom")}`;
     const record = await mutateComposition(kind, id, form, staff.username);
     destination.pathname = `/admin/${kind}/${record.draft.id}`;
+    if (kind === "pages" && form.get("guided") === "1") destination.searchParams.set("guided", "1");
     if (record.status === "published") {
       revalidateTag("page-compositions", { expire: 0 });
       for (const page of Object.values(store.pages)) revalidatePath(page.published.path);

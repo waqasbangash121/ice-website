@@ -4,7 +4,7 @@ import {
   propertyTypes, type QuoteDetails, type QuoteErrors,
 } from "./schema";
 
-export function validateDetails(input: unknown, complete = false) {
+export function validateDetails(input: unknown, complete = false, catalogue: readonly { id: string }[] = services) {
   const errors: QuoteErrors = {};
   const details: QuoteDetails = { ...emptyDetails, extras: [] };
   if (!input || typeof input !== "object" || Array.isArray(input)) {
@@ -26,7 +26,7 @@ export function validateDetails(input: unknown, complete = false) {
   } else {
     details.extras = [...new Set(value.extras)] as string[];
   }
-  if (details.serviceId && !services.some((service) => service.id === details.serviceId)) errors.serviceId = "Choose a listed service.";
+  if (details.serviceId && !catalogue.some((service) => service.id === details.serviceId)) errors.serviceId = "Choose a listed service.";
   if (details.property && !propertyTypes.some((item) => item === details.property)) errors.property = "Choose a listed property type.";
   if (details.furnished && !furnishingOptions.some((item) => item === details.furnished)) errors.furnished = "Choose a furnishing option.";
   if (details.condition && !conditionOptions.some((item) => item === details.condition)) errors.condition = "Choose a property condition.";

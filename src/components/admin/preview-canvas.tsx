@@ -1,11 +1,13 @@
 "use client";
+import type { Service } from "@/types/content";
+
 import { useEffect, useState } from "react";
 import { SiteShell } from "@/components/layout/site-shell";
 import { ComposedServicePage } from "@/components/content/block-renderer";
 import { knownLinks, supportsBlock, validateBlock, type BlockContent, type PageComposition } from "@/lib/blocks/schema";
 import { slotKey, type BuilderBlock, type BuilderCommand } from "@/lib/blocks/builder-model";
 
-export function PreviewCanvas({ initialPage, blocks, embedded, destinations = knownLinks, records = [] }: { initialPage: PageComposition; blocks: BlockContent[]; embedded: boolean; destinations?: string[]; records?: BuilderBlock[] }) {
+export function PreviewCanvas({ initialPage, blocks, embedded, destinations = knownLinks, records = [], services = [] }: { services?: Service[]; initialPage: PageComposition; blocks: BlockContent[]; embedded: boolean; destinations?: string[]; records?: BuilderBlock[] }) {
   const [page, setPage] = useState(initialPage);
   const [drafts, setDrafts] = useState(blocks);
   const [selected, setSelected] = useState("");
@@ -46,5 +48,5 @@ export function PreviewCanvas({ initialPage, blocks, embedded, destinations = kn
     if (!embedded) return;
     const link = (event.target as Element).closest("a");
     if (link && !link.getAttribute("href")?.startsWith("#")) event.preventDefault();
-  }}><SiteShell><ComposedServicePage page={page} blocks={visible} editor={embedded ? { slots: visiblePlacements.map(slotKey), selected, onCommand: command } : undefined} /></SiteShell></div>;
+  }}><SiteShell><ComposedServicePage services={services} page={page} blocks={visible} editor={embedded ? { slots: visiblePlacements.map(slotKey), selected, onCommand: command } : undefined} /></SiteShell></div>;
 }

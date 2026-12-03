@@ -47,6 +47,19 @@ try {
  assert.equal((await admin.rpc('ice_take_login_attempt',{p_key:key})).data,true,'expired limit resets');
  // Test FK/check behavior in savepoints; every synthetic change rolls back.
  await db.begin(async tx=>{
+  const draftWorkspace=structuredClone(docs.find(d=>d.namespace==='workspace' && d.id==='main')!.payload);
+  const draftPage=Object.values(draftWorkspace.pages)[0] as {publishedRevision:number;draft:{placements:{enabled:boolean;ref:string}[]};published:{placements:{enabled:boolean;ref:string}[]}};
+  draftPage.draft.placements.find(p=>p.enabled)!.ref='';
+  draftPage.publishedRevision=0;
+  draftPage.published=structuredClone(draftPage.draft);
+  const draftKey=key+'-draft';
+  await tx`insert into public.ice_documents(namespace,id,revision,payload) values('workspace',${draftKey},1,${tx.json(draftWorkspace)})`;
+  assert.equal((await tx`select count(*)::integer as count from public.ice_page_placements where workspace_id=${draftKey} and snapshot='draft' and enabled and block_id is null`)[0].count,1,'incomplete draft slots persist');
+  draftPage.publishedRevision=1;
+  await assert.rejects(tx.savepoint(async sp=>{
+    await sp`update public.ice_documents set payload=${sp.json(draftWorkspace)} where namespace='workspace' and id=${draftKey}`;
+  }),{code:'23514'},'published enabled placements still require assigned blocks');
+  await tx`delete from public.ice_documents where namespace='workspace' and id=${draftKey}`;
   const workspace=structuredClone(docs.find(d=>d.namespace==='workspace' && d.id==='main')!.payload);
   const page=Object.values(workspace.pages)[0] as {draft:{placements:{enabled:boolean;ref:string}[]}};
   const placement=page.draft.placements.find(p=>p.enabled)!;placement.ref='missing-block-for-atomic-rollback';

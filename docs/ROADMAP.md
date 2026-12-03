@@ -185,3 +185,23 @@ saving paths. No extra template-family/editor completion claimed; Phase 3 stays 
 on 27 November (Asia/Karachi). Resume with DATABASE-AUDIT.md/SUPABASE.md, user admin
 review, then B03/B05 and managed homepage/directory wiring. Phase acceptance stays
 open; no production website deployment or feature activation is part of this push.
+
+3 December 2026 availability follow-up: public/private Data API reads return HTTP 521; Phase 3 remains open. Restore project availability and verify both reads before continuing CMS acceptance.
+
+3 December Content Studio audit: active Supabase workspace read recovered (HTTP 200). Extended live regression passed new block/template workflows but failed new-page creation; reconcile incomplete draft placements with database projection constraints before claiming page publication acceptance. Full details in PROJECT-STATUS.md.
+
+3 December fix: Supabase-backed new block/template/page publication suite now passes, including private 404 to published 200, metadata and shared updates. Draft projection migration applied without changing existing source documents; incomplete pages still cannot enter publication workflow. Full Phase 3/4 remain open; next B03/B05 and homepage/directory wiring after user review.
+
+3 December dynamic services: creation/editing with immediate previews, database-discovered catalogue, published service URLs, quote choices/server validation and composer service context delivered. Build/lint/typecheck, admin/builder and isolated live Supabase tests pass. Homepage/directory/settings/geography CMS wiring and full phase acceptance remain open.
+
+3 December service editor design: polished create/edit workspace, grouped fields, save state, framed live previews with card/page and width controls, publishing progress and mobile Edit/Preview views. Final lint/typecheck/build/admin regressions and desktop/mobile browser checks passed. Full phase acceptance remains open.
+
+3 December user-authorised status alignment: 12 existing visible services, 2 service-page compositions and their 13 shared blocks are now Published in Supabase. Public wording/URLs preserved; backup and reconciliation history recorded. Six static routes remain outside Content Studio publication. Full Phase 3/4 acceptance remains open.
+
+3 December flow guidance: authenticated how-it-works guide, contextual editor links and clearer page-layout/service/purpose labels delivered. Models and publication behavior unchanged. Next user review, then decide whether a unified service-to-page wizard is needed; full phases remain open.
+
+3 December guided creation: default five-step setup/composer flow, readiness checklist, preserved advanced mode, partial draft saves and discovery of newly created shared blocks delivered. Separate explicit review/approval/publication retained. Next user review, then B03/B05/homepage/directory work; full phases remain open.
+
+3 December homepage milestone: existing / imported into Pages as a published composition/layout/five blocks; B03 published service catalogue rendering connected. Live draft preview, database save, publication isolation and SEO tests pass. Existing layout/copy retained; image/global settings remain config-managed. Remaining B05/directories/full A01 and media controls keep phase acceptance open.
+
+3 December source checkpoint: user requested committing/pushing all current verified work. Includes dynamic services, guided creation, service editor redesign, publication reconciliation and CMS homepage. Remaining phase acceptance stays open; next B05/directories/geography and remaining media/reference controls. Repository publication is separate from website deployment.

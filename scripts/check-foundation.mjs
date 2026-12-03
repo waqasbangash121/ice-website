@@ -16,13 +16,18 @@ for (const path of paths) {
   assert.doesNotMatch(html, /Create Next App|Geist/, `${path}: starter content removed`);
   pages.set(path, html);
 }
-assert.equal((pages.get("/services").match(/<article[\s>]/g) ?? []).length, 12);
+const serviceCount = (pages.get("/services").match(/<article[\s>]/g) ?? []).length;
+assert.ok(serviceCount >= 12, "seed catalogue and any additional published services are available");
 
 for (const [path, html] of pages) {
   for (const match of html.matchAll(/<a\s[^>]*href="([^"]+)"/g)) {
     const url = new URL(match[1].replaceAll("&amp;", "&"), new URL(path, origin));
     if (url.origin !== origin.origin) continue;
-    assert.ok(pages.has(url.pathname), `${path}: destination exists: ${url.pathname}`);
+    if (!pages.has(url.pathname)) {
+      const response = await fetch(new URL(url.pathname, origin));
+      assert.equal(response.status, 200, `${path}: destination exists: ${url.pathname}`);
+      pages.set(url.pathname, await response.text());
+    }
     if (url.hash) {
       assert.ok(pages.get(url.pathname).includes(`id="${url.hash.slice(1)}"`), `${path}: anchor exists: ${url.hash}`);
     }
@@ -32,4 +37,4 @@ const missing = await fetch(new URL("/foundation-missing-page", origin));
 assert.equal(missing.status, 404);
 assert.match(await missing.text(), /Page Not Found/);
 assert.match(await (await fetch(new URL("/robots.txt", origin))).text(), /Disallow: \//);
-console.log("Journey page checks passed: 8 pages, 12 services, internal links/anchors, metadata, robots and HTTP 404.");
+console.log(`Journey page checks passed: ${pages.size} pages, ${serviceCount} services, internal links/anchors, metadata, robots and HTTP 404.`);

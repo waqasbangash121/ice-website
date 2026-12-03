@@ -1,6 +1,6 @@
 import contracts from "@/config/block-contracts.json";
 import type { PublicationStatus } from "@/types/content";
-export const supportedBlocks = ["B01", "B02", "B04", "B06", "B07", "B08", "B10", "B15", "B16", "B17", "B21", "B40"] as const;
+export const supportedBlocks = ["B01", "B02", "B03", "B04", "B06", "B07", "B08", "B10", "B15", "B16", "B17", "B21", "B40"] as const;
 export type SupportedBlock = typeof supportedBlocks[number];
 export interface BlockContent {
   id: string;
@@ -118,7 +118,7 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   if (previous.type === "B08" && /[$£€]|\bAUD\s*\d/i.test(JSON.stringify({ title, body, items }))) fail("Prices remain disabled. Describe assessment factors without quoting a rate.");
   return { id: previous.id, type: previous.type, title, eyebrow, body, items, links };
 }
-export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false): PageComposition {
+export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false, allowIncomplete = false): PageComposition {
   if (!input || typeof input !== "object") fail("Invalid page composition.");
   const value = input as Record<string, unknown>;
   if (value.id !== previous.id || value.template !== previous.template || value.path !== previous.path || value.serviceId !== previous.serviceId || value.localityId !== previous.localityId) fail("Page identity, route and context cannot change.");
@@ -133,7 +133,7 @@ export function validatePage(input: unknown, previous: PageComposition, blocks: 
     if (!slot || seen.has(slotId) || typeof placement.enabled !== "boolean" || typeof placement.ref !== "string") fail("Unknown or duplicate block placement.");
     seen.add(slotId);
     if (slot.rule === "R" && !placement.enabled) fail(`${slot.block} is required by ${previous.template}.`);
-    if (placement.enabled && (!supportsBlock(placement.type) || !Object.hasOwn(blocks, placement.ref) || blocks[placement.ref].draft.type !== placement.type)) fail(`${placement.type}: choose a supported content record of the same type.`);
+    if (placement.enabled && !(allowIncomplete && placement.ref === "") && (!supportsBlock(placement.type) || !Object.hasOwn(blocks, placement.ref) || blocks[placement.ref].draft.type !== placement.type)) fail(`${placement.type}: choose a supported content record of the same type.`);
     return { ...(placement.slot ? { slot: slot.id } : {}), type: placement.type as string, ref: placement.ref as string, enabled: placement.enabled as boolean };
   });
   const visible = placements.filter((p) => p.enabled);
