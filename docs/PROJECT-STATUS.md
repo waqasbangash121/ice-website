@@ -29,6 +29,14 @@ Credentials/private data stay ignored; repository publication is not site deploy
 
 ## Latest delivered checkpoint
 
+- Addressed the Netlify secret-scan failure without disabling scanning. No exact
+  matches for the configured Supabase URL or keys were found in tracked files.
+  Supabase configuration now uses a server-only runtime lookup; the only scan
+  exception is the non-secret storage selector. Typecheck, targeted lint, mocked
+  runtime checks and Netlify scanner scope checks passed. The hosted deploy is
+  unverified. Next: confirm the hosted scan passes, then smoke-test `/` and the
+  Content Studio connection status.
+
 - Thoroughly reviewed the supplied architecture HTML (matching recorded SHA-256),
   all twenty specs, 41 demo layouts/variants and runtime interactions. Verified all
   177 ordered placements against the HTML. See TEMPLATE-REFERENCE-AUDIT.md.

@@ -205,3 +205,5 @@ open; no production website deployment or feature activation is part of this pus
 3 December homepage milestone: existing / imported into Pages as a published composition/layout/five blocks; B03 published service catalogue rendering connected. Live draft preview, database save, publication isolation and SEO tests pass. Existing layout/copy retained; image/global settings remain config-managed. Remaining B05/directories/full A01 and media controls keep phase acceptance open.
 
 3 December source checkpoint: user requested committing/pushing all current verified work. Includes dynamic services, guided creation, service editor redesign, publication reconciliation and CMS homepage. Remaining phase acceptance stays open; next B05/directories/geography and remaining media/reference controls. Repository publication is separate from website deployment.
+
+3 December Netlify deployment fix: restricted the scanner exception to the non-secret storage selector and stopped build-time inlining of Supabase configuration. Next verify the hosted scan and runtime connection; Phase 3 acceptance remains open.
