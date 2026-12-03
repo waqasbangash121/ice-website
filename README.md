@@ -21,13 +21,13 @@ Current routes and deferred work are listed in [Phase 2 notes](docs/PHASE-2.md).
 | Linting | ESLint 9.x and `eslint-config-next` 16.4.6, with Core Web Vitals and TypeScript rules |
 | Fonts | Self-hosted Manrope headings and DM Sans body through `next/font/local` |
 | Package manager | pnpm 10.10.0 |
-| Runtime | Node.js 20.9.0 or newer |
+| Runtime | Node.js 22 LTS (see `.nvmrc`) |
 
 Dependency declarations are in `package.json`; `pnpm-lock.yaml` records the resolved versions. Node.js and React TypeScript definitions are included as development dependencies.
 
 ## Initial local setup
 
-Install Git, Node.js 20.9.0 or newer, and pnpm 10.10.0. To install the pinned package manager with npm:
+Install Git, Node.js 22 LTS, and pnpm 10.10.0. If you use nvm, run `nvm install` in the checkout to select the version in `.nvmrc`. To install the pinned package manager with npm:
 
 ```bash
 npm install --global pnpm@10.10.0
@@ -105,5 +105,7 @@ AGENTS.md              Repository instructions for coding agents
 ## Deployment
 
 The source repository is [waqasbangash121/ice-website](https://github.com/waqasbangash121/ice-website), with `main` as the primary branch. Pushing to GitHub publishes source code; hosting must be configured separately.
+
+Netlify reads the Node.js 22 build runtime from the root `.nvmrc`.
 
 For a Node.js hosting environment, install dependencies with `pnpm install --frozen-lockfile`, build with `pnpm build`, and start with `pnpm start`. The production server uses port 3000 by default; set `PORT` when the host requires another port. A hosting platform with Next.js support can also build from this repository.

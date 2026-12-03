@@ -7,6 +7,10 @@ remains open. Phase 2 review build remains complete with production activation d
 
 ## Start here when resuming
 
+Deployment follow-up: check the next Netlify deploy for Node.js 22 selection and
+successful completion of `pnpm run build`. If it fails again, inspect the first
+fatal message and exit code in the full log, after package installation.
+
 1. Read this file, ROADMAP.md, ARCHITECTURE.md, PHASE-2.md and PHASE-3.md.
 2. Run git status and inspect any uncommitted changes.
 3. Read the relevant installed Next.js documentation before editing.
@@ -658,3 +662,12 @@ preview. Known scope limits and exact next work are recorded above. No additiona
 website deployment, CRM/price/indexing activation or phase-completion claim.
 Exact next session: review Pages → Homepage and guided creation; continue B05 and
 managed directories/geography, then remaining homepage/media/reference controls.
+
+## Netlify build runtime — 3 December 2026
+
+Added a root `.nvmrc` selecting Node.js 22 LTS for Netlify and local nvm users.
+The provided deploy log shows Node.js 24.23.0 installed and package download and
+addition completed, but contains no fatal error. Node.js 20 is not supported by
+the installed Supabase client. Under Node.js 22.23.5, lint, type checking, all
+four builder tests and an offline frozen-lockfile check passed. The production
+build and hosted deploy remain unverified; confirm both on the next Netlify deploy.
