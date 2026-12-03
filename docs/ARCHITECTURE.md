@@ -334,3 +334,8 @@ No architecture or production-activation change is implied by repository push.
 3 December guided flow: query-marked guided UI reuses the existing page/block APIs and authoritative schema-2 workspace. UI readiness is stricter about latest block drafts; backend dependency guards remain authoritative. validatePage allows empty references only for Save draft; review/approval/publication retain completeness validation. Refreshed authenticated preview metadata can add new block records without dropping local edits. No schema or ownership boundary changes.
 
 3 December homepage boundary: / is now the explicit published homepage workspace composition, rendered through its existing homepage layout and shared block editor/preview. B03 resolves published service catalogue data supplied by server loaders, including authenticated previews. homepage-layout is a reserved custom layout, not a claim of complete A01 reference-family implementation. Root remains reserved from arbitrary page creation; missing publication does not silently fall back to code copy.
+
+3 December 2026 Netlify deployment boundary: only the public Supabase URL and
+publishable-key variable names are excluded from environment-value secret scanning
+in netlify.toml. Private server keys remain scanned; no credential values belong
+in repository configuration. Hosted deployment verification remains required.

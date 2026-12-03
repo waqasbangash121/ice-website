@@ -1,0 +1,4 @@
+[build.environment]
+  # Supabase public configuration is intentionally safe to include in build output.
+  # Keep secret scanning enabled for server credentials and all other variables.
+  SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY,NEXT_PUBLIC_SUPABASE_URL"

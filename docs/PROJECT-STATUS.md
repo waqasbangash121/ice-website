@@ -658,3 +658,15 @@ preview. Known scope limits and exact next work are recorded above. No additiona
 website deployment, CRM/price/indexing activation or phase-completion claim.
 Exact next session: review Pages → Homepage and guided creation; continue B05 and
 managed directories/geography, then remaining homepage/media/reference controls.
+
+## Netlify preview secret scan — 3 December 2026
+
+Deploy Preview #2 at 549caf0 failed because Netlify detected the public Supabase
+URL and publishable key. Added netlify.toml with SECRETS_SCAN_OMIT_KEYS limited to
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY and NEXT_PUBLIC_SUPABASE_URL. Secret scanning
+remains enabled for private credentials. No credential values were added.
+Verified against Netlify Secrets Controller and Supabase API-key documentation;
+configuration parsed locally. Hosted scan/redeploy remains unverified.
+Exact next step: include this configuration in the preview branch and rebuild on
+Netlify; confirm the scan passes before claiming deployment success. Phase 3 and
+production activation acceptance remain open.
