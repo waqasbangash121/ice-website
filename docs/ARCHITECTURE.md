@@ -23,6 +23,9 @@ pnpm 10.10.0 and App Router under src/app. Read the installed Next.js docs befor
 changes. Retain Cache Components, partial prefetching and the Tailwind Turbopack
 loader. Public pages are server components; the menu is a small client component.
 
+Netlify builds use the Node.js 22 LTS line declared in `.nvmrc`. The installed
+Supabase client requires Node.js 22 or newer, even though Next.js alone supports 20.9.
+
 Brand tokens: navy #092F4D, lime #94D60C, blue #114D7B, white,
 pale blue #F5F9FC and pale green #F0F8DF. Navy text on lime actions.
 Manrope headings, DM Sans body, 1280px maximum container, 48px minimum action

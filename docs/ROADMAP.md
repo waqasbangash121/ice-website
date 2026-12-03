@@ -93,6 +93,10 @@ below. See PHASE-3.md for setup, reference, local storage and remaining limits.
 Acceptance: staff manage approved content without editing application code.
 Phase 2 may require a minimal durable lead/draft store before the full CMS exists.
 
+Deployment follow-up (3 December 2026): Node.js 22 LTS is pinned and local checks
+passed. Verify runtime selection and a successful build on the next Netlify deploy;
+Phase 3 acceptance remains open.
+
 ## Phase 4 — Full template coverage
 Status: not started.
 
