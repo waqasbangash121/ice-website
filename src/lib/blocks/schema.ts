@@ -1,11 +1,14 @@
 import contracts from "@/config/block-contracts.json";
 import type { PublicationStatus } from "@/types/content";
 import { validateArticle, validateEditorialFields, type ArticleMetadata, type EditorialFields } from "./editorial";
-export const supportedBlocks = ["B01", "B02", "B03", "B04", "B06", "B07", "B08", "B10", "B15", "B16", "B17", "B21", "B23", "B24", "B25", "B26", "B40"] as const;
+import { itemBlockTypes, linkBlockTypes, validateStructuredFields, type StructuredFields } from "./structured";
+export const supportedBlocks = ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08", "B10", "B15", "B16", "B17", "B20", "B21", "B22", "B23", "B24", "B25", "B26", "B27", "B36", "B38", "B40"] as const;
 export type SupportedBlock = typeof supportedBlocks[number];
-export interface BlockContent extends EditorialFields {
+export type BlockType = `G0${1 | 2 | 3 | 4}` | `B${"01" | "02" | "03" | "04" | "05" | "06" | "07" | "08" | "09" | "10" | "11" | "12" | "13" | "14" | "15" | "16" | "17" | "18" | "19" | "20" | "21" | "22" | "23" | "24" | "25" | "26" | "27" | "28" | "29" | "30" | "31" | "32" | "33" | "34" | "35" | "36" | "37" | "38" | "39" | "40"}`;
+export const isBlockType = (type: unknown): type is BlockType => typeof type === "string" && contracts.blocks.some(block => block.id === type);
+export interface BlockContent extends EditorialFields, StructuredFields {
   id: string;
-  type: SupportedBlock;
+  type: BlockType;
   title: string;
   eyebrow: string;
   body: string;
@@ -95,20 +98,20 @@ function text(value: unknown, label: string, max: number, required = true): stri
   if (typeof value !== "string" || value.length > max || (required && !value.trim())) fail(`${label}: ${required ? "enter text, " : ""}maximum ${max} characters.`);
   return value.trim();
 }
-export function validateBlock(input: unknown, previous: BlockContent, publicLinks = knownLinks): BlockContent {
+export function validateBlock(input: unknown, previous: BlockContent, publicLinks = knownLinks, allowIncomplete = false): BlockContent {
   if (!input || typeof input !== "object") fail("Invalid block content.");
   const value = input as Record<string, unknown>;
-  if (value.id !== previous.id || value.type !== previous.type) fail("Block identity and type cannot change.");
+  if (!isBlockType(value.type) || value.id !== previous.id || value.type !== previous.type) fail("Block identity and type cannot change.");
   const title = text(value.title, "Heading", 150);
   const eyebrow = text(value.eyebrow, "Eyebrow", 100, false);
-  const body = text(value.body, "Description", 2500, !["B10", "B15", "B16", "B21", "B23", "B24", "B25", "B26"].includes(previous.type));
+  const body = text(value.body, "Description", 2500, !allowIncomplete && !["B10", "B15", "B16", "B21", "B23", "B24", "B25", "B26"].includes(previous.type));
   if (!Array.isArray(value.items) || value.items.length > 30) fail("Use at most 30 items.");
   const items = value.items.map((item) => {
     if (!item || typeof item !== "object") fail("Invalid item.");
     return { title: text(item.title, "Item title", 200), text: text(item.text, "Item description", 1500) };
   });
-  if (["B06", "B07", "B10", "B15"].includes(previous.type) && !items.length) fail("This block requires at least one item.");
-  if (!["B02", "B06", "B07", "B10", "B15"].includes(previous.type) && items.length) fail("This block type does not support content items.");
+  if (["B06", "B07", "B10", "B15"].includes(previous.type) && !allowIncomplete && !items.length) fail("This block requires at least one item.");
+  if (!itemBlockTypes.includes(previous.type) && items.length) fail("This block type does not support content items.");
   if (!Array.isArray(value.links) || value.links.length > 12) fail("Use at most 12 related links.");
   const links = value.links.map((link) => {
     if (!link || typeof link !== "object") fail("Invalid link.");
@@ -116,10 +119,13 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
     if (!publicLinks.includes(href)) fail("Choose an existing published page for related links.");
     return { label: text(link.label, "Link label", 120), href };
   });
-  if (previous.type === "B16" && !links.length) fail("Related links require a destination.");
-  if (previous.type !== "B16" && links.length) fail("Only a related-links block can contain destinations.");
+  if (new Set(links.map(link => link.href)).size !== links.length) fail("Use each destination only once in a block.");
+  if (linkBlockTypes.includes(previous.type) && previous.type !== "B38" && !allowIncomplete && !links.length) fail("Related links require a destination.");
+  if (!linkBlockTypes.includes(previous.type) && links.length) fail("This block type does not support destinations.");
+  if (previous.type === "B05" && links.some(link => !/^\/locations(?:\/|$)/.test(link.href))) fail("Geographic directories link only to published location pages.");
+  if (previous.type === "B22" && !allowIncomplete && !value.comparison) fail("Add comparison columns and criteria.");
   if (previous.type === "B08" && /[$£€]|\bAUD\s*\d/i.test(JSON.stringify({ title, body, items }))) fail("Prices remain disabled. Describe assessment factors without quoting a rate.");
-  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks) }; }
+  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value) }; }
   catch (error) { fail(error instanceof Error ? error.message : "Invalid editorial fields."); }
 }
 export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false, allowIncomplete = false): PageComposition {

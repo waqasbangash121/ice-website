@@ -53,5 +53,3 @@ export function ContentAutomation({ initialJobs, initialTopics, services, ready,
     {selected && !!selected.result && <ProposalReview bundle={selected.result as DraftBundle} onClose={() => setProposal(undefined)}/>}
   </div>;
 }
-
-

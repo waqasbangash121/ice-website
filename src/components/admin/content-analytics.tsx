@@ -34,4 +34,3 @@ export function ContentAnalytics({ report, error, filters, today, timezone, coll
     </>}
   </div>;
 }
-

@@ -1,3 +1,5 @@
+import { StructuredBlock } from "./structured-block";
+import { blockSectionId } from "@/lib/blocks/structured";
 import type { Service } from "@/types/content";
 import Link from "next/link";
 import Image from "next/image";
@@ -29,31 +31,31 @@ function EditorSection({ children, editor, slot, pageId, title, pinned }: { chil
     if (event.key === "ArrowUp" || event.key === "ArrowDown") { event.preventDefault(); editor.onCommand({ action: "move", slot, delta: event.key === "ArrowUp" ? -1 : 1 }); }
   }}><BuilderIcon name={pinned ? "layers" : "grip"}/></button><button type="button" aria-label={`Edit ${title}`} onClick={() => editor.onCommand({ action: "select", slot })}>{title}</button></div>{children}</div>;
 }
-type CompositionProps = { page: PageComposition; blocks: BlockContent[]; editor?: CanvasEditor; services?: Service[]; articles?: ArticleCard[]; contentStamp?: string; family?: string };
+type CompositionProps = { page: PageComposition; blocks: BlockContent[]; editor?: CanvasEditor; services?: Service[]; articles?: ArticleCard[]; contentStamp?: string; family?: string; publicPaths?: string[] };
 export function ComposedServicePage(props: CompositionProps) { return props.contentStamp && !props.editor ? <div data-content-stamp={props.contentStamp}><CompositionContents {...props}/></div> : <CompositionContents {...props}/>; }
-function CompositionContents({ page, blocks, editor, services = [], articles = [], family = page.template }: CompositionProps) {
-  if (page.article || ["A09", "A10", "A11", "A12"].includes(family)) return <EditorialPage page={{ ...page, template: family }} blocks={blocks} articles={articles} wrapBlock={editor ? (block, index, content) => <EditorSection key={`${block.id}-${index}`} editor={editor} slot={editor.slots[index] || ""} pageId={page.id} title={block.title} pinned={["B01", "B17"].includes(block.type)}>{content}</EditorSection> : undefined}/>;
+function CompositionContents({ page, blocks, editor, services = [], articles = [], family = page.template, publicPaths = [] }: CompositionProps) {
+  if (page.article || ["A09", "A10", "A11", "A12"].includes(family)) return <EditorialPage publicPaths={publicPaths} page={{ ...page, template: family }} blocks={blocks} articles={articles} wrapBlock={editor ? (block, index, content) => <EditorSection key={`${block.id}-${index}`} editor={editor} slot={editor.slots[index] || ""} pageId={page.id} title={block.title} pinned={["B01", "B17"].includes(block.type)}>{content}</EditorSection> : undefined}/>;
   if (page.id === "homepage" && page.path === "/") return <HomepageComposition page={page} blocks={blocks} editor={editor} services={services}/>;
   const local = Boolean(page.localityId);
   const lease = page.serviceId === "end-of-lease-cleaning";
   const quoteLabel = lease ? "Get My End-of-Lease Quote" : "Get a Free Quote";
   const context = { serviceId: page.serviceId, location: local ? sydneyLabel : undefined, sourcePath: page.path };
   return <><div className="tinted"><Container><Breadcrumbs items={lease ? local ? [{ label: "Locations", href: "/locations" }, { label: "New South Wales", href: "/locations/nsw" }, { label: "Sydney", href: "/locations/nsw/suburbs/sydney" }, { label: page.title }] : [{ label: "Services", href: "/services" }, { label: page.title }] : [{ label: page.title }]} /></Container></div>{blocks.map((block, position) => {
-    const repeated = blocks.slice(0, position).some((item) => item.type === block.type);
-    const sectionId = (block.type === "B06" ? "scope" : `block-${block.type.toLowerCase()}`) + (repeated ? `-${position}` : "");
+
+    const sectionId = blockSectionId(blocks, position);
     if (block.type === "B01") return <EditorSection key={`${block.id}-${position}`} editor={editor} slot={editor?.slots[position] || ""} pageId={page.id} title={block.title} pinned><Section className="tinted"><PageIntro eyebrow={block.eyebrow} title={block.title}><p>{block.body}</p>{page.serviceId && <div className="actions"><QuoteLink {...context}>{quoteLabel}</QuoteLink>{blocks.some((item) => item.type === "B06") && <Link href="#scope">Discuss the Scope</Link>}</div>}</PageIntro></Section></EditorSection>;
     return <EditorSection key={`${block.id}-${position}`} editor={editor} slot={editor?.slots[position] || ""} pageId={page.id} title={block.title} pinned={block.type === "B17"}><Section id={sectionId} className={["B07", "B15"].includes(block.type) ? "tinted" : block.type === "B17" ? "green" : undefined}>
       {block.eyebrow && <p className="eyebrow">{block.eyebrow}</p>}<h2>{block.title}</h2>{block.body && <p className="intro-copy block-copy">{block.body}</p>}
       {block.type === "B03" && <ServiceCards services={services}/>}
       {block.type === "B04" && <LocationFinder />}
-      <EditorialBlock block={block}/>
+      <EditorialBlock block={block}/><StructuredBlock block={block} blocks={blocks} publicPaths={publicPaths} path={page.path}/>
       {block.type === "B15" ? <div className="faq-list">{block.items.map((item, index) => <details key={index}><summary>{item.title}</summary><p>{item.text}</p></details>)}</div>
         : block.type === "B10" ? <ol className="steps">{block.items.map((item, index) => <li key={index}><span className="step-number" aria-hidden="true">{index + 1}</span><div><h3>{item.title}</h3><p>{item.text}</p></div></li>)}</ol>
         : block.items.length > 0 && <div className="service-grid">{block.items.map((item, index) => {
           const original = block.type === "B06" ? endOfLeaseContent.scopeTopics.find((topic) => topic.title === item.title) : undefined;
           return <article className="service-card" key={index}>{original && "icon" in original && <Image src={original.icon} alt="" width={64} height={64} className="scope-icon" />}<h3>{item.title}</h3><p className="block-copy">{item.text}</p></article>;
         })}</div>}
-      {block.links.length > 0 && <ul className="block-links">{block.links.map((link) => <li key={link.href}><Link href={link.href}>{link.label}</Link></li>)}</ul>}
+      {!["B05", "B27", "B36", "B38"].includes(block.type) && block.links.length > 0 && <ul className="block-links">{block.links.map((link) => <li key={link.href}><Link href={link.href}>{link.label}</Link></li>)}</ul>}
       {block.type === "B17" && <div className="actions"><QuoteLink {...context}>{quoteLabel}</QuoteLink><a href={site.phoneHref}>Call {site.phone}</a></div>}
     </Section></EditorSection>;
   })}</>;

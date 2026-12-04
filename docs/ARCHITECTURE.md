@@ -387,3 +387,27 @@ in repository configuration. Hosted deployment verification remains required.
 
 
 3 December 2026 scan diagnosis resolved: full supplied log identifies only ICE_STORAGE; its non-secret backend selector value supabase matches package names, source and documentation. Added ICE_STORAGE to the existing narrow SECRETS_SCAN_OMIT_KEYS list. Private credentials remain scanned; no path exclusions or global disable. Verified detected variable name against log and selector against storage.ts; reviewed final config. Hosted scan remains unverified. Exact next step: deploy the updated netlify.toml on the preview branch and rerun Netlify; confirm scan and deployment succeed. Phase acceptance remains open.
+
+4 December reusable block boundary: B05/B20/B22/B27/B36/B38 are now supported by
+both studios and shared service/editorial renderers. StructuredFields owns bounded
+comparison data; contentOf preserves it through page editing. B05 destinations
+must be known geographic routes. B38 receives its published route inventory from
+server loaders; drafts are excluded. Section ID generation is shared with B20 to
+prevent repeated-type anchor collisions. B27 is an authored published-page sequence,
+not automatic collection slicing. Existing schema-2 JSON persistence and publication
+checks remain authoritative; no database migration or production content was written.
+See BLOCK-COVERAGE.md for all 44 contracts, limitations and the exact next step.
+
+4 December 44-type library boundary: BlockType is the full registered G/B identity;
+SupportedBlock remains the narrower executable composer capability. Creation and
+saving allow registered private drafts, including incomplete content. Strict review
+validation remains, and approval/publication explicitly rejects shell/pending types.
+Block catalogue groups source records under all 44 contracts, keeping variant and
+publication counts separate. Starter initialization is explicit and additive, writes
+only the authoritative workspace with CAS, and verifies transactionally derived
+ice_blocks records; no direct projection writes or migration required. The active
+workspace now has 49 saved records across 44 types. Empty starters are private,
+not demonstration evidence or approved website content. Exact next step remains
+B19 shared-scope/print plus the dedicated pending implementations.
+
+4 December source handoff: user requested publishing this checkpoint to main. Git publication does not complete the pending block renderers or hosted deployment acceptance. Continue B19 shared scope/print with the documented draft/publication boundary.

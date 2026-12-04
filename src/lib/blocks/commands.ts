@@ -1,6 +1,6 @@
 import { sydney } from "@/data/locations";
 import { editorialPublicationIssues, validateArticle } from "./editorial";
-import { CompositionInputError, knownLinks, slotsFor, templatePublicationIssues, supportsBlock, templateContracts, validateBlock, validatePage, validatePublicPath, validateTemplate, type BlockContent, type CompositionStore, type ManagedTemplate, type PageComposition, type Revision } from "./schema";
+import { CompositionInputError, isBlockType, knownLinks, slotsFor, templatePublicationIssues, supportsBlock, templateContracts, validateBlock, validatePage, validatePublicPath, validateTemplate, type BlockContent, type CompositionStore, type ManagedTemplate, type PageComposition, type Revision } from "./schema";
 export type RecordKind = "blocks" | "pages" | "templates";
 export function publicLinks(store: CompositionStore, additionalPaths: string[] = []) {
   return [...new Set([...knownLinks, "/guides", "/blog", ...additionalPaths, ...Object.values(store.pages).filter((record) => record.publishedRevision > 0).map((record) => record.published.path)])];
@@ -49,8 +49,8 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
         } else {
           if (copyFrom) throw new CompositionInputError("Choose an existing block to create a variant.");
           const input = inputFrom(form);
-          if (input.id !== nextId || !supportsBlock(String(input.type))) throw new CompositionInputError("Choose a supported block type.");
-          const draft = validateBlock(input, input as unknown as BlockContent, publicLinks(store, additionalPaths));
+          if (input.id !== nextId || !isBlockType(input.type)) throw new CompositionInputError("Choose a registered block type.");
+          const draft = validateBlock(input, input as unknown as BlockContent, publicLinks(store, additionalPaths), true);
           store.blocks[nextId] = revision(draft, actor);
         }
       } else if (kind === "templates") {
@@ -88,7 +88,7 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
     const record: Revision<BlockContent | PageComposition | ManagedTemplate> = store[kind][id];
     if (!/^\d+$/.test(String(form.get("version"))) || Number(form.get("version")) !== record.version) throw new CompositionInputError("This record changed in another tab. Reload before editing.");
     const validate = (input: unknown, publishedTemplate = false, allowIncomplete = false) => {
-      if (kind === "blocks") return validateBlock(input, store.blocks[id].draft, publicLinks(store, additionalPaths));
+      if (kind === "blocks") return validateBlock(input, store.blocks[id].draft, publicLinks(store, additionalPaths), allowIncomplete);
       if (kind === "pages") return validatePage(input, store.pages[id].draft, store.blocks, store.templates, publishedTemplate, allowIncomplete);
       const template = validateTemplate(input, store.templates[id].draft);
       const inUse = Object.values(store.pages).some((page) => page.draft.template === id || page.published.template === id);
@@ -97,7 +97,7 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
     };
     const action = form.get("action");
     if (action === "save") {
-      if (!creatingPage) record.draft = validate(inputFrom(form), false, kind === "pages");
+      if (!creatingPage) record.draft = validate(inputFrom(form), false, kind === "pages" || kind === "blocks");
       record.owner = required(form.get("owner"), "a responsible owner", 100);
       record.source = required(form.get("source"), "a source reference");
       record.status = "draft";
@@ -114,6 +114,7 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
         if (issues.length) throw new CompositionInputError(issues.join(" ") + " Save the layout as a draft while these capabilities are implemented.");
       }
       if (kind === "blocks" && (action === "approve" || action === "publish")) {
+        if (!supportsBlock(store.blocks[id].draft.type)) throw new CompositionInputError("This block has an editable draft, but its renderer is not connected to the page composer. Publication remains unavailable.");
         for (const pageRecord of Object.values(store.pages).filter(page => page.publishedRevision > 0 && page.published.placements.some(p => p.enabled && p.ref === id))) {
           const page = pageRecord.published;
           const family = store.templates[page.template]?.published.referenceId || page.template;

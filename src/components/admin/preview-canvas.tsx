@@ -52,5 +52,5 @@ export function PreviewCanvas({ initialPage, blocks, embedded, destinations = kn
     if (!embedded) return;
     const link = (event.target as Element).closest("a");
     if (link && !link.getAttribute("href")?.startsWith("#")) event.preventDefault();
-  }}><SiteShell><ComposedServicePage family={family} articles={articles} services={services} page={page} blocks={visible} editor={embedded ? { slots: visiblePlacements.map(slotKey), selected, onCommand: command } : undefined} /></SiteShell></div>;
+  }}><SiteShell><ComposedServicePage publicPaths={destinations} family={family} articles={articles} services={services} page={page} blocks={visible} editor={embedded ? { slots: visiblePlacements.map(slotKey), selected, onCommand: command } : undefined} /></SiteShell></div>;
 }

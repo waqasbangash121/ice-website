@@ -1,11 +1,63 @@
 # Implementation roadmap
 
+## All 44 block types with saved editable records — 4 December 2026
+
+User clarified that every architecture type must have a saved editable block.
+Block Library now defaults to 44 searchable type cards with grouped saved variants;
+a separate Saved blocks view retains individual records and publication filters.
+All G01–G04 and B01–B40 types can create/save private drafts. Shell/pending types
+show an explicit content-only preview and server approval/publication holds.
+Incomplete saves are allowed; review/publication retain full content validation.
+Page selection still requires an implemented renderer. This completes saved-record
+coverage, not functional acceptance of all 44 contracts.
+
+Applied scripts/ensure-architecture-blocks.mts --apply to the existing Supabase
+workspace: 18 existing records preserved, 31 empty private drafts added, 49 total
+records covering exactly 44 types. Existing pages, templates, history and published
+snapshots were verified unchanged. Private backup taken; CAS write and transactional
+source/projection equality passed. Replay dry-run added zero records. No schema,
+RLS/grant, public content, price, CRM or indexing change.
+
+Verified lint, production build/typecheck, 21 focused tests and expanded admin HTTP
+suite, including create/save for all 44 types and visible 44-card library markup.
+Browser confirmed the actual user library shows 44/44 types with saved records,
+49 total saved records, B19 search and the private editable pending draft screen.
+Desktop screenshot inspected; mobile-specific verification remains open.
+
+Exact next step: implement B19 shared versioned scope/print and its publication
+dependencies, then the remaining dedicated schemas/renderers in BLOCK-COVERAGE.md.
+Keep full Phase 3/4 acceptance open. To initialize another existing workspace, run
+the script without --apply first; it adds only missing types and never publishes.
+
+
+## Architecture block extension — 4 December 2026
+
+Audited the supplied HTML against its matching extracted contracts. Added reusable
+B05 geographic directory, B20 generated contents, B22 comparison table, B27 ordered
+pagination, B36 support pathways and B38 published HTML sitemap. Both visual editors,
+server validation, saved-draft preview and service/editorial renderers are connected.
+Composer support is now 23/40 content types; G01–G04 are separate layout contracts.
+See BLOCK-COVERAGE.md for all 44 statuses and exact limitations. Dedicated family,
+pricing, evidence, CRM and noindex gates remain. Full Phase 3/4 acceptance is open.
+
+Verification for the block extension: final lint, typecheck and production build
+passed; 19 focused block/content/builder tests and the existing isolated admin HTTP
+regression passed. Focused checks cover all six workflow transitions, rejection of
+unpublished/non-geographic links, comparison shape/escaping, repeated anchors,
+sitemap deduplication and previous/next markup. No browser layout inspection, live
+Supabase migration, site deployment or business content publication was performed.
+Exact next step: implement B19 from shared versioned B06 scope with print view and
+indirect approval dependencies, then connect A08; continue the remaining evidence,
+policy, brand/partner and reusable journey blocks listed in BLOCK-COVERAGE.md.
+
+
 4 December UI milestone: Automation and Analytics redesigned with a guided approved
 brief composer, searchable topic/queue views, review/import safeguards, real metric
 cards, page rankings, readable filters and mobile page cards. Lint/typecheck/build,
 content/admin and isolated HTTP checks passed; browser verified desktop/390px
-creation, filters/search and empty/error states. Final proposal action checks are
-being completed. Next: team UI review, then capped OpenAI/hosted worker verification
+creation, filters/search, empty/error states, structured proposal review, private
+import, cancellation/conflict safeguards and dialog keyboard focus. Temporary QA
+fixtures were cleaned. Next: team UI review, then capped OpenAI/hosted worker verification
 and the real Haider article pilot. Full Phase 3/4/hosting acceptance remains open;
 no paid generation, production analytics or automatic publication was activated.
 
@@ -249,3 +301,15 @@ preview with netlify.toml and verify the resulting deploy.
 
 
 3 December 2026 scan diagnosis resolved: full supplied log identifies only ICE_STORAGE; its non-secret backend selector value supabase matches package names, source and documentation. Added ICE_STORAGE to the existing narrow SECRETS_SCAN_OMIT_KEYS list. Private credentials remain scanned; no path exclusions or global disable. Verified detected variable name against log and selector against storage.ts; reviewed final config. Hosted scan remains unverified. Exact next step: deploy the updated netlify.toml on the preview branch and rerun Netlify; confirm scan and deployment succeed. Phase acceptance remains open.
+
+## Source handoff — 4 December 2026
+
+User requested committing and pushing the current code to main. This checkpoint
+contains the six additional reusable renderers, all-44 type library, editable
+private starter support, additive initialization script, regression tests and
+coverage documentation. Existing minor admin UI changes are included. Verified
+lint, typecheck/build, 21 focused tests, expanded admin HTTP suite, live 44-type
+source/projection equality and browser library/editor behavior. All 44 types have
+saved records; pending renderers remain explicitly held from publication.
+Exact next step remains B19 shared scope/print and then the pending dedicated
+implementations. Full Phase 3/4 and hosted deployment acceptance remain open.

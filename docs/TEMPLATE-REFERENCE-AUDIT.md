@@ -106,3 +106,13 @@ geography needs the authoritative register rather than the single Sydney fixture
 
 CRM submission, numerical pricing, demo proof and search indexing remain disabled.
 No website deployment or Git push was performed.
+
+## 4 December block follow-up
+
+The supplied HTML hash was rechecked and matches this audit. Reusable support now
+includes B05/B20/B22/B27/B36/B38, with the limitations and complete 44-row matrix in
+BLOCK-COVERAGE.md. Earlier next-step notes about B05 renderer absence are superseded;
+full geographic register/pagination and A04/A05 wiring remain open. Exact next step
+is shared-scope B19/print and A08 variant validation. Full reference acceptance is
+still open; no demonstration evidence/prices or historical instructions were used
+as authorization to publish content or activate integrations.

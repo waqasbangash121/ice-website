@@ -6,6 +6,7 @@ import { readCompositions } from "./store";
 import type { CompositionStore } from "./schema";
 import type { ArticleCard } from "@/components/content/article-results";
 import { createHash } from "node:crypto";
+import { publicLinks } from "./commands";
 import { pageDependencies } from "./commands";
 import { signContentStamp } from "@/lib/content-analytics/stamp";
 function contentStamp(record: CompositionStore["pages"][string], store: CompositionStore) { return signContentStamp(record.published.path, createHash("sha256").update(`${record.publishedRevision}:${pageDependencies(record.published, store)}`).digest("hex")); }
@@ -23,12 +24,12 @@ export async function getPublishedPage(id: string) {
   const store = await publishedStore(process.env.ADMIN_DATA_DIR || "");
   if (!Object.hasOwn(store.pages, id)) throw new Error("Unknown composed page.");
   const page = store.pages[id].published;
-  return { page, family: store.templates[page.template]?.published.referenceId || page.template, contentStamp: contentStamp(store.pages[id], store), articles: articleCards(store), services: await getServices(), blocks: page.placements.filter((p) => p.enabled).map((p) => store.blocks[p.ref].published) };
+  return { page, family: store.templates[page.template]?.published.referenceId || page.template, contentStamp: contentStamp(store.pages[id], store), articles: articleCards(store), publicPaths: publicLinks(store, (await getServices()).map(service => `/services/${service.slug}`)), services: await getServices(), blocks: page.placements.filter((p) => p.enabled).map((p) => store.blocks[p.ref].published) };
 }
 export async function getPublishedPageByPath(publicPath: string) {
   const store = await publishedStore(process.env.ADMIN_DATA_DIR || "");
   const record = Object.values(store.pages).find((record) => record.publishedRevision > 0 && record.published.path === publicPath);
   if (!record) return null;
   const page = record.published;
-  return { page, family: store.templates[page.template]?.published.referenceId || page.template, contentStamp: contentStamp(record, store), articles: articleCards(store), services: await getServices(), blocks: page.placements.filter((p) => p.enabled).map((p) => store.blocks[p.ref].published) };
+  return { page, family: store.templates[page.template]?.published.referenceId || page.template, contentStamp: contentStamp(record, store), articles: articleCards(store), publicPaths: publicLinks(store, (await getServices()).map(service => `/services/${service.slug}`)), services: await getServices(), blocks: page.placements.filter((p) => p.enabled).map((p) => store.blocks[p.ref].published) };
 }

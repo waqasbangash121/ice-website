@@ -346,3 +346,13 @@
 .resource-settings > p { font-size: .72rem; line-height: 1.8; color: #71859a; }
 @media (max-width: 900px) { .architecture-explainer, .architecture-summary { grid-template-columns: 1fr; } }
 @media (max-width: 700px) { .architecture-details { grid-template-columns: 1fr; gap: .4rem; } .architecture-details dd { margin-bottom: .8rem; } .architecture-slot-list li { gap: .6rem; } }
+.block-library-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+.block-library-tabs button { border: 1px solid #cbd5df; border-radius: 8px; padding: .8rem 1rem; background: white; color: #294760; min-height: 44px; }
+.block-library-tabs button[aria-pressed=true] { background: #092f4d; color: white; border-color: #092f4d; }
+.block-type-card { min-width: 0; }
+.block-type-card .admin-content-description { display: block; overflow: visible; -webkit-line-clamp: unset; }
+.block-type-variants { padding: 1rem; border-top: 1px solid #e2e8ef; }
+.block-type-variants summary { cursor: pointer; min-height: 2rem; }
+.block-type-variants ul { padding-left: 1rem; }
+.block-type-variants li { padding-block: .5rem; overflow-wrap: anywhere; }
+.block-type-variants small { display: block; margin-top: .3rem; color: #62778a; }

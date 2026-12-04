@@ -144,6 +144,19 @@ test("staff authentication, publication isolation, concurrency and revocation", 
     const create = (kind, id, content, auth = cookie) => compose(kind, "new", { action: "create", newId: id, content: JSON.stringify(content), owner: "QA operator", source: "Synthetic creation fixture" }, auth);
     // Every original family can be retained as a design; unfinished required behavior cannot publish.
     const contracts = JSON.parse(await readFile("src/config/block-contracts.json", "utf8"));
+    // Every architecture type has a real editable record, including private shell/planned drafts.
+    for (const contract of contracts.blocks) {
+      const id = `qa-all-${contract.id.toLowerCase()}`;
+      const content = { id, type: contract.id, title: contract.name, eyebrow: "", body: "", items: [], links: [] };
+      assert.ok((await create("blocks", id, content)).headers.get("location").includes("saved=1"), `${contract.id}: create editable draft`);
+      assert.ok((await saveContent("blocks", id, { ...content, body: "Private all-block editing fixture" }, 1)).headers.get("location").includes("saved=1"), `${contract.id}: save editable draft`);
+      assert.equal((await workspace()).blocks[id].publishedRevision, 0);
+    }
+    const libraryMarkup = await (await request("/admin/blocks", { headers: { cookie } })).text();
+    assert.equal((libraryMarkup.match(/data-block-type=/g) || []).length, 44);
+    assert.ok(libraryMarkup.replace(/<!--.*?-->/g, "").includes("All 44 block types"));
+    assert.ok((await (await request("/admin/blocks/qa-all-g01", { headers: { cookie } })).text()).includes("Shared layout block"));
+    assert.ok((await (await request("/admin/blocks/qa-all-b19", { headers: { cookie } })).text()).includes("Renderer pending"));
     const reference = JSON.parse(await readFile("src/config/template-reference.json", "utf8"));
     assert.equal(reference.templates.length, 20);
     for (const spec of contracts.templates) {
