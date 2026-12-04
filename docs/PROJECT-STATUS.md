@@ -1,11 +1,87 @@
 # Project checkpoint
 
-Updated: 3 December 2026 (Asia/Karachi).
+Updated: 4 December 2026 (Asia/Karachi).
 Current phase: Phase 3 — Content administration.
-Status: Supabase persistence, dynamic services, guided page creation and published homepage editing are active; full CMS acceptance
-remains open. Phase 2 review build remains complete with production activation deferred.
+Status: Supabase persistence, dynamic services, guided creation and homepage editing
+are active. Editorial, draft automation and consented analytics integration is implemented;
+paid generation, hosted worker verification and the real editorial pilot remain pending.
+Full CMS acceptance remains open. Phase 2 production activation remains deferred.
+
+## Automation and Analytics UI — 4 December 2026
+
+Redesigned both private screens using the studio navy/lime palette, responsive
+cards, clearer hierarchy, meaningful empty/error states and loading skeletons.
+Automation now has searchable topic/queue views, state filters, an accessible
+three-step approved-brief dialog, automatic topic/URL suggestions, readable proposal
+review and explicit cancellation/rebase confirmations. Haider remains the default
+author/reviewer. Saving briefs works while paid generation is disabled.
+Analytics now has named service filters, quick reporting periods/reset, real metric
+cards, ranked page-view bars, action summaries, searchable/sortable performance
+rows and smaller review suggestions. Mobile tables become compact page cards.
+Diagnostics and privacy/coverage explanations sit in expandable sections. Metrics
+retain the existing scope/retention semantics; no invented trends or Search Console
+figures. Report failures hide metrics instead of showing false zeroes. Labels come
+from existing server loaders; no schema, provider or publication changes.
+
+Verified: clean lint/typecheck, production build, 11 content tests, admin regression
+and isolated content HTTP integration. Desktop and 390px browser checks covered
+brief validation/progression/save, queue navigation, report filtering/search,
+empty and invalid-range feedback; no observed console errors or horizontal
+overflow. Final proposal/import/conflict browser checks are being completed.
+
+Exact next step: review the two screens with the team; then configure capped OpenAI
+and verify the hosted worker before the real Haider article pilot. Production
+collection and all existing noindex/CRM/pricing gates remain unchanged. Phase
+acceptance remains open; this is a UI milestone, not provider or pilot acceptance.
 
 ## Start here when resuming
+
+4 December content integration: user authorized implementing the plan and selected
+OpenAI, with caps configured before activation; Haider is the pilot author/reviewer.
+See CONTENT-OPERATIONS.md for actual setup and limitations, and the implementation
+checkpoint below. Shared CMS commands/atomic draft imports, structured B21/B23/B24,
+A09/A10/A11/A12 discovery/rendering, durable Supabase queue/budget/lease controls,
+Automation/Analytics screens and consented event collection are implemented.
+Three additive migrations applied; existing source records preserved. Six operational
+tables are independent of rebuilt projections (32 ICE tables total). Features default
+off; no paid provider calls, actual articles, indexing, prices or CRM were activated.
+Next: configure server OpenAI/model prices/caps and worker origin/secret, verify the
+hosted native function/recovery, then commission one real sourced brief for Haider.
+Complete five real human-reviewed articles before claiming pilot acceptance.
+Existing B05/geography/directory/homepage-media work and phase acceptance stay open.
+
+## Content operations verification — 4 December 2026
+
+- Passed lint, typecheck and final production build. Eleven focused content tests
+  cover atomic/replay-safe imports, legacy text, publication requirements, stale
+  refreshes/custom template identity, signed revisions, PII contracts, DST and a
+  mocked OpenAI adapter (no paid request).
+- Existing admin and four builder checks passed. The 32-table live catalog audit
+  passed RLS/grants, source/projection equality, FK indexes and existing constraints.
+- Isolated real Supabase content tests passed: nine private invoker functions,
+  anonymous denial, queue replay/lease recovery, concurrent budget limits, worker
+  cancellation, initial/refresh atomic imports, event dedupe/reporting and event/job
+  survival across workspace replacement. Owned scopes/queues cleaned afterward.
+- HTTP tests passed staff/origin guards, disabled generation, unpublished 404,
+  guarded draft-to-published 200, actual source/author review, guide discovery,
+  consent/PII/staff exclusion and article-to-quote source context.
+- Existing live Supabase suite passed auth/logout/rotation, service/homepage/CMS
+  publication, metadata/projection isolation, concurrent saves and quote expiry.
+- Foundation checked 21 URLs; all three quote-journey regressions passed on an
+  isolated filesystem server. Browser checked 390px/desktop layouts, guide search,
+  allow/withdraw consent, QA reporting and private article previews. Structured
+  canvas selection, paragraph editing and undo were verified; no observed console
+  errors or horizontal overflow in checked views. Owned QA servers/rows removed.
+- No OpenAI credential, model/rates/caps or worker origin exists in current setup.
+  No paid provider call, real article publication, hosted deployment/recovery,
+  production analytics activation or five-article editorial acceptance is claimed.
+  No Netlify plugin/linked site was available for hosted verification. Source changes
+  remain uncommitted; existing business content and noindex/CRM/price gates retained.
+
+Exact next step: configure the server variables in CONTENT-OPERATIONS.md, verify a
+deployed native worker and recovery/retention, then enter one real approved source
+brief and have Haider complete author/source review. Review privacy wording before
+production collection. Keep all phase acceptance open until those checks pass.
 
 1. Read this file, ROADMAP.md, ARCHITECTURE.md, PHASE-2.md and PHASE-3.md.
 2. Run git status and inspect any uncommitted changes.

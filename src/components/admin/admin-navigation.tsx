@@ -7,6 +7,7 @@ const links: { href: string; label: string; icon: BuilderIconName }[] = [
   { href: "/admin", label: "Overview", icon: "grid" }, { href: "/admin/pages", label: "Pages", icon: "layers" },
   { href: "/admin/blocks", label: "Block library", icon: "list" }, { href: "/admin/templates", label: "Templates", icon: "text" },
   { href: "/admin/services", label: "Services", icon: "location" }, { href: "/admin/settings", label: "Settings", icon: "settings" },
+  { href: "/admin/automation", label: "Automation", icon: "refresh" }, { href: "/admin/analytics", label: "Analytics", icon: "grid" },
 ];
 export function AdminNavigation({ username, collapsed, toggle }: { username: string; collapsed: boolean; toggle: () => void }) {
   const path = usePathname(); const [openPath, setOpenPath] = useState<string | null>(null);

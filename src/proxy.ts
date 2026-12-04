@@ -8,6 +8,8 @@ import { publicServices } from "@/lib/admin/content-store";
 export async function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
   if (knownLinks.includes(pathname) || /^\/(admin|api|_next)(\/|$)/.test(pathname) || pathname.includes(".")) return NextResponse.next();
+  if (["/guides", "/blog"].includes(pathname)) return NextResponse.next();
+  if (/^\/guides\/[^/]+$/.test(pathname) && (await publicServices()).some(service => pathname === `/guides/${service.slug}`)) return NextResponse.next();
   if (/^\/services\/[^/]+$/.test(pathname) && (await publicServices()).some(service => pathname === `/services/${service.slug}`)) return NextResponse.next();
   const store = await readCompositions();
   if (Object.values(store.pages).some((record) => record.publishedRevision > 0 && record.published.path === pathname)) return NextResponse.next();

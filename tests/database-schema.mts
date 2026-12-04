@@ -11,7 +11,7 @@ const admin=createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!,process.env.SUPAB
 const key="schema-test-"+randomBytes(8).toString("hex");
 try {
  const tables=await db`select c.relname as name,c.relrowsecurity as rls from pg_class c join pg_namespace n on n.oid=c.relnamespace where n.nspname='public' and c.relkind='r' and c.relname like 'ice_%' order by c.relname`;
- assert.equal(tables.length,26);
+ assert.equal(tables.length,32);
  for(const table of tables) {
   assert.equal(table.rls,true,`${table.name}: RLS enabled`);
   const privileges=await db`select has_table_privilege('anon',${'public.'+table.name},'SELECT,INSERT,UPDATE,DELETE') as anon,has_table_privilege('authenticated',${'public.'+table.name},'SELECT,INSERT,UPDATE,DELETE') as authenticated`;
@@ -75,5 +75,5 @@ try {
  // FK index audit: each FK's referencing columns must lead an index.
  const missing=await db`select con.conname from pg_constraint con join pg_class c on c.oid=con.conrelid join pg_namespace n on n.oid=c.relnamespace where con.contype='f' and n.nspname='public' and c.relname like 'ice_%' and not exists(select 1 from pg_index i where i.indrelid=con.conrelid and i.indisvalid and (i.indkey::smallint[])[0:array_length(con.conkey,1)-1]=con.conkey)`;
  assert.equal(missing.length,0,'all FK columns have leading indexes');
- console.log('Passed schema audit: 26 private tables, projection equality, 44/20/177 contracts, stable locality identity, constraints, atomic throttle and FK indexes.');
+ console.log('Passed schema audit: 32 private tables, projection equality, 44/20/177 contracts, stable locality identity, constraints, atomic throttle and FK indexes.');
 } finally {await db`delete from public.ice_login_throttles where id=${key}`;await db.end();}

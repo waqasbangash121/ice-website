@@ -1,4 +1,4 @@
-import { quoteSourcePaths } from "@/lib/quote/schema";
+import { publicQuoteSourcePaths } from "@/lib/quote/source-paths";
 import { getServices } from "@/lib/content";
 import { sydneyLabel } from "@/data/locations";
 import { NextRequest, NextResponse } from "next/server";
@@ -7,7 +7,6 @@ import { validateDetails } from "@/lib/quote/validation";
 
 // Cache Components uses the Node.js runtime; runtime segment config is unsupported.
 const cookieName = "ice_quote_session";
-const sourcePaths = new Set<string>(quoteSourcePaths);
 function json(body: unknown, status = 200) {
   return NextResponse.json(body, { status, headers: {
     "Cache-Control": "private, no-store", "Vary": "Cookie", "X-Content-Type-Options": "nosniff",
@@ -52,6 +51,7 @@ export async function POST(request: NextRequest) {
   const { details, errors } = validateDetails(input.details, input.complete === true, services);
   if (Object.keys(errors).length) return json({ errors }, 422);
   if (!Number.isSafeInteger(input.version) || (input.version as number) < 0) return json({ error: "Reload your saved draft and try again." }, 400);
+  let sourcePaths: Set<string>; try { sourcePaths = await publicQuoteSourcePaths(); } catch { return json({ error: "Content context unavailable. Please try again." }, 503); }
   const sourcePath = typeof input.sourcePath === "string" && sourcePaths.has(input.sourcePath) ? input.sourcePath : "/get-a-free-quote";
   const entryKey = typeof input.entryKey === "string" ? input.entryKey : "";
   if (entryKey) {

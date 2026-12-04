@@ -1,4 +1,6 @@
 "use client";
+import type { ArticleCard } from "@/components/content/article-results";
+import { validateArticle } from "@/lib/blocks/editorial";
 import type { Service } from "@/types/content";
 
 import { useEffect, useState } from "react";
@@ -7,7 +9,7 @@ import { ComposedServicePage } from "@/components/content/block-renderer";
 import { knownLinks, supportsBlock, validateBlock, type BlockContent, type PageComposition } from "@/lib/blocks/schema";
 import { slotKey, type BuilderBlock, type BuilderCommand } from "@/lib/blocks/builder-model";
 
-export function PreviewCanvas({ initialPage, blocks, embedded, destinations = knownLinks, records = [], services = [] }: { services?: Service[]; initialPage: PageComposition; blocks: BlockContent[]; embedded: boolean; destinations?: string[]; records?: BuilderBlock[] }) {
+export function PreviewCanvas({ initialPage, blocks, embedded, destinations = knownLinks, records = [], services = [], articles = [], family }: { articles?: ArticleCard[]; family?: string; services?: Service[]; initialPage: PageComposition; blocks: BlockContent[]; embedded: boolean; destinations?: string[]; records?: BuilderBlock[] }) {
   const [page, setPage] = useState(initialPage);
   const [drafts, setDrafts] = useState(blocks);
   const [selected, setSelected] = useState("");
@@ -25,7 +27,9 @@ export function PreviewCanvas({ initialPage, blocks, embedded, destinations = kn
         seen.add(slotId);
         return initialPage.placements.some((slot) => (slot.slot || slot.type) === slotId && slot.type === placement.type) && (!placement.enabled || (supportsBlock(placement.type) && blocks.some((block) => block.id === placement.ref && block.type === placement.type)));
       });
-      setPage({ ...initialPage, placements });
+      let article = initialPage.article;
+      try { if (candidate.article) article = validateArticle(candidate.article); } catch { /* Keep last valid metadata while a field is incomplete. */ }
+      setPage({ ...initialPage, placements, ...(article ? { article } : {}) });
       if (typeof event.data.selected === "string") setSelected(event.data.selected);
       if (Array.isArray(event.data.blocks) && event.data.blocks.length <= 1000) {
         setDrafts(blocks.map((original) => {
@@ -48,5 +52,5 @@ export function PreviewCanvas({ initialPage, blocks, embedded, destinations = kn
     if (!embedded) return;
     const link = (event.target as Element).closest("a");
     if (link && !link.getAttribute("href")?.startsWith("#")) event.preventDefault();
-  }}><SiteShell><ComposedServicePage services={services} page={page} blocks={visible} editor={embedded ? { slots: visiblePlacements.map(slotKey), selected, onCommand: command } : undefined} /></SiteShell></div>;
+  }}><SiteShell><ComposedServicePage family={family} articles={articles} services={services} page={page} blocks={visible} editor={embedded ? { slots: visiblePlacements.map(slotKey), selected, onCommand: command } : undefined} /></SiteShell></div>;
 }

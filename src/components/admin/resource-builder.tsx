@@ -1,4 +1,5 @@
 "use client";
+import { EditorialFieldsEditor } from "./editorial-fields";
 import { useEffect, useRef, useState, type ReactNode, type FormEvent } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -120,6 +121,6 @@ export function VisualBlockEditor({ content, version, owner, source, creating = 
     {links && link && <section className="resource-slot-fields"><h2>Selected link</h2><label className="field">Link label<input maxLength={120} required value={link.label} onChange={(e) => change({ links: value.links.map((current, i) => i === itemIndex ? { ...current, label: e.target.value } : current) })}/></label><label className="field">Destination<select value={link.href} onChange={(e) => change({ links: value.links.map((current, i) => i === itemIndex ? { ...current, href: e.target.value } : current) })}>{destinations.map((href) => <option key={href}>{href}</option>)}</select></label></section>}
     {itemIndex >= 0 && itemIndex < entries.length && <><div className="resource-move-buttons"><button type="button" disabled={itemIndex === 0} onClick={() => move(itemIndex + 1, itemIndex)}>↑ Move up</button><button type="button" disabled={itemIndex === entries.length - 1} onClick={() => move(itemIndex + 1, itemIndex + 2)}>↓ Move down</button></div><button className="text-button" type="button" onClick={() => { if (links) change({ links: value.links.filter((_, i) => i !== itemIndex) }); else change({ items: value.items.filter((_, i) => i !== itemIndex) }); setSelected("heading"); }}>Remove {links ? "link" : "item"}</button></>}
     {(list || links) && <button className="builder-button builder-save" type="button" disabled={entries.length >= (links ? 12 : 30)} onClick={() => { if (links) change({ links: [...value.links, { label: "", href: destinations[0] || "/services" }] }); else change({ items: [...value.items, { title: "", text: "" }] }); setSelected(`item-${entries.length}`); }}>+ Add {links ? "link" : value.type === "B15" ? "question" : "item"}</button>}
-    <Evidence owner={doc.value.owner} source={doc.value.source} update={(patch) => doc.setValue({ ...doc.value, ...patch })}/><button className="builder-button builder-save">{pending ? "Saving…" : "Save block draft"}</button></fieldset></form>
+    <EditorialFieldsEditor block={value} change={change} destinations={destinations}/><Evidence owner={doc.value.owner} source={doc.value.source} update={(patch) => doc.setValue({ ...doc.value, ...patch })}/><button className="builder-button builder-save">{pending ? "Saving…" : "Save block draft"}</button></fieldset></form>
   </Studio>;
 }

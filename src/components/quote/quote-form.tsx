@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import type { Service } from "@/types/content";
 import { site } from "@/config/site";
+import { analyticsAction } from "@/components/content/analytics-consent";
 import {
   emptyDetails, extraOptions, type QuoteDetails, type QuoteErrors, type SavedQuote,
 } from "@/lib/quote/schema";
@@ -30,6 +31,7 @@ export function QuoteForm({ services, serviceId, location, sourcePath }: Props) 
   const stepHeading = useRef<HTMLHeadingElement>(null);
   const errorBox = useRef<HTMLDivElement>(null);
   const isEndOfLease = details.serviceId === "end-of-lease-cleaning";
+  const analyticsSource = useRef(sourcePath); const analyticsStarted = useRef(false);
 
   useEffect(() => {
     let active = true;
@@ -39,6 +41,7 @@ export function QuoteForm({ services, serviceId, location, sourcePath }: Props) 
         if (!response.ok) throw new Error(data.error);
         if (!active) return;
         const draft = data.draft as SavedQuote | null;
+        analyticsSource.current = draft?.sourcePath || sourcePath;
         version.current = draft?.version ?? 0;
         lastSaved.current = JSON.stringify(draft?.details ?? emptyDetails);
         const next = { ...(draft?.details ?? emptyDetails) };
@@ -54,7 +57,7 @@ export function QuoteForm({ services, serviceId, location, sourcePath }: Props) 
       })
       .catch(() => { if (active) { setStatus("error"); setMessage("We couldn’t load your draft. Reload this page to try again, or call our team."); } });
     return () => { active = false; };
-  }, [serviceId, location, entryKey]);
+  }, [serviceId, location, entryKey, sourcePath]);
 
   const persist = useCallback((snapshot: QuoteDetails, complete = false) => {
     const task = queue.current.catch(() => null).then(async () => {
@@ -88,6 +91,7 @@ export function QuoteForm({ services, serviceId, location, sourcePath }: Props) 
   }, [details, loaded, persist]);
 
   function change<K extends keyof QuoteDetails>(key: K, value: QuoteDetails[K]) {
+    if (!analyticsStarted.current) { analyticsStarted.current = true; analyticsAction("quote_started", analyticsSource.current); }
     const next = { ...latest.current, [key]: value };
     if (key === "serviceId") {
       next.bedrooms = ""; next.bathrooms = ""; next.furnished = ""; next.condition = "";
@@ -106,6 +110,7 @@ export function QuoteForm({ services, serviceId, location, sourcePath }: Props) 
     try {
       await persist(latest.current, true);
       setStep(2);
+      analyticsAction("quote_review_reached", analyticsSource.current);
       window.requestAnimationFrame(() => stepHeading.current?.focus());
     } catch { window.requestAnimationFrame(() => errorBox.current?.focus()); }
     finally { setBusy(false); }
@@ -121,6 +126,7 @@ export function QuoteForm({ services, serviceId, location, sourcePath }: Props) 
       latest.current = { ...emptyDetails, extras: [] }; setDetails(latest.current);
       setExpiresAt(""); setErrors({}); setMessage(""); setStatus("saved"); setStep(1);
       setContact({ firstName: "", lastName: "", email: "", phone: "", business: "", consent: false });
+      analyticsStarted.current = false; analyticsSource.current = sourcePath;
     } catch { setMessage("We couldn’t clear the draft. Please try again."); setStatus("error"); }
     finally { setBusy(false); setLoaded(true); }
   }

@@ -1,5 +1,14 @@
 # Implementation roadmap
 
+4 December UI milestone: Automation and Analytics redesigned with a guided approved
+brief composer, searchable topic/queue views, review/import safeguards, real metric
+cards, page rankings, readable filters and mobile page cards. Lint/typecheck/build,
+content/admin and isolated HTTP checks passed; browser verified desktop/390px
+creation, filters/search and empty/error states. Final proposal action checks are
+being completed. Next: team UI review, then capped OpenAI/hosted worker verification
+and the real Haider article pilot. Full Phase 3/4/hosting acceptance remains open;
+no paid generation, production analytics or automatic publication was activated.
+
 This is the shared delivery plan for the custom Instant Cleaning Experts website.
 Read PROJECT-STATUS.md first for the current checkpoint. Status is based on working
 code and recorded checks, not on whether a template has been listed.
@@ -94,7 +103,32 @@ Acceptance: staff manage approved content without editing application code.
 Phase 2 may require a minimal durable lead/draft store before the full CMS exists.
 
 ## Phase 4 — Full template coverage
-Status: not started.
+
+4 December implementation: user authorized the content operations plan. See
+CONTENT-OPERATIONS.md for implemented editorial/automation/analytics behavior.
+
+- [x] Add typed editorial bodies, actual author/reviewer and source-review fields.
+- [x] Connect A09/A10/A11/A12, published-only discovery and shared private previews.
+- [x] Add shared CMS commands and atomic, conflict-safe draft imports.
+- [x] Add private durable jobs/queues, leases, cancellation and atomic budget caps.
+- [x] Add approved topic backlog, OpenAI adapter and optional Serper research.
+- [x] Add consented events, scoped/revision-aware reports and advisory review hints.
+- [ ] Configure OpenAI/model prices/caps and verify actual provider output.
+- [ ] Verify native worker deployment, recovery, secrets and retention on hosting.
+- [ ] Complete five real sourced articles reviewed by Haider before pilot acceptance.
+- [ ] Add later automatic topic suggestions, retained aggregates and optional search data.
+
+Locality expansion, pricing and CRM retain their existing gates. Next: configure
+the worker/provider and commission one approved real brief after hosted verification.
+
+Status: in progress (4 December 2026); editorial families connected. Full template
+coverage and production editorial acceptance remain open.
+
+Verification for this extension: lint/typecheck/build, eleven focused content tests,
+admin/four builder checks, isolated database/HTTP content suites, 32-table catalog
+audit, existing live Supabase suite, 21-URL foundation and three quote regressions
+passed. Browser verified responsive search/consent/reporting and editorial preview/
+edit/undo. Paid OpenAI/real content/hosted worker activation remain unverified.
 
 - [ ] Complete A01–A20 and the 44 block contracts with evidence-based visibility.
 - [ ] Complete all twelve service pages using approved service-specific scope.

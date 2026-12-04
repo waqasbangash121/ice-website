@@ -203,3 +203,21 @@ button { font: inherit; cursor: pointer; }
   .quote-progress li { padding: .6rem; }
   .hero-photo img { aspect-ratio: 1.3; }
 }
+/* Editorial content and optional analytics retain ICE's existing visual tokens. */
+.editorial-page p, .editorial-page li { max-width: 75ch; line-height: 1.8; overflow-wrap: anywhere; }
+.editorial-section { margin-block: 2rem; }
+.editorial-byline { display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.5rem; }
+.editorial-byline dd { margin: 0; }
+.editorial-sources > li { margin-block: 1.5rem; }
+.editorial-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; }
+.analytics-consent { padding: 1rem max(1rem, calc((100vw - 1280px) / 2)); }
+.analytics-consent-panel { border: 1px solid #092f4d; padding: 1.5rem; border-radius: 8px; background: #f5f9fc; color: #092f4d; }
+.editorial-fields { min-width: 0; }
+.editorial-fields details, .editorial-fields fieldset { margin-block: 1rem; padding: .75rem; border: 1px solid #cbd5df; }
+.editorial-fields input:not([type=checkbox]), .editorial-fields textarea { width: 100%; max-width: 100%; }
+.analytics-table-wrap { overflow-x: auto; }
+.analytics-table-wrap table { width: 100%; border-collapse: collapse; text-align: left; }
+.analytics-table-wrap td, .analytics-table-wrap th { padding: .75rem; border-bottom: 1px solid #cbd5df; }
+.analytics-table-wrap small { display: block; }
+.automation-job { padding-block: 1.5rem; border-bottom: 1px solid #cbd5df; overflow-wrap: anywhere; }
+@media (max-width: 600px) { .editorial-byline { grid-template-columns: 1fr; } .editorial-filters { display: block; } }

@@ -1,0 +1,27 @@
+import type { ReactNode } from "react";
+import Link from "next/link";
+import type { BlockContent, PageComposition } from "@/lib/blocks/schema";
+import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { QuoteLink } from "@/components/quote/quote-link";
+import { Container, PageIntro, Section } from "@/components/ui/primitives";
+import { ArticleResults, type ArticleCard } from "./article-results";
+
+export function EditorialBlock({ block }: { block: BlockContent }) {
+  return <>
+    {block.sections?.map(section => <section id={section.id} key={section.id} className="editorial-section"><h3>{section.heading}</h3>{section.paragraphs.map((text, i) => <p key={i}>{text}</p>)}{section.list?.items.length ? section.list.ordered ? <ol>{section.list.items.map((text, i) => <li key={i}>{text}</li>)}</ol> : <ul>{section.list.items.map((text, i) => <li key={i}>{text}</li>)}</ul> : null}{section.links?.map(link => <p key={link.href}><Link href={link.href}>{link.label}</Link></p>)}</section>)}
+    {block.type === "B23" && block.authorReview && <dl className="editorial-byline"><dt>Written by</dt><dd>{block.authorReview.author || "Author pending"}{block.authorReview.authorRole && ` — ${block.authorReview.authorRole}`}</dd><dt>Reviewed by</dt><dd>{block.authorReview.reviewer || "Review pending"}{block.authorReview.reviewerRole && ` — ${block.authorReview.reviewerRole}`}</dd>{block.authorReview.reviewedOn && <><dt>Reviewed</dt><dd><time dateTime={block.authorReview.reviewedOn}>{block.authorReview.reviewedOn}</time></dd></>}</dl>}
+    {block.type === "B24" && <ol className="editorial-sources">{block.sources?.map(source => <li key={source.id}><a href={source.url} rel="noopener noreferrer">{source.title}</a><p>{source.publisher}{source.retrievedOn && ` · Retrieved ${source.retrievedOn}`}</p><p>{source.applicability}</p>{source.claims.length > 0 && <ul>{source.claims.map((claim, i) => <li key={i}>{claim}</li>)}</ul>}</li>)}</ol>}
+  </>;
+}
+export function EditorialPage({ page, blocks, articles = [], wrapBlock }: { page: PageComposition; blocks: BlockContent[]; articles?: ArticleCard[]; wrapBlock?: (block: BlockContent, index: number, content: ReactNode) => ReactNode }) {
+  const kind = page.article?.kind || (page.template === "A11" ? "blog" : "guide");
+  const intro = blocks.find(block => block.type === "B01");
+  const author = blocks.find(block => block.type === "B23")?.authorReview;
+  const origin = process.env.NEXT_PUBLIC_SITE_ORIGIN;
+  const canonical = origin && /^https:\/\/[^/]+$/.test(origin) ? origin + page.path : undefined;
+  const articleSchema = canonical && page.article && author ? { "@context": "https://schema.org", "@type": "Article", headline: intro?.title || page.title, description: page.description, mainEntityOfPage: canonical, datePublished: page.article.publishedOn, dateModified: page.article.updatedOn, author: { "@type": "Person", name: author.author } } : null;
+  return <article className="editorial-page" data-content-id={page.id}>
+    {articleSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c") }}/>}<Container><Breadcrumbs items={[{ label: kind === "guide" ? "Guides" : "Blog", href: kind === "guide" ? "/guides" : "/blog" }, { label: page.title }]}/></Container>
+    {blocks.map((block, index) => { const content = block.type === "B01" ? <Section key={block.id} className="tinted"><PageIntro eyebrow={block.eyebrow} title={block.title}><p>{block.body}</p></PageIntro>{page.article?.publishedOn && <p>Published <time dateTime={page.article.publishedOn}>{page.article.publishedOn}</time> · Updated <time dateTime={page.article.updatedOn}>{page.article.updatedOn}</time></p>}</Section> : <Section key={block.id} id={`block-${block.type.toLowerCase()}`} className={block.type === "B17" ? "green" : undefined}><h2>{block.title}</h2>{block.body && <p className="block-copy">{block.body}</p>}<EditorialBlock block={block}/>{block.type === "B15" && <div className="faq-list">{block.items.map((item, i) => <details key={i}><summary>{item.title}</summary><p>{item.text}</p></details>)}</div>}{block.type === "B02" && block.items.map((item, i) => <div key={i}><h3>{item.title}</h3><p>{item.text}</p></div>)}{block.type === "B26" && <ArticleResults articles={articles} kind={kind} serviceId={page.serviceId}/>}<ul className="block-links">{block.links.map(link => <li key={link.href}><Link href={link.href}>{link.label}</Link></li>)}</ul>{block.type === "B17" && <QuoteLink serviceId={page.serviceId} sourcePath={page.path}/> }</Section>; return wrapBlock ? wrapBlock(block, index, content) : content; })}
+  </article>;
+}

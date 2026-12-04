@@ -1,0 +1,6 @@
+export function automationConfiguration() {
+  const micros = (key: string) => { const value = Number(process.env[key]); return Number.isFinite(value) && value > 0 && value <= 10000 ? Math.floor(value * 1_000_000) : 0; };
+  const config = { enabled: process.env.ICE_CONTENT_AUTOMATION_ENABLED === "true" && (!process.env.CONTEXT || process.env.CONTEXT === "production"), model: process.env.ICE_OPENAI_MODEL || "", daily: micros("ICE_AI_DAILY_CAP_USD"), monthly: micros("ICE_AI_MONTHLY_CAP_USD"), perJob: micros("ICE_AI_JOB_CAP_USD"), perAttempt: micros("ICE_AI_ATTEMPT_RESERVE_USD"), researchReserve: micros("ICE_RESEARCH_ATTEMPT_RESERVE_USD"), research: process.env.ICE_CONTENT_RESEARCH_ENABLED === "true" };
+  const pricesReady = Number(process.env.ICE_OPENAI_INPUT_USD_PER_MILLION) > 0 && Number(process.env.ICE_OPENAI_OUTPUT_USD_PER_MILLION) > 0;
+  return { ...config, ready: config.enabled && Boolean(process.env.OPENAI_API_KEY) && Boolean(config.model) && pricesReady && Boolean(config.daily && config.monthly && config.perJob && config.perAttempt) && config.perAttempt <= config.perJob && config.perJob <= config.daily && config.daily <= config.monthly && (!config.research || Boolean(process.env.SERPER_API_KEY && config.researchReserve)) };
+}

@@ -1,5 +1,11 @@
 # Database persistence audit
 
+4 December 2026 addendum: six independent content-operation tables and restricted
+queue/report functions bring the ICE public-schema table count to 32. Existing
+document/projection ownership remains unchanged. See CONTENT-OPERATIONS.md for
+migrations, isolation, budget/lease/import invariants and retention. Operational
+rows do not reference rebuilt CMS projections through cascading FKs.
+
 26 November 2026 (Asia/Karachi). Current Phase 3 remains in progress.
 
 Reviewed the complete src tree: every App Router page and mutation route, admin

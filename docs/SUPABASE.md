@@ -1,5 +1,11 @@
 # Supabase storage operations
 
+4 December content extension: pnpm migrate:content --apply installs the six private
+operational tables and PGMQ-backed job functions described in CONTENT-OPERATIONS.md.
+The total is now 32 ICE tables. Source documents and existing projections are
+unchanged; runtime queue creation is deliberately unavailable to service_role.
+New features remain off until configured; scoped QA commands clean their own rows.
+
 The 26 November 2026 migration is active in this checkout (`ICE_STORAGE=supabase`).
 Runtime uses the project URL and `SUPABASE_SECRET_KEY` server-side. `SUPABASE_DB_URL`
 is used only for SQL migration, not by public pages or the browser. Keep all secrets

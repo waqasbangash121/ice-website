@@ -1,6 +1,49 @@
 # Architecture and implementation decisions
 
+## Content operations integration — 4 December 2026
+
+Implemented following user authorization; see CONTENT-OPERATIONS.md. AI output is
+typed page-owned draft data, imported through shared CMS commands. Staff retain
+review/approval/publication; source and author review cannot be granted by the AI.
+The existing schema-2 workspace remains authoritative; optional editorial fields
+preserve legacy records. A09/A10/A11/A12 and reference-derived editorial templates
+share public/private renderers, with published-only collection results.
+
+Six independent operational tables hold topics, jobs, artifacts, budget reservations,
+events and rate counters. No cascade FKs target rebuilt CMS projections. PGMQ queues
+are provisioned by migrations; runtime invoker functions retain restricted grants
+and do not use SECURITY DEFINER. Stage leases fence late workers. CMS CAS, job lease,
+cancellation and import receipt commit together for generated imports.
+
+Native Netlify dispatch/recovery calls a secret-protected bounded Next stage endpoint;
+native functions do not import Next request/server-only modules. Server environment
+configuration selects OpenAI/model prices/caps and optional Serper; no credentials
+or models are copied from Hyper Apps. Hosted worker/provider acceptance is pending.
+
+Optional analytics requires consent and explicit environment/feature flags. Stable
+scoped identities, signed rendered-revision/dependency stamps, allowlisted events and
+sanitized canonical paths preserve attribution without collecting quote/contact/
+session secrets. Raw range uniques are accurate within 90-day retention; longer
+aggregate history and Search Console remain future work. Netlify preview contexts
+are disabled explicitly. ICE's no-padding/no-forced-FAQ rules remain authoritative.
+Next: configure the host/provider, verify recovery and commission one sourced brief
+for Haider, then complete the real five-article pilot before claiming acceptance.
+
 ## Source and authority
+
+4 December 2026 content operations UI: authenticated route loaders retain server
+authorization and existing reporting/queue repositories. Small client workspaces
+provide local search/sort/filter views and native modal dialogs. Brief creation
+still submits the same human-approved topic contract; generation readiness is
+enforced by the existing API. Proposal preview renders structured lists, links,
+sources and review metadata; import remains private. Cancellation/rebase require
+an explicit inline choice. Analytics GET filters remain bookmarkable; loader keys
+reset local controls after navigation. Display labels are optional existing CMS/
+service metadata, never a second content authority. Charts compare actual listed
+page counts; no time series or unique conversion funnel is inferred. Counts label
+the 100-job/topic and 200-page limits. Shared content-operations.css is scoped to
+these workspaces and preserves the other editors. No data model or activation
+boundary changed. Next: human UI review and the separately gated hosted pilot.
 
 Reference: Instant_Cleaning_Experts_Architecture_With_Visual_Previews-1.html,
 revision 3, dated 17 November 2026, supplied by the user on 24 November 2026.

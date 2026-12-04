@@ -1,4 +1,4 @@
-import { quoteSourcePaths } from "@/lib/quote/schema";
+import { publicQuoteSourcePaths } from "@/lib/quote/source-paths";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
@@ -15,7 +15,7 @@ async function QuoteJourney({ searchParams }: { searchParams: Promise<Record<str
   const params = await searchParams; const services = await getServices();
   const serviceId = typeof params.service === "string" && services.some((item) => item.id === params.service) ? params.service : undefined;
   const location = params.area === sydneyLabel ? sydneyLabel : undefined;
-  const sourcePath = typeof params.from === "string" && quoteSourcePaths.some((path) => path === params.from) ? params.from : "/get-a-free-quote";
+  const sourcePath = typeof params.from === "string" && (await publicQuoteSourcePaths()).has(params.from) ? params.from : "/get-a-free-quote";
   return <QuoteForm services={services} key={`${serviceId}-${location}-${sourcePath}`} serviceId={serviceId} location={location} sourcePath={sourcePath} />;
 }
 export default function QuotePage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {

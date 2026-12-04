@@ -1,8 +1,9 @@
 import contracts from "@/config/block-contracts.json";
 import type { PublicationStatus } from "@/types/content";
-export const supportedBlocks = ["B01", "B02", "B03", "B04", "B06", "B07", "B08", "B10", "B15", "B16", "B17", "B21", "B40"] as const;
+import { validateArticle, validateEditorialFields, type ArticleMetadata, type EditorialFields } from "./editorial";
+export const supportedBlocks = ["B01", "B02", "B03", "B04", "B06", "B07", "B08", "B10", "B15", "B16", "B17", "B21", "B23", "B24", "B25", "B26", "B40"] as const;
 export type SupportedBlock = typeof supportedBlocks[number];
-export interface BlockContent {
+export interface BlockContent extends EditorialFields {
   id: string;
   type: SupportedBlock;
   title: string;
@@ -24,6 +25,8 @@ export interface PageComposition {
   description: string;
   intent: string;
   placements: Placement[];
+  article?: ArticleMetadata;
+  generation?: { importKey: string; digest: string; promptVersion: string; topicId: string };
 }
 export interface Revision<T> {
   draft: T;
@@ -54,7 +57,7 @@ export function slotsFor(id: string, templates: CompositionStore["templates"] = 
 }
 export function validatePublicPath(value: unknown) {
   const result = text(value, "Public URL", 200);
-  if (!/^\/[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*){0,5}$/.test(result) || /^\/(admin|api|get-a-free-quote)(\/|$)/.test(result) || knownLinks.includes(result)) fail("Choose an unused public URL such as /guides/cleaning-preparation. Reserved routes cannot be replaced.");
+  if (!/^\/[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*){0,5}$/.test(result) || /^\/(admin|api|get-a-free-quote)(\/|$)/.test(result) || ["/guides", "/blog"].includes(result) || knownLinks.includes(result)) fail("Choose an unused public URL such as /guides/service/preparation. Reserved routes cannot be replaced.");
   return result;
 }
 export function validateTemplate(input: unknown, previous: ManagedTemplate): ManagedTemplate {
@@ -81,7 +84,7 @@ export function validateTemplate(input: unknown, previous: ManagedTemplate): Man
 }
 export function templatePublicationIssues(template: ManagedTemplate): string[] {
   const issues: string[] = [];
-  if (template.referenceId && !["A03", "A06"].includes(template.referenceId)) issues.push(`${template.referenceId}: its dedicated page-family renderer is not connected to the composer yet.`);
+  if (template.referenceId && !["A03", "A06", "A09", "A10", "A11", "A12"].includes(template.referenceId)) issues.push(`${template.referenceId}: its dedicated page-family renderer is not connected to the composer yet.`);
   const missing = [...new Set(template.placements.filter((slot) => slot.rule === "R" && !supportsBlock(slot.block)).map((slot) => slot.block))];
   if (missing.length) issues.push(`Required blocks need renderers: ${missing.join(", ")}.`);
   return issues;
@@ -98,7 +101,7 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   if (value.id !== previous.id || value.type !== previous.type) fail("Block identity and type cannot change.");
   const title = text(value.title, "Heading", 150);
   const eyebrow = text(value.eyebrow, "Eyebrow", 100, false);
-  const body = text(value.body, "Description", 2500, !["B10", "B15", "B16"].includes(previous.type));
+  const body = text(value.body, "Description", 2500, !["B10", "B15", "B16", "B21", "B23", "B24", "B25", "B26"].includes(previous.type));
   if (!Array.isArray(value.items) || value.items.length > 30) fail("Use at most 30 items.");
   const items = value.items.map((item) => {
     if (!item || typeof item !== "object") fail("Invalid item.");
@@ -116,7 +119,8 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   if (previous.type === "B16" && !links.length) fail("Related links require a destination.");
   if (previous.type !== "B16" && links.length) fail("Only a related-links block can contain destinations.");
   if (previous.type === "B08" && /[$£€]|\bAUD\s*\d/i.test(JSON.stringify({ title, body, items }))) fail("Prices remain disabled. Describe assessment factors without quoting a rate.");
-  return { id: previous.id, type: previous.type, title, eyebrow, body, items, links };
+  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks) }; }
+  catch (error) { fail(error instanceof Error ? error.message : "Invalid editorial fields."); }
 }
 export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false, allowIncomplete = false): PageComposition {
   if (!input || typeof input !== "object") fail("Invalid page composition.");
@@ -138,5 +142,7 @@ export function validatePage(input: unknown, previous: PageComposition, blocks: 
   });
   const visible = placements.filter((p) => p.enabled);
   if (visible[0]?.type !== "B01" || visible.some((slot, index) => slot.type === "B17" && index !== visible.length - 1)) fail("Keep the introduction first and any conversion handoff last.");
-  return { ...previous, title: text(value.title, "SEO title", 150), description: text(value.description, "Description", 320), intent: text(value.intent, "Canonical intent", 500), placements };
+  let article: ArticleMetadata | undefined;
+  try { article = value.article === undefined ? previous.article : validateArticle(value.article); } catch (error) { fail(error instanceof Error ? error.message : "Invalid article metadata."); }
+  return { ...previous, title: text(value.title, "SEO title", 150), description: text(value.description, "Description", 320), intent: text(value.intent, "Canonical intent", 500), placements, ...(article ? { article } : {}) };
 }

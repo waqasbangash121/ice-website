@@ -12,6 +12,8 @@ import { site } from "@/config/site";
 import type { ReactNode } from "react";
 import { builderDragType, readBuilderDrag, type BuilderCommand } from "@/lib/blocks/builder-model";
 import { BuilderIcon } from "@/components/admin/builder-icon";
+import { EditorialBlock, EditorialPage } from "./editorial-page";
+import type { ArticleCard } from "./article-results";
 type CanvasEditor = { slots: string[]; selected: string; onCommand: (command: BuilderCommand) => void };
 function EditorSection({ children, editor, slot, pageId, title, pinned }: { children: ReactNode; editor?: CanvasEditor; slot: string; pageId: string; title: string; pinned: boolean }) {
   if (!editor) return children;
@@ -27,7 +29,10 @@ function EditorSection({ children, editor, slot, pageId, title, pinned }: { chil
     if (event.key === "ArrowUp" || event.key === "ArrowDown") { event.preventDefault(); editor.onCommand({ action: "move", slot, delta: event.key === "ArrowUp" ? -1 : 1 }); }
   }}><BuilderIcon name={pinned ? "layers" : "grip"}/></button><button type="button" aria-label={`Edit ${title}`} onClick={() => editor.onCommand({ action: "select", slot })}>{title}</button></div>{children}</div>;
 }
-export function ComposedServicePage({ page, blocks, editor, services = [] }: { page: PageComposition; blocks: BlockContent[]; editor?: CanvasEditor; services?: Service[] }) {
+type CompositionProps = { page: PageComposition; blocks: BlockContent[]; editor?: CanvasEditor; services?: Service[]; articles?: ArticleCard[]; contentStamp?: string; family?: string };
+export function ComposedServicePage(props: CompositionProps) { return props.contentStamp && !props.editor ? <div data-content-stamp={props.contentStamp}><CompositionContents {...props}/></div> : <CompositionContents {...props}/>; }
+function CompositionContents({ page, blocks, editor, services = [], articles = [], family = page.template }: CompositionProps) {
+  if (page.article || ["A09", "A10", "A11", "A12"].includes(family)) return <EditorialPage page={{ ...page, template: family }} blocks={blocks} articles={articles} wrapBlock={editor ? (block, index, content) => <EditorSection key={`${block.id}-${index}`} editor={editor} slot={editor.slots[index] || ""} pageId={page.id} title={block.title} pinned={["B01", "B17"].includes(block.type)}>{content}</EditorSection> : undefined}/>;
   if (page.id === "homepage" && page.path === "/") return <HomepageComposition page={page} blocks={blocks} editor={editor} services={services}/>;
   const local = Boolean(page.localityId);
   const lease = page.serviceId === "end-of-lease-cleaning";
@@ -41,6 +46,7 @@ export function ComposedServicePage({ page, blocks, editor, services = [] }: { p
       {block.eyebrow && <p className="eyebrow">{block.eyebrow}</p>}<h2>{block.title}</h2>{block.body && <p className="intro-copy block-copy">{block.body}</p>}
       {block.type === "B03" && <ServiceCards services={services}/>}
       {block.type === "B04" && <LocationFinder />}
+      <EditorialBlock block={block}/>
       {block.type === "B15" ? <div className="faq-list">{block.items.map((item, index) => <details key={index}><summary>{item.title}</summary><p>{item.text}</p></details>)}</div>
         : block.type === "B10" ? <ol className="steps">{block.items.map((item, index) => <li key={index}><span className="step-number" aria-hidden="true">{index + 1}</span><div><h3>{item.title}</h3><p>{item.text}</p></div></li>)}</ol>
         : block.items.length > 0 && <div className="service-grid">{block.items.map((item, index) => {
