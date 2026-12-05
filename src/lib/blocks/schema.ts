@@ -1,3 +1,7 @@
+import { validateListing, type ListingContent } from "./listing";
+import { validateFinder, type FinderContent } from "@/lib/geography/model";
+import type { SiteSettings } from "@/lib/site-settings/schema";
+import { validatePresentation, type PresentationFields } from "./presentation";
 import contracts from "@/config/block-contracts.json";
 import type { PublicationStatus } from "@/types/content";
 import { validateArticle, validateEditorialFields, type ArticleMetadata, type EditorialFields } from "./editorial";
@@ -6,8 +10,10 @@ export const supportedBlocks = ["B01", "B02", "B03", "B04", "B05", "B06", "B07",
 export type SupportedBlock = typeof supportedBlocks[number];
 export type BlockType = `G0${1 | 2 | 3 | 4}` | `B${"01" | "02" | "03" | "04" | "05" | "06" | "07" | "08" | "09" | "10" | "11" | "12" | "13" | "14" | "15" | "16" | "17" | "18" | "19" | "20" | "21" | "22" | "23" | "24" | "25" | "26" | "27" | "28" | "29" | "30" | "31" | "32" | "33" | "34" | "35" | "36" | "37" | "38" | "39" | "40"}`;
 export const isBlockType = (type: unknown): type is BlockType => typeof type === "string" && contracts.blocks.some(block => block.id === type);
-export interface BlockContent extends EditorialFields, StructuredFields {
+export interface BlockContent extends EditorialFields, StructuredFields, PresentationFields {
   id: string;
+  finder?: FinderContent;
+  listing?: ListingContent;
   type: BlockType;
   title: string;
   eyebrow: string;
@@ -23,7 +29,10 @@ export interface PageComposition {
   template: string;
   path: string;
   serviceId: string;
+  listingServiceId?: string;
   localityId?: string;
+  breadcrumbLabel?: string;
+  breadcrumbParents?: { label: string; href: string }[];
   title: string;
   description: string;
   intent: string;
@@ -44,6 +53,7 @@ export interface Revision<T> {
 }
 export interface CompositionStore {
   schemaVersion: 2;
+  siteSettings?: Revision<SiteSettings>;
   blocks: Record<string, Revision<BlockContent>>;
   pages: Record<string, Revision<PageComposition>>;
   templates: Record<string, Revision<ManagedTemplate>>;
@@ -125,13 +135,15 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   if (previous.type === "B05" && links.some(link => !/^\/locations(?:\/|$)/.test(link.href))) fail("Geographic directories link only to published location pages.");
   if (previous.type === "B22" && !allowIncomplete && !value.comparison) fail("Add comparison columns and criteria.");
   if (previous.type === "B08" && /[$£€]|\bAUD\s*\d/i.test(JSON.stringify({ title, body, items }))) fail("Prices remain disabled. Describe assessment factors without quoting a rate.");
-  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value) }; }
+  if (value.listing !== undefined && !["B25","B26"].includes(previous.type)) fail("Listing fields belong in B25/B26.");
+  if (value.finder !== undefined && previous.type !== "B04") fail("Location search fields belong in B04.");
+  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value), ...validatePresentation(value, publicLinks), ...(value.listing !== undefined ? { listing: validateListing(value.listing) } : {}), ...(value.finder !== undefined ? { finder: validateFinder(value.finder) } : {}) }; }
   catch (error) { fail(error instanceof Error ? error.message : "Invalid editorial fields."); }
 }
-export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false, allowIncomplete = false): PageComposition {
+export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false, allowIncomplete = false, publicPaths = knownLinks): PageComposition {
   if (!input || typeof input !== "object") fail("Invalid page composition.");
   const value = input as Record<string, unknown>;
-  if (value.id !== previous.id || value.template !== previous.template || value.path !== previous.path || value.serviceId !== previous.serviceId || value.localityId !== previous.localityId) fail("Page identity, route and context cannot change.");
+  if (value.id !== previous.id || value.template !== previous.template || value.path !== previous.path || value.serviceId !== previous.serviceId || value.listingServiceId !== previous.listingServiceId || value.localityId !== previous.localityId) fail("Page identity, route and context cannot change.");
   if (!Array.isArray(value.placements)) fail("Page placements are required.");
   const specification = slotsFor(previous.template, templates, publishedTemplate);
   if (value.placements.length !== specification.length) fail("Keep all template slots, including omitted conditional slots.");
@@ -148,7 +160,16 @@ export function validatePage(input: unknown, previous: PageComposition, blocks: 
   });
   const visible = placements.filter((p) => p.enabled);
   if (visible[0]?.type !== "B01" || visible.some((slot, index) => slot.type === "B17" && index !== visible.length - 1)) fail("Keep the introduction first and any conversion handoff last.");
+  let breadcrumbParents = previous.breadcrumbParents;
+  if (value.breadcrumbParents !== undefined) {
+    if (!Array.isArray(value.breadcrumbParents) || value.breadcrumbParents.length > 5) fail("Use at most five parent breadcrumbs.");
+    const paths = publicPaths;
+    breadcrumbParents = value.breadcrumbParents.map(item => {
+      if (!item || typeof item !== "object" || !paths.includes(item.href)) fail("Choose an existing parent breadcrumb destination.");
+      return {label:text(item.label,"Breadcrumb label",100),href:item.href as string};
+    });
+  }
   let article: ArticleMetadata | undefined;
   try { article = value.article === undefined ? previous.article : validateArticle(value.article); } catch (error) { fail(error instanceof Error ? error.message : "Invalid article metadata."); }
-  return { ...previous, title: text(value.title, "SEO title", 150), description: text(value.description, "Description", 320), intent: text(value.intent, "Canonical intent", 500), placements, ...(article ? { article } : {}) };
+  return { ...previous, ...(breadcrumbParents ? { breadcrumbParents } : {}), ...(value.breadcrumbLabel !== undefined ? { breadcrumbLabel: text(value.breadcrumbLabel, "Breadcrumb label", 100) } : {}), title: text(value.title, "SEO title", 150), description: text(value.description, "Description", 320), intent: text(value.intent, "Canonical intent", 500), placements, ...(article ? { article } : {}) };
 }

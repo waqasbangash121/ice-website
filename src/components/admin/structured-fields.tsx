@@ -1,8 +1,11 @@
 "use client";
+import { ListingFields } from "./listing-fields";
+import { FinderFields } from "./finder-fields";
+import { PresentationFieldsEditor } from "./presentation-fields";
 import type { BlockContent } from "@/lib/blocks/schema";
 export function StructuredFieldsEditor({ block, change }: { block: BlockContent; change: (patch: Partial<BlockContent>) => void }) {
   const table = block.comparison || { columns: ["Option A", "Option B"], rows: [] };
-  return <>
+  return <><PresentationFieldsEditor block={block} change={change}/><FinderFields block={block} change={change}/><ListingFields block={block} change={change}/>
     {block.type === "B27" && <p>Add the published pages of this sequence in reading order, including this page once published. This creates crawlable page links and previous/next navigation; it does not split a collection automatically.</p>}
     {block.type === "B20" && <p>Contents links are generated from the enabled sections on this page. Repeated sections receive distinct anchors.</p>}
     {block.type === "B05" && <p>Select existing location pages. Keep the published hierarchy and locality identity; this directory does not establish appointment availability.</p>}

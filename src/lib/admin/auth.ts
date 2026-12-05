@@ -4,6 +4,7 @@ import { createHash, randomBytes, scryptSync, timingSafeEqual } from "node:crypt
 import { mkdir, readFile, writeFile, rm } from "node:fs/promises";
 import path from "node:path";
 import { cookies } from "next/headers";
+import { connection } from "next/server";
 import { redirect } from "next/navigation";
 
 export const sessionCookie = "ice_staff";
@@ -47,6 +48,8 @@ export async function deleteSession(token?: string) {
   }
 }
 export async function getStaff() {
+  // Session validity depends on the current request time, never a prerendered value.
+  await connection();
   const token = (await cookies()).get(sessionCookie)?.value;
   if (!token || !/^[a-f0-9]{64}$/.test(token)) return null;
   const credential = await staffCredential();

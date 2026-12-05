@@ -411,3 +411,31 @@ not demonstration evidence or approved website content. Exact next step remains
 B19 shared-scope/print plus the dedicated pending implementations.
 
 4 December source handoff: user requested publishing this checkpoint to main. Git publication does not complete the pending block renderers or hosted deployment acceptance. Continue B19 shared scope/print with the documented draft/publication boundary.
+
+5 December 2026 audit clarification: saved block records and template specifications do not imply public renderer ownership. Global shell configuration and multiple route shells/actions remain code-owned. CMS-FUNCTIONALITY-AUDIT.md records static evidence and proposed next steps; no runtime architecture changed.
+
+5 December presentation controls: optional actions/media/note/serviceCards travel within existing versioned BlockContent JSON and validateBlock. No database schema or direct projection writes added. Absent fields preserve legacy appearance; explicit empty actions/null media suppress output. Quote actions retain page context; destinations restricted to published paths/anchors or telephone numbers. Global shell remains code-owned.
+
+Item 1 verification (5 December): homepage block studio previews now select homepage rendering. Isolated filesystem HTTP tests verify presentation fields across persistence and publication; live data unchanged. Next global settings must preserve versioned draft/publication isolation.
+
+Legacy CTA defaults populate editor fields without mutating stored content until edited; explicit empty actions stay empty.
+
+Presentation inspector shares scoped inspector-controls CSS across both studios; UI-only reorganization preserves action/media/service-card serialization and workflow. No schema changes.
+
+Image storage boundary (5 December): server-only Supabase private ice-cms-images bucket; local QA mirrors to ADMIN_DATA_DIR/media. Images normalize to WebP under UUID paths. /api/media reads enforce staff or published page/block reference, with private no-store caching; uploaded images bypass Next optimizer to preserve auth. Upload does not publish or save a block. Unused uploads are retained pending cleanup tooling. No new database tables/policies.
+
+Shared shell: optional siteSettings Revision in schema-2 workspace JSON/CAS is authoritative after first save; previous code values bootstrap old workspaces. Published settings load per request, separate from authenticated draft/live previews. No SQL/projection second write path. Uploaded published logo is allowed by publication-aware media serving. Existing block phone defaults remain separate block content.
+
+Shared settings live preview uses a same-origin srcDoc iframe with cloned app styles and a React portal; no new data endpoint or persistence. Mobile menu key listeners use the trigger ownerDocument. Preview clicks cannot navigate; public rendering/workflow unchanged.
+
+Services directory (5 December): reserved /services composition uses services-directory-layout, B01 intro and B03 published catalogue. Additive bootstrap on old reads/writes plus explicit backup/CAS initializer preserves existing records. Source workspace and projections remain the single transaction boundary. Public metadata/body share request-local published snapshot. B03 card configuration adds grouping/order/category headings/showHeading while preserving legacy defaults. Service identities stay stable; names/category/summary remain service-record data. Full A02 acceptance is not implied.
+
+Authentication rendering boundary: getStaff awaits connection() before validating time-sensitive sessions, preventing session expiry Date.now from entering prerendering. Server-side expiry/credential binding/deletion behavior remains unchanged.
+
+Location CMS boundary (5 December): three existing geographic routes read versioned page/block snapshots; source JSON CAS owns their text/metadata/breadcrumbs/actions. Finder performs server-only read of existing geography tables and exposes only canonical published locality matches; no public table grants. B04 FinderContent and B03 action defaults/overrides serialize through both editors. Locality labels resolve by stable IDs; postcodes remain attributes. Read compatibility bootstrap plus explicit additive initializer preserves originals. Registry authoring and full scale/family acceptance remain separate.
+
+Editorial listing boundary: B01/B26/B16 reserved compositions power guide/blog indexes and service-guide listings; existing custom routes are preserved. ListingContent is validated optional block JSON owned by the normal CMS workflow. listingServiceId binds a listing filter independently of service-page FK context; existing serviceId values remain compatible. Article results stay published-only. Bootstrap covers published services and persists via existing workspace CAS/projections, with an explicit backup/CAS initializer. No SQL schema change.
+
+Inspector field sections own their inspector-controls styling scope rather than relying on a sibling presentation wrapper. This avoids unstyled controls in both studios; data/workflows unchanged.
+
+Main source handoff: preserve private workspace CAS/publication and private image storage boundaries. Repository publication does not activate CRM, prices, indexing or hosted acceptance.

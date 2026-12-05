@@ -1,4 +1,5 @@
 "use client";
+import type { SiteSettings } from "@/lib/site-settings/schema";
 import type { ArticleCard } from "@/components/content/article-results";
 import { validateArticle } from "@/lib/blocks/editorial";
 import type { Service } from "@/types/content";
@@ -9,7 +10,7 @@ import { ComposedServicePage } from "@/components/content/block-renderer";
 import { knownLinks, supportsBlock, validateBlock, type BlockContent, type PageComposition } from "@/lib/blocks/schema";
 import { slotKey, type BuilderBlock, type BuilderCommand } from "@/lib/blocks/builder-model";
 
-export function PreviewCanvas({ initialPage, blocks, embedded, destinations = knownLinks, records = [], services = [], articles = [], family }: { articles?: ArticleCard[]; family?: string; services?: Service[]; initialPage: PageComposition; blocks: BlockContent[]; embedded: boolean; destinations?: string[]; records?: BuilderBlock[] }) {
+export function PreviewCanvas({ initialPage, blocks, embedded, destinations = knownLinks, records = [], services = [], articles = [], family, siteSettings, locationLabel }: { locationLabel?: string; siteSettings?: SiteSettings; articles?: ArticleCard[]; family?: string; services?: Service[]; initialPage: PageComposition; blocks: BlockContent[]; embedded: boolean; destinations?: string[]; records?: BuilderBlock[] }) {
   const [page, setPage] = useState(initialPage);
   const [drafts, setDrafts] = useState(blocks);
   const [selected, setSelected] = useState("");
@@ -52,5 +53,5 @@ export function PreviewCanvas({ initialPage, blocks, embedded, destinations = kn
     if (!embedded) return;
     const link = (event.target as Element).closest("a");
     if (link && !link.getAttribute("href")?.startsWith("#")) event.preventDefault();
-  }}><SiteShell><ComposedServicePage publicPaths={destinations} family={family} articles={articles} services={services} page={page} blocks={visible} editor={embedded ? { slots: visiblePlacements.map(slotKey), selected, onCommand: command } : undefined} /></SiteShell></div>;
+  }}><SiteShell settings={siteSettings}><ComposedServicePage locationLabel={locationLabel} publicPaths={destinations} family={family} articles={articles} services={services} page={page} blocks={visible} editor={embedded ? { slots: visiblePlacements.map(slotKey), selected, onCommand: command } : undefined} /></SiteShell></div>;
 }

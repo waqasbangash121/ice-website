@@ -1,4 +1,6 @@
-import { homepageSeed } from "./homepage-seed";
+import { ensureEditorialListings } from "./editorial-listing-seed";
+import { ensureLocationPages } from "./location-seed";
+import { ensureServicesDirectory } from "./services-directory-seed";
 import { databaseEnabled, readDocument, writeDocument, StorageConflict } from "@/lib/supabase/storage";
 import "server-only";
 import { mkdir, readFile, writeFile, rename, rm } from "node:fs/promises";
@@ -18,12 +20,12 @@ export async function readCompositions(dataRoot?: string): Promise<CompositionSt
       ? (await readDocument<CompositionStore>("workspace", "main"))?.payload
       : JSON.parse(await readFile(file(dataRoot), "utf8"));
     if (!store) throw new Error("Database workspace missing. Run migration before activation.");
-    if (store.schemaVersion === 1) return { ...store, schemaVersion: 2, templates: homepageSeed().templates };
+    if (store.schemaVersion === 1) return ensureEditorialListings(ensureLocationPages(ensureServicesDirectory({ ...store, schemaVersion: 2, templates: ensureEditorialListings(ensureLocationPages(ensureServicesDirectory(seedCompositions())), await publicServices()).templates })), await publicServices());
     if (store.schemaVersion !== 2) throw new Error("Unsupported composition storage version.");
-    return store;
+    return ensureEditorialListings(ensureLocationPages(ensureServicesDirectory(store)), await publicServices());
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
-    return seedCompositions();
+    return ensureEditorialListings(ensureLocationPages(ensureServicesDirectory(seedCompositions())), await publicServices());
   }
 }
 export async function updateCompositions<T>(command: (store: CompositionStore) => T): Promise<T> {
@@ -38,7 +40,7 @@ export async function updateCompositions<T>(command: (store: CompositionStore) =
     throw error;
   }
   try {
-    const store = snapshot?.payload ?? await readCompositions();
+    const store = ensureEditorialListings(ensureLocationPages(ensureServicesDirectory(snapshot?.payload ?? await readCompositions())), await publicServices());
     const result = command(store);
     if (remote) {
       try { await writeDocument("workspace", "main", store, snapshot!.revision); }

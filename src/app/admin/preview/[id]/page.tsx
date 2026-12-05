@@ -1,3 +1,5 @@
+import { localityLabel } from "@/lib/geography/repository";
+import { settingsRecord } from "@/lib/site-settings/schema";
 import { articleCards } from "@/lib/blocks/public";
 import { getServices } from "@/lib/content";
 import { Suspense } from "react";
@@ -15,6 +17,6 @@ async function Preview({ params, searchParams }: PreviewProps) {
   const page = store.pages[id].draft;
   const embedded = (await searchParams).embedded === "1";
   const blocks = Object.values(store.blocks).map((record) => record.draft);
-  return <>{!embedded && <div className="admin-preview-banner"><strong>Private draft preview</strong> · Saved page and shared-block drafts; not the public version. <Link href={`/admin/pages/${id}`}>Return to composer</Link></div>}<PreviewCanvas family={store.templates[page.template]?.published.referenceId || page.template} articles={articleCards(store)} services={await getServices()} initialPage={page} blocks={blocks} embedded={embedded} destinations={await studioPublicLinks(store)} records={Object.values(store.blocks).map((block) => ({ ...block.draft, version: block.version, owner: block.owner, source: block.source, status: block.status, publishedRevision: block.publishedRevision, usage: usageOf(block.draft.id, store).length }))} /></>;
+  return <>{!embedded && <div className="admin-preview-banner"><strong>Private draft preview</strong> · Saved page and shared-block drafts; not the public version. <Link href={`/admin/pages/${id}`}>Return to composer</Link></div>}<PreviewCanvas locationLabel={await localityLabel(page.localityId)} siteSettings={settingsRecord(store).published} family={store.templates[page.template]?.published.referenceId || page.template} articles={articleCards(store)} services={await getServices()} initialPage={page} blocks={blocks} embedded={embedded} destinations={await studioPublicLinks(store)} records={Object.values(store.blocks).map((block) => ({ ...block.draft, version: block.version, owner: block.owner, source: block.source, status: block.status, publishedRevision: block.publishedRevision, usage: usageOf(block.draft.id, store).length }))} /></>;
 }
 export default function Page(props: PreviewProps) { return <Suspense fallback={<p>Loading private preview…</p>}><Preview {...props} /></Suspense>; }

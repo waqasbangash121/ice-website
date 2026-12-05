@@ -61,7 +61,7 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
       } else {
         const input = inputFrom(form);
         const template = required(input.template, "a template", 80);
-        if (template === "homepage-layout") throw new CompositionInputError("The homepage layout is reserved. Edit Homepage from Pages.");
+        if ((/^guides-index.*-layout$|^blog-index-layout$/.test(template) || ["homepage-layout", "services-directory-layout"].includes(template) || /^locations-(directory|nsw|sydney)-layout$/.test(template))) throw new CompositionInputError("This existing-page layout is reserved. Edit its page from Pages.");
         if (!["A03", "A06", "A09", "A10", "A11", "A12"].includes(template) && (!Object.hasOwn(store.templates, template) || !store.templates[template].publishedRevision)) throw new CompositionInputError("Choose a published custom template or an implemented page family.");
         const publicPath = validatePublicPath(input.path);
         if (Object.values(store.pages).some((page) => page.draft.path === publicPath || page.published.path === publicPath)) throw new CompositionInputError("This public URL is already reserved by another page.");
@@ -89,7 +89,7 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
     if (!/^\d+$/.test(String(form.get("version"))) || Number(form.get("version")) !== record.version) throw new CompositionInputError("This record changed in another tab. Reload before editing.");
     const validate = (input: unknown, publishedTemplate = false, allowIncomplete = false) => {
       if (kind === "blocks") return validateBlock(input, store.blocks[id].draft, publicLinks(store, additionalPaths), allowIncomplete);
-      if (kind === "pages") return validatePage(input, store.pages[id].draft, store.blocks, store.templates, publishedTemplate, allowIncomplete);
+      if (kind === "pages") return validatePage(input, store.pages[id].draft, store.blocks, store.templates, publishedTemplate, allowIncomplete, publicLinks(store, additionalPaths));
       const template = validateTemplate(input, store.templates[id].draft);
       const inUse = Object.values(store.pages).some((page) => page.draft.template === id || page.published.template === id);
       if (inUse && JSON.stringify(template.placements) !== JSON.stringify(store.templates[id].published.placements)) throw new CompositionInputError("Pages use this template. Create a new template for structural changes; its name and description remain editable.");

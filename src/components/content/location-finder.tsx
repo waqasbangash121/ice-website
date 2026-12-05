@@ -1,17 +1,22 @@
 "use client";
-import { useId, useState } from "react";
+import { useId, useState, useRef } from "react";
 import Link from "next/link";
 import { QuoteLink } from "@/components/quote/quote-link";
-export function LocationFinder() {
-  const inputId = useId();
-  const [query, setQuery] = useState("");
-  const [result, setResult] = useState<"sydney" | "other" | null>(null);
-  return <form className="location-finder" onSubmit={(event) => {
-    event.preventDefault();
-    const input = query.trim().toLowerCase().replace(/[,\s]+/g, " ");
-    setResult(["sydney", "2000", "sydney nsw", "sydney nsw 2000", "sydney 2000"].includes(input) ? "sydney" : "other");
-  }}>
-    <label className="field" htmlFor={inputId}>Your Suburb or Postcode<input id={inputId} required maxLength={120} value={query} onChange={(event) => { setQuery(event.target.value); setResult(null); }} placeholder="For example, Sydney or 2000" /></label><button className="button button-primary" type="submit">Find My Area</button>
-    {result && <div className="finder-result" role="status">{result === "sydney" ? <><h3>Sydney NSW 2000</h3><p>Explore services for this locality. Appointment availability is confirmed separately.</p><Link href="/locations/nsw/suburbs/sydney">Explore Sydney Services</Link></> : <><h3>Tell Us Where You Need Cleaning</h3><p>This directory currently features Sydney NSW 2000. A missing directory result does not mean your area is unserved. Enter your locality in the quote draft.</p><QuoteLink sourcePath="/locations">Prepare My Quote</QuoteLink></>}</div>}
+import { defaultFinder, type FinderContent, type FinderLocality } from "@/lib/geography/model";
+export function LocationFinder({ content = defaultFinder, sourcePath = "/locations" }: { content?: FinderContent; sourcePath?: string }) {
+  const inputId = useId(); const requestId = useRef(0);
+  const [query,setQuery] = useState(""); const [matches,setMatches] = useState<FinderLocality[] | null>(null);
+  const [busy,setBusy] = useState(false); const [error,setError] = useState(false);
+  async function search() {
+    const id = ++requestId.current; setBusy(true); setError(false); setMatches(null);
+    try { const response = await fetch(`/api/locations/search?q=${encodeURIComponent(query.trim())}`); if (!response.ok) throw new Error(); const result = await response.json(); if (id === requestId.current) setMatches(result.matches); }
+    catch { if (id === requestId.current) setError(true); }
+    finally { if (id === requestId.current) setBusy(false); }
+  }
+  return <form className="location-finder" onSubmit={event => {event.preventDefault();void search();}}>
+    <label className="field" htmlFor={inputId}>{content.label}<input id={inputId} required maxLength={120} value={query} onChange={event => {requestId.current++;setQuery(event.target.value);setMatches(null);setError(false);setBusy(false);}} placeholder={content.placeholder}/></label>
+    <button className="button button-primary" type="submit" disabled={busy} aria-busy={busy}>{content.button}</button>
+    {error && <div className="finder-result" role="alert"><p>{content.errorText}</p><QuoteLink sourcePath={sourcePath}>{content.emptyAction}</QuoteLink></div>}
+    {matches && <div className="finder-result" role="status">{matches.length ? matches.map(entry => <div key={entry.id}><h3>{entry.label}</h3><p>{content.resultText}</p><Link href={entry.path}>{content.resultAction.replaceAll("{name}",entry.name)}</Link></div>) : <><h3>{content.emptyTitle}</h3><p>{content.emptyText}</p><QuoteLink sourcePath={sourcePath}>{content.emptyAction}</QuoteLink></>}</div>}
   </form>;
 }

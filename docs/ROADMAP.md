@@ -313,3 +313,33 @@ source/projection equality and browser library/editor behavior. All 44 types hav
 saved records; pending renderers remain explicitly held from publication.
 Exact next step remains B19 shared scope/print and then the pending dedicated
 implementations. Full Phase 3/4 and hosted deployment acceptance remain open.
+
+5 December 2026 audit: full backend ownership remains an open Phase 3 acceptance requirement. Follow CMS-FUNCTIONALITY-AUDIT.md; next implement global settings and existing homepage field/action parity before claiming complete CMS coverage.
+
+5 December implementation: presentation controls added to both studios and renderers. CMS browser/save/publication acceptance remains open. Next verify the new controls, implement global header/footer settings, then migrate static public route shells; remaining block contracts and full CMS parity still outstanding.
+
+Item 1 checkpoint (5 December): presentation controls passed isolated HTTP save/private-preview/review/approval/publication regression. Next item is global header/footer/navigation/contact administration. Asset upload/browser and interactive browser checks remain open.
+
+Button editing discoverability corrected; global shell controls remain next.
+
+Inspector presentation cleanup implemented and checked locally in block/page editors; mobile visual acceptance remains open. Global shell controls remain next.
+
+Image-upload milestone: existing homepage hero supports upload/replacement through both studios with private persistent storage and publication-aware serving. Local checks/storage verification passed; hosted and browser file-picker acceptance remain open. Next global shell administration; media library/cleanup remain future work.
+
+Item 2 complete locally: header/footer/navigation/contact CMS, workflow and private previews verified with HTTP/database/browser checks. Next /services listing content/metadata/actions, then geography and editorial listing shells. Hosted acceptance remains open.
+
+Header/footer preview refined: isolated scaled desktop/mobile canvas, live draft updates, compact chrome and unclipped logo thumbnail. Local build/regression/browser checks passed. Next /services listing CMS controls.
+
+Item 3 services-directory CMS complete locally and initialized in the existing backend: Page Studio owns /services copy/metadata/breadcrumb and B03 catalogue settings. Source/projection, private/public workflow, browser inspection and 21-route checks passed. Mobile-specific/hosted acceptance stays open. Next location directory/finder CMS migration.
+
+Session-expiry Date.now prerender warning fixed with explicit request-time authentication boundary. Local development browser and production checks recorded in PROJECT-STATUS.md. Location directory/finder remains next.
+
+Item 4: existing location shells/finder CMS implemented and initialized with source/projection verification; search uses registered localities with published pages and stable IDs. Official register editor/import, additional locality creation, national-scale lookup and public-mobile/hosted acceptance stay open. Next guide/blog listing shells and controls.
+
+Item 5 listing CMS implemented and fourteen current listing records initialized; local tests/browser checks passed. Live database rerun and hosted/mobile acceptance tracked in PROJECT-STATUS.md. Next quote-page/form content controls, then pending specialist blocks.
+
+Item 5 live database rerun and cleanup passed, including new-service listing filtering and 21-route checks. Proceed to quote-page/form content controls; hosted/mobile/scale acceptance remains open.
+
+Listing/finder inspector style scope corrected; page/block browser visual checks passed. Quote-page content controls remain next.
+
+Main source checkpoint requested for completed CMS milestones; quote-page/form controls remain next, followed by specialist blocks. Deployment/full acceptance remain open.

@@ -86,3 +86,27 @@ test("OpenAI adapter uses bounded JSON Responses calls without storing prompts",
   try { const result = await requestOpenAi(generationRequest(topicFixture(), { available: false }, ["/services/end-of-lease-cleaning"], [], null), "qa-model", "qa-only-key"); assert.deepEqual(result.draft, generatedFixture()); assert.equal(result.usage.outputTokens, 100); }
   finally { globalThis.fetch = previous; }
 });
+
+// Presentation controls must survive the same validator used for saved CMS drafts.
+test("presentation fields preserve editable actions/media and reject unsafe destinations", async () => {
+  const { validatePresentation } = await import("../src/lib/blocks/presentation");
+  const links = ["/", "/services", "/get-a-free-quote"];
+  const content = { actions: [{ label: "Ask us", href: "/get-a-free-quote", secondary: false }], media: { src: "/images/cleaning-kitchen.jpg", alt: "Kitchen cleaning", caption: "Our approach", description: "Agreed scope" }, note: "Confirm availability", serviceCards: { limit: 0, actionLabel: "Discover", emptyText: "No services published" } };
+  assert.deepEqual(validatePresentation(content, links), content);
+  assert.deepEqual(validatePresentation({ actions: [], media: null, note: "" }, links), { actions: [], media: null, note: "" });
+  assert.deepEqual(validatePresentation({}, links), {});
+  for (const href of ["javascript:alert(1)", "//evil.example", "/private", "/services#ok#bad", "tel:abc", "/services?secret=x"]) assert.throws(() => validatePresentation({ actions: [{ label: "Go", href, secondary: false }] }, links));
+  assert.throws(() => validatePresentation({ media: { ...content.media, src: "/images/../private.jpg" } }, links));
+  assert.throws(() => validatePresentation({ media: { ...content.media, alt: "" } }, links));
+  assert.throws(() => validatePresentation({ serviceCards: { ...content.serviceCards, limit: -1 } }, links));
+  const block = Object.values(seedCompositions().blocks)[0].draft;
+  assert.deepEqual(validateBlock({ ...block, ...content }, block, links).actions, content.actions);
+});
+
+test("existing button labels are exposed before a block has custom actions", async () => {
+  const { editableActions } = await import("../src/lib/blocks/presentation");
+  assert.deepEqual(editableActions({ id: "home-introduction", type: "B01" }).map(a => a.label), ["Get a Free Quote", "Explore Our Services"]);
+  assert.equal(editableActions({ id: "home-services", type: "B03" })[0].label, "View All Cleaning Services");
+  assert.equal(editableActions({ id: "lease-introduction", type: "B01" })[0].label, "Get My End-of-Lease Quote");
+  assert.deepEqual(editableActions({ id: "home-process", type: "B10" }), []);
+});

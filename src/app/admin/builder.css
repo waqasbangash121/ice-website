@@ -272,3 +272,40 @@
  .resource-studio .builder-save-state { display: none; }
  .resource-studio .builder-page-identity h1 { max-width: 24ch; }
 }
+
+/* Shared inspector controls for the page and block studios. */
+.inspector-controls { min-width: 0; color: #31455c; }
+.inspector-group { border-top: 1px solid #e5eaf0; margin-top: 20px; padding-top: 18px; }
+.inspector-group-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+.inspector-group-heading h3 { margin: 0; font-size: 12px; font-weight: 650; color: #253d55; }
+.inspector-group-heading h3 span { margin-left: 5px; color: #738397; font-size: 10px; background: #eef2f6; border-radius: 5px; padding: 2px 5px; }
+.inspector-group-heading p, .inspector-hint { margin: 5px 0 0; font-size: 11px; line-height: 1.6; color: #78889a; }
+.inspector-controls .inspector-add { display: inline-flex; align-items: center; justify-content: center; gap: 4px; flex-shrink: 0; border: 1px solid #dbe3ec; border-radius: 6px; background: #fff; color: #36516d; font: inherit; font-size: 11px; font-weight: 600; padding: 7px 9px; cursor: pointer; }
+.inspector-add svg { width: 13px; height: 13px; }
+.inspector-add:hover { background: #f3f6fa; }
+.inspector-add:disabled { opacity: .45; cursor: default; }
+.inspector-action { background: #f8fafc; border: 1px solid #e3e9f0; border-radius: 9px; padding: 12px; margin-bottom: 10px; min-width: 0; }
+.inspector-action-heading { display: flex; gap: 7px; align-items: center; margin-bottom: 12px; }
+.inspector-number { display: grid; place-items: center; width: 20px; height: 20px; flex-shrink: 0; background: #e9eef4; color: #698096; border-radius: 5px; font-size: 10px; }
+.inspector-action-heading strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11px; font-weight: 600; }
+.inspector-controls .inspector-remove { display: grid; place-items: center; margin-left: auto; flex-shrink: 0; width: 26px; height: 26px; border: 0; border-radius: 5px; background: transparent; color: #8997a7; cursor: pointer; }
+.inspector-remove:hover { background: #feecec; color: #b94343; }
+.inspector-remove svg { width: 14px; height: 14px; }
+.inspector-controls .inspector-field { display: flex; flex-direction: column; gap: 6px; font-size: 11px; line-height: 1.5; font-weight: 500; margin: 0 0 12px; color: #586d82; min-width: 0; }
+.inspector-controls .inspector-field:last-child { margin-bottom: 0; }
+.inspector-controls .inspector-field input, .inspector-controls .inspector-field textarea, .inspector-controls .inspector-field select { box-sizing: border-box; width: 100%; min-width: 0; border: 1px solid #dce4ed; border-radius: 6px; background: white; color: #314c67; padding: 9px 10px; font: inherit; font-size: 12px; font-weight: 400; }
+.inspector-controls .inspector-field textarea { resize: vertical; }
+.inspector-controls input:focus-visible, .inspector-controls textarea:focus-visible, .inspector-controls select:focus-visible, .inspector-controls button:focus-visible, .inspector-controls summary:focus-visible { outline: 2px solid #406e99; outline-offset: 2px; }
+.inspector-field small { font-size: 10px; color: #8090a1; font-weight: 400; }
+.inspector-empty { padding: 14px; border: 1px dashed #dce4ed; border-radius: 8px; font-size: 11px; line-height: 1.7; color: #8090a1; }
+.inspector-disclosure summary { display: flex; align-items: center; gap: 8px; list-style: none; cursor: pointer; font-size: 12px; font-weight: 600; color: #314b65; padding: 0 0 4px; }
+.inspector-disclosure summary::-webkit-details-marker { display: none; }
+.inspector-disclosure summary span { margin-left: auto; color: #8191a1; font-weight: 400; font-size: 10px; }
+.inspector-disclosure summary svg { margin-left: auto; width: 14px; height: 14px; color: #8191a1; transition: transform .15s; }
+.inspector-disclosure[open] summary svg { transform: rotate(90deg); }
+.inspector-disclosure-body { padding-top: 15px; }
+.inspector-controls .inspector-text-action { border: 0; background: none; color: #8f5b5b; padding: 8px 0; font: inherit; font-size: 11px; cursor: pointer; }
+
+.inspector-upload { margin-bottom: 16px; }
+.inspector-upload-preview { width: 100%; height: 140px; object-fit: cover; border-radius: 7px; border: 1px solid #e3e9f0; margin-bottom: 10px; }
+.inspector-upload-error { font-size: 11px; line-height: 1.6; color: #b94343; }

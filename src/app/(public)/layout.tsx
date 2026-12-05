@@ -1,4 +1,12 @@
 import { SiteShell } from "@/components/layout/site-shell";
 import { Suspense } from "react";
+import { connection } from "next/server";
+import { readCompositions } from "@/lib/blocks/store";
+import { settingsRecord } from "@/lib/site-settings/schema";
 import { PublicAnalytics } from "@/components/content/public-analytics";
-export default function PublicLayout({ children }: { children: React.ReactNode }) { return <SiteShell>{children}<Suspense fallback={null}><PublicAnalytics/></Suspense></SiteShell>; }
+async function PublishedShell({ children }: { children: React.ReactNode }) {
+  await connection();
+  const settings = settingsRecord(await readCompositions()).published;
+  return <SiteShell settings={settings}>{children}<Suspense fallback={null}><PublicAnalytics/></Suspense></SiteShell>;
+}
+export default function PublicLayout({ children }: { children: React.ReactNode }) { return <Suspense fallback={null}><PublishedShell>{children}</PublishedShell></Suspense>; }
