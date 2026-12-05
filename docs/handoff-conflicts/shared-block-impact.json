@@ -1,0 +1,152 @@
+[
+  {
+    "block_id": "lease-faqs",
+    "current_draft_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "current_published_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "incoming_sources": [
+      {
+        "item_id": "page-001",
+        "block": "B15",
+        "source_payload_sha256": "CC88FB730B46618D8575AC06416BCD1E517A53AA2ED34346BC5CF9D8F6ED48D5"
+      },
+      {
+        "item_id": "page-018",
+        "block": "B15",
+        "source_payload_sha256": "7EF3A39F374114D207406C91CC57E8BE52EA035028074636269E553434F6FB7F"
+      }
+    ],
+    "distinct_source_payloads": 2,
+    "disposition": "Preserve shared record/snapshots; create variants for differing incoming content unless reviewed shared-scope design covers all dependents"
+  },
+  {
+    "block_id": "lease-handoff",
+    "current_draft_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "current_published_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "incoming_sources": [
+      {
+        "item_id": "page-001",
+        "block": "B17",
+        "source_payload_sha256": "3F9E067074BE166E4F686721F52A47DF796F59D0BC73EBC612460C3F1F80A0C6"
+      },
+      {
+        "item_id": "page-018",
+        "block": "B17",
+        "source_payload_sha256": "AD10E6BD89402333B70D1B24624BBFF3BAAAE4E0E03DE009EE9B215BA0B76748"
+      }
+    ],
+    "distinct_source_payloads": 2,
+    "disposition": "Preserve shared record/snapshots; create variants for differing incoming content unless reviewed shared-scope design covers all dependents"
+  },
+  {
+    "block_id": "lease-key-facts",
+    "current_draft_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "current_published_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "incoming_sources": [
+      {
+        "item_id": "page-001",
+        "block": "B02",
+        "source_payload_sha256": "0F3E91EE24A3426905F5E642A0E61D2D4675702897B9A97EDD8CA1A089CAE64D"
+      },
+      {
+        "item_id": "page-018",
+        "block": "B02",
+        "source_payload_sha256": "33787CDDD954D9367785742D59A741E8D9AA3554F2F3992A684562929E3E7E3A"
+      }
+    ],
+    "distinct_source_payloads": 2,
+    "disposition": "Preserve shared record/snapshots; create variants for differing incoming content unless reviewed shared-scope design covers all dependents"
+  },
+  {
+    "block_id": "lease-pricing",
+    "current_draft_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "current_published_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "incoming_sources": [
+      {
+        "item_id": "page-001",
+        "block": "B08",
+        "source_payload_sha256": "D353B3E0C78FCFA52E1281609FA6730777AE2EADEBA63552790801C54BA85471"
+      },
+      {
+        "item_id": "page-018",
+        "block": "B08",
+        "source_payload_sha256": "DB0A36701B2017C08D514220F554A087776CE4F214AA157BBE85BA54F5FA3172"
+      }
+    ],
+    "distinct_source_payloads": 2,
+    "disposition": "Preserve shared record/snapshots; create variants for differing incoming content unless reviewed shared-scope design covers all dependents"
+  },
+  {
+    "block_id": "lease-process",
+    "current_draft_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "current_published_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "incoming_sources": [
+      {
+        "item_id": "page-001",
+        "block": "B10",
+        "source_payload_sha256": "8198CB8819162F7D9A24E94B5450EA459BF15AA783B1A331842F7D930D971299"
+      },
+      {
+        "item_id": "page-018",
+        "block": "B10",
+        "source_payload_sha256": "264CDD8AB9FA951C26797DEE9731B405FD41876E0861E61572DE4BD6CBFE4B6E"
+      }
+    ],
+    "distinct_source_payloads": 2,
+    "disposition": "Preserve shared record/snapshots; create variants for differing incoming content unless reviewed shared-scope design covers all dependents"
+  },
+  {
+    "block_id": "lease-scope",
+    "current_draft_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "current_published_page_ids": [
+      "lease-national",
+      "lease-sydney"
+    ],
+    "incoming_sources": [
+      {
+        "item_id": "page-001",
+        "block": "B06",
+        "source_payload_sha256": "7B461A41A5B1B590CF4F0AFC1C5EA473E9CDC33869FAC420D1567D20CB190DFB"
+      },
+      {
+        "item_id": "page-018",
+        "block": "B06",
+        "source_payload_sha256": "BDA564CB7B6A855DCDC829D3C23104D7636AD7091553C2F5EBBD657129A413FA"
+      }
+    ],
+    "distinct_source_payloads": 2,
+    "disposition": "Preserve shared record/snapshots; create variants for differing incoming content unless reviewed shared-scope design covers all dependents"
+  }
+]

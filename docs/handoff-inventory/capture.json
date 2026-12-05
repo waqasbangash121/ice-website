@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "observed_start": "2026-12-05T15:50:32.229Z",
+  "observed_end": "2026-12-05T15:50:40.528Z",
+  "backend": "supabase",
+  "workspace_id": "main",
+  "workspace_document_revision": 9,
+  "storage_scope_set": false,
+  "public_local_override_set": false,
+  "private_snapshot_path": ".data/handoff-inventory/2026-12-05T15-50-32-229Z/snapshot.json",
+  "private_snapshot_file_sha256": "e203f7aba0009f33ba0b892a5f7a1567414c13b9095f9815348ff59c507a07e5",
+  "canonical_before_hashes": {
+    "workspace": "0140cb1d874aa4888ffea2e8a6d4daf99a1aae3c8aa80aac43357e45e01ece4e",
+    "services": "c1eb30caeac94c3fcd91fb453fef6d7f42929a63621210fbf1802412541ff6d5",
+    "geography": "935832721ceb6b78486200122deaa3929314e9f0413c5e4787ab28404130307f"
+  },
+  "canonical_after_hashes": {
+    "workspace": "0140cb1d874aa4888ffea2e8a6d4daf99a1aae3c8aa80aac43357e45e01ece4e",
+    "services": "c1eb30caeac94c3fcd91fb453fef6d7f42929a63621210fbf1802412541ff6d5",
+    "geography": "935832721ceb6b78486200122deaa3929314e9f0413c5e4787ab28404130307f"
+  },
+  "unchanged_during_capture": true,
+  "projection_equality": {
+    "workspace": true,
+    "pages": true,
+    "blocks": true,
+    "templates": true,
+    "identity_matched_services": true
+  },
+  "counts": {
+    "persisted": {
+      "pages": 21,
+      "blocks": 101,
+      "templates": 20
+    },
+    "effective": {
+      "pages": 21,
+      "blocks": 101,
+      "templates": 20
+    },
+    "identity_matched_services": 12,
+    "other_service_document_rows_excluded": 0,
+    "geography": {
+      "ice_states": 1,
+      "ice_regions": 0,
+      "ice_localities": 1,
+      "ice_locality_postcodes": 1,
+      "ice_locality_regions": 0,
+      "ice_business_settings": 1
+    }
+  },
+  "persisted_block_types": {
+    "B01": 21,
+    "B17": 3,
+    "B15": 1,
+    "B06": 1,
+    "B10": 2,
+    "B07": 1,
+    "B21": 3,
+    "B03": 3,
+    "B08": 1,
+    "B16": 16,
+    "B40": 1,
+    "B02": 1,
+    "B05": 1,
+    "B09": 1,
+    "B11": 1,
+    "B12": 1,
+    "B13": 1,
+    "B14": 1,
+    "B18": 1,
+    "B19": 1,
+    "B20": 1,
+    "B22": 1,
+    "B23": 1,
+    "B24": 1,
+    "B25": 1,
+    "B26": 15,
+    "B27": 1,
+    "B28": 1,
+    "B29": 1,
+    "B30": 1,
+    "B31": 1,
+    "B32": 1,
+    "B33": 1,
+    "B34": 1,
+    "B35": 1,
+    "B36": 1,
+    "B37": 1,
+    "B38": 1,
+    "B39": 1,
+    "G01": 1,
+    "G02": 1,
+    "G03": 1,
+    "G04": 1,
+    "B04": 2
+  },
+  "compatibility_additions": {
+    "pages": [],
+    "blocks": [],
+    "templates": []
+  },
+  "site_settings_persisted": false,
+  "http": {
+    "requests": 21,
+    "methods": [
+      "GET"
+    ],
+    "statuses": [
+      200
+    ],
+    "tables": [
+      "ice_documents",
+      "ice_pages",
+      "ice_blocks",
+      "ice_templates",
+      "ice_cms_workspaces",
+      "ice_services",
+      "ice_states",
+      "ice_regions",
+      "ice_localities",
+      "ice_locality_postcodes",
+      "ice_locality_regions",
+      "ice_business_settings"
+    ]
+  },
+  "limits": {
+    "blocks": 1000,
+    "existing_blocks": 101,
+    "naive_200_posts_required_independent_blocks": 1200
+  },
+  "scope": "Point-in-time content inventory; code-derived public eligibility only, not hosted HTTP or human publication approval. No database writes, auth/lead/quote reads, uploads, provider calls or deployment."
+}

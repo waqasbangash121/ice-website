@@ -1,0 +1,17 @@
+[
+  {
+    "source_line": 3910,
+    "source_row_id": "coverage-row:c8f66ace1555a73a:3910",
+    "source_row_sha256": "2ac39d204672f25d49242f713015726e3bf7f185bcfda572a0bd98c8cf95e2e0",
+    "state": "nsw",
+    "name": "Sydney",
+    "postcode": "2000",
+    "checker_result": "Yes",
+    "city_destination": "/locations/nsw/regions/sydney/",
+    "disposition": "matched-existing-planning",
+    "locality_id": "planning-sydney-nsw",
+    "proposed_locality_id": null,
+    "issues": [],
+    "attribute_holds": []
+  }
+]

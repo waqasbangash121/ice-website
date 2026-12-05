@@ -1,0 +1,33 @@
+{
+  "decisions": 18,
+  "conflicts": 14,
+  "source_hold_fields": 72,
+  "derived_proof_block_holds": 18,
+  "items": 261,
+  "settled_source_rules": [
+    "D02",
+    "D03",
+    "D06"
+  ],
+  "decision_states": {
+    "implementation-gated": 7,
+    "settled-source-rule": 3,
+    "content-provenance-held": 1,
+    "owner-review-held": 1,
+    "pricing-verification-held": 1,
+    "metadata-provenance-held": 1,
+    "content-and-omission-rules": 1,
+    "activation-held": 1,
+    "identity-and-timezone-gated": 1,
+    "publication-evidence-gated": 1
+  },
+  "corrected_false_positive": "C0011",
+  "corrected_control_rows": 40,
+  "unresolved_actual_source_urls": 0,
+  "h00_acceptance_checks": 8,
+  "h00_audit_complete": true,
+  "all_later_phase_gates_retained": true,
+  "application_changes": 0,
+  "imports": 0,
+  "live_requests_this_task": 0
+}

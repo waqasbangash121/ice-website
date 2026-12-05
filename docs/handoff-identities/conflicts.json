@@ -1,0 +1,35 @@
+{
+  "canonical_reservation_collisions": [],
+  "implementation_gates": [
+    {
+      "id": "I01",
+      "scope": "H01.4",
+      "issue": "Canonical source hrefs are not accepted by current internal-path-only validators",
+      "resolution": "resolve typed canonical href to its existing published or same-import private target; reserve canonical-equivalent draft/public/service paths; reject ambiguity; never weaken final publication closure"
+    },
+    {
+      "id": "I02",
+      "scope": "H01.3/H04",
+      "issue": "Sydney region URL has no sourced region identity or membership",
+      "resolution": "keep existing locality planning and page IDs; canonical URL is presentation only; source and reconcile region context separately without treating city coverage as one locality"
+    },
+    {
+      "id": "I03",
+      "scope": "H01.4/H02",
+      "issue": "Service imports need stable service binding and any new composition intent decision",
+      "resolution": "bind page-007/page-011 to existing services, not new IDs; reject duplicate service-root page creation; retain guide listing service IDs and existing guide URLs"
+    },
+    {
+      "id": "I04",
+      "scope": "H01.5/H01.6",
+      "issue": "Future apply must preserve unsaved work, history, quote attribution and analytics identity",
+      "resolution": "CAS freshness/dependency/source receipts; scoped backup and isolated rollback; preserve old quote entry keys and signed internal paths; no global replace"
+    },
+    {
+      "id": "I05",
+      "scope": "H08",
+      "issue": "24 supplied historical redirects are inventoried but inactive",
+      "resolution": "activate only against eligible canonical destinations and crawl one-hop query-preserving redirects; avoid publishing missing source URLs"
+    }
+  ]
+}

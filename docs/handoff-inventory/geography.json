@@ -1,0 +1,38 @@
+{
+  "ice_states": [
+    {
+      "id": "nsw",
+      "name": "New South Wales",
+      "source_reference_sha256": "c74a4b6a536e21016d89bd566de7b6dcc952309229fbf7e658aa029b7df03b76"
+    }
+  ],
+  "ice_regions": [],
+  "ice_localities": [
+    {
+      "id": "planning-sydney-nsw",
+      "state_id": "nsw",
+      "name": "Sydney",
+      "slug": "sydney",
+      "register_status": "planning",
+      "source_reference_sha256": "166a322eb4f919fafce22f15d2be0b7079173d3b999cf976b1341bbd8a625bab"
+    }
+  ],
+  "ice_locality_postcodes": [
+    {
+      "locality_id": "planning-sydney-nsw",
+      "postcode": "2000"
+    }
+  ],
+  "ice_locality_regions": [],
+  "ice_business_settings": [
+    {
+      "id": "ice",
+      "name": "Instant Cleaning Experts",
+      "phone": "1800 934 009",
+      "phone_href": "tel:1800934009",
+      "description": "Explore cleaning services across Australia with Instant Cleaning Experts. Discuss your property, cleaning requirements and quote with our team.",
+      "status": "draft",
+      "source_reference_sha256": "5ffb4de88cc25d0dc23099652e744482803c6d519c62dca3e9339e26fbfe8b76"
+    }
+  ]
+}

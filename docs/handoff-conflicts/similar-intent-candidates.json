@@ -1,0 +1,992 @@
+[
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A1",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "who pays for end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A4",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "how long does end of lease cleaning take",
+    "token_jaccard": 0.6,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.75,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.75,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.75,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A12",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "end of lease cleaning with pets",
+    "token_jaccard": 0.6,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A15",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "share house end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.75,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.75,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A19",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "end of lease cleaning moving interstate",
+    "token_jaccard": 0.6,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A20",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "best products for end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A27",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "studio apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A28",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "end of lease cleaning key handover",
+    "token_jaccard": 0.6,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.75,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-001",
+    "blog_id": "blog-D4",
+    "page_keyword": "end of lease cleaning",
+    "blog_keyword": "eco friendly end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-003",
+    "blog_id": "blog-E1",
+    "page_keyword": "carpet cleaning",
+    "blog_keyword": "how does carpet cleaning work",
+    "token_jaccard": 0.6667,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-004",
+    "blog_id": "blog-E19",
+    "page_keyword": "upholstery cleaning",
+    "blog_keyword": "upholstery cleaning codes",
+    "token_jaccard": 0.6667,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-006",
+    "blog_id": "blog-C12",
+    "page_keyword": "builders cleaning",
+    "blog_keyword": "builders cleaning subcontractor",
+    "token_jaccard": 0.6667,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-009",
+    "blog_id": "blog-H19",
+    "page_keyword": "commercial floor cleaning",
+    "blog_keyword": "commercial floor cleaning schedule",
+    "token_jaccard": 0.75,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-009",
+    "blog_id": "blog-H23",
+    "page_keyword": "commercial floor cleaning",
+    "blog_keyword": "commercial kitchen floor cleaning",
+    "token_jaccard": 0.75,
+    "page_template": "A03",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-015",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning cost",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A07",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-015",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning cost",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A07",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-015",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning cost",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A07",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-015",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning cost",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A07",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-015",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning cost",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A07",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-015",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning cost",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A07",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-018",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning sydney",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-018",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning sydney",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-018",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning sydney",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-018",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning sydney",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-018",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning sydney",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-018",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning sydney",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-027",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning melbourne",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-027",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning melbourne",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-027",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning melbourne",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-027",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning melbourne",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-027",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning melbourne",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-027",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning melbourne",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-029",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning adelaide",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-029",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning adelaide",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-029",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning adelaide",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-029",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning adelaide",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-029",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning adelaide",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-029",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning adelaide",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-030",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning canberra",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-030",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning canberra",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-030",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning canberra",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-030",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning canberra",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-030",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning canberra",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-030",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning canberra",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-031",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning geelong",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-031",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning geelong",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-031",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning geelong",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-031",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning geelong",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-031",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning geelong",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-031",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning geelong",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-032",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning newcastle",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-032",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning newcastle",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-032",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning newcastle",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-032",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning newcastle",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-032",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning newcastle",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-032",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning newcastle",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-033",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning hobart",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-033",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning hobart",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-033",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning hobart",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-033",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning hobart",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-033",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning hobart",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-033",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning hobart",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-034",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning wollongong",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-034",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning wollongong",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-034",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning wollongong",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-034",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning wollongong",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-034",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning wollongong",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-034",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning wollongong",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A06",
+    "classification": "service/supporting-article hierarchy candidate",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-039",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning checklist",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A08",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-039",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning checklist",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A08",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-039",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning checklist",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A08",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-039",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning checklist",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A08",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-039",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning checklist",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A08",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-039",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning checklist",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A08",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-043",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning guides",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A09",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-043",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning guides",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A09",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-043",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning guides",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A09",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-043",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning guides",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A09",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-043",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning guides",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A09",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-043",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning guides",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A09",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-044",
+    "blog_id": "blog-A7",
+    "page_keyword": "how to prepare for end of lease cleaning",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A10",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-044",
+    "blog_id": "blog-A8",
+    "page_keyword": "how to prepare for end of lease cleaning",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A10",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-044",
+    "blog_id": "blog-A9",
+    "page_keyword": "how to prepare for end of lease cleaning",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A10",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-044",
+    "blog_id": "blog-A17",
+    "page_keyword": "how to prepare for end of lease cleaning",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A10",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-044",
+    "blog_id": "blog-A18",
+    "page_keyword": "how to prepare for end of lease cleaning",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A10",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-044",
+    "blog_id": "blog-A30",
+    "page_keyword": "how to prepare for end of lease cleaning",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A10",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-045",
+    "blog_id": "blog-B11",
+    "page_keyword": "what to do after a bond clean",
+    "blog_keyword": "bond clean after long tenancy",
+    "token_jaccard": 0.6,
+    "page_template": "A10",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-056",
+    "blog_id": "blog-A7",
+    "page_keyword": "end of lease cleaning rectification",
+    "blog_keyword": "end of lease oven cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A18",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-056",
+    "blog_id": "blog-A8",
+    "page_keyword": "end of lease cleaning rectification",
+    "blog_keyword": "end of lease kitchen cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A18",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-056",
+    "blog_id": "blog-A9",
+    "page_keyword": "end of lease cleaning rectification",
+    "blog_keyword": "end of lease bathroom cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A18",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-056",
+    "blog_id": "blog-A17",
+    "page_keyword": "end of lease cleaning rectification",
+    "blog_keyword": "diy end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A18",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-056",
+    "blog_id": "blog-A18",
+    "page_keyword": "end of lease cleaning rectification",
+    "blog_keyword": "apartment end of lease cleaning",
+    "token_jaccard": 0.6,
+    "page_template": "A18",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  },
+  {
+    "page_id": "page-056",
+    "blog_id": "blog-A30",
+    "page_keyword": "end of lease cleaning rectification",
+    "blog_keyword": "end of lease cleaning receipt",
+    "token_jaccard": 0.6,
+    "page_template": "A18",
+    "classification": "similar-intent candidate requiring content/context review",
+    "disposition": "Heuristic only; do not merge, redirect or rewrite final supplied copy from this score"
+  }
+]

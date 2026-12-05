@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "task": "H01.3",
+  "result": "passed",
+  "checks": [
+    "ten reproducible evidence files replay byte-identically",
+    "Python syntax and all reconciliation assertions pass",
+    "all 15,648 original rows accounted for without attribute loss",
+    "15,350 candidate IDs and state/slug pairs unique; all proposed planning/no-apply",
+    "all ambiguous rows have neither assigned nor proposed locality IDs",
+    "one existing planning match retains planning-sydney-nsw",
+    "fresh main revision 9 via eight GET-only requests; immutable source/capture hashes and CRC",
+    "261 tracker rows/20 bindings/72 holds; 30 affected evidence rows; copy/review/staging states unchanged",
+    "H01.4 first unchecked; continuity links and git diff --check pass"
+  ],
+  "evidence_hashes": {
+    "ambiguous-groups.json": "fd5bec1e50fcaa37a71fac3a9f45cf45205e044584af08cac2ac8501e86b0f84",
+    "candidate-localities.ndjson": "859ae139c7a78cc1b275c5935ae184341da9f4b27d9a78f6f1094955e3e3a172",
+    "coverage-destinations.json": "322b793c83de249b30e231355e26487bca6c84dd23e8638ae1eab4d91a53ee82",
+    "freshness.json": "35317cf40ce8fe9ece722400e8df2d30debe57b4f6cf232ac79ae9fd5a3a6392",
+    "lookup-ambiguities.json": "bf7244ae7475702c09a19e9dada5d39c1c97af2f490cf8deb5e112748b178ae8",
+    "matched-existing.json": "50af65eed415f361e6da05659d3b3eb91aa687ed64a06062abf87ef374b3debe",
+    "row-reconciliation.ndjson": "a5c7378ee46d932f19e2ae0e819dd6a63ded1884e847bb200201cb590079f642",
+    "state-reconciliation.json": "031fde97b3eff0e2efee05c9b95c874b5f71ffc082d46853b920154cfc70b7f5",
+    "summary.json": "1cbc65bd518c4305d314d44b0a812ae953af725ef829e9767593092fe8bfae53",
+    "verification.json": "14dc2966790a1dbcc9c94c5467fc4bfb8ca511b5ee332c85fafb5e39576419e7"
+  },
+  "runtime_changed": false,
+  "database_writes": 0,
+  "phase_complete": false,
+  "next_task": "H01.4"
+}

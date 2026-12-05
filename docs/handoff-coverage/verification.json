@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "checks": [
+    "two original source SHA256 hashes and coverage CRC",
+    "fresh main revision 9 and private snapshot SHA256",
+    "all 15,648 rows partitioned exactly once with original postcode/Yes/Ask/destination attributes",
+    "one exact planning Sydney match retains existing ID/status",
+    "15,350 unique unambiguous source-candidate IDs, no existing-ID collision",
+    "292 duplicate-name rows plus five OT rows held without IDs",
+    "330 missing postcode values preserved; 21 Yes rows retained",
+    "13 exact supplied city destinations mapped without region/membership inference",
+    "15 cross-state postcode ambiguities retained",
+    "candidate IDs independent of source ordering/coverage/postcode attributes",
+    "private capture unchanged; no database or runtime writes"
+  ],
+  "phase_complete": false,
+  "next_task": "H01.4"
+}

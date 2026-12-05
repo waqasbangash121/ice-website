@@ -2,7 +2,7 @@ import { BlockActions } from "./block-actions";
 import { StructuredBlock } from "./structured-block";
 import { blockSectionId } from "@/lib/blocks/structured";
 import type { ReactNode } from "react";
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import type { BlockContent, PageComposition } from "@/lib/blocks/schema";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { QuoteLink } from "@/components/quote/quote-link";

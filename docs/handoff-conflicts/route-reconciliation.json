@@ -1,0 +1,46 @@
+[
+  {
+    "item_id": "page-007",
+    "target_url": "/services/tile-and-grout-cleaning/",
+    "current_path": "/services/tile-grout-cleaning",
+    "preserve_page_id": null,
+    "preserve_service_id": "tile-grout-cleaning",
+    "preserve_locality_id": null,
+    "disposition": "Keep service primary ID; add reviewed canonical slug/alias mapping",
+    "gate": "H01 current identity/path validators prohibit silent rename; no alias implemented",
+    "binding_remains_unapproved": true
+  },
+  {
+    "item_id": "page-011",
+    "target_url": "/services/disinfection-and-sanitisation/",
+    "current_path": "/services/disinfection-sanitisation",
+    "preserve_page_id": null,
+    "preserve_service_id": "disinfection-sanitisation",
+    "preserve_locality_id": null,
+    "disposition": "Keep service primary ID; add reviewed canonical slug/alias mapping",
+    "gate": "H01 current identity/path validators prohibit silent rename; no alias implemented",
+    "binding_remains_unapproved": true
+  },
+  {
+    "item_id": "page-018",
+    "target_url": "/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+    "current_path": "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
+    "preserve_page_id": "lease-sydney",
+    "preserve_service_id": "end-of-lease-cleaning",
+    "preserve_locality_id": "planning-sydney-nsw",
+    "disposition": "Add separately sourced region identity/context; retain planning locality/page IDs; migrate path with explicit legacy alias",
+    "gate": "H01 current identity/path validators prohibit silent rename; no alias implemented",
+    "binding_remains_unapproved": true
+  },
+  {
+    "item_id": "page-020",
+    "target_url": "/locations/nsw/regions/sydney/",
+    "current_path": "/locations/nsw/suburbs/sydney",
+    "preserve_page_id": "locations-sydney",
+    "preserve_service_id": null,
+    "preserve_locality_id": "planning-sydney-nsw",
+    "disposition": "Add separately sourced region identity/context; retain planning locality/page IDs; migrate path with explicit legacy alias",
+    "gate": "H01 current identity/path validators prohibit silent rename; no alias implemented",
+    "binding_remains_unapproved": true
+  }
+]

@@ -1,0 +1,125 @@
+[
+  {
+    "source_destination": "/locations/act/regions/canberra/end-of-lease-cleaning/",
+    "source_rows": 121,
+    "supplied_item_id": "page-030",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/nsw/regions/newcastle/end-of-lease-cleaning/",
+    "source_rows": 147,
+    "supplied_item_id": "page-032",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/nsw/regions/sydney/",
+    "source_rows": 938,
+    "supplied_item_id": "page-020",
+    "existing_public_binding": [
+      {
+        "page_id": "locations-sydney",
+        "service_id": "",
+        "stored_path": "/locations/nsw/suburbs/sydney"
+      }
+    ],
+    "status": "existing-runtime-only",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/nsw/regions/wollongong/end-of-lease-cleaning/",
+    "source_rows": 111,
+    "supplied_item_id": "page-034",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/nt/regions/darwin/end-of-lease-cleaning/",
+    "source_rows": 101,
+    "supplied_item_id": "page-036",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/qld/regions/brisbane/",
+    "source_rows": 651,
+    "supplied_item_id": "page-023",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/qld/regions/gold-coast/",
+    "source_rows": 93,
+    "supplied_item_id": "page-026",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/qld/regions/sunshine-coast/end-of-lease-cleaning/",
+    "source_rows": 139,
+    "supplied_item_id": "page-035",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/sa/regions/adelaide/end-of-lease-cleaning/",
+    "source_rows": 503,
+    "supplied_item_id": "page-029",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/tas/regions/hobart/end-of-lease-cleaning/",
+    "source_rows": 123,
+    "supplied_item_id": "page-033",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/vic/regions/geelong/end-of-lease-cleaning/",
+    "source_rows": 116,
+    "supplied_item_id": "page-031",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/vic/regions/melbourne/end-of-lease-cleaning/",
+    "source_rows": 578,
+    "supplied_item_id": "page-027",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  },
+  {
+    "source_destination": "/locations/wa/regions/perth/end-of-lease-cleaning/",
+    "source_rows": 396,
+    "supplied_item_id": "page-028",
+    "existing_public_binding": [],
+    "status": "source-page-not-imported;no-public-link-until-eligible",
+    "create_region": false,
+    "create_membership": false
+  }
+]

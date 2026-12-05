@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { lookupPaths } from "@/lib/canonical-url";
 import { usePathname } from "next/navigation";
 import type { AnalyticsEventName } from "@/lib/content-analytics/model";
 const key = "ice-analytics-choice-v1";
@@ -34,17 +35,17 @@ export function AnalyticsConsent() {
       if (choice() !== "yes") return;
       const sessionId = storedId("ice_analytics_session", 1800); const controller = new AbortController(); requests.add(controller);
       const contentStamp = document.querySelector<HTMLElement>("[data-content-stamp]")?.dataset.contentStamp;
-      void fetch("/api/content-analytics", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ eventId: crypto.randomUUID(), navigationId, eventName, visitorId, sessionId, path: pathname, consentVersion: "1", ...(contentStamp ? { contentStamp } : {}), ...details }), keepalive: true, signal: controller.signal }).catch(() => {}).finally(() => requests.delete(controller));
+      void fetch("/api/content-analytics", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ eventId: crypto.randomUUID(), navigationId, eventName, visitorId, sessionId, path: lookupPaths(pathname).at(-1) || pathname, consentVersion: "1", ...(contentStamp ? { contentStamp } : {}), ...details }), keepalive: true, signal: controller.signal }).catch(() => {}).finally(() => requests.delete(controller));
     }
     if (!currentNavigation.viewed) { currentNavigation.viewed = true; send("content_view"); }
     function click(event: MouseEvent) {
       const link = event.target instanceof Element ? event.target.closest("a") : null; if (!link) return;
       if (link.getAttribute("href")?.startsWith("tel:")) { send("phone_cta_click"); return; }
       const target = new URL(link.href, location.href); if (target.origin !== location.origin || target.pathname.startsWith("/admin")) return;
-      if (target.pathname === "/get-a-free-quote") send("quote_cta_click");
-      else if (target.pathname !== pathname) send("internal_link_click", { targetPath: target.pathname });
+      if (lookupPaths(target.pathname).includes("/get-a-free-quote")) send("quote_cta_click");
+      else if (target.pathname !== pathname) send("internal_link_click", { targetPath: lookupPaths(target.pathname).at(-1) || target.pathname });
     }
-    function action(event: Event) { const detail = (event as CustomEvent).detail; if (["quote_started", "quote_review_reached"].includes(detail?.eventName)) send(detail.eventName, detail.sourcePath ? { sourcePath: detail.sourcePath } : {}); }
+    function action(event: Event) { const detail = (event as CustomEvent).detail; if (["quote_started", "quote_review_reached"].includes(detail?.eventName)) send(detail.eventName, detail.sourcePath ? { sourcePath: lookupPaths(detail.sourcePath).at(-1) || detail.sourcePath } : {}); }
     document.addEventListener("click", click, true); window.addEventListener("ice-analytics-action", action);
     return () => { document.removeEventListener("click", click, true); window.removeEventListener("ice-analytics-action", action); if (choice() !== "yes") for (const controller of requests) controller.abort(); };
   }, [selected, pathname]);

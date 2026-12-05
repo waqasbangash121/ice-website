@@ -1,0 +1,11592 @@
+{
+  "cross_state_postcodes": [
+    {
+      "postcode": "0872",
+      "states": [
+        "nt",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        4733,
+        4738,
+        4739,
+        4742,
+        4746,
+        4750,
+        4775,
+        4780,
+        4785,
+        4796,
+        4807,
+        4826,
+        4830,
+        4840,
+        4852,
+        4853,
+        4854,
+        4856,
+        4862,
+        4866,
+        4874,
+        4880,
+        4886,
+        4889,
+        4928,
+        4929,
+        4932,
+        4934,
+        4948,
+        4951,
+        4955,
+        4970,
+        4971,
+        4980,
+        4982,
+        4988,
+        4992,
+        5011,
+        5019,
+        5020,
+        5029,
+        5033,
+        5034,
+        5035,
+        8312,
+        8317,
+        8356,
+        8693,
+        8992,
+        9014,
+        9017,
+        9024,
+        9114,
+        9261,
+        9392,
+        9480,
+        9597,
+        9659,
+        9907,
+        9944,
+        10007,
+        10013,
+        10185,
+        14483,
+        15057,
+        15146,
+        15401,
+        15476
+      ]
+    },
+    {
+      "postcode": "2406",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3025,
+        4415,
+        7126
+      ]
+    },
+    {
+      "postcode": "2540",
+      "states": [
+        "nsw",
+        "ot"
+      ],
+      "source_lines": [
+        255,
+        293,
+        340,
+        348,
+        375,
+        438,
+        457,
+        578,
+        690,
+        745,
+        751,
+        758,
+        849,
+        897,
+        898,
+        903,
+        904,
+        1136,
+        1140,
+        1293,
+        1294,
+        1324,
+        1588,
+        1639,
+        1928,
+        2127,
+        2128,
+        2135,
+        2185,
+        2559,
+        2711,
+        2759,
+        2856,
+        2874,
+        3019,
+        3061,
+        3215,
+        3221,
+        3262,
+        3283,
+        3343,
+        3474,
+        3665,
+        3829,
+        3895,
+        3904,
+        3950,
+        3990,
+        4093,
+        4154,
+        4276,
+        4328,
+        4386,
+        4564,
+        4609,
+        4627,
+        4628,
+        4632,
+        4661,
+        4716,
+        5039
+      ]
+    },
+    {
+      "postcode": "2611",
+      "states": [
+        "act",
+        "nsw"
+      ],
+      "source_lines": [
+        19,
+        26,
+        30,
+        33,
+        38,
+        59,
+        101,
+        105,
+        114,
+        116,
+        119,
+        120,
+        121,
+        706,
+        4259
+      ]
+    },
+    {
+      "postcode": "2618",
+      "states": [
+        "act",
+        "nsw"
+      ],
+      "source_lines": [
+        55,
+        3819,
+        4313
+      ]
+    },
+    {
+      "postcode": "2620",
+      "states": [
+        "act",
+        "nsw"
+      ],
+      "source_lines": [
+        8,
+        62,
+        90,
+        109,
+        834,
+        983,
+        1069,
+        1263,
+        1579,
+        1861,
+        1926,
+        1964,
+        2239,
+        2778,
+        3482,
+        3483,
+        3484,
+        3627,
+        3897,
+        4008,
+        4033,
+        4071,
+        4130,
+        4260,
+        4324,
+        4500,
+        4693
+      ]
+    },
+    {
+      "postcode": "3644",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        330,
+        2435,
+        11560,
+        11561,
+        12362,
+        12805,
+        13914
+      ]
+    },
+    {
+      "postcode": "3691",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2424,
+        10990,
+        11093,
+        11101,
+        11112,
+        11162,
+        11186,
+        11195,
+        11246,
+        11375,
+        11482,
+        11607,
+        11696,
+        11807,
+        11941,
+        11978,
+        12092,
+        12196,
+        12269,
+        12307,
+        12308,
+        12321,
+        12324,
+        12466,
+        12530,
+        12709,
+        13000,
+        13195,
+        13334,
+        13410,
+        13427,
+        13491,
+        13605
+      ]
+    },
+    {
+      "postcode": "3707",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        709,
+        11204,
+        11576,
+        11618,
+        12866,
+        13501,
+        13516,
+        13552,
+        13553
+      ]
+    },
+    {
+      "postcode": "4375",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1234,
+        5777,
+        6098
+      ]
+    },
+    {
+      "postcode": "4377",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2691,
+        6194,
+        7860
+      ]
+    },
+    {
+      "postcode": "4380",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        172,
+        3629,
+        4211,
+        5097,
+        5427,
+        5562,
+        5838,
+        5884,
+        6037,
+        6212,
+        6227,
+        6284,
+        6648,
+        6907,
+        7084,
+        7250,
+        7334,
+        7365,
+        7366,
+        7597,
+        7680,
+        7709,
+        7728,
+        7740,
+        7868
+      ]
+    },
+    {
+      "postcode": "4383",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2174,
+        8019
+      ]
+    },
+    {
+      "postcode": "4385",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        919,
+        4005,
+        5239,
+        5357,
+        6197,
+        6784,
+        7495,
+        7620,
+        7635,
+        7830,
+        8064
+      ]
+    },
+    {
+      "postcode": "4825",
+      "states": [
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        4735,
+        4962,
+        5204,
+        5409,
+        5593,
+        5833,
+        5928,
+        6080,
+        6086,
+        6321,
+        6342,
+        6357,
+        6520,
+        6687,
+        6695,
+        6857,
+        6873,
+        6886,
+        6975,
+        7026,
+        7027,
+        7329,
+        7386,
+        7390,
+        7553,
+        7636,
+        7672,
+        7752,
+        7846,
+        7923,
+        8073,
+        8155
+      ]
+    }
+  ],
+  "repeated_name_groups": [
+    {
+      "normalized_name": "abbotsford",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        125,
+        5043,
+        10965
+      ]
+    },
+    {
+      "normalized_name": "aberdeen",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        129,
+        10189
+      ]
+    },
+    {
+      "normalized_name": "abington",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        134,
+        5047
+      ]
+    },
+    {
+      "normalized_name": "acacia hills",
+      "states": [
+        "nt",
+        "tas"
+      ],
+      "source_lines": [
+        4730,
+        10190
+      ]
+    },
+    {
+      "normalized_name": "acton",
+      "states": [
+        "act",
+        "tas"
+      ],
+      "source_lines": [
+        2,
+        10191
+      ]
+    },
+    {
+      "normalized_name": "acton park",
+      "states": [
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        10192,
+        13940
+      ]
+    },
+    {
+      "normalized_name": "albert park",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        8298,
+        10981
+      ]
+    },
+    {
+      "normalized_name": "alberton",
+      "states": [
+        "qld",
+        "sa",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        5063,
+        8299,
+        10195,
+        10982
+      ]
+    },
+    {
+      "normalized_name": "albion",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5065,
+        5066,
+        10984
+      ]
+    },
+    {
+      "normalized_name": "alexandra",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5070,
+        10985
+      ]
+    },
+    {
+      "normalized_name": "alison",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        156,
+        157
+      ]
+    },
+    {
+      "normalized_name": "allandale",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        159,
+        5077
+      ]
+    },
+    {
+      "normalized_name": "alligator creek",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        5080,
+        5081
+      ]
+    },
+    {
+      "normalized_name": "alma",
+      "states": [
+        "sa",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        8308,
+        10994,
+        13951
+      ]
+    },
+    {
+      "normalized_name": "altona",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        8311,
+        10998
+      ]
+    },
+    {
+      "normalized_name": "amaroo",
+      "states": [
+        "act",
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4,
+        170,
+        5092
+      ]
+    },
+    {
+      "normalized_name": "annandale",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        184,
+        5104
+      ]
+    },
+    {
+      "normalized_name": "apollo bay",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10203,
+        11012
+      ]
+    },
+    {
+      "normalized_name": "appin",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        186,
+        11013
+      ]
+    },
+    {
+      "normalized_name": "apsley",
+      "states": [
+        "nsw",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        190,
+        10205,
+        11015
+      ]
+    },
+    {
+      "normalized_name": "araluen",
+      "states": [
+        "nsw",
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        193,
+        4744,
+        5112
+      ]
+    },
+    {
+      "normalized_name": "aratula",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        194,
+        5117
+      ]
+    },
+    {
+      "normalized_name": "arcadia",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        195,
+        5119,
+        11020
+      ]
+    },
+    {
+      "normalized_name": "argyle",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        11029,
+        13962
+      ]
+    },
+    {
+      "normalized_name": "armadale",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        11030,
+        13963
+      ]
+    },
+    {
+      "normalized_name": "armstrong creek",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5126,
+        11032
+      ]
+    },
+    {
+      "normalized_name": "arnold",
+      "states": [
+        "nt",
+        "vic"
+      ],
+      "source_lines": [
+        4747,
+        11033
+      ]
+    },
+    {
+      "normalized_name": "arthur river",
+      "states": [
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        10206,
+        13967
+      ]
+    },
+    {
+      "normalized_name": "ascot",
+      "states": [
+        "qld",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        5130,
+        5131,
+        11037,
+        11038,
+        13968
+      ]
+    },
+    {
+      "normalized_name": "ashbourne",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        8344,
+        11040
+      ]
+    },
+    {
+      "normalized_name": "ashby",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        217,
+        13969
+      ]
+    },
+    {
+      "normalized_name": "ashfield",
+      "states": [
+        "nsw",
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        221,
+        5132,
+        13971
+      ]
+    },
+    {
+      "normalized_name": "ashford",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        222,
+        8345
+      ]
+    },
+    {
+      "normalized_name": "auburn",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        229,
+        5141,
+        8350
+      ]
+    },
+    {
+      "normalized_name": "avoca",
+      "states": [
+        "nsw",
+        "qld",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        237,
+        5149,
+        10209,
+        11051
+      ]
+    },
+    {
+      "normalized_name": "avon",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        239,
+        8355
+      ]
+    },
+    {
+      "normalized_name": "avondale",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        240,
+        5151
+      ]
+    },
+    {
+      "normalized_name": "babinda",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        245,
+        5153
+      ]
+    },
+    {
+      "normalized_name": "back creek",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        247,
+        248,
+        249,
+        250,
+        251
+      ]
+    },
+    {
+      "normalized_name": "bakers creek",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        263,
+        264,
+        265,
+        5161
+      ]
+    },
+    {
+      "normalized_name": "balaclava",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        267,
+        11069
+      ]
+    },
+    {
+      "normalized_name": "bald hills",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        271,
+        5165,
+        8365,
+        11070
+      ]
+    },
+    {
+      "normalized_name": "balgowan",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        5168,
+        8367
+      ]
+    },
+    {
+      "normalized_name": "balmoral",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        290,
+        5174,
+        11083
+      ]
+    },
+    {
+      "normalized_name": "bangalee",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        297,
+        5185
+      ]
+    },
+    {
+      "normalized_name": "bangor",
+      "states": [
+        "nsw",
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        301,
+        8371,
+        10215
+      ]
+    },
+    {
+      "normalized_name": "bannister",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        307,
+        14008
+      ]
+    },
+    {
+      "normalized_name": "bannockburn",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5189,
+        11098
+      ]
+    },
+    {
+      "normalized_name": "barkly",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5204,
+        11107
+      ]
+    },
+    {
+      "normalized_name": "barratta",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        336,
+        5215
+      ]
+    },
+    {
+      "normalized_name": "barrington",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        341,
+        10218
+      ]
+    },
+    {
+      "normalized_name": "barringun",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        343,
+        5218
+      ]
+    },
+    {
+      "normalized_name": "barry",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        344,
+        345
+      ]
+    },
+    {
+      "normalized_name": "basalt",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5223,
+        11128
+      ]
+    },
+    {
+      "normalized_name": "bassendean",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        350,
+        14015
+      ]
+    },
+    {
+      "normalized_name": "baw baw",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        359,
+        11132
+      ]
+    },
+    {
+      "normalized_name": "baynton",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        11137,
+        14018
+      ]
+    },
+    {
+      "normalized_name": "bayswater",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        11139,
+        14020
+      ]
+    },
+    {
+      "normalized_name": "bayview",
+      "states": [
+        "nsw",
+        "nt"
+      ],
+      "source_lines": [
+        362,
+        4755
+      ]
+    },
+    {
+      "normalized_name": "beaconsfield",
+      "states": [
+        "nsw",
+        "qld",
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        364,
+        5234,
+        10220,
+        11141,
+        14023
+      ]
+    },
+    {
+      "normalized_name": "beaufort",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        8387,
+        11147
+      ]
+    },
+    {
+      "normalized_name": "beaumaris",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10221,
+        11148
+      ]
+    },
+    {
+      "normalized_name": "beaumont",
+      "states": [
+        "nsw",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        367,
+        8388,
+        14026
+      ]
+    },
+    {
+      "normalized_name": "bell",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        387,
+        5254
+      ]
+    },
+    {
+      "normalized_name": "bellevue",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        5260,
+        14041
+      ]
+    },
+    {
+      "normalized_name": "bellfield",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5261,
+        11164,
+        11165
+      ]
+    },
+    {
+      "normalized_name": "belmont",
+      "states": [
+        "nsw",
+        "qld",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        401,
+        5267,
+        11167,
+        14042
+      ]
+    },
+    {
+      "normalized_name": "ben lomond",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        412,
+        10227
+      ]
+    },
+    {
+      "normalized_name": "bentley",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        424,
+        14048
+      ]
+    },
+    {
+      "normalized_name": "beulah",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10229,
+        11197
+      ]
+    },
+    {
+      "normalized_name": "beverley",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8406,
+        14053
+      ]
+    },
+    {
+      "normalized_name": "bidwill",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        466,
+        5290
+      ]
+    },
+    {
+      "normalized_name": "big hill",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        468,
+        11201,
+        11202
+      ]
+    },
+    {
+      "normalized_name": "binna burra",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        499,
+        5301
+      ]
+    },
+    {
+      "normalized_name": "birdwood",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        503,
+        8418
+      ]
+    },
+    {
+      "normalized_name": "birnam",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        5305,
+        5306
+      ]
+    },
+    {
+      "normalized_name": "black creek",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        511,
+        512
+      ]
+    },
+    {
+      "normalized_name": "black hill",
+      "states": [
+        "nsw",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        514,
+        8421,
+        11215
+      ]
+    },
+    {
+      "normalized_name": "black mountain",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        516,
+        5310
+      ]
+    },
+    {
+      "normalized_name": "black range",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        517,
+        11216
+      ]
+    },
+    {
+      "normalized_name": "black river",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        5311,
+        10236
+      ]
+    },
+    {
+      "normalized_name": "black rock",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        8424,
+        11217
+      ]
+    },
+    {
+      "normalized_name": "black springs",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        518,
+        8425
+      ]
+    },
+    {
+      "normalized_name": "blackbutt",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        520,
+        5315
+      ]
+    },
+    {
+      "normalized_name": "blackheath",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        522,
+        11221
+      ]
+    },
+    {
+      "normalized_name": "blackwall",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        528,
+        10239
+      ]
+    },
+    {
+      "normalized_name": "blackwood",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        8429,
+        11223
+      ]
+    },
+    {
+      "normalized_name": "blair athol",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        529,
+        8430
+      ]
+    },
+    {
+      "normalized_name": "blaxland",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        536,
+        5328
+      ]
+    },
+    {
+      "normalized_name": "boat harbour",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        554,
+        555,
+        10244
+      ]
+    },
+    {
+      "normalized_name": "bolwarra",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        580,
+        5349,
+        11241
+      ]
+    },
+    {
+      "normalized_name": "bonnie doon",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5355,
+        11250
+      ]
+    },
+    {
+      "normalized_name": "bonshaw",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        603,
+        5357,
+        11251
+      ]
+    },
+    {
+      "normalized_name": "boonah",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5365,
+        11260
+      ]
+    },
+    {
+      "normalized_name": "booral",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        626,
+        5373
+      ]
+    },
+    {
+      "normalized_name": "box hill",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        671,
+        11281
+      ]
+    },
+    {
+      "normalized_name": "bradbury",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        674,
+        8466
+      ]
+    },
+    {
+      "normalized_name": "brandy creek",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5404,
+        11288
+      ]
+    },
+    {
+      "normalized_name": "bray park",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        684,
+        5407
+      ]
+    },
+    {
+      "normalized_name": "breadalbane",
+      "states": [
+        "nsw",
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        687,
+        5408,
+        10255
+      ]
+    },
+    {
+      "normalized_name": "brentwood",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8472,
+        14115
+      ]
+    },
+    {
+      "normalized_name": "bridgewater",
+      "states": [
+        "sa",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        8473,
+        10259,
+        11300
+      ]
+    },
+    {
+      "normalized_name": "bright",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        8474,
+        11303
+      ]
+    },
+    {
+      "normalized_name": "brighton",
+      "states": [
+        "qld",
+        "sa",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        5417,
+        8475,
+        10261,
+        11304
+      ]
+    },
+    {
+      "normalized_name": "broadmeadows",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10264,
+        11314
+      ]
+    },
+    {
+      "normalized_name": "broadwater",
+      "states": [
+        "nsw",
+        "qld",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        712,
+        713,
+        5427,
+        11315,
+        14120
+      ]
+    },
+    {
+      "normalized_name": "broke",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        723,
+        14123
+      ]
+    },
+    {
+      "normalized_name": "brookdale",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        729,
+        14124
+      ]
+    },
+    {
+      "normalized_name": "brookfield",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        730,
+        5430,
+        11319
+      ]
+    },
+    {
+      "normalized_name": "brooklyn",
+      "states": [
+        "nsw",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        733,
+        10266,
+        11320
+      ]
+    },
+    {
+      "normalized_name": "broughton",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        739,
+        5437,
+        11323
+      ]
+    },
+    {
+      "normalized_name": "brown hill",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        11324,
+        14131
+      ]
+    },
+    {
+      "normalized_name": "browns plains",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5439,
+        11325
+      ]
+    },
+    {
+      "normalized_name": "bruce",
+      "states": [
+        "act",
+        "sa"
+      ],
+      "source_lines": [
+        13,
+        8488
+      ]
+    },
+    {
+      "normalized_name": "brunswick",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        11329,
+        14134
+      ]
+    },
+    {
+      "normalized_name": "bucca",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        759,
+        5447
+      ]
+    },
+    {
+      "normalized_name": "buchanan",
+      "states": [
+        "nsw",
+        "nt",
+        "sa"
+      ],
+      "source_lines": [
+        762,
+        4771,
+        8490
+      ]
+    },
+    {
+      "normalized_name": "buckingham",
+      "states": [
+        "qld",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        5449,
+        8492,
+        14135
+      ]
+    },
+    {
+      "normalized_name": "buckland",
+      "states": [
+        "qld",
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        5450,
+        10268,
+        11336,
+        14136
+      ]
+    },
+    {
+      "normalized_name": "budgee budgee",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        775,
+        11340
+      ]
+    },
+    {
+      "normalized_name": "bulga",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        785,
+        11347
+      ]
+    },
+    {
+      "normalized_name": "bull creek",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8498,
+        14139
+      ]
+    },
+    {
+      "normalized_name": "bulla",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        788,
+        11349
+      ]
+    },
+    {
+      "normalized_name": "bunbury",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8501,
+        14148
+      ]
+    },
+    {
+      "normalized_name": "bundanoon",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        806,
+        14149
+      ]
+    },
+    {
+      "normalized_name": "bundoora",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5472,
+        11367
+      ]
+    },
+    {
+      "normalized_name": "bungaree",
+      "states": [
+        "sa",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        8506,
+        10269,
+        11372
+      ]
+    },
+    {
+      "normalized_name": "bungil",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5477,
+        11375
+      ]
+    },
+    {
+      "normalized_name": "burnside",
+      "states": [
+        "qld",
+        "sa",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        5494,
+        8511,
+        11387,
+        14160
+      ]
+    },
+    {
+      "normalized_name": "burra",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        833,
+        834,
+        8513
+      ]
+    },
+    {
+      "normalized_name": "burton",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        5502,
+        8516
+      ]
+    },
+    {
+      "normalized_name": "burwood",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        857,
+        11394
+      ]
+    },
+    {
+      "normalized_name": "bushy park",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10272,
+        11397
+      ]
+    },
+    {
+      "normalized_name": "butler",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8518,
+        14167
+      ]
+    },
+    {
+      "normalized_name": "buxton",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        865,
+        5507,
+        11399
+      ]
+    },
+    {
+      "normalized_name": "cabarita",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        875,
+        11405
+      ]
+    },
+    {
+      "normalized_name": "cabbage tree island",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        877,
+        878
+      ]
+    },
+    {
+      "normalized_name": "cadgee",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        883,
+        8521
+      ]
+    },
+    {
+      "normalized_name": "calliope",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        899,
+        5535
+      ]
+    },
+    {
+      "normalized_name": "calvert",
+      "states": [
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        4778,
+        5538
+      ]
+    },
+    {
+      "normalized_name": "camberwell",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        902,
+        11421
+      ]
+    },
+    {
+      "normalized_name": "camboon",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        905,
+        5539
+      ]
+    },
+    {
+      "normalized_name": "cambridge",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        5541,
+        10276
+      ]
+    },
+    {
+      "normalized_name": "camden park",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        912,
+        8533
+      ]
+    },
+    {
+      "normalized_name": "camira",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        917,
+        5545
+      ]
+    },
+    {
+      "normalized_name": "camp creek",
+      "states": [
+        "nsw",
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        919,
+        4779,
+        5547
+      ]
+    },
+    {
+      "normalized_name": "campbelltown",
+      "states": [
+        "nsw",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        920,
+        8534,
+        11427
+      ]
+    },
+    {
+      "normalized_name": "camperdown",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        921,
+        11428
+      ]
+    },
+    {
+      "normalized_name": "cannon creek",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        5561,
+        5562
+      ]
+    },
+    {
+      "normalized_name": "canterbury",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        937,
+        11436
+      ]
+    },
+    {
+      "normalized_name": "cardiff",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        949,
+        14197
+      ]
+    },
+    {
+      "normalized_name": "carina",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5582,
+        11458
+      ]
+    },
+    {
+      "normalized_name": "carlton",
+      "states": [
+        "nsw",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        959,
+        10285,
+        11463
+      ]
+    },
+    {
+      "normalized_name": "carramar",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        967,
+        14207
+      ]
+    },
+    {
+      "normalized_name": "carrick",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        969,
+        10287
+      ]
+    },
+    {
+      "normalized_name": "carrington",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        970,
+        971,
+        5595
+      ]
+    },
+    {
+      "normalized_name": "cascade",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        984,
+        14211
+      ]
+    },
+    {
+      "normalized_name": "cassilis",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        986,
+        11479
+      ]
+    },
+    {
+      "normalized_name": "castle creek",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5603,
+        11482
+      ]
+    },
+    {
+      "normalized_name": "castle hill",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        989,
+        5604
+      ]
+    },
+    {
+      "normalized_name": "casuarina",
+      "states": [
+        "nsw",
+        "nt",
+        "wa"
+      ],
+      "source_lines": [
+        993,
+        4781,
+        14213
+      ]
+    },
+    {
+      "normalized_name": "cathcart",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        997,
+        11486
+      ]
+    },
+    {
+      "normalized_name": "cattle creek",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1002,
+        5605,
+        5606
+      ]
+    },
+    {
+      "normalized_name": "cavan",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        1003,
+        8558
+      ]
+    },
+    {
+      "normalized_name": "cawdor",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1005,
+        5609
+      ]
+    },
+    {
+      "normalized_name": "cedar creek",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1010,
+        1011,
+        5611,
+        5612
+      ]
+    },
+    {
+      "normalized_name": "centennial park",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        1015,
+        14217
+      ]
+    },
+    {
+      "normalized_name": "chandler",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        5623,
+        14221
+      ]
+    },
+    {
+      "normalized_name": "chapel hill",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        5624,
+        8567
+      ]
+    },
+    {
+      "normalized_name": "charlestown",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1027,
+        5625
+      ]
+    },
+    {
+      "normalized_name": "charlton",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        1031,
+        5627,
+        11503
+      ]
+    },
+    {
+      "normalized_name": "chatsworth",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        1037,
+        5630,
+        11504
+      ]
+    },
+    {
+      "normalized_name": "cheltenham",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        1039,
+        5635,
+        8572,
+        11507
+      ]
+    },
+    {
+      "normalized_name": "chichester",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        1043,
+        14228
+      ]
+    },
+    {
+      "normalized_name": "chifley",
+      "states": [
+        "act",
+        "nsw"
+      ],
+      "source_lines": [
+        21,
+        1044
+      ]
+    },
+    {
+      "normalized_name": "childers",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5644,
+        11517
+      ]
+    },
+    {
+      "normalized_name": "chisholm",
+      "states": [
+        "act",
+        "nsw"
+      ],
+      "source_lines": [
+        22,
+        1052
+      ]
+    },
+    {
+      "normalized_name": "christmas hills",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10297,
+        11527
+      ]
+    },
+    {
+      "normalized_name": "churchill",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5651,
+        11529
+      ]
+    },
+    {
+      "normalized_name": "clare",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        1060,
+        5658,
+        8584
+      ]
+    },
+    {
+      "normalized_name": "claremont",
+      "states": [
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        10299,
+        14235
+      ]
+    },
+    {
+      "normalized_name": "clarendon",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        1064,
+        5659,
+        8587,
+        11532
+      ]
+    },
+    {
+      "normalized_name": "cleveland",
+      "states": [
+        "nsw",
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        1073,
+        5666,
+        10303
+      ]
+    },
+    {
+      "normalized_name": "clifton",
+      "states": [
+        "nsw",
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        1076,
+        5668,
+        14239
+      ]
+    },
+    {
+      "normalized_name": "clifton beach",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        5669,
+        10304
+      ]
+    },
+    {
+      "normalized_name": "clinton",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        5670,
+        8597
+      ]
+    },
+    {
+      "normalized_name": "clontarf",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1078,
+        5673,
+        5674
+      ]
+    },
+    {
+      "normalized_name": "clunes",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1083,
+        11548
+      ]
+    },
+    {
+      "normalized_name": "clyde",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1085,
+        11549
+      ]
+    },
+    {
+      "normalized_name": "clydesdale",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1086,
+        11552
+      ]
+    },
+    {
+      "normalized_name": "cockatoo",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5685,
+        11568
+      ]
+    },
+    {
+      "normalized_name": "codrington",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1102,
+        11570
+      ]
+    },
+    {
+      "normalized_name": "coldstream",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1108,
+        11581
+      ]
+    },
+    {
+      "normalized_name": "colinton",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1113,
+        5692
+      ]
+    },
+    {
+      "normalized_name": "collaroy",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1115,
+        5693
+      ]
+    },
+    {
+      "normalized_name": "collie",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        1120,
+        14249
+      ]
+    },
+    {
+      "normalized_name": "collingwood",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1122,
+        11584
+      ]
+    },
+    {
+      "normalized_name": "collingwood park",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        5695,
+        14252
+      ]
+    },
+    {
+      "normalized_name": "collinsville",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        5696,
+        8611
+      ]
+    },
+    {
+      "normalized_name": "colo",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        1127,
+        1128
+      ]
+    },
+    {
+      "normalized_name": "como",
+      "states": [
+        "nsw",
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        1142,
+        5702,
+        14255
+      ]
+    },
+    {
+      "normalized_name": "coogee",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        1161,
+        14260
+      ]
+    },
+    {
+      "normalized_name": "coolangatta",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1172,
+        5724
+      ]
+    },
+    {
+      "normalized_name": "coolgardie",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        1177,
+        14266
+      ]
+    },
+    {
+      "normalized_name": "cooma",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1182,
+        11594
+      ]
+    },
+    {
+      "normalized_name": "coonawarra",
+      "states": [
+        "nt",
+        "sa"
+      ],
+      "source_lines": [
+        4794,
+        8633
+      ]
+    },
+    {
+      "normalized_name": "copley",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8640,
+        14276
+      ]
+    },
+    {
+      "normalized_name": "coppabella",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1208,
+        5758
+      ]
+    },
+    {
+      "normalized_name": "corinella",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1221,
+        11609
+      ]
+    },
+    {
+      "normalized_name": "corndale",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        1223,
+        5770,
+        11611
+      ]
+    },
+    {
+      "normalized_name": "cornwall",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        5772,
+        10315
+      ]
+    },
+    {
+      "normalized_name": "cosgrove",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5774,
+        11620
+      ]
+    },
+    {
+      "normalized_name": "cossack",
+      "states": [
+        "nt",
+        "wa"
+      ],
+      "source_lines": [
+        4795,
+        14281
+      ]
+    },
+    {
+      "normalized_name": "cottonvale",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1234,
+        5777
+      ]
+    },
+    {
+      "normalized_name": "craigie",
+      "states": [
+        "nsw",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        1251,
+        11630,
+        14289
+      ]
+    },
+    {
+      "normalized_name": "cranbrook",
+      "states": [
+        "qld",
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        5788,
+        10322,
+        14291
+      ]
+    },
+    {
+      "normalized_name": "cremorne",
+      "states": [
+        "nsw",
+        "qld",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        1260,
+        5792,
+        10324,
+        11640
+      ]
+    },
+    {
+      "normalized_name": "cressy",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10325,
+        11641
+      ]
+    },
+    {
+      "normalized_name": "cromer",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        1266,
+        8660
+      ]
+    },
+    {
+      "normalized_name": "cross roads",
+      "states": [
+        "nsw",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        1274,
+        8661,
+        11647
+      ]
+    },
+    {
+      "normalized_name": "crows nest",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1279,
+        5804
+      ]
+    },
+    {
+      "normalized_name": "croydon",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        1282,
+        5805,
+        8663,
+        11652
+      ]
+    },
+    {
+      "normalized_name": "croydon park",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        1283,
+        8664
+      ]
+    },
+    {
+      "normalized_name": "crystal brook",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        5807,
+        5808,
+        8665
+      ]
+    },
+    {
+      "normalized_name": "crystal creek",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1286,
+        5809
+      ]
+    },
+    {
+      "normalized_name": "cunningham",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        5813,
+        8673
+      ]
+    },
+    {
+      "normalized_name": "curlewis",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1317,
+        11667
+      ]
+    },
+    {
+      "normalized_name": "curramore",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1322,
+        5817
+      ]
+    },
+    {
+      "normalized_name": "daisy hill",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5832,
+        11670
+      ]
+    },
+    {
+      "normalized_name": "dalwood",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        1344,
+        1345
+      ]
+    },
+    {
+      "normalized_name": "darlington",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        1362,
+        1363,
+        5855,
+        8685,
+        11684,
+        14329
+      ]
+    },
+    {
+      "normalized_name": "dartmoor",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        11688,
+        14331
+      ]
+    },
+    {
+      "normalized_name": "davenport",
+      "states": [
+        "nt",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        4807,
+        8686,
+        14334
+      ]
+    },
+    {
+      "normalized_name": "dawson",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        8691,
+        11690
+      ]
+    },
+    {
+      "normalized_name": "deep creek",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        1378,
+        1379,
+        1380,
+        5867,
+        8694
+      ]
+    },
+    {
+      "normalized_name": "deepdene",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        11698,
+        14340
+      ]
+    },
+    {
+      "normalized_name": "deepwater",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        1381,
+        5868,
+        8695
+      ]
+    },
+    {
+      "normalized_name": "delamere",
+      "states": [
+        "nt",
+        "sa"
+      ],
+      "source_lines": [
+        4808,
+        8696
+      ]
+    },
+    {
+      "normalized_name": "derby",
+      "states": [
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        10336,
+        11710,
+        14344
+      ]
+    },
+    {
+      "normalized_name": "devon park",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        5881,
+        8700
+      ]
+    },
+    {
+      "normalized_name": "dixie",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5900,
+        11731
+      ]
+    },
+    {
+      "normalized_name": "donnybrook",
+      "states": [
+        "qld",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        5907,
+        11743,
+        14358
+      ]
+    },
+    {
+      "normalized_name": "douglas",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        5915,
+        5916,
+        11752
+      ]
+    },
+    {
+      "normalized_name": "dromedary",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        5926,
+        10354
+      ]
+    },
+    {
+      "normalized_name": "dry creek",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        1446,
+        8711
+      ]
+    },
+    {
+      "normalized_name": "dudley park",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8715,
+        14371
+      ]
+    },
+    {
+      "normalized_name": "dundas",
+      "states": [
+        "nsw",
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        1464,
+        5940,
+        14379
+      ]
+    },
+    {
+      "normalized_name": "dunkeld",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        1474,
+        5945,
+        11779
+      ]
+    },
+    {
+      "normalized_name": "dunmore",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1475,
+        5947
+      ]
+    },
+    {
+      "normalized_name": "dunolly",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1476,
+        11783
+      ]
+    },
+    {
+      "normalized_name": "durack",
+      "states": [
+        "nt",
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        4815,
+        5950,
+        14382
+      ]
+    },
+    {
+      "normalized_name": "dural",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        1480,
+        1481
+      ]
+    },
+    {
+      "normalized_name": "dysart",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        5958,
+        10359
+      ]
+    },
+    {
+      "normalized_name": "eastwood",
+      "states": [
+        "nsw",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        1521,
+        8723,
+        11806
+      ]
+    },
+    {
+      "normalized_name": "eaton",
+      "states": [
+        "nt",
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        4820,
+        5981,
+        14412
+      ]
+    },
+    {
+      "normalized_name": "ebenezer",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        1523,
+        5984,
+        8726
+      ]
+    },
+    {
+      "normalized_name": "edith",
+      "states": [
+        "nsw",
+        "nt"
+      ],
+      "source_lines": [
+        1534,
+        4821
+      ]
+    },
+    {
+      "normalized_name": "eglinton",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        1538,
+        14416
+      ]
+    },
+    {
+      "normalized_name": "eight mile creek",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        5994,
+        8736
+      ]
+    },
+    {
+      "normalized_name": "elderslie",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        1543,
+        1544,
+        10370
+      ]
+    },
+    {
+      "normalized_name": "elgin",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6003,
+        14420
+      ]
+    },
+    {
+      "normalized_name": "ellangowan",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1552,
+        6007
+      ]
+    },
+    {
+      "normalized_name": "ellendale",
+      "states": [
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        10373,
+        14423
+      ]
+    },
+    {
+      "normalized_name": "ellerslie",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1554,
+        1555,
+        11828
+      ]
+    },
+    {
+      "normalized_name": "elliott",
+      "states": [
+        "nt",
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        4822,
+        6013,
+        10374
+      ]
+    },
+    {
+      "normalized_name": "elphinstone",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6016,
+        6017,
+        11833
+      ]
+    },
+    {
+      "normalized_name": "eltham",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1561,
+        11835
+      ]
+    },
+    {
+      "normalized_name": "emerald",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6018,
+        11838
+      ]
+    },
+    {
+      "normalized_name": "emu creek",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6019,
+        11840
+      ]
+    },
+    {
+      "normalized_name": "emu flat",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8750,
+        14425
+      ]
+    },
+    {
+      "normalized_name": "emu heights",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        1569,
+        10376
+      ]
+    },
+    {
+      "normalized_name": "enfield",
+      "states": [
+        "nsw",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        1573,
+        8752,
+        11842
+      ]
+    },
+    {
+      "normalized_name": "enmore",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        1576,
+        1577
+      ]
+    },
+    {
+      "normalized_name": "epping",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1580,
+        11848
+      ]
+    },
+    {
+      "normalized_name": "epsom",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6025,
+        11849
+      ]
+    },
+    {
+      "normalized_name": "erskine",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8756,
+        14431
+      ]
+    },
+    {
+      "normalized_name": "esk",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1594,
+        6029
+      ]
+    },
+    {
+      "normalized_name": "eskdale",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6030,
+        11853
+      ]
+    },
+    {
+      "normalized_name": "ettrick",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        1600,
+        8760
+      ]
+    },
+    {
+      "normalized_name": "eungella",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1612,
+        6042
+      ]
+    },
+    {
+      "normalized_name": "eureka",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        1613,
+        6046,
+        11861
+      ]
+    },
+    {
+      "normalized_name": "evandale",
+      "states": [
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        8764,
+        10380
+      ]
+    },
+    {
+      "normalized_name": "exeter",
+      "states": [
+        "nsw",
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        1627,
+        8772,
+        10381
+      ]
+    },
+    {
+      "normalized_name": "fairfield",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        1629,
+        6059,
+        11871
+      ]
+    },
+    {
+      "normalized_name": "fairy dell",
+      "states": [
+        "vic"
+      ],
+      "source_lines": [
+        11874,
+        11875
+      ]
+    },
+    {
+      "normalized_name": "falls creek",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1639,
+        11876
+      ]
+    },
+    {
+      "normalized_name": "fassifern",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1647,
+        6068
+      ]
+    },
+    {
+      "normalized_name": "federal",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1651,
+        6070
+      ]
+    },
+    {
+      "normalized_name": "ferguson",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        11881,
+        14441
+      ]
+    },
+    {
+      "normalized_name": "ferndale",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        11884,
+        14442
+      ]
+    },
+    {
+      "normalized_name": "fernvale",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1663,
+        6075
+      ]
+    },
+    {
+      "normalized_name": "fingal",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10386,
+        11891
+      ]
+    },
+    {
+      "normalized_name": "fisher",
+      "states": [
+        "act",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        38,
+        6086,
+        8788
+      ]
+    },
+    {
+      "normalized_name": "fitzgerald",
+      "states": [
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        10387,
+        14446
+      ]
+    },
+    {
+      "normalized_name": "fitzroy",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        8791,
+        11895
+      ]
+    },
+    {
+      "normalized_name": "fletcher",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1685,
+        6096
+      ]
+    },
+    {
+      "normalized_name": "flinders",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1686,
+        11901
+      ]
+    },
+    {
+      "normalized_name": "flowerdale",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10390,
+        11903
+      ]
+    },
+    {
+      "normalized_name": "flying fox",
+      "states": [
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        4835,
+        6104
+      ]
+    },
+    {
+      "normalized_name": "flynn",
+      "states": [
+        "act",
+        "nt",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        40,
+        4836,
+        11904,
+        14451
+      ]
+    },
+    {
+      "normalized_name": "forbes",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1688,
+        11907
+      ]
+    },
+    {
+      "normalized_name": "forest glen",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1694,
+        6108
+      ]
+    },
+    {
+      "normalized_name": "forest grove",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        1695,
+        14452
+      ]
+    },
+    {
+      "normalized_name": "forest hill",
+      "states": [
+        "nsw",
+        "qld",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        1696,
+        6109,
+        11908,
+        14453
+      ]
+    },
+    {
+      "normalized_name": "forestville",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        1700,
+        8802
+      ]
+    },
+    {
+      "normalized_name": "forrest",
+      "states": [
+        "act",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        42,
+        11910,
+        14454
+      ]
+    },
+    {
+      "normalized_name": "forrest beach",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6118,
+        14455
+      ]
+    },
+    {
+      "normalized_name": "forster",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        1702,
+        8804
+      ]
+    },
+    {
+      "normalized_name": "fortescue",
+      "states": [
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        10396,
+        14459
+      ]
+    },
+    {
+      "normalized_name": "four mile creek",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        1708,
+        10399
+      ]
+    },
+    {
+      "normalized_name": "franklin",
+      "states": [
+        "act",
+        "tas"
+      ],
+      "source_lines": [
+        43,
+        10401
+      ]
+    },
+    {
+      "normalized_name": "freshwater",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1721,
+        6132
+      ]
+    },
+    {
+      "normalized_name": "fulham",
+      "states": [
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        6135,
+        8817,
+        11927
+      ]
+    },
+    {
+      "normalized_name": "garden island",
+      "states": [
+        "sa",
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        8823,
+        10405,
+        14471
+      ]
+    },
+    {
+      "normalized_name": "gawler",
+      "states": [
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        8824,
+        10408
+      ]
+    },
+    {
+      "normalized_name": "georges creek",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1754,
+        11953
+      ]
+    },
+    {
+      "normalized_name": "georgetown",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        1757,
+        6157,
+        8832
+      ]
+    },
+    {
+      "normalized_name": "georgina",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6158,
+        14477
+      ]
+    },
+    {
+      "normalized_name": "germantown",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6159,
+        11958
+      ]
+    },
+    {
+      "normalized_name": "gilberton",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        6165,
+        6166,
+        8842
+      ]
+    },
+    {
+      "normalized_name": "gilmore",
+      "states": [
+        "act",
+        "nsw"
+      ],
+      "source_lines": [
+        47,
+        1780
+      ]
+    },
+    {
+      "normalized_name": "gin gin",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1781,
+        6170
+      ]
+    },
+    {
+      "normalized_name": "girraween",
+      "states": [
+        "nsw",
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        1790,
+        4842,
+        6174
+      ]
+    },
+    {
+      "normalized_name": "gladfield",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6177,
+        11974
+      ]
+    },
+    {
+      "normalized_name": "gladstone",
+      "states": [
+        "nsw",
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        1793,
+        8848,
+        10412
+      ]
+    },
+    {
+      "normalized_name": "glanmire",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1794,
+        6182
+      ]
+    },
+    {
+      "normalized_name": "glebe",
+      "states": [
+        "nsw",
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        1795,
+        6185,
+        10414
+      ]
+    },
+    {
+      "normalized_name": "glen iris",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        11981,
+        14495
+      ]
+    },
+    {
+      "normalized_name": "glencoe",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        1811,
+        6201,
+        8854,
+        14497
+      ]
+    },
+    {
+      "normalized_name": "glendale",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1812,
+        6202
+      ]
+    },
+    {
+      "normalized_name": "glenelg",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        1816,
+        8856
+      ]
+    },
+    {
+      "normalized_name": "glenfern",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        6206,
+        10417
+      ]
+    },
+    {
+      "normalized_name": "glenfield",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        1818,
+        14499
+      ]
+    },
+    {
+      "normalized_name": "glengarry",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10418,
+        11996
+      ]
+    },
+    {
+      "normalized_name": "glenlee",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6209,
+        12003
+      ]
+    },
+    {
+      "normalized_name": "glenlyon",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6212,
+        12009
+      ]
+    },
+    {
+      "normalized_name": "glenmore",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1823,
+        12011
+      ]
+    },
+    {
+      "normalized_name": "glenorchy",
+      "states": [
+        "qld",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        6215,
+        10421,
+        12012
+      ]
+    },
+    {
+      "normalized_name": "glenrock",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1831,
+        6218
+      ]
+    },
+    {
+      "normalized_name": "glenroy",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        1832,
+        1833,
+        6219,
+        8861,
+        12018
+      ]
+    },
+    {
+      "normalized_name": "glenwood",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1836,
+        6222
+      ]
+    },
+    {
+      "normalized_name": "golden beach",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6225,
+        12025
+      ]
+    },
+    {
+      "normalized_name": "golden point",
+      "states": [
+        "vic"
+      ],
+      "source_lines": [
+        12027,
+        12028,
+        12029
+      ]
+    },
+    {
+      "normalized_name": "goldsborough",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6228,
+        12032
+      ]
+    },
+    {
+      "normalized_name": "goodwood",
+      "states": [
+        "qld",
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        6234,
+        8872,
+        10424
+      ]
+    },
+    {
+      "normalized_name": "gordon",
+      "states": [
+        "act",
+        "nsw",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        49,
+        1875,
+        10425,
+        12045
+      ]
+    },
+    {
+      "normalized_name": "gowrie",
+      "states": [
+        "act",
+        "nsw"
+      ],
+      "source_lines": [
+        50,
+        1887,
+        1888
+      ]
+    },
+    {
+      "normalized_name": "grange",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        6271,
+        8882
+      ]
+    },
+    {
+      "normalized_name": "granville",
+      "states": [
+        "nsw",
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        1897,
+        6274,
+        14518
+      ]
+    },
+    {
+      "normalized_name": "grassdale",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6276,
+        12065
+      ]
+    },
+    {
+      "normalized_name": "gray",
+      "states": [
+        "nt",
+        "tas"
+      ],
+      "source_lines": [
+        4844,
+        10435
+      ]
+    },
+    {
+      "normalized_name": "green gully",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1909,
+        12074
+      ]
+    },
+    {
+      "normalized_name": "green hills",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        1910,
+        1911
+      ]
+    },
+    {
+      "normalized_name": "green point",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        1913,
+        1914
+      ]
+    },
+    {
+      "normalized_name": "green valley",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        1915,
+        14523
+      ]
+    },
+    {
+      "normalized_name": "greendale",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1917,
+        1918,
+        12075
+      ]
+    },
+    {
+      "normalized_name": "greenhill",
+      "states": [
+        "nsw",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        1922,
+        8888,
+        12076
+      ]
+    },
+    {
+      "normalized_name": "greenlands",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        1924,
+        1925,
+        6284
+      ]
+    },
+    {
+      "normalized_name": "greenmount",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6285,
+        6286,
+        14527
+      ]
+    },
+    {
+      "normalized_name": "greens creek",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6287,
+        12077
+      ]
+    },
+    {
+      "normalized_name": "greenvale",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6292,
+        12079
+      ]
+    },
+    {
+      "normalized_name": "greenwood",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6294,
+        14529
+      ]
+    },
+    {
+      "normalized_name": "gregory",
+      "states": [
+        "nt",
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        4845,
+        6296,
+        14531
+      ]
+    },
+    {
+      "normalized_name": "gregory river",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        6297,
+        6298
+      ]
+    },
+    {
+      "normalized_name": "greta",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        1937,
+        12082
+      ]
+    },
+    {
+      "normalized_name": "griffith",
+      "states": [
+        "act",
+        "nsw"
+      ],
+      "source_lines": [
+        52,
+        1941
+      ]
+    },
+    {
+      "normalized_name": "guildford",
+      "states": [
+        "nsw",
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        1949,
+        10441,
+        12090,
+        14536
+      ]
+    },
+    {
+      "normalized_name": "halls creek",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        1995,
+        14544
+      ]
+    },
+    {
+      "normalized_name": "hamilton",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        1999,
+        6336,
+        8910,
+        10445,
+        12103
+      ]
+    },
+    {
+      "normalized_name": "hampden",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        6339,
+        8914
+      ]
+    },
+    {
+      "normalized_name": "hampton",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        2007,
+        6340,
+        12105
+      ]
+    },
+    {
+      "normalized_name": "happy valley",
+      "states": [
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        6342,
+        8918,
+        12109,
+        12110
+      ]
+    },
+    {
+      "normalized_name": "hart",
+      "states": [
+        "nt",
+        "sa"
+      ],
+      "source_lines": [
+        4854,
+        8922
+      ]
+    },
+    {
+      "normalized_name": "hartley",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        2022,
+        8923
+      ]
+    },
+    {
+      "normalized_name": "hastings",
+      "states": [
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        10448,
+        12119,
+        14558
+      ]
+    },
+    {
+      "normalized_name": "havilah",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2032,
+        12123
+      ]
+    },
+    {
+      "normalized_name": "hawker",
+      "states": [
+        "act",
+        "sa"
+      ],
+      "source_lines": [
+        57,
+        8926
+      ]
+    },
+    {
+      "normalized_name": "hawthorn",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        8929,
+        12126
+      ]
+    },
+    {
+      "normalized_name": "hay",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        2035,
+        14560
+      ]
+    },
+    {
+      "normalized_name": "heathcote",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2044,
+        12134
+      ]
+    },
+    {
+      "normalized_name": "hendon",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        6366,
+        8938
+      ]
+    },
+    {
+      "normalized_name": "henty",
+      "states": [
+        "nsw",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        2053,
+        12145,
+        14568
+      ]
+    },
+    {
+      "normalized_name": "herne hill",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        12148,
+        14570
+      ]
+    },
+    {
+      "normalized_name": "hexham",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2059,
+        12152
+      ]
+    },
+    {
+      "normalized_name": "hidden valley",
+      "states": [
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        4857,
+        6374
+      ]
+    },
+    {
+      "normalized_name": "highbury",
+      "states": [
+        "qld",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        6376,
+        8942,
+        14577
+      ]
+    },
+    {
+      "normalized_name": "highfields",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2063,
+        6377
+      ]
+    },
+    {
+      "normalized_name": "highgate",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8943,
+        14578
+      ]
+    },
+    {
+      "normalized_name": "highland plains",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        6381,
+        6382
+      ]
+    },
+    {
+      "normalized_name": "hill end",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2064,
+        12163
+      ]
+    },
+    {
+      "normalized_name": "hill river",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8945,
+        14580
+      ]
+    },
+    {
+      "normalized_name": "hill top",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2065,
+        2066
+      ]
+    },
+    {
+      "normalized_name": "hillcrest",
+      "states": [
+        "qld",
+        "sa",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        6385,
+        8947,
+        10460,
+        12164
+      ]
+    },
+    {
+      "normalized_name": "hillgrove",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2068,
+        2069
+      ]
+    },
+    {
+      "normalized_name": "hillsborough",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2070,
+        2071
+      ]
+    },
+    {
+      "normalized_name": "hillside",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        12166,
+        12167,
+        14583
+      ]
+    },
+    {
+      "normalized_name": "hilton",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8951,
+        14584
+      ]
+    },
+    {
+      "normalized_name": "hinchinbrook",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2076,
+        6387
+      ]
+    },
+    {
+      "normalized_name": "hindmarsh",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8953,
+        14585
+      ]
+    },
+    {
+      "normalized_name": "holder",
+      "states": [
+        "act",
+        "sa"
+      ],
+      "source_lines": [
+        59,
+        8958
+      ]
+    },
+    {
+      "normalized_name": "homebush",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        2090,
+        6400,
+        12172
+      ]
+    },
+    {
+      "normalized_name": "hope valley",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        8965,
+        14595
+      ]
+    },
+    {
+      "normalized_name": "hopeland",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6405,
+        14596
+      ]
+    },
+    {
+      "normalized_name": "hopetoun",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        12175,
+        14597
+      ]
+    },
+    {
+      "normalized_name": "howick",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        2110,
+        14602
+      ]
+    },
+    {
+      "normalized_name": "hughes",
+      "states": [
+        "act",
+        "nt"
+      ],
+      "source_lines": [
+        61,
+        4863
+      ]
+    },
+    {
+      "normalized_name": "hungerford",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2114,
+        6422
+      ]
+    },
+    {
+      "normalized_name": "huntingdale",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        12192,
+        14604
+      ]
+    },
+    {
+      "normalized_name": "huntley",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2119,
+        2120
+      ]
+    },
+    {
+      "normalized_name": "hyde park",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        6425,
+        8975
+      ]
+    },
+    {
+      "normalized_name": "iluka",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        2137,
+        14607
+      ]
+    },
+    {
+      "normalized_name": "inglewood",
+      "states": [
+        "qld",
+        "sa",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        6439,
+        8979,
+        12205,
+        14611
+      ]
+    },
+    {
+      "normalized_name": "inkerman",
+      "states": [
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        6443,
+        8981,
+        12207
+      ]
+    },
+    {
+      "normalized_name": "invergordon",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2146,
+        12208
+      ]
+    },
+    {
+      "normalized_name": "invermay",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10474,
+        12211
+      ]
+    },
+    {
+      "normalized_name": "irishtown",
+      "states": [
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        10475,
+        12215,
+        14615
+      ]
+    },
+    {
+      "normalized_name": "ironbark",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        2149,
+        6455,
+        12216
+      ]
+    },
+    {
+      "normalized_name": "ironpot",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        6457,
+        6458
+      ]
+    },
+    {
+      "normalized_name": "irymple",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2152,
+        12220
+      ]
+    },
+    {
+      "normalized_name": "ivanhoe",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2155,
+        12221
+      ]
+    },
+    {
+      "normalized_name": "jamieson",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        8996,
+        12228
+      ]
+    },
+    {
+      "normalized_name": "jericho",
+      "states": [
+        "qld",
+        "sa",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        6485,
+        8997,
+        10477,
+        12241
+      ]
+    },
+    {
+      "normalized_name": "jervis bay",
+      "states": [
+        "nsw",
+        "ot"
+      ],
+      "source_lines": [
+        2189,
+        5039
+      ]
+    },
+    {
+      "normalized_name": "jindalee",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6491,
+        14639
+      ]
+    },
+    {
+      "normalized_name": "kangaroo flat",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9019,
+        12270
+      ]
+    },
+    {
+      "normalized_name": "kangaroo point",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2228,
+        6528
+      ]
+    },
+    {
+      "normalized_name": "kanimbla",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2233,
+        6530
+      ]
+    },
+    {
+      "normalized_name": "kelso",
+      "states": [
+        "nsw",
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        2261,
+        6546,
+        10486
+      ]
+    },
+    {
+      "normalized_name": "kenmare",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        12300,
+        14693
+      ]
+    },
+    {
+      "normalized_name": "kensington",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        2270,
+        6554,
+        9040,
+        12304,
+        14695
+      ]
+    },
+    {
+      "normalized_name": "kew",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2280,
+        12313
+      ]
+    },
+    {
+      "normalized_name": "kia ora",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2284,
+        6569
+      ]
+    },
+    {
+      "normalized_name": "kianga",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2291,
+        6571
+      ]
+    },
+    {
+      "normalized_name": "killara",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2301,
+        12323,
+        12324
+      ]
+    },
+    {
+      "normalized_name": "killarney",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6579,
+        12325
+      ]
+    },
+    {
+      "normalized_name": "killawarra",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2304,
+        12326
+      ]
+    },
+    {
+      "normalized_name": "killingworth",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2309,
+        12327
+      ]
+    },
+    {
+      "normalized_name": "kimberley",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        6581,
+        10491
+      ]
+    },
+    {
+      "normalized_name": "kimbolton",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        12333,
+        14702
+      ]
+    },
+    {
+      "normalized_name": "kings park",
+      "states": [
+        "nsw",
+        "sa",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        2323,
+        9059,
+        12339,
+        14704
+      ]
+    },
+    {
+      "normalized_name": "kings plains",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2324,
+        2325
+      ]
+    },
+    {
+      "normalized_name": "kingsford",
+      "states": [
+        "nsw",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        2329,
+        9061,
+        14705
+      ]
+    },
+    {
+      "normalized_name": "kingston",
+      "states": [
+        "act",
+        "qld",
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        69,
+        6596,
+        10494,
+        12341,
+        14707
+      ]
+    },
+    {
+      "normalized_name": "kingswood",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        2335,
+        2336,
+        2337,
+        9065
+      ]
+    },
+    {
+      "normalized_name": "kooringal",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2367,
+        6619
+      ]
+    },
+    {
+      "normalized_name": "kulwin",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2381,
+        12383
+      ]
+    },
+    {
+      "normalized_name": "lake albert",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        2412,
+        9100
+      ]
+    },
+    {
+      "normalized_name": "lakelands",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        2431,
+        14770
+      ]
+    },
+    {
+      "normalized_name": "lakewood",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        2434,
+        14771
+      ]
+    },
+    {
+      "normalized_name": "lambs valley",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2437,
+        2438
+      ]
+    },
+    {
+      "normalized_name": "lamington",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6676,
+        14772
+      ]
+    },
+    {
+      "normalized_name": "landsborough",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6679,
+        12434
+      ]
+    },
+    {
+      "normalized_name": "langley",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6682,
+        12442
+      ]
+    },
+    {
+      "normalized_name": "lansdowne",
+      "states": [
+        "nsw",
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        2447,
+        2448,
+        4888,
+        6686
+      ]
+    },
+    {
+      "normalized_name": "larapinta",
+      "states": [
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        4890,
+        6688
+      ]
+    },
+    {
+      "normalized_name": "latham",
+      "states": [
+        "act",
+        "wa"
+      ],
+      "source_lines": [
+        70,
+        14777
+      ]
+    },
+    {
+      "normalized_name": "laura",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        6691,
+        9120
+      ]
+    },
+    {
+      "normalized_name": "laverton",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        12454,
+        14779
+      ]
+    },
+    {
+      "normalized_name": "lawrence",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2463,
+        12458
+      ]
+    },
+    {
+      "normalized_name": "lawson",
+      "states": [
+        "act",
+        "nsw"
+      ],
+      "source_lines": [
+        71,
+        2464
+      ]
+    },
+    {
+      "normalized_name": "learmonth",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        12460,
+        14780
+      ]
+    },
+    {
+      "normalized_name": "leichhardt",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2472,
+        6699
+      ]
+    },
+    {
+      "normalized_name": "leigh creek",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9126,
+        12463
+      ]
+    },
+    {
+      "normalized_name": "lewisham",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        2488,
+        10521
+      ]
+    },
+    {
+      "normalized_name": "lilli pilli",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2496,
+        2497
+      ]
+    },
+    {
+      "normalized_name": "lillico",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10527,
+        12478
+      ]
+    },
+    {
+      "normalized_name": "lilydale",
+      "states": [
+        "nsw",
+        "qld",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        2499,
+        6706,
+        10528,
+        12482
+      ]
+    },
+    {
+      "normalized_name": "lilyvale",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2501,
+        6707,
+        6708
+      ]
+    },
+    {
+      "normalized_name": "limeburners creek",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2503,
+        2504
+      ]
+    },
+    {
+      "normalized_name": "limestone",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        2507,
+        6710,
+        12486
+      ]
+    },
+    {
+      "normalized_name": "linden",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2510,
+        6714
+      ]
+    },
+    {
+      "normalized_name": "lismore",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2519,
+        12494
+      ]
+    },
+    {
+      "normalized_name": "little river",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2532,
+        12498
+      ]
+    },
+    {
+      "normalized_name": "llanarth",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2537,
+        6720
+      ]
+    },
+    {
+      "normalized_name": "lochiel",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        2542,
+        9144
+      ]
+    },
+    {
+      "normalized_name": "locksley",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2545,
+        12505
+      ]
+    },
+    {
+      "normalized_name": "lockyer",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6725,
+        14801
+      ]
+    },
+    {
+      "normalized_name": "londonderry",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        2550,
+        14803
+      ]
+    },
+    {
+      "normalized_name": "long flat",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        2552,
+        6733,
+        9148
+      ]
+    },
+    {
+      "normalized_name": "long plain",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2554,
+        2555
+      ]
+    },
+    {
+      "normalized_name": "long point",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2556,
+        2557
+      ]
+    },
+    {
+      "normalized_name": "longford",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10537,
+        12514
+      ]
+    },
+    {
+      "normalized_name": "longreach",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2559,
+        6735
+      ]
+    },
+    {
+      "normalized_name": "longwood",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9150,
+        12518
+      ]
+    },
+    {
+      "normalized_name": "lorne",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2565,
+        12520
+      ]
+    },
+    {
+      "normalized_name": "lucknow",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2593,
+        12529
+      ]
+    },
+    {
+      "normalized_name": "lumeah",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6752,
+        14811
+      ]
+    },
+    {
+      "normalized_name": "lyndhurst",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        2600,
+        2601,
+        6758,
+        9165,
+        12534
+      ]
+    },
+    {
+      "normalized_name": "lynwood",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        2602,
+        14814
+      ]
+    },
+    {
+      "normalized_name": "lyons",
+      "states": [
+        "act",
+        "nt",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        73,
+        4900,
+        6761,
+        12535
+      ]
+    },
+    {
+      "normalized_name": "macarthur",
+      "states": [
+        "act",
+        "vic"
+      ],
+      "source_lines": [
+        74,
+        12539
+      ]
+    },
+    {
+      "normalized_name": "macclesfield",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9171,
+        12540
+      ]
+    },
+    {
+      "normalized_name": "macgregor",
+      "states": [
+        "act",
+        "qld"
+      ],
+      "source_lines": [
+        75,
+        6772
+      ]
+    },
+    {
+      "normalized_name": "mackenzie",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        6777,
+        6778
+      ]
+    },
+    {
+      "normalized_name": "macleod",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        12543,
+        14815
+      ]
+    },
+    {
+      "normalized_name": "maffra",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2615,
+        12550
+      ]
+    },
+    {
+      "normalized_name": "magenta",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        2616,
+        14820
+      ]
+    },
+    {
+      "normalized_name": "maitland",
+      "states": [
+        "nsw",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        2624,
+        9180,
+        14825
+      ]
+    },
+    {
+      "normalized_name": "majors creek",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2627,
+        6787
+      ]
+    },
+    {
+      "normalized_name": "maldon",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2630,
+        12562
+      ]
+    },
+    {
+      "normalized_name": "malvern",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9186,
+        12565
+      ]
+    },
+    {
+      "normalized_name": "mangalore",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10567,
+        12571
+      ]
+    },
+    {
+      "normalized_name": "manly",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2651,
+        6799
+      ]
+    },
+    {
+      "normalized_name": "manoora",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        6802,
+        9194
+      ]
+    },
+    {
+      "normalized_name": "mansfield",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6803,
+        12578
+      ]
+    },
+    {
+      "normalized_name": "manton",
+      "states": [
+        "nsw",
+        "nt"
+      ],
+      "source_lines": [
+        2657,
+        4905
+      ]
+    },
+    {
+      "normalized_name": "marengo",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2665,
+        12582
+      ]
+    },
+    {
+      "normalized_name": "margaret river",
+      "states": [
+        "nt",
+        "wa"
+      ],
+      "source_lines": [
+        4907,
+        14846
+      ]
+    },
+    {
+      "normalized_name": "margate",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        6816,
+        10569
+      ]
+    },
+    {
+      "normalized_name": "marion bay",
+      "states": [
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        9205,
+        10571
+      ]
+    },
+    {
+      "normalized_name": "maryborough",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6830,
+        12597
+      ]
+    },
+    {
+      "normalized_name": "maryland",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2691,
+        2692
+      ]
+    },
+    {
+      "normalized_name": "maryvale",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        2694,
+        6833,
+        6834,
+        9216,
+        12600
+      ]
+    },
+    {
+      "normalized_name": "maude",
+      "states": [
+        "nsw",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        2703,
+        9219,
+        12603
+      ]
+    },
+    {
+      "normalized_name": "mayfield",
+      "states": [
+        "nsw",
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        2708,
+        2709,
+        2710,
+        2711,
+        9221,
+        10577
+      ]
+    },
+    {
+      "normalized_name": "maylands",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9222,
+        14860
+      ]
+    },
+    {
+      "normalized_name": "meadowbank",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        2729,
+        10578
+      ]
+    },
+    {
+      "normalized_name": "melbourne",
+      "states": [
+        "vic"
+      ],
+      "source_lines": [
+        12619,
+        12620
+      ]
+    },
+    {
+      "normalized_name": "melrose",
+      "states": [
+        "qld",
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        6853,
+        9233,
+        10581
+      ]
+    },
+    {
+      "normalized_name": "melrose park",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        2743,
+        9234
+      ]
+    },
+    {
+      "normalized_name": "melton",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9235,
+        12622
+      ]
+    },
+    {
+      "normalized_name": "melville",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        2744,
+        14875
+      ]
+    },
+    {
+      "normalized_name": "menzies",
+      "states": [
+        "qld",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        6857,
+        9240,
+        14877
+      ]
+    },
+    {
+      "normalized_name": "merrijig",
+      "states": [
+        "vic"
+      ],
+      "source_lines": [
+        12646,
+        12647
+      ]
+    },
+    {
+      "normalized_name": "merriwa",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        2765,
+        14882
+      ]
+    },
+    {
+      "normalized_name": "mia mia",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6869,
+        12654
+      ]
+    },
+    {
+      "normalized_name": "miandetta",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        2776,
+        10588
+      ]
+    },
+    {
+      "normalized_name": "middle park",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        6874,
+        12657
+      ]
+    },
+    {
+      "normalized_name": "middlesex",
+      "states": [
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        10589,
+        14888
+      ]
+    },
+    {
+      "normalized_name": "middleton",
+      "states": [
+        "qld",
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        6878,
+        9249,
+        10590
+      ]
+    },
+    {
+      "normalized_name": "midgee",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        6880,
+        9250
+      ]
+    },
+    {
+      "normalized_name": "millbank",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2797,
+        6890
+      ]
+    },
+    {
+      "normalized_name": "millbrook",
+      "states": [
+        "sa",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        9256,
+        12664,
+        14895
+      ]
+    },
+    {
+      "normalized_name": "millstream",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6895,
+        14898
+      ]
+    },
+    {
+      "normalized_name": "milroy",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2807,
+        2808
+      ]
+    },
+    {
+      "normalized_name": "milton",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2811,
+        6899
+      ]
+    },
+    {
+      "normalized_name": "mimosa",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2813,
+        6900
+      ]
+    },
+    {
+      "normalized_name": "mindarie",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9266,
+        14903
+      ]
+    },
+    {
+      "normalized_name": "mingoola",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2816,
+        6907
+      ]
+    },
+    {
+      "normalized_name": "miranda",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        2826,
+        9273
+      ]
+    },
+    {
+      "normalized_name": "mirrabooka",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        2828,
+        14913
+      ]
+    },
+    {
+      "normalized_name": "mitcham",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9274,
+        12686
+      ]
+    },
+    {
+      "normalized_name": "mitchell",
+      "states": [
+        "act",
+        "nsw",
+        "nt",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        81,
+        2831,
+        4923,
+        6917,
+        9275
+      ]
+    },
+    {
+      "normalized_name": "mitchell park",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9276,
+        12687
+      ]
+    },
+    {
+      "normalized_name": "mogo",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2841,
+        2842
+      ]
+    },
+    {
+      "normalized_name": "molesworth",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10597,
+        12701
+      ]
+    },
+    {
+      "normalized_name": "monash",
+      "states": [
+        "act",
+        "sa"
+      ],
+      "source_lines": [
+        83,
+        9288
+      ]
+    },
+    {
+      "normalized_name": "montrose",
+      "states": [
+        "qld",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        6938,
+        6939,
+        10603,
+        12716
+      ]
+    },
+    {
+      "normalized_name": "moonlight flat",
+      "states": [
+        "vic"
+      ],
+      "source_lines": [
+        12723,
+        12724
+      ]
+    },
+    {
+      "normalized_name": "moora",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        12725,
+        14932
+      ]
+    },
+    {
+      "normalized_name": "moorina",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        6959,
+        10608
+      ]
+    },
+    {
+      "normalized_name": "moorland",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2895,
+        6960
+      ]
+    },
+    {
+      "normalized_name": "moresby",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6967,
+        14940
+      ]
+    },
+    {
+      "normalized_name": "mornington",
+      "states": [
+        "qld",
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        6975,
+        10612,
+        12743,
+        14943
+      ]
+    },
+    {
+      "normalized_name": "mortlake",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2910,
+        12747
+      ]
+    },
+    {
+      "normalized_name": "morven",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2917,
+        2918,
+        6977
+      ]
+    },
+    {
+      "normalized_name": "mosman park",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        6979,
+        14944
+      ]
+    },
+    {
+      "normalized_name": "mount archer",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        6988,
+        6989
+      ]
+    },
+    {
+      "normalized_name": "mount barker",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9320,
+        14948
+      ]
+    },
+    {
+      "normalized_name": "mount cooper",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        2933,
+        9332
+      ]
+    },
+    {
+      "normalized_name": "mount elliot",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2938,
+        7010
+      ]
+    },
+    {
+      "normalized_name": "mount george",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        2942,
+        9341
+      ]
+    },
+    {
+      "normalized_name": "mount hope",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        2944,
+        9343
+      ]
+    },
+    {
+      "normalized_name": "mount hutton",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2947,
+        7024
+      ]
+    },
+    {
+      "normalized_name": "mount lindesay",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7035,
+        14967
+      ]
+    },
+    {
+      "normalized_name": "mount observation",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9353,
+        14973
+      ]
+    },
+    {
+      "normalized_name": "mount olive",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        2961,
+        2962
+      ]
+    },
+    {
+      "normalized_name": "mount pleasant",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        2965,
+        7066,
+        7067,
+        9355,
+        12788,
+        14975
+      ]
+    },
+    {
+      "normalized_name": "mount sheridan",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7072,
+        14979
+      ]
+    },
+    {
+      "normalized_name": "mount stuart",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        7076,
+        10621
+      ]
+    },
+    {
+      "normalized_name": "mount walker",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7087,
+        14982
+      ]
+    },
+    {
+      "normalized_name": "mountain creek",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        2987,
+        7093
+      ]
+    },
+    {
+      "normalized_name": "mountain view",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        2990,
+        12799
+      ]
+    },
+    {
+      "normalized_name": "mowbray",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        7097,
+        10624
+      ]
+    },
+    {
+      "normalized_name": "mulgrave",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        2997,
+        7111,
+        12809
+      ]
+    },
+    {
+      "normalized_name": "mungindi",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3025,
+        7126
+      ]
+    },
+    {
+      "normalized_name": "murchison",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        12814,
+        15008
+      ]
+    },
+    {
+      "normalized_name": "murphys creek",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7135,
+        12820
+      ]
+    },
+    {
+      "normalized_name": "myall",
+      "states": [
+        "vic"
+      ],
+      "source_lines": [
+        12836,
+        12837
+      ]
+    },
+    {
+      "normalized_name": "myall park",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3056,
+        7147
+      ]
+    },
+    {
+      "normalized_name": "myalla",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        3057,
+        10627
+      ]
+    },
+    {
+      "normalized_name": "myola",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3061,
+        12840
+      ]
+    },
+    {
+      "normalized_name": "myrtle bank",
+      "states": [
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        9407,
+        10628
+      ]
+    },
+    {
+      "normalized_name": "myrtle creek",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3062,
+        12843
+      ]
+    },
+    {
+      "normalized_name": "narrung",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9426,
+        12879
+      ]
+    },
+    {
+      "normalized_name": "nelson",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3103,
+        3104,
+        12896
+      ]
+    },
+    {
+      "normalized_name": "nelson bay",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        3105,
+        10636
+      ]
+    },
+    {
+      "normalized_name": "netherby",
+      "states": [
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        7173,
+        9434,
+        12901
+      ]
+    },
+    {
+      "normalized_name": "new town",
+      "states": [
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        9440,
+        10638
+      ]
+    },
+    {
+      "normalized_name": "newbridge",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3130,
+        12905
+      ]
+    },
+    {
+      "normalized_name": "newington",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3135,
+        12911
+      ]
+    },
+    {
+      "normalized_name": "newlands",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7187,
+        15055
+      ]
+    },
+    {
+      "normalized_name": "newport",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        3138,
+        7189,
+        12916
+      ]
+    },
+    {
+      "normalized_name": "newstead",
+      "states": [
+        "nsw",
+        "qld",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        3140,
+        7190,
+        10640,
+        12918
+      ]
+    },
+    {
+      "normalized_name": "newtown",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        3142,
+        7191,
+        7192,
+        12919,
+        12920
+      ]
+    },
+    {
+      "normalized_name": "nicholson",
+      "states": [
+        "nt",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        4941,
+        7194,
+        12923
+      ]
+    },
+    {
+      "normalized_name": "nine mile",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7199,
+        12928
+      ]
+    },
+    {
+      "normalized_name": "nirimba",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7202,
+        15063
+      ]
+    },
+    {
+      "normalized_name": "normanville",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9454,
+        12943
+      ]
+    },
+    {
+      "normalized_name": "north arm",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3162,
+        7220
+      ]
+    },
+    {
+      "normalized_name": "north beach",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9456,
+        15075
+      ]
+    },
+    {
+      "normalized_name": "north branch",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        7222,
+        7223
+      ]
+    },
+    {
+      "normalized_name": "north haven",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        3177,
+        9460
+      ]
+    },
+    {
+      "normalized_name": "north shore",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3191,
+        12949
+      ]
+    },
+    {
+      "normalized_name": "northbridge",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3207,
+        15104
+      ]
+    },
+    {
+      "normalized_name": "northgate",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        7240,
+        9470
+      ]
+    },
+    {
+      "normalized_name": "northwood",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3209,
+        12954
+      ]
+    },
+    {
+      "normalized_name": "norwood",
+      "states": [
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        9472,
+        10651
+      ]
+    },
+    {
+      "normalized_name": "nyora",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3237,
+        12978
+      ]
+    },
+    {
+      "normalized_name": "o'connell",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3239,
+        7255
+      ]
+    },
+    {
+      "normalized_name": "o'connor",
+      "states": [
+        "act",
+        "wa"
+      ],
+      "source_lines": [
+        88,
+        15117
+      ]
+    },
+    {
+      "normalized_name": "oak valley",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        7258,
+        9483
+      ]
+    },
+    {
+      "normalized_name": "oakdale",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3241,
+        7259
+      ]
+    },
+    {
+      "normalized_name": "oakhurst",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3245,
+        7263
+      ]
+    },
+    {
+      "normalized_name": "oakwood",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3248,
+        7265
+      ]
+    },
+    {
+      "normalized_name": "oatlands",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        3250,
+        10660
+      ]
+    },
+    {
+      "normalized_name": "olinda",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3269,
+        12991
+      ]
+    },
+    {
+      "normalized_name": "one mile",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3272,
+        7276
+      ]
+    },
+    {
+      "normalized_name": "orange grove",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3280,
+        15131
+      ]
+    },
+    {
+      "normalized_name": "orford",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10666,
+        12997
+      ]
+    },
+    {
+      "normalized_name": "osborne",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        3285,
+        7289,
+        9504
+      ]
+    },
+    {
+      "normalized_name": "osterley",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        3286,
+        10669
+      ]
+    },
+    {
+      "normalized_name": "oxley",
+      "states": [
+        "act",
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        91,
+        3294,
+        3295,
+        7295,
+        13004
+      ]
+    },
+    {
+      "normalized_name": "oyster cove",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        3300,
+        10672
+      ]
+    },
+    {
+      "normalized_name": "paddington",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3302,
+        7302
+      ]
+    },
+    {
+      "normalized_name": "paddys flat",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        3303,
+        3304
+      ]
+    },
+    {
+      "normalized_name": "paddys river",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        3305,
+        3306
+      ]
+    },
+    {
+      "normalized_name": "paling yards",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        3315,
+        3316
+      ]
+    },
+    {
+      "normalized_name": "palm beach",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3319,
+        7309
+      ]
+    },
+    {
+      "normalized_name": "palm grove",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3320,
+        7311
+      ]
+    },
+    {
+      "normalized_name": "palmdale",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3321,
+        15141
+      ]
+    },
+    {
+      "normalized_name": "palmer",
+      "states": [
+        "qld",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        7313,
+        9519,
+        15142
+      ]
+    },
+    {
+      "normalized_name": "palmerston",
+      "states": [
+        "act",
+        "qld"
+      ],
+      "source_lines": [
+        93,
+        7314
+      ]
+    },
+    {
+      "normalized_name": "palmwoods",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3326,
+        7317
+      ]
+    },
+    {
+      "normalized_name": "palmyra",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7318,
+        15143
+      ]
+    },
+    {
+      "normalized_name": "panitya",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9522,
+        13012
+      ]
+    },
+    {
+      "normalized_name": "paradise",
+      "states": [
+        "nsw",
+        "sa",
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        3337,
+        9529,
+        10675,
+        13015,
+        15148
+      ]
+    },
+    {
+      "normalized_name": "parkes",
+      "states": [
+        "act",
+        "nsw"
+      ],
+      "source_lines": [
+        94,
+        3339
+      ]
+    },
+    {
+      "normalized_name": "parklands",
+      "states": [
+        "qld",
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        7327,
+        10679,
+        15154
+      ]
+    },
+    {
+      "normalized_name": "parkside",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        7329,
+        9543
+      ]
+    },
+    {
+      "normalized_name": "parkville",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3342,
+        13020
+      ]
+    },
+    {
+      "normalized_name": "parkwood",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7330,
+        15155
+      ]
+    },
+    {
+      "normalized_name": "paterson",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3347,
+        7335
+      ]
+    },
+    {
+      "normalized_name": "paynesville",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13031,
+        15162
+      ]
+    },
+    {
+      "normalized_name": "peak hill",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3354,
+        15164
+      ]
+    },
+    {
+      "normalized_name": "pelham",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        7345,
+        10686
+      ]
+    },
+    {
+      "normalized_name": "pelican",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3366,
+        7346
+      ]
+    },
+    {
+      "normalized_name": "pelican point",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9560,
+        15169
+      ]
+    },
+    {
+      "normalized_name": "penshurst",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3374,
+        13038
+      ]
+    },
+    {
+      "normalized_name": "perth",
+      "states": [
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        10690,
+        15176
+      ]
+    },
+    {
+      "normalized_name": "peterborough",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9573,
+        13044
+      ]
+    },
+    {
+      "normalized_name": "pheasant creek",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7358,
+        13046
+      ]
+    },
+    {
+      "normalized_name": "piccadilly",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9580,
+        15182
+      ]
+    },
+    {
+      "normalized_name": "picton",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3389,
+        15184
+      ]
+    },
+    {
+      "normalized_name": "pimlico",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3396,
+        7370
+      ]
+    },
+    {
+      "normalized_name": "pine creek",
+      "states": [
+        "nt",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        4956,
+        7376,
+        9586
+      ]
+    },
+    {
+      "normalized_name": "pine grove",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3403,
+        13055
+      ]
+    },
+    {
+      "normalized_name": "pine lodge",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3404,
+        13056
+      ]
+    },
+    {
+      "normalized_name": "pine mountain",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7378,
+        13057
+      ]
+    },
+    {
+      "normalized_name": "pinelands",
+      "states": [
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        4957,
+        7379
+      ]
+    },
+    {
+      "normalized_name": "pinnacle",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3409,
+        7384
+      ]
+    },
+    {
+      "normalized_name": "pioneer",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        7386,
+        10692
+      ]
+    },
+    {
+      "normalized_name": "plenty",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10695,
+        13066
+      ]
+    },
+    {
+      "normalized_name": "plumpton",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3420,
+        13067
+      ]
+    },
+    {
+      "normalized_name": "pomona",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3430,
+        7398
+      ]
+    },
+    {
+      "normalized_name": "port arthur",
+      "states": [
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        9623,
+        10700
+      ]
+    },
+    {
+      "normalized_name": "portland",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3440,
+        13092
+      ]
+    },
+    {
+      "normalized_name": "prairie",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7411,
+        13101
+      ]
+    },
+    {
+      "normalized_name": "preston",
+      "states": [
+        "qld",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        7415,
+        7416,
+        10708,
+        13103
+      ]
+    },
+    {
+      "normalized_name": "pretty beach",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        3451,
+        3452
+      ]
+    },
+    {
+      "normalized_name": "prospect",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        3456,
+        7422,
+        9656,
+        10711
+      ]
+    },
+    {
+      "normalized_name": "punchbowl",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        3464,
+        3465,
+        10713
+      ]
+    },
+    {
+      "normalized_name": "queens park",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3485,
+        15218
+      ]
+    },
+    {
+      "normalized_name": "queenscliff",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3487,
+        13117
+      ]
+    },
+    {
+      "normalized_name": "queenstown",
+      "states": [
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        9671,
+        10718
+      ]
+    },
+    {
+      "normalized_name": "raglan",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        3495,
+        7437,
+        13119
+      ]
+    },
+    {
+      "normalized_name": "ramsay",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        7440,
+        9678
+      ]
+    },
+    {
+      "normalized_name": "rangemore",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        7441,
+        7442
+      ]
+    },
+    {
+      "normalized_name": "ravenswood",
+      "states": [
+        "nsw",
+        "qld",
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        3512,
+        7451,
+        10725,
+        13125,
+        15229
+      ]
+    },
+    {
+      "normalized_name": "ravensworth",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3513,
+        7452
+      ]
+    },
+    {
+      "normalized_name": "red hill",
+      "states": [
+        "act",
+        "nsw",
+        "qld",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        98,
+        3521,
+        3522,
+        3523,
+        7454,
+        7455,
+        13131,
+        15232
+      ]
+    },
+    {
+      "normalized_name": "redbank",
+      "states": [
+        "nsw",
+        "qld",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        3527,
+        7457,
+        13135,
+        15233
+      ]
+    },
+    {
+      "normalized_name": "redcliffe",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7460,
+        15234
+      ]
+    },
+    {
+      "normalized_name": "redgate",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7462,
+        15235
+      ]
+    },
+    {
+      "normalized_name": "reedy creek",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        3533,
+        7468,
+        9684,
+        13138
+      ]
+    },
+    {
+      "normalized_name": "reefton",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3535,
+        13142
+      ]
+    },
+    {
+      "normalized_name": "regents park",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3536,
+        7471
+      ]
+    },
+    {
+      "normalized_name": "reid",
+      "states": [
+        "act",
+        "sa"
+      ],
+      "source_lines": [
+        99,
+        9687
+      ]
+    },
+    {
+      "normalized_name": "reservoir",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13144,
+        15242
+      ]
+    },
+    {
+      "normalized_name": "retreat",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        3546,
+        10733
+      ]
+    },
+    {
+      "normalized_name": "richlands",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3552,
+        7477
+      ]
+    },
+    {
+      "normalized_name": "richmond",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        3553,
+        7478,
+        7479,
+        9697,
+        10738,
+        13153
+      ]
+    },
+    {
+      "normalized_name": "richmond hill",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3554,
+        7480
+      ]
+    },
+    {
+      "normalized_name": "ridgewood",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7482,
+        15243
+      ]
+    },
+    {
+      "normalized_name": "ringwood",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        3558,
+        7485,
+        13157
+      ]
+    },
+    {
+      "normalized_name": "riverside",
+      "states": [
+        "nsw",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        3560,
+        10744,
+        13163
+      ]
+    },
+    {
+      "normalized_name": "riverton",
+      "states": [
+        "qld",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        7495,
+        9705,
+        15245
+      ]
+    },
+    {
+      "normalized_name": "riverview",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3563,
+        7496
+      ]
+    },
+    {
+      "normalized_name": "robertson",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3567,
+        7498
+      ]
+    },
+    {
+      "normalized_name": "rochester",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9708,
+        13167
+      ]
+    },
+    {
+      "normalized_name": "rockingham",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7504,
+        15248
+      ]
+    },
+    {
+      "normalized_name": "rocklea",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7505,
+        15249
+      ]
+    },
+    {
+      "normalized_name": "rocky creek",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3577,
+        3578,
+        7510
+      ]
+    },
+    {
+      "normalized_name": "rocky gully",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9711,
+        15251
+      ]
+    },
+    {
+      "normalized_name": "rocky plain",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        3581,
+        9712
+      ]
+    },
+    {
+      "normalized_name": "rocky point",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        3582,
+        7511,
+        7512,
+        9713,
+        13172
+      ]
+    },
+    {
+      "normalized_name": "rocky river",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        3583,
+        3584
+      ]
+    },
+    {
+      "normalized_name": "rokeby",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10751,
+        13173
+      ]
+    },
+    {
+      "normalized_name": "rookwood",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3588,
+        7519
+      ]
+    },
+    {
+      "normalized_name": "rose bay",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        3591,
+        10754
+      ]
+    },
+    {
+      "normalized_name": "rose valley",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        3592,
+        3593
+      ]
+    },
+    {
+      "normalized_name": "rosebery",
+      "states": [
+        "nsw",
+        "nt",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        3598,
+        4966,
+        10755,
+        13179
+      ]
+    },
+    {
+      "normalized_name": "rosebrook",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3599,
+        13180
+      ]
+    },
+    {
+      "normalized_name": "rosedale",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        3600,
+        7522,
+        9716,
+        13182
+      ]
+    },
+    {
+      "normalized_name": "rosehill",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3601,
+        7523
+      ]
+    },
+    {
+      "normalized_name": "rosevale",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        7528,
+        10758
+      ]
+    },
+    {
+      "normalized_name": "rosewood",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3607,
+        3608,
+        7529
+      ]
+    },
+    {
+      "normalized_name": "ross",
+      "states": [
+        "nt",
+        "tas"
+      ],
+      "source_lines": [
+        4967,
+        10762
+      ]
+    },
+    {
+      "normalized_name": "ross creek",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7530,
+        13186
+      ]
+    },
+    {
+      "normalized_name": "rossmore",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3613,
+        15258
+      ]
+    },
+    {
+      "normalized_name": "round hill",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        7538,
+        10764
+      ]
+    },
+    {
+      "normalized_name": "running creek",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7548,
+        13195
+      ]
+    },
+    {
+      "normalized_name": "runnymede",
+      "states": [
+        "qld",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        7549,
+        10767,
+        13196
+      ]
+    },
+    {
+      "normalized_name": "ryan",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3644,
+        7553
+      ]
+    },
+    {
+      "normalized_name": "safety beach",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3655,
+        13205
+      ]
+    },
+    {
+      "normalized_name": "salisbury",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        3657,
+        7559,
+        9731
+      ]
+    },
+    {
+      "normalized_name": "san remo",
+      "states": [
+        "nsw",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        3663,
+        13212,
+        15270
+      ]
+    },
+    {
+      "normalized_name": "sandford",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10771,
+        13213
+      ]
+    },
+    {
+      "normalized_name": "sandgate",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3667,
+        7563
+      ]
+    },
+    {
+      "normalized_name": "sandilands",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        3669,
+        9746
+      ]
+    },
+    {
+      "normalized_name": "sandon",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3670,
+        13216
+      ]
+    },
+    {
+      "normalized_name": "sandringham",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        3671,
+        7565,
+        13217
+      ]
+    },
+    {
+      "normalized_name": "sandy creek",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        3673,
+        3674,
+        7568,
+        9748,
+        13218
+      ]
+    },
+    {
+      "normalized_name": "sandy gully",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3677,
+        15274
+      ]
+    },
+    {
+      "normalized_name": "sandy point",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3680,
+        13219
+      ]
+    },
+    {
+      "normalized_name": "sassafras",
+      "states": [
+        "nsw",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        3686,
+        10773,
+        13222
+      ]
+    },
+    {
+      "normalized_name": "scarborough",
+      "states": [
+        "nsw",
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        3693,
+        7579,
+        15277
+      ]
+    },
+    {
+      "normalized_name": "scotts creek",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3699,
+        13228
+      ]
+    },
+    {
+      "normalized_name": "scrubby creek",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        7584,
+        7585
+      ]
+    },
+    {
+      "normalized_name": "seaford",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9758,
+        13232
+      ]
+    },
+    {
+      "normalized_name": "seaforth",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3702,
+        7587
+      ]
+    },
+    {
+      "normalized_name": "seaton",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9763,
+        13235
+      ]
+    },
+    {
+      "normalized_name": "sebastopol",
+      "states": [
+        "nsw",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        3706,
+        9765,
+        13238
+      ]
+    },
+    {
+      "normalized_name": "seddon",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9769,
+        13239
+      ]
+    },
+    {
+      "normalized_name": "selwyn",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7590,
+        13242
+      ]
+    },
+    {
+      "normalized_name": "serpentine",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13244,
+        15286
+      ]
+    },
+    {
+      "normalized_name": "seven hills",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3711,
+        7592
+      ]
+    },
+    {
+      "normalized_name": "seymour",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10783,
+        13248
+      ]
+    },
+    {
+      "normalized_name": "shadforth",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3714,
+        15289
+      ]
+    },
+    {
+      "normalized_name": "shannon",
+      "states": [
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        10784,
+        15290
+      ]
+    },
+    {
+      "normalized_name": "shannonvale",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7600,
+        13250
+      ]
+    },
+    {
+      "normalized_name": "shelley",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13257,
+        15292
+      ]
+    },
+    {
+      "normalized_name": "shelly beach",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3728,
+        7607,
+        7608
+      ]
+    },
+    {
+      "normalized_name": "sherlock",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9785,
+        15294
+      ]
+    },
+    {
+      "normalized_name": "sherwood",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        3729,
+        3730,
+        3731,
+        7609,
+        9786
+      ]
+    },
+    {
+      "normalized_name": "shoal bay",
+      "states": [
+        "nsw",
+        "nt"
+      ],
+      "source_lines": [
+        3732,
+        4972
+      ]
+    },
+    {
+      "normalized_name": "shoalwater",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        7612,
+        15295
+      ]
+    },
+    {
+      "normalized_name": "silverdale",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3737,
+        7623
+      ]
+    },
+    {
+      "normalized_name": "silverton",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        3738,
+        9789
+      ]
+    },
+    {
+      "normalized_name": "silverwater",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        3739,
+        3740
+      ]
+    },
+    {
+      "normalized_name": "simpson",
+      "states": [
+        "nt",
+        "vic"
+      ],
+      "source_lines": [
+        4973,
+        13267
+      ]
+    },
+    {
+      "normalized_name": "singleton",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3742,
+        15301
+      ]
+    },
+    {
+      "normalized_name": "skye",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9791,
+        13275
+      ]
+    },
+    {
+      "normalized_name": "smithfield",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        3753,
+        7634,
+        9793
+      ]
+    },
+    {
+      "normalized_name": "smiths creek",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        3754,
+        3755,
+        3756
+      ]
+    },
+    {
+      "normalized_name": "soldiers hill",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7636,
+        13286
+      ]
+    },
+    {
+      "normalized_name": "somerset",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        7637,
+        10795
+      ]
+    },
+    {
+      "normalized_name": "somerton",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3766,
+        13288
+      ]
+    },
+    {
+      "normalized_name": "somerville",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13289,
+        15306
+      ]
+    },
+    {
+      "normalized_name": "sorrento",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13290,
+        15307
+      ]
+    },
+    {
+      "normalized_name": "south arm",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        3768,
+        3769,
+        10798
+      ]
+    },
+    {
+      "normalized_name": "southampton",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3797,
+        15338
+      ]
+    },
+    {
+      "normalized_name": "southern cross",
+      "states": [
+        "qld",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        7662,
+        13300,
+        15340
+      ]
+    },
+    {
+      "normalized_name": "southport",
+      "states": [
+        "nt",
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        4974,
+        7665,
+        10810
+      ]
+    },
+    {
+      "normalized_name": "spalding",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9807,
+        15342
+      ]
+    },
+    {
+      "normalized_name": "speewa",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3800,
+        13303
+      ]
+    },
+    {
+      "normalized_name": "spence",
+      "states": [
+        "act",
+        "sa"
+      ],
+      "source_lines": [
+        104,
+        9809
+      ]
+    },
+    {
+      "normalized_name": "spring creek",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3805,
+        7674,
+        7675,
+        7676
+      ]
+    },
+    {
+      "normalized_name": "spring farm",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        3806,
+        9810
+      ]
+    },
+    {
+      "normalized_name": "spring gully",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9811,
+        13305
+      ]
+    },
+    {
+      "normalized_name": "spring hill",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        3809,
+        3810,
+        7677,
+        13306
+      ]
+    },
+    {
+      "normalized_name": "spring mountain",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3811,
+        7678
+      ]
+    },
+    {
+      "normalized_name": "springdale",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3815,
+        7680
+      ]
+    },
+    {
+      "normalized_name": "springfield",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        3817,
+        3818,
+        7681,
+        7682,
+        9812,
+        10817,
+        13309,
+        13310,
+        15346
+      ]
+    },
+    {
+      "normalized_name": "springside",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3820,
+        7686
+      ]
+    },
+    {
+      "normalized_name": "springvale",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        3821,
+        7688,
+        13313
+      ]
+    },
+    {
+      "normalized_name": "springwood",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3822,
+        7689
+      ]
+    },
+    {
+      "normalized_name": "st agnes",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        7691,
+        9815
+      ]
+    },
+    {
+      "normalized_name": "st albans",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3823,
+        13315
+      ]
+    },
+    {
+      "normalized_name": "st andrews",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3824,
+        13317
+      ]
+    },
+    {
+      "normalized_name": "st clair",
+      "states": [
+        "nsw",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        3825,
+        3826,
+        9816,
+        13322
+      ]
+    },
+    {
+      "normalized_name": "st george",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3828,
+        7693
+      ]
+    },
+    {
+      "normalized_name": "st helens",
+      "states": [
+        "qld",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        7694,
+        7695,
+        10819,
+        13325
+      ]
+    },
+    {
+      "normalized_name": "st ives",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        3832,
+        9818
+      ]
+    },
+    {
+      "normalized_name": "st james",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13327,
+        15349
+      ]
+    },
+    {
+      "normalized_name": "st kilda",
+      "states": [
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        7697,
+        9820,
+        13328
+      ]
+    },
+    {
+      "normalized_name": "st leonards",
+      "states": [
+        "nsw",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        3835,
+        10820,
+        13331
+      ]
+    },
+    {
+      "normalized_name": "st marys",
+      "states": [
+        "nsw",
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        3836,
+        9822,
+        10821
+      ]
+    },
+    {
+      "normalized_name": "st peters",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        3837,
+        9824
+      ]
+    },
+    {
+      "normalized_name": "stanhope",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3841,
+        13335
+      ]
+    },
+    {
+      "normalized_name": "stanley",
+      "states": [
+        "sa",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        9825,
+        10822,
+        13337
+      ]
+    },
+    {
+      "normalized_name": "stanmore",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3843,
+        7708
+      ]
+    },
+    {
+      "normalized_name": "steiglitz",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7713,
+        13342
+      ]
+    },
+    {
+      "normalized_name": "stewarton",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7715,
+        13343
+      ]
+    },
+    {
+      "normalized_name": "stirling",
+      "states": [
+        "act",
+        "sa",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        105,
+        9833,
+        13344,
+        15352
+      ]
+    },
+    {
+      "normalized_name": "stockton",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3856,
+        7718
+      ]
+    },
+    {
+      "normalized_name": "stockyard",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        7719,
+        7720
+      ]
+    },
+    {
+      "normalized_name": "stockyard creek",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        3857,
+        9837
+      ]
+    },
+    {
+      "normalized_name": "stonehenge",
+      "states": [
+        "nsw",
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        3859,
+        7722,
+        7723,
+        10826
+      ]
+    },
+    {
+      "normalized_name": "stoneleigh",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7725,
+        13348
+      ]
+    },
+    {
+      "normalized_name": "stony creek",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        3862,
+        3863,
+        7727,
+        13349,
+        13350
+      ]
+    },
+    {
+      "normalized_name": "stratford",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        3866,
+        7730,
+        13355
+      ]
+    },
+    {
+      "normalized_name": "strathalbyn",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9844,
+        15357
+      ]
+    },
+    {
+      "normalized_name": "strathfield",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3869,
+        7732
+      ]
+    },
+    {
+      "normalized_name": "strathmore",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7733,
+        13366
+      ]
+    },
+    {
+      "normalized_name": "strzelecki",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10837,
+        13370
+      ]
+    },
+    {
+      "normalized_name": "stuart",
+      "states": [
+        "nt",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        4976,
+        7737,
+        9848
+      ]
+    },
+    {
+      "normalized_name": "sturt",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        7738,
+        9851
+      ]
+    },
+    {
+      "normalized_name": "sugarloaf",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        3880,
+        7739,
+        7740,
+        13372
+      ]
+    },
+    {
+      "normalized_name": "summer hill",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        3881,
+        3882
+      ]
+    },
+    {
+      "normalized_name": "sun valley",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3886,
+        7744
+      ]
+    },
+    {
+      "normalized_name": "sundown",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        7745,
+        7746
+      ]
+    },
+    {
+      "normalized_name": "sunnyside",
+      "states": [
+        "qld",
+        "sa",
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        7750,
+        9858,
+        10841,
+        15365
+      ]
+    },
+    {
+      "normalized_name": "sunset strip",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3888,
+        13380
+      ]
+    },
+    {
+      "normalized_name": "sunshine",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3889,
+        13381
+      ]
+    },
+    {
+      "normalized_name": "surf beach",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3892,
+        13384
+      ]
+    },
+    {
+      "normalized_name": "sutherland",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3896,
+        13386
+      ]
+    },
+    {
+      "normalized_name": "sutton",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3897,
+        13388
+      ]
+    },
+    {
+      "normalized_name": "swan bay",
+      "states": [
+        "nsw",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        3899,
+        3900,
+        10845,
+        13390
+      ]
+    },
+    {
+      "normalized_name": "swan creek",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3901,
+        7760
+      ]
+    },
+    {
+      "normalized_name": "swan reach",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9863,
+        13395
+      ]
+    },
+    {
+      "normalized_name": "swansea",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        3906,
+        10847
+      ]
+    },
+    {
+      "normalized_name": "sydenham",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3909,
+        13400
+      ]
+    },
+    {
+      "normalized_name": "tablelands",
+      "states": [
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        4979,
+        7767,
+        7768
+      ]
+    },
+    {
+      "normalized_name": "talbot",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13409,
+        15371
+      ]
+    },
+    {
+      "normalized_name": "tanami",
+      "states": [
+        "nt",
+        "wa"
+      ],
+      "source_lines": [
+        4980,
+        15380
+      ]
+    },
+    {
+      "normalized_name": "tara",
+      "states": [
+        "nsw",
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        3951,
+        4982,
+        7800
+      ]
+    },
+    {
+      "normalized_name": "taradale",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        3952,
+        13434
+      ]
+    },
+    {
+      "normalized_name": "taunton",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        7815,
+        9880
+      ]
+    },
+    {
+      "normalized_name": "taylors beach",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        3972,
+        7816
+      ]
+    },
+    {
+      "normalized_name": "teesdale",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13466,
+        15386
+      ]
+    },
+    {
+      "normalized_name": "tennyson",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        3984,
+        7826,
+        9887,
+        13474
+      ]
+    },
+    {
+      "normalized_name": "tenterden",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        3986,
+        15389
+      ]
+    },
+    {
+      "normalized_name": "texas",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4005,
+        7830
+      ]
+    },
+    {
+      "normalized_name": "the basin",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        4009,
+        13484
+      ]
+    },
+    {
+      "normalized_name": "the bluff",
+      "states": [
+        "qld"
+      ],
+      "source_lines": [
+        7838,
+        7839
+      ]
+    },
+    {
+      "normalized_name": "the gap",
+      "states": [
+        "nsw",
+        "nt",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        4018,
+        4019,
+        4985,
+        7845,
+        7846,
+        9892
+      ]
+    },
+    {
+      "normalized_name": "the gardens",
+      "states": [
+        "nt",
+        "tas"
+      ],
+      "source_lines": [
+        4986,
+        10862
+      ]
+    },
+    {
+      "normalized_name": "the glen",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4020,
+        7847
+      ]
+    },
+    {
+      "normalized_name": "the narrows",
+      "states": [
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        4987,
+        7855
+      ]
+    },
+    {
+      "normalized_name": "the pines",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        7858,
+        9893
+      ]
+    },
+    {
+      "normalized_name": "the range",
+      "states": [
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        7859,
+        9894
+      ]
+    },
+    {
+      "normalized_name": "the rocks",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        4036,
+        4037
+      ]
+    },
+    {
+      "normalized_name": "theodore",
+      "states": [
+        "act",
+        "qld"
+      ],
+      "source_lines": [
+        110,
+        7862
+      ]
+    },
+    {
+      "normalized_name": "theresa creek",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4041,
+        7863
+      ]
+    },
+    {
+      "normalized_name": "thomson",
+      "states": [
+        "vic"
+      ],
+      "source_lines": [
+        13493,
+        13494
+      ]
+    },
+    {
+      "normalized_name": "thornton",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        4048,
+        7871,
+        13498
+      ]
+    },
+    {
+      "normalized_name": "timbarra",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        4066,
+        13504
+      ]
+    },
+    {
+      "normalized_name": "timor",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        4069,
+        13508
+      ]
+    },
+    {
+      "normalized_name": "tipperary",
+      "states": [
+        "nsw",
+        "nt"
+      ],
+      "source_lines": [
+        4079,
+        4991
+      ]
+    },
+    {
+      "normalized_name": "toongabbie",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        4106,
+        13532
+      ]
+    },
+    {
+      "normalized_name": "toora",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9916,
+        13533
+      ]
+    },
+    {
+      "normalized_name": "torquay",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7914,
+        13540
+      ]
+    },
+    {
+      "normalized_name": "torrington",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4118,
+        7917
+      ]
+    },
+    {
+      "normalized_name": "torryburn",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        4119,
+        4120
+      ]
+    },
+    {
+      "normalized_name": "tottenham",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        4122,
+        13545
+      ]
+    },
+    {
+      "normalized_name": "trafalgar",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13554,
+        15412
+      ]
+    },
+    {
+      "normalized_name": "tranmere",
+      "states": [
+        "sa",
+        "tas"
+      ],
+      "source_lines": [
+        9927,
+        10873
+      ]
+    },
+    {
+      "normalized_name": "tyenna",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10888,
+        13584
+      ]
+    },
+    {
+      "normalized_name": "underwood",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        7952,
+        10890
+      ]
+    },
+    {
+      "normalized_name": "uralla",
+      "states": [
+        "nsw",
+        "nt"
+      ],
+      "source_lines": [
+        4252,
+        5001
+      ]
+    },
+    {
+      "normalized_name": "valentine",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        4266,
+        15434
+      ]
+    },
+    {
+      "normalized_name": "ventnor",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7988,
+        13615
+      ]
+    },
+    {
+      "normalized_name": "venus bay",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9961,
+        13616
+      ]
+    },
+    {
+      "normalized_name": "victoria point",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        7998,
+        13621
+      ]
+    },
+    {
+      "normalized_name": "victoria valley",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10901,
+        13622
+      ]
+    },
+    {
+      "normalized_name": "victory heights",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        8000,
+        15440
+      ]
+    },
+    {
+      "normalized_name": "virginia",
+      "states": [
+        "nt",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        5006,
+        8004,
+        9966
+      ]
+    },
+    {
+      "normalized_name": "vittoria",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        4279,
+        15441
+      ]
+    },
+    {
+      "normalized_name": "walkerville",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        9974,
+        13643
+      ]
+    },
+    {
+      "normalized_name": "wallaroo",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        4313,
+        8020,
+        9978,
+        15455
+      ]
+    },
+    {
+      "normalized_name": "walmer",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        4320,
+        13655
+      ]
+    },
+    {
+      "normalized_name": "wandana",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        9986,
+        15465
+      ]
+    },
+    {
+      "normalized_name": "wandella",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        4329,
+        13661
+      ]
+    },
+    {
+      "normalized_name": "wangaratta",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        8038,
+        13671
+      ]
+    },
+    {
+      "normalized_name": "waratah",
+      "states": [
+        "nsw",
+        "tas"
+      ],
+      "source_lines": [
+        4342,
+        10904
+      ]
+    },
+    {
+      "normalized_name": "warburton",
+      "states": [
+        "qld",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        8044,
+        13681,
+        15478
+      ]
+    },
+    {
+      "normalized_name": "warroo",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4376,
+        8055
+      ]
+    },
+    {
+      "normalized_name": "warwick",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        8057,
+        15489
+      ]
+    },
+    {
+      "normalized_name": "washpool",
+      "states": [
+        "nsw",
+        "qld",
+        "sa"
+      ],
+      "source_lines": [
+        4380,
+        4381,
+        8058,
+        10005
+      ]
+    },
+    {
+      "normalized_name": "waterford",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        8061,
+        15492
+      ]
+    },
+    {
+      "normalized_name": "waterloo",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "tas",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        4385,
+        8063,
+        10010,
+        10908,
+        13711,
+        15493
+      ]
+    },
+    {
+      "normalized_name": "watsons creek",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        4390,
+        13715
+      ]
+    },
+    {
+      "normalized_name": "wattamolla",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        4391,
+        4392
+      ]
+    },
+    {
+      "normalized_name": "wattle flat",
+      "states": [
+        "nsw",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        4394,
+        10015,
+        13718
+      ]
+    },
+    {
+      "normalized_name": "wattle grove",
+      "states": [
+        "nsw",
+        "qld",
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        4395,
+        8067,
+        10909,
+        15497
+      ]
+    },
+    {
+      "normalized_name": "wattle hill",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10910,
+        13720
+      ]
+    },
+    {
+      "normalized_name": "wattle ridge",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4397,
+        8068
+      ]
+    },
+    {
+      "normalized_name": "waverley",
+      "states": [
+        "nsw",
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        4402,
+        8073,
+        10911
+      ]
+    },
+    {
+      "normalized_name": "wedderburn",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        4411,
+        13725
+      ]
+    },
+    {
+      "normalized_name": "wedge island",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        10023,
+        15501
+      ]
+    },
+    {
+      "normalized_name": "wellesley",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        8082,
+        15507
+      ]
+    },
+    {
+      "normalized_name": "wellington",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        4423,
+        10029
+      ]
+    },
+    {
+      "normalized_name": "welshpool",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13735,
+        15511
+      ]
+    },
+    {
+      "normalized_name": "wentworth",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        4427,
+        13739
+      ]
+    },
+    {
+      "normalized_name": "west beach",
+      "states": [
+        "sa",
+        "wa"
+      ],
+      "source_lines": [
+        10033,
+        15515
+      ]
+    },
+    {
+      "normalized_name": "west end",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        8090,
+        8091,
+        15521
+      ]
+    },
+    {
+      "normalized_name": "westbrook",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4459,
+        8102
+      ]
+    },
+    {
+      "normalized_name": "westbury",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10930,
+        13751
+      ]
+    },
+    {
+      "normalized_name": "westdale",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        4460,
+        4461,
+        15535
+      ]
+    },
+    {
+      "normalized_name": "western creek",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        8104,
+        10931
+      ]
+    },
+    {
+      "normalized_name": "weston",
+      "states": [
+        "act",
+        "nsw"
+      ],
+      "source_lines": [
+        119,
+        4464
+      ]
+    },
+    {
+      "normalized_name": "westwood",
+      "states": [
+        "nsw",
+        "qld",
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        4465,
+        8109,
+        10934,
+        15538
+      ]
+    },
+    {
+      "normalized_name": "white hills",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10937,
+        13761
+      ]
+    },
+    {
+      "normalized_name": "white rock",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4477,
+        8119,
+        8120
+      ]
+    },
+    {
+      "normalized_name": "whitfield",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        8122,
+        13764
+      ]
+    },
+    {
+      "normalized_name": "wickham",
+      "states": [
+        "nsw",
+        "nt",
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        4487,
+        5018,
+        10941,
+        15549
+      ]
+    },
+    {
+      "normalized_name": "wilberforce",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        4490,
+        15552
+      ]
+    },
+    {
+      "normalized_name": "wild dog valley",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        10066,
+        13775
+      ]
+    },
+    {
+      "normalized_name": "williamstown",
+      "states": [
+        "sa",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        10075,
+        13784,
+        15563
+      ]
+    },
+    {
+      "normalized_name": "willoughby",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        4505,
+        10078
+      ]
+    },
+    {
+      "normalized_name": "willow vale",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4508,
+        4509,
+        8135,
+        8136
+      ]
+    },
+    {
+      "normalized_name": "wilton",
+      "states": [
+        "nsw",
+        "nt"
+      ],
+      "source_lines": [
+        4515,
+        5021
+      ]
+    },
+    {
+      "normalized_name": "windera",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4523,
+        8149
+      ]
+    },
+    {
+      "normalized_name": "windermere",
+      "states": [
+        "nsw",
+        "qld",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        4524,
+        8150,
+        10945,
+        13796
+      ]
+    },
+    {
+      "normalized_name": "windeyer",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4526,
+        8151
+      ]
+    },
+    {
+      "normalized_name": "windsor",
+      "states": [
+        "nsw",
+        "qld",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        4529,
+        8153,
+        10089,
+        13797
+      ]
+    },
+    {
+      "normalized_name": "winton",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        4540,
+        8156,
+        13807
+      ]
+    },
+    {
+      "normalized_name": "wishart",
+      "states": [
+        "nt",
+        "qld"
+      ],
+      "source_lines": [
+        5023,
+        8159
+      ]
+    },
+    {
+      "normalized_name": "wog wog",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        4550,
+        4551
+      ]
+    },
+    {
+      "normalized_name": "wombat creek",
+      "states": [
+        "nsw",
+        "vic"
+      ],
+      "source_lines": [
+        4569,
+        13813
+      ]
+    },
+    {
+      "normalized_name": "woodbine",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4582,
+        8185
+      ]
+    },
+    {
+      "normalized_name": "woodbridge",
+      "states": [
+        "tas",
+        "wa"
+      ],
+      "source_lines": [
+        10950,
+        15585
+      ]
+    },
+    {
+      "normalized_name": "woodburn",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        4583,
+        4584
+      ]
+    },
+    {
+      "normalized_name": "woodbury",
+      "states": [
+        "qld",
+        "tas"
+      ],
+      "source_lines": [
+        8186,
+        10951
+      ]
+    },
+    {
+      "normalized_name": "woodcroft",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        4585,
+        10119
+      ]
+    },
+    {
+      "normalized_name": "woodend",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        8187,
+        13825
+      ]
+    },
+    {
+      "normalized_name": "woodford",
+      "states": [
+        "nsw",
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        4587,
+        8189,
+        13828
+      ]
+    },
+    {
+      "normalized_name": "woodhill",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4589,
+        8191
+      ]
+    },
+    {
+      "normalized_name": "woodlands",
+      "states": [
+        "nsw",
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        4591,
+        4592,
+        8192,
+        15586
+      ]
+    },
+    {
+      "normalized_name": "woodleigh",
+      "states": [
+        "qld",
+        "sa",
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        8193,
+        10122,
+        13831,
+        15587
+      ]
+    },
+    {
+      "normalized_name": "woodridge",
+      "states": [
+        "qld",
+        "wa"
+      ],
+      "source_lines": [
+        8195,
+        15588
+      ]
+    },
+    {
+      "normalized_name": "woods point",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        10123,
+        13832
+      ]
+    },
+    {
+      "normalized_name": "woodside",
+      "states": [
+        "nsw",
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        4596,
+        10124,
+        13833
+      ]
+    },
+    {
+      "normalized_name": "woodstock",
+      "states": [
+        "nsw",
+        "qld",
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        4598,
+        4599,
+        4600,
+        8196,
+        10953,
+        13836
+      ]
+    },
+    {
+      "normalized_name": "woodvale",
+      "states": [
+        "vic",
+        "wa"
+      ],
+      "source_lines": [
+        13839,
+        15589
+      ]
+    },
+    {
+      "normalized_name": "woodville",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        4602,
+        10125
+      ]
+    },
+    {
+      "normalized_name": "woolshed flat",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        10133,
+        13843
+      ]
+    },
+    {
+      "normalized_name": "worlds end",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        4623,
+        10139
+      ]
+    },
+    {
+      "normalized_name": "wrights creek",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4633,
+        8226
+      ]
+    },
+    {
+      "normalized_name": "wyndham",
+      "states": [
+        "nsw",
+        "wa"
+      ],
+      "source_lines": [
+        4647,
+        15604
+      ]
+    },
+    {
+      "normalized_name": "wyuna",
+      "states": [
+        "qld",
+        "vic"
+      ],
+      "source_lines": [
+        8248,
+        13877
+      ]
+    },
+    {
+      "normalized_name": "yamba",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        4662,
+        10157
+      ]
+    },
+    {
+      "normalized_name": "yarraman",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4680,
+        8268
+      ]
+    },
+    {
+      "normalized_name": "yarras",
+      "states": [
+        "nsw"
+      ],
+      "source_lines": [
+        4684,
+        4685
+      ]
+    },
+    {
+      "normalized_name": "yarrawonga",
+      "states": [
+        "nsw",
+        "nt",
+        "vic"
+      ],
+      "source_lines": [
+        4690,
+        5031,
+        13912
+      ]
+    },
+    {
+      "normalized_name": "yattalunga",
+      "states": [
+        "nsw",
+        "sa"
+      ],
+      "source_lines": [
+        4700,
+        10169
+      ]
+    },
+    {
+      "normalized_name": "yelta",
+      "states": [
+        "sa",
+        "vic"
+      ],
+      "source_lines": [
+        10172,
+        13919
+      ]
+    },
+    {
+      "normalized_name": "yenda",
+      "states": [
+        "nsw",
+        "qld"
+      ],
+      "source_lines": [
+        4709,
+        8275
+      ]
+    },
+    {
+      "normalized_name": "york plains",
+      "states": [
+        "tas",
+        "vic"
+      ],
+      "source_lines": [
+        10960,
+        13929
+      ]
+    }
+  ],
+  "rule": "lookup source rows; never infer locality from postcode alone or choose the first match; preserve Yes/Ask results per selected source row"
+}

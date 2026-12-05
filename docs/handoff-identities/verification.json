@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "task": "H01.2",
+  "checks": [
+    "capture SHA256 and fresh main revision/source hashes match",
+    "four alias/source/record identities agree",
+    "both original source SHA256 hashes verified",
+    "all workspace/services/geography string leaves inspected without exporting private values",
+    "runtime/test/tooling/schema literal and dynamic producers inspected",
+    "379 source archive entries inspected with CRC and START-HERE first",
+    "draft and published canonical reservation groups have zero distinct-page collisions",
+    "all four tracker binding decisions explicit; no IDs renamed",
+    "original private snapshot bytes unchanged"
+  ],
+  "counts": {
+    "bindings": 4,
+    "stored": 99,
+    "code": 219,
+    "source": 1688
+  },
+  "cms_writes": 0,
+  "phase_complete": false,
+  "next_task": "H01.3"
+}

@@ -1,6 +1,6 @@
 import type { Service } from "@/types/content";
 import type { ReactNode } from "react";
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import type { BlockContent,PageComposition } from "@/lib/blocks/schema";
 import { Container,PageIntro,Section } from "@/components/ui/primitives";
 import { ArticleResults,type ArticleCard } from "./article-results";

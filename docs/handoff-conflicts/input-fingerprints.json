@@ -1,0 +1,74 @@
+[
+  {
+    "path": "source-data/handoff/2026-12-05/Instant_Cleaning_Experts_developer_handoff (1).zip",
+    "sha256": "8319A12EB2782A53FB87E7934A8D2747F34244D1F58B4B03A0DB5C58D191FE75"
+  },
+  {
+    "path": "source-data/handoff/2026-12-05/calculator-and-suburb-search-brief.md",
+    "sha256": "0E8E2F715B506E2A7B28BC4A8FADC2B45CD4163622B3776D2CD57A5E8622EE16"
+  },
+  {
+    "path": "docs/handoff-audit/page-fields.csv",
+    "sha256": "4BEC809C25749152C878404D1E8D45658F738E23F733DC2EFECA2A2ABD3DA88F"
+  },
+  {
+    "path": "docs/handoff-audit/pages.json",
+    "sha256": "3A4F0832E73005509D2B2B0627FC50E688C77AF473F8D9C589D69146D491922E"
+  },
+  {
+    "path": "docs/handoff-audit/blogs.json",
+    "sha256": "ADDD9A6331D0484F7899069F258F7C64BBC35DF55A5C418260D63D0B7FE956CF"
+  },
+  {
+    "path": "docs/handoff-audit/page-csv-differences.json",
+    "sha256": "856A09F49E1914A5765404D3EE013B313F824F8E67A692FCD9C0BDC327E8911F"
+  },
+  {
+    "path": "docs/handoff-audit/not-found-fields.csv",
+    "sha256": "75FD448CB5DE01D71315A3445AEE7C85D27A8785F6399E8223A22ACD258A952A"
+  },
+  {
+    "path": "docs/handoff-audit/code-baseline.json",
+    "sha256": "DCD804FC27E6B5F369F22D69368449F87B601A2C28788E291690D3D9288CBF0F"
+  },
+  {
+    "path": "docs/handoff-inventory/capture.json",
+    "sha256": "399E269EC44BA054C89FF363DB67D6A4635D6E930D5FB50D3580D6E952060D84"
+  },
+  {
+    "path": "docs/handoff-inventory/source-route-correspondence.csv",
+    "sha256": "EE183B03D74BEB920EBB74A33DD47CA9F747B8AAFC647081180827CB9CB3D041"
+  },
+  {
+    "path": "docs/handoff-inventory/public-route-eligibility.json",
+    "sha256": "167F0347278193EE3DF5CC0C0E171180AE404F6216FCA873D78A713DD6A23F7D"
+  },
+  {
+    "path": "docs/handoff-inventory/block-usage.json",
+    "sha256": "3BA41248C206D7CFE49E97F8384ACE8BA5D7243FAB73ABE8E5E0D9D33F8EB168"
+  },
+  {
+    "path": "docs/handoff-inventory/code-baseline.json",
+    "sha256": "F6D0E529B73FAB97C9C416F9E55195246B28B7A112F0BDCCC135D15D931C6B34"
+  },
+  {
+    "path": "docs/handoff-inventory/route-code-baseline.json",
+    "sha256": "97E2D6FDE63C41607C63018230BB376D9D461B4DDDFD4E2579EA577AEB006C3F"
+  },
+  {
+    "path": "scripts/map-handoff-conflicts.py",
+    "sha256": "50A7AEE9E813238C448B0DD9E53F8413C708FF99072DFCA3D8BF7CB9476F3132"
+  },
+  {
+    "path": "scripts/check-handoff-capture.mts",
+    "sha256": "A10CA63D4BA53C70B3C295A26F319020F9B5EA9E3CDFB89E43A864DC0F629624"
+  },
+  {
+    "path": "scripts/verify-handoff-conflicts.mts",
+    "sha256": "9128B0A12338E305EEA457D97557B75A68B71CC3422B4258B646A7AC08E5FB73"
+  },
+  {
+    "path": "docs/handoff-conflicts/freshness.json",
+    "sha256": "F51755295D670AB0CA8007672F788079BB68A61E75B89ED0C3580CDE07673EBC"
+  }
+]

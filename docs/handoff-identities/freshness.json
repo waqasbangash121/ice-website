@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-05T17:27:04.618Z",
+  "capture": "docs/handoff-inventory/capture.json",
+  "workspace_revision": 9,
+  "source_hashes": {
+    "workspace": "0140cb1d874aa4888ffea2e8a6d4daf99a1aae3c8aa80aac43357e45e01ece4e",
+    "services": "c1eb30caeac94c3fcd91fb453fef6d7f42929a63621210fbf1802412541ff6d5",
+    "geography": "935832721ceb6b78486200122deaa3929314e9f0413c5e4787ab28404130307f"
+  },
+  "matches_capture": true,
+  "requests": 8,
+  "methods": [
+    "GET"
+  ],
+  "scope": "Workspace/main, identity-matched services and six allowlisted geography/business tables; no auth/lead/quote reads or database writes"
+}

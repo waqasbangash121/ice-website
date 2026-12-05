@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import type { ComponentProps, ReactNode } from "react";
 export function Container({ children, className = "" }: { children: ReactNode; className?: string }) {
   return <div className={`container ${className}`}>{children}</div>;

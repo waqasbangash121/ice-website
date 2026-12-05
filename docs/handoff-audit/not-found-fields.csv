@@ -1,0 +1,19 @@
+source,source_line,field,source_copy,current_counterpart,gate
+5-site-wide/page-not-found.md,9,Browser tab title,Page Not Found | Instant Cleaning Experts,Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,10,Small label above the heading,PAGE NOT FOUND,Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,11,Heading,That Page Has Moved Out. Let Us Find You the Right One.,Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,12,Opening line,"The link is broken or the page has gone. Nothing you did. Search the site below, or pick one of the pages most people come for.",Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,13,Search box label,Search Instant Cleaning Experts,Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,14,Hint inside the search box,"Try bond cleaning, carpet or your suburb",Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,15,Search button,Search the Site,Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,16,Heading above the links,Most Visited Pages,Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,17,"Link 1, to `/services/end-of-lease-cleaning/`","End of lease cleaning: scope, extras and the Bond Back Guarantee*",Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,18,"Link 2, to `/services/end-of-construction-cleaning/`","End of construction cleaning, for after the builders leave",Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,19,"Link 3, to `/services/carpet-cleaning/`",Carpet cleaning by hot water extraction,Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,20,"Link 4, to `/services/house-cleaning/`","House cleaning, weekly or fortnightly",Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,21,"Link 5, to `/locations/`","Locations: Sydney, Brisbane, Gold Coast and more",Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,22,"Link 6, to `/pricing/`",Cleaning prices and estimates,Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,23,Help line,Rather talk to a person? Call 1800 934 009.,Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,24,"Main button, to `/get-a-free-quote/`",Get My Free Cleaning Quote,Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,25,Search results heading,"Results for ""{words searched}""",Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks
+5-site-wide/page-not-found.md,26,When a search finds nothing,"Nothing matched ""{words searched}"". Try one shorter word, such as oven or carpet, or call 1800 934 009.",Code-owned src/app/not-found.tsx; no CMS B39 contract,H02 B39 / H08 real site search and noindex 404 checks

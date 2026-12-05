@@ -1,0 +1,416 @@
+[
+  {
+    "item_id": "page-001",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [
+      "lease-locality-finder"
+    ],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-001",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-002",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-002",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-003",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-003",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-004",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-004",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-005",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-005",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-006",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-006",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-007",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-007",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-008",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-008",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-009",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-009",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-010",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-010",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-011",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-011",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-012",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-012",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-013",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-014",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-015",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-016",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-017",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-018",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-019",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-021",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-022",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-024",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-025",
+    "block": "B09",
+    "source_field_count": 1,
+    "source_hold_instructions": [
+      "DO NOT BUILD"
+    ],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-027",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-028",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-029",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-030",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-031",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-032",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-033",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-034",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-035",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-036",
+    "block": "B09",
+    "source_field_count": 10,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H05 verified full pricing matrix/quantities/tailored cases and lossless quote transfer; omit DO NOT BUILD"
+  },
+  {
+    "item_id": "page-037",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  },
+  {
+    "item_id": "page-038",
+    "block": "B04",
+    "source_field_count": 13,
+    "source_hold_instructions": [],
+    "current_block_candidates": [
+      "locations-finder"
+    ],
+    "contract_gate": "H04 national selection/Yes/Ask/location transfer"
+  }
+]

@@ -1,0 +1,28 @@
+/** Offline probes for H00.2 findings; no environment, database or workspace writes. */
+import assert from "node:assert/strict";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { validateBlock, supportsBlock, templateContracts, type BlockContent } from "../src/lib/blocks/schema";
+import { EditorialBlock } from "../src/components/content/editorial-page";
+const block = (type: BlockContent["type"]): BlockContent => ({id:"audit-probe",type,title:"Audit",eyebrow:"",body:"Source text",items:[],links:[]});
+const b08=block("B08");
+assert.throws(()=>validateBlock({...b08,body:"From $365, excluding GST"},b08),/Prices remain disabled/);
+const b36=block("B36");
+assert.throws(()=>validateBlock({...b36,links:[{label:"Privacy question",href:"mailto:support@instantcleaningexperts.com.au?subject=Privacy"}]},b36),/existing published page/);
+const b40=block("B40");
+assert.throws(()=>validateBlock({...b40,items:[{title:"Context",text:"Exact explanation"}]},b40),/does not support content items/);
+const b21=block("B21");
+assert.throws(()=>validateBlock({...b21,body:"x".repeat(2501)},b21),/maximum 2500/);
+const markdown="See [our service](/services/end-of-lease-cleaning/) and **the scope**.";
+const valid=validateBlock({...b21,sections:[{id:"scope",heading:"Scope",paragraphs:[markdown]}]},b21);
+const markup=renderToStaticMarkup(createElement(EditorialBlock,{block:valid}));
+assert.ok(markup.includes(markdown));
+assert.ok(!markup.includes("<a "));
+assert.ok(!markup.includes("<strong>"));
+const homeOnly=block("B01");
+assert.throws(()=>validateBlock({...homeOnly,actions:[{label:"Jump",href:"#scope",secondary:false}]},homeOnly),/published page/);
+assert.equal(supportsBlock("B09"),false);
+assert.equal(supportsBlock("B19"),false);
+assert.equal(supportsBlock("B37"),false);
+assert.equal(templateContracts.find(t=>t.id==="A12")!.placements.filter(s=>s.rule==="R").length,6);
+console.log("PASS: B08 pricing, B36 mailto, B40 items, B21 length/Markdown, bare anchors, pending types and six required A12 blocks.");

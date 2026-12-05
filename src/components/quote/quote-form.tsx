@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import type { Service } from "@/types/content";
 import { site } from "@/config/site";
 import { analyticsAction } from "@/components/content/analytics-consent";

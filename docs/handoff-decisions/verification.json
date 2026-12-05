@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-05",
+  "scope": "H00 audit closure; offline only; no active database requests or application writes",
+  "checks": [
+    {
+      "check": "scripts/preserve-handoff.py",
+      "status": "pass",
+      "stdout_sha256": "2ee1ef65c73bf71415fea90f9b8eeaa01ba5b4bb8016a87877bc5cf484dbceda"
+    },
+    {
+      "check": "scripts/audit-handoff.py",
+      "status": "pass",
+      "stdout_sha256": "689ed32b4812ada44c158d8e7e2166ebcf26557d5968c2f12afe48aca3c2a37e"
+    },
+    {
+      "check": "scripts/map-handoff-inventory.py",
+      "status": "pass",
+      "stdout_sha256": "e25f6894553eb6d8432ccf35e89d509634c95813d2800a87dd8de5a7e6bc1f53"
+    },
+    {
+      "check": "scripts/map-handoff-conflicts.py",
+      "status": "pass",
+      "stdout_sha256": "f7beb7df2571f148cc67a3618837a88314374a0a74c90b9666cb023185bd2149"
+    },
+    {
+      "check": "scripts/resolve-handoff-decisions.py",
+      "status": "pass",
+      "stdout_sha256": "a97daaf117ccc5cdbc0fc1d431ccaadf5fd7e8376232bfa64130ff6374016791"
+    },
+    {
+      "check": "scripts/verify-handoff-capabilities.mts",
+      "status": "pass",
+      "stdout": "PASS: B08 pricing, B36 mailto, B40 items, B21 length/Markdown, bare anchors, pending types and six required A12 blocks."
+    },
+    {
+      "check": "scripts/verify-handoff-conflicts.mts",
+      "status": "pass",
+      "stdout": "PASS: incomplete draft still rejects future destinations and literal trailing-slash paths; existing published path passes; probe source unchanged."
+    }
+  ],
+  "replayed_evidence_files": 60,
+  "all_evidence_byte_identical": true,
+  "python_syntax": "pass",
+  "eight_acceptance_checks": "pass",
+  "source_fields": 4918,
+  "source_blog_bodies": 200,
+  "source_hold_fields": 72,
+  "derived_proof_blocks": 18,
+  "decisions": 18,
+  "conflicts": 14,
+  "later_phase_acceptance_claimed": false,
+  "final_integrity": {
+    "status": "pass",
+    "disposition_artifacts_replayed": 10,
+    "decisions": 18,
+    "conflicts": 14,
+    "source_hold_fields": 72,
+    "derived_proof_blocks": 18,
+    "ledger_items": 261,
+    "existing_bindings": 16,
+    "source_hold_text_unchanged": true,
+    "documentation_links": "pass",
+    "git_diff_check": "pass",
+    "h01_first_unchecked_task": "H01.1",
+    "later_approval_and_readiness_gates": "retained"
+  }
+}

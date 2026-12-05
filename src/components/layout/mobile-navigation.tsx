@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import { useEffect, useRef, useState } from "react";
 import { defaultSiteSettings, type SiteSettings } from "@/lib/site-settings/schema";
 export function MobileNavigation({ settings = defaultSiteSettings }: { settings?: SiteSettings }) {

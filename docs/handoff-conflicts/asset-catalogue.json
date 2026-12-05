@@ -1,0 +1,416 @@
+[
+  {
+    "file": "3-images/images-web-optimised/apartment-kitchen-cleaning-before-and-after.webp",
+    "filename": "apartment-kitchen-cleaning-before-and-after.webp",
+    "sha256": "313CC2E0B5985AA500DC258913ABD34E272D84EAB901AD803EE232EBE85DEDC8",
+    "bytes": 102104,
+    "width": 1080,
+    "height": 1350,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/apartment-kitchen-gas-cooktop-after-cleaning.webp",
+    "filename": "apartment-kitchen-gas-cooktop-after-cleaning.webp",
+    "sha256": "382FAEFA8D4B7F2292C894BFF4F8B53D91CF67B64DDC1E6E60D25DACB67AAECC",
+    "bytes": 156114,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/apartment-living-area-after-end-of-lease-clean.webp",
+    "filename": "apartment-living-area-after-end-of-lease-clean.webp",
+    "sha256": "8BBFFCD8F3DC987BD35079F89B701DDB59DD87254DDCAAF0648C5DFD59278721",
+    "bytes": 119528,
+    "width": 1340,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/bathroom-after-cleaning-freestanding-bath.webp",
+    "filename": "bathroom-after-cleaning-freestanding-bath.webp",
+    "sha256": "E492E34680F7EAA1F313A9D1D1369CE49EA96C7FE5889A40A3B01021D43161B9",
+    "bytes": 40720,
+    "width": 512,
+    "height": 456,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/bathroom-cleaning-toilet-and-grey-tiles.webp",
+    "filename": "bathroom-cleaning-toilet-and-grey-tiles.webp",
+    "sha256": "6FC499E3D5B85C9B5077405A27A85CBF83FC4C14F8501F312D2323ADCEA4C965",
+    "bytes": 85758,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/bedroom-after-cleaning-polished-timber-floor.webp",
+    "filename": "bedroom-after-cleaning-polished-timber-floor.webp",
+    "sha256": "2DD066DD1895ED33485B44158CA29B61A3F02AF98E21D42F5B901E119E06A048",
+    "bytes": 35488,
+    "width": 512,
+    "height": 456,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/builders-cleaning-commercial-bathroom-before-and-after.webp",
+    "filename": "builders-cleaning-commercial-bathroom-before-and-after.webp",
+    "sha256": "523288850965A33D577B6B902F6A0B799912B522F93D7B364E153D44B053C871",
+    "bytes": 144534,
+    "width": 1080,
+    "height": 1350,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/carpet-steam-cleaning-bedroom-end-of-lease.webp",
+    "filename": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+    "sha256": "6D3A44FC22652B8199FAEAE6A2F5B5C160BE395CBD1378353FAE5CECC45DBC42",
+    "bytes": 449604,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/carpet-steam-cleaning-clean-stripes.webp",
+    "filename": "carpet-steam-cleaning-clean-stripes.webp",
+    "sha256": "9EA4E46378D03C4D394819EFA897F20169E94EFB1DAB034A028775E7D7140756",
+    "bytes": 72276,
+    "width": 1080,
+    "height": 1350,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/carpet-steam-cleaning-wand-extraction.webp",
+    "filename": "carpet-steam-cleaning-wand-extraction.webp",
+    "sha256": "EF5C15C5F192E2337208F63283623891AB23275D23FC2300B73A09B8C0330A28",
+    "bytes": 31752,
+    "width": 400,
+    "height": 300,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/cleaner-scrubbing-bathroom-wall-tiles.webp",
+    "filename": "cleaner-scrubbing-bathroom-wall-tiles.webp",
+    "sha256": "7EB880FD49CD60BC251B77BC20C48A22D7C584DDA9F40B7897B676979730CEA4",
+    "bytes": 63896,
+    "width": 1080,
+    "height": 1350,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/cleaner-vacuuming-kitchen-cupboards-backpack-vacuum.webp",
+    "filename": "cleaner-vacuuming-kitchen-cupboards-backpack-vacuum.webp",
+    "sha256": "B92EB64395807C347A59806CC9875622BCF33F6467BA4CC45495AD43C64337D2",
+    "bytes": 59216,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/cleaner-wiping-ceramic-cooktop.webp",
+    "filename": "cleaner-wiping-ceramic-cooktop.webp",
+    "sha256": "EC6D544129CCC1199CF7FC382B354BC5050C135E1AAE1F58F38B786E5D84A271",
+    "bytes": 116210,
+    "width": 1448,
+    "height": 1086,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+    "filename": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+    "sha256": "33E973AB3E0E1617409D9428E5E1BA328B0E639080AFFE2EF5C1D05A77623637",
+    "bytes": 71286,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/customer-review-bond-cleaning-auburn-nsw.webp",
+    "filename": "customer-review-bond-cleaning-auburn-nsw.webp",
+    "sha256": "EC79ED4D11FBFB07DE21B9337558AD2149A6C29BAF6FD157813EDA6AFDFAA047",
+    "bytes": 38090,
+    "width": 1284,
+    "height": 699,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/customer-review-end-of-lease-cleaning-haymarket-nsw.webp",
+    "filename": "customer-review-end-of-lease-cleaning-haymarket-nsw.webp",
+    "sha256": "9D1732D1326912EC09EDE0C7A6C3873C5F7306B43A651CF7934216209497FAFC",
+    "bytes": 53028,
+    "width": 1284,
+    "height": 700,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/dining-area-after-house-cleaning.webp",
+    "filename": "dining-area-after-house-cleaning.webp",
+    "sha256": "199E02C22667E3069F9D3997900D72FFBC58D230F31CE9532A9FE45DEFCCDDDF",
+    "bytes": 192046,
+    "width": 1080,
+    "height": 1350,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/disinfection-technicians-in-protective-suits.webp",
+    "filename": "disinfection-technicians-in-protective-suits.webp",
+    "sha256": "F8519475249898F32CCBED40CE23430E8E05E9877739495C8F359F37C745CF4A",
+    "bytes": 100212,
+    "width": 1080,
+    "height": 1080,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/eco-friendly-cleaning-green-globe-illustration.webp",
+    "filename": "eco-friendly-cleaning-green-globe-illustration.webp",
+    "sha256": "341FBC3B972879200B79E6E34BBBC33A4DDE28DC198B9C24FB6DFEC8BE7E833D",
+    "bytes": 69744,
+    "width": 1600,
+    "height": 902,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/end-of-lease-cleaning-bedroom-door-and-carpet.webp",
+    "filename": "end-of-lease-cleaning-bedroom-door-and-carpet.webp",
+    "sha256": "FBBA382F322D0D26F8C034F951BE09421415E17D0011F1499CBC1613E75F28DD",
+    "bytes": 142420,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/end-of-lease-cleaning-empty-bedroom.webp",
+    "filename": "end-of-lease-cleaning-empty-bedroom.webp",
+    "sha256": "762CE976450B17D21431EA93F25661B4424B239EF07E8B3312F0AE5C49CBD078",
+    "bytes": 73900,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/end-of-lease-cleaning-living-area-before-and-after.webp",
+    "filename": "end-of-lease-cleaning-living-area-before-and-after.webp",
+    "sha256": "417ED4CA385F599740D1B4B2962D5A365F2311C5E272A56B2079F5FE8FE6C5A0",
+    "bytes": 122432,
+    "width": 1080,
+    "height": 1350,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/end-of-lease-cleaning-quote-on-phone.webp",
+    "filename": "end-of-lease-cleaning-quote-on-phone.webp",
+    "sha256": "4458F1DD12BFA8F5F6B69A3268945ACED722F146409D6CA006A851C39A54783D",
+    "bytes": 92710,
+    "width": 1448,
+    "height": 1086,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/end-of-lease-cleaning-studio-living-area.webp",
+    "filename": "end-of-lease-cleaning-studio-living-area.webp",
+    "sha256": "18E673C16F5C2E614359DC9AF367DD6F6424E875224A924A4FFC6CB15AD47340",
+    "bytes": 70352,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/end-of-lease-cleaning-team-studio-kitchenette.webp",
+    "filename": "end-of-lease-cleaning-team-studio-kitchenette.webp",
+    "sha256": "85C48A76549266EDA4BA1117B687471A9FA0898406389061C2267CC633DA8818",
+    "bytes": 89758,
+    "width": 1920,
+    "height": 1440,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/end-of-lease-cleaning-tiled-bedroom-in-progress.webp",
+    "filename": "end-of-lease-cleaning-tiled-bedroom-in-progress.webp",
+    "sha256": "D840625956AAD01C47948A66A621047BCB43A4D1A631067134BC0BE24F6F374F",
+    "bytes": 73942,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/end-of-lease-cleaning-tiled-room-built-in-wardrobe.webp",
+    "filename": "end-of-lease-cleaning-tiled-room-built-in-wardrobe.webp",
+    "sha256": "4E9EE7DDF553461EC9A2E52EA24ACDCEF6AEC501353F8939DE8B2490C09958D8",
+    "bytes": 47420,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/floor-cleaning-surfaces-carpet-tile-stone-timber-concrete.webp",
+    "filename": "floor-cleaning-surfaces-carpet-tile-stone-timber-concrete.webp",
+    "sha256": "2A6FF3ECAAA1F78EEB92732063047E241FE58E794F0F1CA9E29C7F01D2C0DAC2",
+    "bytes": 42392,
+    "width": 491,
+    "height": 492,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/hardwood-floor-cleaning-polished-timber-hallway.webp",
+    "filename": "hardwood-floor-cleaning-polished-timber-hallway.webp",
+    "sha256": "4A2043FF88A27355429B2E1253EE63C2176DA0DEECAEB554B44F9DC1E472AFE3",
+    "bytes": 67442,
+    "width": 1080,
+    "height": 1350,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/instant-cleaning-experts-branded-van.webp",
+    "filename": "instant-cleaning-experts-branded-van.webp",
+    "sha256": "A97D22A745EA08E01ED1C52CE005FB68C1B6ACA4D6272C6B4CCA68E131885646",
+    "bytes": 57164,
+    "width": 739,
+    "height": 415,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/instant-cleaning-experts-logo-icon.webp",
+    "filename": "instant-cleaning-experts-logo-icon.webp",
+    "sha256": "C9BFD486A72F8E6AB5BE7A36111F80BEBE5D97E63ECA86FE2997263EBBD5F991",
+    "bytes": 17710,
+    "width": 512,
+    "height": 512,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/instant-cleaning-experts-logo.webp",
+    "filename": "instant-cleaning-experts-logo.webp",
+    "sha256": "65D3B70D53D1A20F5338E297D813449F59C678E9B2D42A54306D4E4BDCD1AC23",
+    "bytes": 16722,
+    "width": 772,
+    "height": 228,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/kitchen-after-cleaning-timber-cupboards.webp",
+    "filename": "kitchen-after-cleaning-timber-cupboards.webp",
+    "sha256": "81695EF11DA43B1A0B7DE96C70CE9FC5A254B7D8071F82605FBBF748DA40C0F5",
+    "bytes": 23378,
+    "width": 512,
+    "height": 330,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/kitchen-sink-cleaning-before-and-after.webp",
+    "filename": "kitchen-sink-cleaning-before-and-after.webp",
+    "sha256": "B641618AF77E8450A9295D94277D42ACA3147F0063A8664584253A4CF055AA82",
+    "bytes": 113430,
+    "width": 1080,
+    "height": 1080,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/kitchen-sink-grime-removal-before-and-after.webp",
+    "filename": "kitchen-sink-grime-removal-before-and-after.webp",
+    "sha256": "8B99AB86743D202048A06C34209658468AC3FDFAC30C95240357C1643EE762E7",
+    "bytes": 101226,
+    "width": 1080,
+    "height": 1350,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/kitchenette-benchtop-and-sink-after-cleaning.webp",
+    "filename": "kitchenette-benchtop-and-sink-after-cleaning.webp",
+    "sha256": "4C9B3F668ECCD7F28CA6D679E9A01748E5DA6D4D65F83D0E8DBB01E78CEA42E6",
+    "bytes": 85320,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/living-room-after-house-cleaning-white-sofa.webp",
+    "filename": "living-room-after-house-cleaning-white-sofa.webp",
+    "sha256": "71260997DC850B56EC324ECA10006FD79D60040C4C2D2AF668764A7DE79C831D",
+    "bytes": 145466,
+    "width": 1080,
+    "height": 1350,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/living-room-after-house-cleaning.webp",
+    "filename": "living-room-after-house-cleaning.webp",
+    "sha256": "209356E9302908E540EB6EB5CAEC68CD58FBB15F19EA2F40334D142F87ABC723",
+    "bytes": 143768,
+    "width": 1328,
+    "height": 1184,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/open-plan-kitchen-tiled-floor-after-cleaning.webp",
+    "filename": "open-plan-kitchen-tiled-floor-after-cleaning.webp",
+    "sha256": "B6BCEA6799690339905890EDCEA65683DCD8DD04C663ABB5F0D865A364505A55",
+    "bytes": 130380,
+    "width": 1440,
+    "height": 1920,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/pressure-washing-brick-pavers.webp",
+    "filename": "pressure-washing-brick-pavers.webp",
+    "sha256": "A362C9105D081F333E3F33C3ABB123F9455BA20A7875305C3FE1D9B6F5DCA5B0",
+    "bytes": 208894,
+    "width": 1080,
+    "height": 1350,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/property-manager-final-inspection-clean-apartment.webp",
+    "filename": "property-manager-final-inspection-clean-apartment.webp",
+    "sha256": "D613536924CC6760FBEE92DB82ACDEB349A490F0BD24B33181CB4000F110AD7F",
+    "bytes": 75110,
+    "width": 1448,
+    "height": 1086,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/rangehood-filter-degreasing-before-and-after.webp",
+    "filename": "rangehood-filter-degreasing-before-and-after.webp",
+    "sha256": "E1AADCD40CD35D8521BB527B8CD98FC541D1F6D819078DCB75F823E75C064507",
+    "bytes": 426612,
+    "width": 1080,
+    "height": 1350,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/tile-and-grout-cleaning-before-and-after.webp",
+    "filename": "tile-and-grout-cleaning-before-and-after.webp",
+    "sha256": "F97FBD7498C00FE6C00D501257ABB6FA1B5D49812B7950A37EE1DF67AB709D36",
+    "bytes": 63676,
+    "width": 1080,
+    "height": 1080,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/timber-floor-living-room-after-cleaning.webp",
+    "filename": "timber-floor-living-room-after-cleaning.webp",
+    "sha256": "CC5A531EE6A04641C250784572550F8FE1F4B89AA364BAA16037375A6F4C2C3F",
+    "bytes": 30336,
+    "width": 360,
+    "height": 450,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/upholstery-cleaning-fabric-couch-before-and-after.webp",
+    "filename": "upholstery-cleaning-fabric-couch-before-and-after.webp",
+    "sha256": "2505C1AA63CC3F2D78E5DD790D3AA0068B430A60B0CB0B5B5D19A1B62D405BA5",
+    "bytes": 150770,
+    "width": 1080,
+    "height": 1080,
+    "max_dimension_over_1920": false
+  },
+  {
+    "file": "3-images/images-web-optimised/window-cleaning-streak-free-sliding-window.webp",
+    "filename": "window-cleaning-streak-free-sliding-window.webp",
+    "sha256": "5225E4D1631F05AACAFD84ED250EF87F905457A7DF16818A2C2841571C549F52",
+    "bytes": 155452,
+    "width": 1080,
+    "height": 1080,
+    "max_dimension_over_1920": false
+  }
+]

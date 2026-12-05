@@ -1,0 +1,194 @@
+[
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/end-of-lease-cleaning-bond-cleaning/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/end-of-lease-cleaning/",
+    "Status": "301",
+    "Page": "End-of-Lease Cleaning",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/general-cleaning/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/house-cleaning/",
+    "Status": "301",
+    "Page": "House Cleaning",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/general-cleaning-2/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/house-cleaning/",
+    "Status": "301",
+    "Page": "House Cleaning",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/carpet-cleaning/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/carpet-cleaning/",
+    "Status": "301",
+    "Page": "Carpet Cleaning",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/upholstery-cleaning/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/upholstery-cleaning/",
+    "Status": "301",
+    "Page": "Upholstery Cleaning",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/window-cleaning/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/window-cleaning/",
+    "Status": "301",
+    "Page": "Window Cleaning",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/end-of-construction-cleaning/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/end-of-construction-cleaning/",
+    "Status": "301",
+    "Page": "End-of-Construction Cleaning",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/tile-and-grout-cleaning/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/tile-and-grout-cleaning/",
+    "Status": "301",
+    "Page": "Tile and Grout Cleaning",
+    "target_status": "source-inventory/alias-candidate-review-required",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/hardwood-floor-cleaning/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/hardwood-floor-cleaning/",
+    "Status": "301",
+    "Page": "Hardwood Floor Cleaning",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/commercial-flooring-care/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/commercial-floor-cleaning/",
+    "Status": "301",
+    "Page": "Commercial Floor Care",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/pressure-wadhing/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/pressure-washing/",
+    "Status": "301",
+    "Page": "Pressure Washing",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/disinfection-and-sanitization/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/disinfection-and-sanitisation/",
+    "Status": "301",
+    "Page": "Disinfection and Sanitisation",
+    "target_status": "source-inventory/alias-candidate-review-required",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/pet-urine-removal/",
+    "New address": "https://www.instantcleaningexperts.com.au/services/pet-urine-removal/",
+    "Status": "301",
+    "Page": "Pet Urine and Odour Treatment",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://sydney.instantcleaningexperts.com.au/",
+    "New address": "https://www.instantcleaningexperts.com.au/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+    "Status": "301",
+    "Page": "End-of-Lease Cleaning in Sydney",
+    "target_status": "source-inventory/alias-candidate-review-required",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/resources/",
+    "New address": "https://www.instantcleaningexperts.com.au/guides/",
+    "Status": "301",
+    "Page": "Cleaning Guides",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/gallery/",
+    "New address": "https://www.instantcleaningexperts.com.au/case-studies/",
+    "Status": "301",
+    "Page": "Cleaning Case Studies",
+    "target_status": "source-inventory/no-record-in-capture",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/about-us/",
+    "New address": "https://www.instantcleaningexperts.com.au/about/",
+    "Status": "301",
+    "Page": "About Instant Cleaning Experts",
+    "target_status": "source-inventory/no-record-in-capture",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/what-makes-us-different/",
+    "New address": "https://www.instantcleaningexperts.com.au/about/",
+    "Status": "301",
+    "Page": "About Instant Cleaning Experts",
+    "target_status": "source-inventory/no-record-in-capture",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/partner-with-us/",
+    "New address": "https://www.instantcleaningexperts.com.au/about/partner-with-us/",
+    "Status": "301",
+    "Page": "Partner with Instant Cleaning Experts",
+    "target_status": "source-inventory/no-record-in-capture",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/free-quote/",
+    "New address": "https://www.instantcleaningexperts.com.au/get-a-free-quote/",
+    "Status": "301",
+    "Page": "Get a Free Cleaning Quote",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/book-now/",
+    "New address": "https://www.instantcleaningexperts.com.au/get-a-free-quote/",
+    "Status": "301",
+    "Page": "Get a Free Cleaning Quote",
+    "target_status": "source-inventory/exact-normalized-route",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://www.instantcleaningexperts.com.au/contact-us/",
+    "New address": "https://www.instantcleaningexperts.com.au/contact/",
+    "Status": "301",
+    "Page": "Contact Instant Cleaning Experts",
+    "target_status": "source-inventory/no-record-in-capture",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://sydney.instantcleaningexperts.com.au/privacy-policy.html",
+    "New address": "https://www.instantcleaningexperts.com.au/privacy-policy/",
+    "Status": "301",
+    "Page": "Privacy Policy",
+    "target_status": "source-inventory/no-record-in-capture",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  },
+  {
+    "Old address": "https://sydney.instantcleaningexperts.com.au/terms-condition.html",
+    "New address": "https://www.instantcleaningexperts.com.au/terms-and-conditions/",
+    "Status": "301",
+    "Page": "Terms and Conditions",
+    "target_status": "source-inventory/no-record-in-capture",
+    "implementation": "No redirect implemented or HTTP tested by this mapping"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "source_code": "ACT",
+    "source_rows": 121,
+    "existing_state_id": null,
+    "proposed_state_id": "act",
+    "status": "source-code-candidate;state-record-name-and-provenance-required-before-apply",
+    "apply": false
+  },
+  {
+    "source_code": "NSW",
+    "source_rows": 4607,
+    "existing_state_id": "nsw",
+    "proposed_state_id": "nsw",
+    "status": "retain-existing",
+    "apply": false
+  },
+  {
+    "source_code": "NT",
+    "source_rows": 307,
+    "existing_state_id": null,
+    "proposed_state_id": "nt",
+    "status": "source-code-candidate;state-record-name-and-provenance-required-before-apply",
+    "apply": false
+  },
+  {
+    "source_code": "OT",
+    "source_rows": 5,
+    "existing_state_id": null,
+    "proposed_state_id": null,
+    "status": "territory-category-held",
+    "apply": false
+  },
+  {
+    "source_code": "QLD",
+    "source_rows": 3250,
+    "existing_state_id": null,
+    "proposed_state_id": "qld",
+    "status": "source-code-candidate;state-record-name-and-provenance-required-before-apply",
+    "apply": false
+  },
+  {
+    "source_code": "SA",
+    "source_rows": 1895,
+    "existing_state_id": null,
+    "proposed_state_id": "sa",
+    "status": "source-code-candidate;state-record-name-and-provenance-required-before-apply",
+    "apply": false
+  },
+  {
+    "source_code": "TAS",
+    "source_rows": 777,
+    "existing_state_id": null,
+    "proposed_state_id": "tas",
+    "status": "source-code-candidate;state-record-name-and-provenance-required-before-apply",
+    "apply": false
+  },
+  {
+    "source_code": "VIC",
+    "source_rows": 2974,
+    "existing_state_id": null,
+    "proposed_state_id": "vic",
+    "status": "source-code-candidate;state-record-name-and-provenance-required-before-apply",
+    "apply": false
+  },
+  {
+    "source_code": "WA",
+    "source_rows": 1712,
+    "existing_state_id": null,
+    "proposed_state_id": "wa",
+    "status": "source-code-candidate;state-record-name-and-provenance-required-before-apply",
+    "apply": false
+  }
+]

@@ -1,7 +1,7 @@
 "use client";
 import { defaultListing, type ListingContent } from "@/lib/blocks/listing";
 
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import { useState } from "react";
 export interface ArticleCard { id: string; path: string; title: string; description: string; serviceId: string; kind: "guide" | "blog"; publishedOn: string }
 export function ArticleResults({ articles, kind, serviceId = "", copy = defaultListing(kind), serviceNames = {} }: { articles: ArticleCard[]; kind: "guide" | "blog"; serviceId?: string; copy?: ListingContent; serviceNames?: Record<string,string> }) {

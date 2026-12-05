@@ -1,0 +1,24 @@
+[
+  {
+    "source": "1-pages/058_policy-text.md",
+    "file_sha256": "33743D1F4155886E2D07AD288FC7EBF45EB5EA3B2CF264FCD4C094E665176CEE",
+    "body_sha256": "36C9FAB377CE5B393C9A6E1592F3400257F6B2CB88D807F97DB9FCBB9CE60892",
+    "body_characters": 9390,
+    "body_lines": 96,
+    "generic_body_over_limit": true,
+    "renderer": "B37 pending",
+    "contents": "Derive actual clause headings from exact supplied legal body, not only Markdown # syntax",
+    "wording": "Keep exact source including spelling; exclude wrapper note/title above separator"
+  },
+  {
+    "source": "1-pages/059_policy-text.md",
+    "file_sha256": "740A205F53FACFD223FE997823536DCBA0636BF99300AD6C185776D56C4E536C",
+    "body_sha256": "1B8F0F10DD89B217EB71DCA185B391D09E20E37855C7CEE106ED5B7F7289FC21",
+    "body_characters": 5491,
+    "body_lines": 94,
+    "generic_body_over_limit": true,
+    "renderer": "B37 pending",
+    "contents": "Derive actual clause headings from exact supplied legal body, not only Markdown # syntax",
+    "wording": "Keep exact source including spelling; exclude wrapper note/title above separator"
+  }
+]

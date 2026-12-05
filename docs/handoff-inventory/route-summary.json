@@ -1,0 +1,79 @@
+{
+  "capture_reference": "capture.json",
+  "observation_start": "2026-12-05T15:50:32.229Z",
+  "workspace_revision": 9,
+  "source_counts": {
+    "persisted": {
+      "pages": 21,
+      "blocks": 101,
+      "templates": 20
+    },
+    "effective": {
+      "pages": 21,
+      "blocks": 101,
+      "templates": 20
+    },
+    "identity_matched_services": 12,
+    "other_service_document_rows_excluded": 0,
+    "geography": {
+      "ice_states": 1,
+      "ice_regions": 0,
+      "ice_localities": 1,
+      "ice_locality_postcodes": 1,
+      "ice_locality_regions": 0,
+      "ice_business_settings": 1
+    }
+  },
+  "publication_counts": {
+    "pages": {
+      "published_snapshots": 21,
+      "unpublished_records": 0,
+      "draft_snapshot_differences": 0
+    },
+    "blocks": {
+      "published_snapshots": 70,
+      "unpublished_records": 31,
+      "draft_snapshot_differences": 0
+    },
+    "templates": {
+      "published_snapshots": 19,
+      "unpublished_records": 1,
+      "draft_snapshot_differences": 0
+    }
+  },
+  "effective_routes": 33,
+  "public_app_page_files": 12,
+  "published_article_records": 0,
+  "source_route_correspondence": {
+    "exact-normalized-route": 17,
+    "alias-candidate-review-required": 4,
+    "no-record-in-capture": 240
+  },
+  "source_page_correspondence": {
+    "exact-normalized-route": 17,
+    "alias-candidate-review-required": 4,
+    "no-record-in-capture": 40
+  },
+  "source_blog_correspondence": {
+    "no-record-in-capture": 200
+  },
+  "settings_saved": false,
+  "bootstrap_additions": {
+    "pages": [],
+    "blocks": [],
+    "templates": []
+  },
+  "indexing_code": {
+    "robots_disallow_all": "src/app/robots.ts",
+    "root_noindex_nofollow": "src/app/layout.tsx",
+    "deployment_verified": false
+  },
+  "query_fragment_surfaces": {
+    "quote_entry": "/get-a-free-quote?service=...&area=...&from=...; code validates service, only existing Sydney area label, published source paths",
+    "quote_steps": "client state/recovery, no separate review/success page route; POST /api/quote-submit always disabled 503",
+    "anchors": "Same-page fragments are not independent routes; source anchor joining belongs to H00.4",
+    "print": "No dedicated print route/file found; B19 remains pending",
+    "sitemap": "No sitemap.ts or public XML asset in checkout; B38 is content renderer, not XML generation"
+  },
+  "limitations": "Code + captured CMS publication eligibility, not hosted HTTP/redirect/404/browser acceptance. Source paths compared without trailing slash only for correlation; no canonical migration or redirect implemented."
+}

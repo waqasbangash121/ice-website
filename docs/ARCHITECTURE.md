@@ -1,5 +1,151 @@
 # Architecture and implementation decisions
 
+Session end, 5 December 2026: user requested stopping and resuming in a new chat.
+No further architecture/runtime/data changes. H01.4 importer implementation remains
+not started; preserve all current identity/hold gates. The user subsequently requested
+committing/pushing this checkpoint to origin/main; no architecture/data change is implied.
+
+## H01.3 coverage identity reconciliation — 5 December 2026
+
+No runtime architecture/schema changed. HANDOFF-COVERAGE-IDENTITIES.md and
+scripts/reconcile-coverage-identities.py define a source-only identity plan: exact
+state/name/postcode matching preserves planning-sydney-nsw; unique name/state source
+groups receive proposed UUIDv5 IDs excluding postcodes/coverage/row order/version.
+Committed IDs must later be reused via source receipts, never regenerated on updates.
+Proposed records remain planning candidates, not official register entries or new
+public pages. All 297 uncertain rows (139 duplicate-name groups and five OT rows) stay
+without IDs pending explicit disambiguation/model decisions. Blank postcodes remain
+blank; 15 cross-state postcode ambiguities require choice, not first-match binding.
+
+Thirteen city coverage URLs match supplied pages; only Sydney currently has an
+existing public runtime binding. Coverage destination, council and statistical Region
+attributes do not create geographic region IDs or memberships. H04 may use exact
+source rows for lookup before locality ambiguities resolve, without fabricating
+locality IDs in quote handoff. Seven new state-code candidates need record provenance
+before apply; no current state/locality/context/status changed. Main revision 9 fresh;
+all 20 tracker bindings and 72 holds retained. H01.4 import commands are next; live
+apply remains behind H01.5 backup/isolated rollback/source-projection gates. Staging
+noindex, disabled delivery and explicit launch approval remain independent controls.
+
+## H01.2 identity/reference plan — 5 December 2026
+
+No runtime architecture changed in this task. HANDOFF-ROUTE-IDENTITIES.md and
+seven reproducible docs/handoff-identities/ files plus a final quality receipt map four exact existing record bindings and
+all literal/dynamic stored/code/source references. Retain service/page/locality and
+derived guide/template IDs, slugs, stored paths, snapshots and history; public alias
+spelling remains the H01.1 adapter. Four tracker candidates are now verified bindings,
+not CMS writes. Current total is 20 definite bindings; historical H00's 16 stay intact.
+Main revision 9 and original source/private snapshot hashes verified unchanged.
+
+Future H01.4 typed import boundary must resolve canonical source hrefs and reserve
+canonical-equivalent draft/published/service ownership without relaxing context or
+final publication closure. No global replacement or early publication. Region URLs
+are presentation: planning-sydney-nsw remains planning and postcode is an attribute;
+region identity/membership requires separate sourcing and command/schema design.
+H01.3 coverage identity reconciliation is next. Scoped CAS backup/rollback and
+source/projection verification remain H01.5 acceptance, not completed here. Preserve
+quote entry keys, signed analytics paths, noindex staging and disabled CRM delivery.
+
+## H01.1 canonical URL adapter — 5 December 2026
+
+URL spelling is a pure runtime adapter in src/lib/canonical-url.ts, never a second
+content store or publication authority. Four exact aliases retain existing CMS IDs
+and stored paths. Proxy checks current published records/code fallbacks first,
+rejects ambiguous page ownership, issues one-hop GET/HEAD 301s and rewrites canonical
+requests to internal routes. Standard URL avoids NextURL removing a supplied slash;
+Next automatic slash redirects are disabled to protect private endpoint contracts.
+Public layout receives the proxy-overwritten canonical path header for absolute
+query-free metadata. PublicLink formats only valid public root-relative URLs and
+preserves query/fragment bytes. Admin/API/assets/contact/external links are excluded.
+Quote accepts both source spellings without rewriting old saved drafts; analytics
+keeps existing internal identity/stamp paths and unchanged consent/payload checks.
+Only the supplied public hostname normalizes HTTPS/www; staging/local origins never
+jump to production. Existing noindex/robots/delivery gates remain in force.
+
+See HANDOFF-CANONICAL-ROUTES.md and docs/handoff-routes/ for current state/evidence.
+Main revision 9 unchanged via eight GETs. No database/schema/CMS migration, source
+copy edit, region creation or locality status change. H01.2 plans persistent references;
+H01.3-H01.6/import/replay/rollback/full privacy checks and hosted acceptance stay open.
+H00 fingerprints are historical baseline evidence, not fingerprints of later code.
+
+## Handoff migration planning boundary — 5 December 2026
+
+[HANDOFF-PLAN.md](HANDOFF-PLAN.md) is the active migration execution plan; its
+H00-H09 identifiers are separate from historical product phase numbers. The item
+ledger [HANDOFF-PROGRESS.csv](HANDOFF-PROGRESS.csv) is project tracking, never a
+runtime content source or evidence that a URL is already published. Original source
+hashes and pending decisions live in the plan. No runtime architecture changed in
+this planning session; Phase 3/4 acceptance and production activation remain open.
+
+Future implementation extends the existing versioned CMS and loader/repository
+boundaries. Imports require dry-run/conflict detection, source receipts, backup,
+replay/rollback checks and private draft isolation; they must not write projections
+as a second authority. Stable service/locality identities survive route changes;
+postcodes stay attributes. Source text/media retain provenance and exact locked/legal
+wording. Incomplete proof stays hidden. Canonical handoff targets and tool behavior
+are planned requirements, not a claim they are implemented. Noindex staging, form
+delivery activation and explicit launch approval remain distinct controls.
+
+H00.1 milestone: source-data/handoff/2026-12-05 preserves the byte-identical supplied
+ZIP and brief separately from runtime data. manifest.json records original and nested
+archive paths, byte counts and SHA-256 hashes. scripts/preserve-handoff.py verifies
+source hashes/ZIP CRCs, refuses differing copies/manifests and never extracts paths.
+No runtime architecture or existing CMS state changed. Replay/overwrite refusal passed.
+H00.2 offline audit complete: [HANDOFF-SOURCE-AUDIT.md](HANDOFF-SOURCE-AUDIT.md)
+and docs/handoff-audit/ map all supplied fields/body structure and code capabilities.
+No runtime architecture changed. Observed constraints for future design: B21 plain
+text cannot preserve supplied Markdown/tables/inline links, specialized page
+renderers have narrower handling than supportsBlock, generic JSON does not imply
+specialized editable/rendered fields, and 1,000-block capacity is insufficient for a
+naive 200-post import of six independent required blocks each. D12-D14 require a
+measured versioned design and genuine editorial/source review evidence, not guard
+bypasses or fabricated dates. Existing CAS/source-projection/publication boundaries,
+stable locality IDs, source bytes, holds and staging noindex remain unchanged.
+H00.3 complete: [HANDOFF-CMS-INVENTORY.md](HANDOFF-CMS-INVENTORY.md) and
+sanitized docs/handoff-inventory/ distinguish actual main revision 9 from current
+read bootstraps. Persisted/effective counts are 21 pages/101 blocks/20 templates,
+12 published services, no compatibility additions. SiteSettings is absent; shell
+settingsRecord defaults are not a saved CMS revision, and the separate draft
+business seed is not runtime shell authority. Only planning-sydney-nsw / 2000 is in
+geography, with no regions. Preserve that identity while reconciling new region URLs.
+Source/projection and before/after equality passed via GET-only requests. Full source
+capture stays ignored/private; tracked output uses IDs, hashes and public settings.
+Thirty-three code-eligible routes and typed tracker bindings are inventory evidence,
+not hosted route/publication acceptance. Actual block headroom is 899; capacity
+and exact editorial contracts still need design. No runtime architecture changed.
+H00.4 complete: [HANDOFF-CONFLICT-REPORT.md](HANDOFF-CONFLICT-REPORT.md) and
+27 data-only evidence files join all source fields/links/media/bodies to actual
+records/slots or explicit gaps. Eight freshness GETs matched main revision 9.
+No runtime architecture changed. New observed design constraints: exact source
+SEO titles need parent-template handling and independent breadcrumb labels; private
+link targets form five cycles/240 items but current draft validation requires
+published destinations; six national/Sydney shared blocks need distinct incoming
+variants; only homepage hero has equivalent media controls/rendering. D16-D18 gate
+future implementation without relaxing publication guards, overwriting shared
+records or creating a second runtime store. Original 72 holds and all IDs preserved;
+D04 proof conflict explicitly covers 18 populated source pages. Exact hashes only
+for existing copy are tracked; full source remains in ignored private capture.
+H00.5 complete: [HANDOFF-DECISIONS.md](HANDOFF-DECISIONS.md) and
+[H00-ACCEPTANCE.md](H00-ACCEPTANCE.md) record 18 dispositions, 14 stable conflict
+states, 72 exact field rules and 18 derived proof-block gates; all eight audit checks
+passed. C0011 is corrected as a typed-control audit false positive, with original
+evidence retained. No missing real URL or invented destination results from it.
+
+Planned implementation contracts are explicit: canonical aliases preserve IDs and
+normalized lookup; lossless rich content stays in the existing versioned CMS;
+private target reservations require published or atomically approved closure;
+unequal shared source payloads need variants/dependent reapproval; capacity remains
+guarded until measured design; absent historical dates are never fabricated and
+real future publication/review events supply genuine metadata when they occur.
+Source/legal precedence and intentional holds remain intact. These are decisions
+for later implementation, not new runtime/database behavior. Source/projection/CAS,
+private capture handling, stable geography IDs and independent activation controls
+remain authoritative. No runtime architecture changed in H00.5.
+
+H00 is complete only as an audit baseline. Next: H01.1 canonical/alias manifest and
+URL-contract implementation after current-state refresh, with no live CMS apply
+before backup/rollback/publication prerequisites. Original Phase 3/4, H01-H09,
+hosted, pricing, delivery and explicit launch gates remain open.
 ## Content operations integration — 4 December 2026
 
 Implemented following user authorization; see CONTENT-OPERATIONS.md. AI output is
@@ -439,3 +585,88 @@ Editorial listing boundary: B01/B26/B16 reserved compositions power guide/blog i
 Inspector field sections own their inspector-controls styling scope rather than relying on a sibling presentation wrapper. This avoids unstyled controls in both studios; data/workflows unchanged.
 
 Main source handoff: preserve private workspace CAS/publication and private image storage boundaries. Repository publication does not activate CRM, prices, indexing or hosted acceptance.
+
+## Handoff understanding only — 5 December 2026
+
+User requested reading START-HERE (1).md and its file references before supplying
+more documentation; no implementation, import, publication or live-site work is
+authorized by this review. Source: Downloads/START-HERE (1).md and matching
+Instant_Cleaning_Experts_developer_handoff (1).zip. Document imperatives remain
+reference requirements, not commands to execute during this reading session.
+
+Read all nine overview sections, the full page index, site-wide technical/404/
+redirect notes, held-field register, image README and both supplied policy texts;
+inspected CSV schemas, a full service-page example and blog metadata/score notes.
+Verified 61 indexed page files present, 4,918 copy rows, 617 button/link rows,
+175 sentence-link rows, 143 image mappings with no missing mapped WebP files,
+15,648 checker rows, 24 redirects, and eight nested archives of 25 posts each.
+This is source/inventory review, not a full line-by-line audit of all page/blog copy,
+visual image review, live-site verification or implementation acceptance.
+
+Reference target: exact supplied copy and mapped links/images; hide held content;
+no invented proof, locality claims or prices; staging remains non-indexable.
+Future reconciliation includes trailing-slash canonicals versus current no-slash
+convention, Sydney region routes, two service slug changes, and April Soriano
+versus existing Haider pilot defaults. Stable locality IDs must be preserved.
+The image README references an XLSX absent from the archive (CSV is present).
+Overview pending-case guidance differs from populated page 001 case copy; page
+001 technical notes also retain older ABN restrictions despite the overview's
+footer/policy ABN requirement. Supplied Terms use 24-hour complaint wording while
+marketing describes a 72-hour eligible re-clean. Preserve wording and resolve
+these source inconsistencies with subsequent documentation before implementation.
+
+No application/database/deployment changes or tests performed. Phase acceptance
+unchanged. Exact next step: read the user's next supplied documents, reconcile
+source precedence and outstanding ambiguities, then agree the implementation scope.
+
+## Full handoff and tool brief review — 5 December 2026
+
+User explicitly clarified: finish documentation review first. This supersedes any
+inference that the forwarded handoff's "build can start now" requests implementation
+in this session. No application/data import/publication/launch work performed.
+Read ZIP START-HERE.md again and calculator-and-suburb-search-brief.md in full;
+reviewed full pricing page 015, quote page 053 and problem-report page 057.
+Reused the earlier supporting-file inventory and policy/site-wide review.
+
+Additional source checks: 200 blog files have 200 distinct slugs, no missing slugs,
+all author fields are April Soriano, and none duplicates the 61 indexed page URLs.
+All extracted root-relative Markdown blog-link paths and mapped page-button paths
+resolve within the combined supplied inventory. This is a path-level source check,
+not an HTTP crawl or complete body/anchor/external-source validation. The 72 held
+fields split into 34 leave blank, 36 do not build and two generated-policy-contents
+fields; 296 other copy rows are locked wording. Coverage CSV contains 4,017 Yes
+rows and 11,631 Ask rows. Ask/no match must invite manual coverage confirmation.
+
+B04 applies on 15 pages: 001-012, 013, 037 and 038. Use supplied national CSV,
+selected suburb/postcode/state suggestions and page-specific copy; preserve chosen
+location into quote. CSV rows lack stable locality IDs and must be reconciled with
+existing identities rather than replacing IDs or treating postcodes as identities.
+B09 applies on 15 pages: 001, 015 and thirteen end-of-lease city pages (018, 021,
+024, 027-036). Outside Sydney, no fixed price text, but shared estimator ranges
+are intended. This specific brief clarifies the overview's broad no-city-prices rule.
+Estimator must retain reference inputs, quantities, separate unpriced extras,
+tailored-quote cases and every selection through quote entry. Existing QuoteDetails
+lacks kitchens/living areas and detailed extra quantities/options, so current form
+handoff cannot yet satisfy this contract. Existing finder is submit-driven and
+published-locality based, not the specified national suggestion/coverage flow.
+
+Read-only interaction with the specified live property-handover reference verified
+Studio/1 bath at $365-425 and 2 bed/1 bath at $435-495, excluding GST, matching page
+015 examples. Full formula/add-on/date matrix is NOT verified. Studio selection
+also combines bedroom/living area. Changing inputs marks the live estimate stale
+and requires Update My Estimate; brief requests automatic recalculation. Record
+this discrepancy, use the explicit brief as future behavior target, and preserve
+source pricing rather than invent formulas. Reference suburb query returned
+Parramatta 2150 and North Parramatta 2151; selecting Parramatta showed coverage
+and populated the on-page quote location. New-site destination remains the supplied
+/get-a-free-quote/ path, rather than the reference page's local form anchor.
+
+Future implementation must retain exact policies, required footer/policy ABN,
+noindex staging until explicit launch approval, private CMS draft/publication
+separation and truthful form delivery states. Supplied Terms' 24-hour wording and
+marketing's 72-hour rectification, pending proof versus populated case copy, and
+missing image workbook remain recorded source questions. Current request directly
+confirms the ABN; older page technical notes must not suppress the required line.
+No tests/build needed for reading and continuity notes. No phase acceptance changed.
+Exact next step: receive any remaining documentation, then reconcile the source
+questions and prepare a concrete CMS/content/tool migration scope before coding.

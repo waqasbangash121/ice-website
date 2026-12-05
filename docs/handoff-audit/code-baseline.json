@@ -1,0 +1,162 @@
+[
+  {
+    "path": "src/lib/blocks/schema.ts",
+    "sha256": "A446795BA132619C5C90DD5CDBE5B2E2D4DFFAAEC6EF04C0C86B31EA4D9CB75A"
+  },
+  {
+    "path": "src/lib/blocks/structured.ts",
+    "sha256": "9D2EFD1B2701416D08FB66727BE81F62F026300D6C6C3DA6C77D7831A36E9C68"
+  },
+  {
+    "path": "src/lib/blocks/editorial.ts",
+    "sha256": "AF46AC36B83D3603E026AA4CCEF699EBC421B68EC524C50F9B2E04AA123291B9"
+  },
+  {
+    "path": "src/lib/blocks/presentation.ts",
+    "sha256": "8ACB7BFD5C4A64620D2D76050AC5A08A9C17E7CBE6EEA65CD7DFEFA5DF81744C"
+  },
+  {
+    "path": "src/lib/blocks/listing.ts",
+    "sha256": "36CD7E08004A405FC3267F4A8F2BEB5A2734F6CEDF27E11E8228E02C3C311547"
+  },
+  {
+    "path": "src/lib/blocks/store.ts",
+    "sha256": "AB104D963286C535321C8BB57C6E416E07A5348FE18CCF1947683FACABD20932"
+  },
+  {
+    "path": "src/lib/blocks/commands.ts",
+    "sha256": "A5D4A954E42EE1350F6CEA37189F44021FEE8CE4659B1121E1EFE71A2838F7D9"
+  },
+  {
+    "path": "src/lib/blocks/draft-import.ts",
+    "sha256": "6297C076374820DAC3DAC394B6D185581242E2F39AC1E5419E6C1AAB3F03D6F0"
+  },
+  {
+    "path": "src/lib/blocks/public.ts",
+    "sha256": "72A05AB14E1F1B11146C31B9AA9F2CE243B4FD60BABFC998B4D6F54AE2E4B663"
+  },
+  {
+    "path": "src/lib/blocks/template-catalogue.ts",
+    "sha256": "4223872309B6A07FAF798D20816C0F74DD781CD42DD663613AD5ACE20AF61FFA"
+  },
+  {
+    "path": "src/lib/blocks/builder-model.ts",
+    "sha256": "4D96AEA50C6501EF237448A2F12A588736BACA25CE2681743BF94A3A698B440A"
+  },
+  {
+    "path": "src/lib/geography/model.ts",
+    "sha256": "2D084D57BF92F76A3AE564D976D531C770D0EC31CD627A26F450481ECD20B778"
+  },
+  {
+    "path": "src/lib/quote/schema.ts",
+    "sha256": "599ED8C0D3FC03D5FD3C46F8402F8DB2C9B9300F0CBD4F442E79AAA3F7F844A3"
+  },
+  {
+    "path": "src/lib/supabase/storage.ts",
+    "sha256": "0805AA604894D50CB57A6958E38FBC0D76BC8D3541CA11923FDA50AC35746D02"
+  },
+  {
+    "path": "src/components/admin/resource-builder.tsx",
+    "sha256": "D4267409377572F7B3DC33CD8929E6D5EC67316D4BDF9D7775E2CE05739EECBA"
+  },
+  {
+    "path": "src/components/admin/page-builder.tsx",
+    "sha256": "D28D9A22DB2543E3F7C581B6E4D64B8185A03E681C35EA8595EB59E3E26FF5DF"
+  },
+  {
+    "path": "src/components/admin/catalogue-fields.tsx",
+    "sha256": "E73C94BEECD5C190636127C8B1E30B33DCCA4FF122C23235066ACAF68D1B0436"
+  },
+  {
+    "path": "src/components/admin/editorial-fields.tsx",
+    "sha256": "B50486C733203FD06F1BA717204AB3928BDCD0F4A7253A1C57A5CBD87A291B56"
+  },
+  {
+    "path": "src/components/admin/structured-fields.tsx",
+    "sha256": "73C243DC3B2D8B1ED10B3D9529AEE7D7875CD4FB98F323C6C27B9080E2A30367"
+  },
+  {
+    "path": "src/components/admin/presentation-fields.tsx",
+    "sha256": "0C019DE55429380EF0CF3791CAD80B568655BBB5665402B19E9E6D5E4FB90BFF"
+  },
+  {
+    "path": "src/components/admin/finder-fields.tsx",
+    "sha256": "E3C604FF9820B2884659B8101DB5A988649067E9CD59F3FCF04A45ABFB71029E"
+  },
+  {
+    "path": "src/components/admin/listing-fields.tsx",
+    "sha256": "A3EA671F5F6BCD748E51A709FA1A604D475D3F2AFD894209C316AD8B95BB9103"
+  },
+  {
+    "path": "src/components/content/block-renderer.tsx",
+    "sha256": "490D17D3AC5B6C8D6530B3E3F2D04DE375E66EA4AC45CEFAC279C54E8F1CFCE9"
+  },
+  {
+    "path": "src/components/content/editorial-page.tsx",
+    "sha256": "B43677FF8AD5C0F7F5E34FEA223D6BB1907AC16AA51D815DDEC247A9E125E2ED"
+  },
+  {
+    "path": "src/components/content/structured-block.tsx",
+    "sha256": "78B7AEF2A21A1FFB1C1464EB87549C30B0539D33E15C857735C9AD73330C4C8B"
+  },
+  {
+    "path": "src/components/content/article-results.tsx",
+    "sha256": "B6FE5496E96092AE61A247892D8CE8058C961DF06456ACF2BEB2B076CE94471A"
+  },
+  {
+    "path": "src/components/content/location-finder.tsx",
+    "sha256": "BECE7D1F236ACA3A983F39DC10FC9F436125C4402AE5C63075ACB19FD5E83A15"
+  },
+  {
+    "path": "src/components/content/service-catalogue.tsx",
+    "sha256": "537AAB8941B9472369FE929EE47AF43C9484F5A4CC78A59CAC61101BA95C3F6A"
+  },
+  {
+    "path": "src/components/content/location-page.tsx",
+    "sha256": "EB1AE6C3E047DF496E403A265E32F97ADACFD209E2274861A33005F4F98DBA5F"
+  },
+  {
+    "path": "src/components/content/services-directory.tsx",
+    "sha256": "8F0917236721DCE8226DD3322599E31D00DEBB61A711394FCD47464AB2307560"
+  },
+  {
+    "path": "src/components/content/editorial-listing.tsx",
+    "sha256": "B58DB8FF1AE9994D113782AD4632DD2F371CE078955C7B87D9365BC54142BF15"
+  },
+  {
+    "path": "src/config/block-contracts.json",
+    "sha256": "B2BD163BD1D7B745ABC75D27B754C520143667B86698369D5AF1D32D880CFEA3"
+  },
+  {
+    "path": "scripts/audit-handoff.py",
+    "sha256": "D91270AED1FEDBBA7AC87BA7594B9721D258F23A79F1306DAEDA7DFB4C190FAB"
+  },
+  {
+    "path": "scripts/verify-handoff-capabilities.mts",
+    "sha256": "A1D394102940AEE6142FA36096CAA62206A50B309FC6B1397F90E17292963D5D"
+  },
+  {
+    "path": "src/lib/site-settings/schema.ts",
+    "sha256": "CDA38F274C0D45405643B796D181797EB064844BAF64325E94BA4BFCF2D23AD7"
+  },
+  {
+    "path": "src/components/admin/site-settings-editor.tsx",
+    "sha256": "D46A2AC403E485B39737F6A967CBBAE989B43369D83EA61ABBE26C2AD4B294BA"
+  },
+  {
+    "path": "src/components/layout/site-shell.tsx",
+    "sha256": "6212636A731C05A1A686A656277F2360FC00833E5B709C77A7E35BFD8521D92D"
+  },
+  {
+    "path": "src/components/layout/mobile-navigation.tsx",
+    "sha256": "2A097C0D87C052221EE3318FC97D0C307B51FC29E4B38EB952A786FFB199FBDD"
+  },
+  {
+    "path": "src/components/layout/breadcrumbs.tsx",
+    "sha256": "CF247C55C529CA23E6B8659BD2EA7317E7C87AE3538B1491CAB964B50C5D9EC7"
+  },
+  {
+    "path": "src/app/not-found.tsx",
+    "sha256": "E93B8814D14CF6260F0142828FD04BB93016D9F84824D05907E34921E7CC8E3B"
+  }
+]

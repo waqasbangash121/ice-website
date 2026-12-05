@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import type { ReactNode } from "react";
 import { defaultSiteSettings, type SiteSettings } from "@/lib/site-settings/schema";
 import { Brand } from "./brand";

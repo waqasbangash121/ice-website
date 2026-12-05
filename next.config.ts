@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Publication-gated proxy handles public slashes; private endpoints stay unchanged.
+  skipTrailingSlashRedirect: true,
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "timezone": "Asia/Karachi",
+  "status": "H00-audit-accepted",
+  "h00_complete": true,
+  "scope": "Source preservation, original-body/field audit, actual captured CMS inventory, full mapping and explicit dispositions only. Implementation/publication/hosted acceptance is not completed.",
+  "checks": [
+    {
+      "id": "A01",
+      "requirement": "Immutable supplied sources, versions and all archive paths/hashes",
+      "status": "pass",
+      "evidence": "source-data/handoff/2026-12-05/manifest.json",
+      "metrics": {
+        "source_files": 2,
+        "recursive_entries": 379,
+        "crc_and_hashes": true
+      }
+    },
+    {
+      "id": "A02",
+      "requirement": "Complete original field/body inspection and source capability trace",
+      "status": "pass",
+      "evidence": "docs/HANDOFF-SOURCE-AUDIT.md",
+      "metrics": {
+        "fields": 4918,
+        "blogs": 200,
+        "locked_rows": 296,
+        "body_lines": 26900
+      }
+    },
+    {
+      "id": "A03",
+      "requirement": "Actual persisted/public/draft state and route ownership separated from bootstraps",
+      "status": "pass",
+      "evidence": "docs/HANDOFF-CMS-INVENTORY.md",
+      "metrics": {
+        "revision": 9,
+        "pages": 21,
+        "blocks": 101,
+        "templates": 20,
+        "services": 12,
+        "types": 44,
+        "projection_equality": true,
+        "compatibility_additions": 0,
+        "settings_saved": false,
+        "private_capture_ignored": true
+      }
+    },
+    {
+      "id": "A04",
+      "requirement": "Full field/link/image/body/route join and explicit gaps/collisions",
+      "status": "pass",
+      "evidence": "docs/HANDOFF-CONFLICT-REPORT.md",
+      "metrics": {
+        "items": 261,
+        "fields": 4918,
+        "block_slot_joins": 633,
+        "buttons": 617,
+        "sentence_links": 175,
+        "images": 143,
+        "required_images": 137,
+        "optimized_assets": 46,
+        "blogs": 200,
+        "blog_links": 4806,
+        "policies": 2,
+        "redirects": 24,
+        "coverage_rows": 15648,
+        "blog_metadata_fields": 2000
+      }
+    },
+    {
+      "id": "A05",
+      "requirement": "Every decision/conflict has affected scope, disposition, evidence and later gate",
+      "status": "pass",
+      "evidence": "docs/handoff-decisions/decisions.json",
+      "metrics": {
+        "decisions": 18,
+        "conflicts": 14,
+        "items": 261,
+        "implementation_claimed": false
+      }
+    },
+    {
+      "id": "A06",
+      "requirement": "Original per-field rules and derived proof gates preserve exact source holds",
+      "status": "pass",
+      "evidence": "docs/handoff-decisions/field-hold-dispositions.csv",
+      "metrics": {
+        "original_fields": 72,
+        "leave_blank": 34,
+        "do_not_build": 36,
+        "generate_policy_contents": 2,
+        "derived_proof_blocks": 18
+      }
+    },
+    {
+      "id": "A07",
+      "requirement": "Audit classification exception corrected without inventing destinations",
+      "status": "pass",
+      "evidence": "docs/handoff-decisions/link-target-dispositions.json",
+      "metrics": {
+        "corrected_widget_rows": 40,
+        "affected_pages": 22,
+        "real_missing_source_urls": 0,
+        "conflict_id": "C0011",
+        "historical_artifacts_retained": true
+      }
+    },
+    {
+      "id": "A08",
+      "requirement": "Missing facts are isolated under named gates, not inferred approvals",
+      "status": "pass",
+      "evidence": "docs/handoff-decisions/decisions.json",
+      "metrics": {
+        "real_pricing_gate": "D07/H05",
+        "delivery_gate": "D10/H08-H09",
+        "legal_review": "D05/H08-H09",
+        "proof": "D04/H06",
+        "launch_approval_recorded": false,
+        "staging_indexing_enabled": false,
+        "imports": 0
+      }
+    }
+  ],
+  "baseline_revision": 9,
+  "capture_window": {
+    "start": "2026-12-05T15:50:32.229Z",
+    "end": "2026-12-05T15:50:40.528Z"
+  },
+  "last_live_freshness": "2026-12-05T16:04:15.428Z",
+  "later_gates_retained": [
+    {
+      "id": "D01",
+      "status": "implementation-gated",
+      "gate": "H01 route migration; H08 crawl; H09 explicit launch gate"
+    },
+    {
+      "id": "D02",
+      "status": "settled-source-rule",
+      "gate": "H02 editable byline; H07 migration review"
+    },
+    {
+      "id": "D03",
+      "status": "settled-source-rule",
+      "gate": "H06 shell/policy checks"
+    },
+    {
+      "id": "D04",
+      "status": "content-provenance-held",
+      "gate": "H02 evidence/visibility; H06 proof publication; H09 release exception review"
+    },
+    {
+      "id": "D05",
+      "status": "owner-review-held",
+      "gate": "H08 policy/process review; H09 mandatory owner release review"
+    },
+    {
+      "id": "D06",
+      "status": "settled-source-rule",
+      "gate": "H05 behavior acceptance"
+    },
+    {
+      "id": "D07",
+      "status": "pricing-verification-held",
+      "gate": "H05 full matrix/price version; H06 fixed-copy checks; H09 launch"
+    },
+    {
+      "id": "D08",
+      "status": "metadata-provenance-held",
+      "gate": "H02 media metadata/slots; H06 visual/proof checks"
+    },
+    {
+      "id": "D09",
+      "status": "content-and-omission-rules",
+      "gate": "H02 visibility contracts; H06 per-field rollout; H09 release inventory"
+    },
+    {
+      "id": "D10",
+      "status": "activation-held",
+      "gate": "H08 delivery/storage acceptance; H09 hosted receipts and authorization"
+    },
+    {
+      "id": "D11",
+      "status": "identity-and-timezone-gated",
+      "gate": "H01 identity reconciliation; H04 national lookup; H05 operational date rules"
+    },
+    {
+      "id": "D12",
+      "status": "implementation-gated",
+      "gate": "H01 import preflight; H02 data/editor contracts; H07 full batch apply"
+    },
+    {
+      "id": "D13",
+      "status": "implementation-gated",
+      "gate": "H02 editor/schema/renderer round trips; H06/H07 exact-copy verification"
+    },
+    {
+      "id": "D14",
+      "status": "publication-evidence-gated",
+      "gate": "H02 date/review model; H07 publication"
+    },
+    {
+      "id": "D15",
+      "status": "implementation-gated",
+      "gate": "H06 shell migration/workflow"
+    },
+    {
+      "id": "D16",
+      "status": "implementation-gated",
+      "gate": "H02 rendering; H06/H07 exact output/anchors"
+    },
+    {
+      "id": "D17",
+      "status": "implementation-gated",
+      "gate": "H01 import/publication; H08 crawl"
+    },
+    {
+      "id": "D18",
+      "status": "implementation-gated",
+      "gate": "H01 isolation; H02 variants/scope dependencies"
+    }
+  ],
+  "h01_status": "not-started",
+  "launch_authorized": false,
+  "delivery_authorized": false,
+  "content_imported": false,
+  "next_task": "H01.1: refresh current state, prepare before/after canonical/alias manifest and implement supplied URL contract with preserved IDs/private snapshots; no live apply before backup/rollback/publication checks."
+}

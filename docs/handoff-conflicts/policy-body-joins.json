@@ -1,0 +1,164 @@
+[
+  {
+    "item_id": "page-058",
+    "source": "1-pages/058_policy-text.md",
+    "file_sha256": "33743D1F4155886E2D07AD288FC7EBF45EB5EA3B2CF264FCD4C094E665176CEE",
+    "body_sha256": "36C9FAB377CE5B393C9A6E1592F3400257F6B2CB88D807F97DB9FCBB9CE60892",
+    "body_characters": 9390,
+    "exclude_wrapper_above_separator": true,
+    "existing_page_candidate": "",
+    "required_block": "B37",
+    "generic_2500_budget_exceeded": true,
+    "clause_heading_candidates": [
+      {
+        "line": 2,
+        "text": "PURPOSE"
+      },
+      {
+        "line": 6,
+        "text": "SCOPE"
+      },
+      {
+        "line": 10,
+        "text": "RESPONSIBILITY"
+      },
+      {
+        "line": 12,
+        "text": "1. Privacy Act"
+      },
+      {
+        "line": 20,
+        "text": "2. Exemptions"
+      },
+      {
+        "line": 24,
+        "text": "3. How We Collect, Hold, Use and Disclose Personal Information"
+      },
+      {
+        "line": 26,
+        "text": "3.1 Collection"
+      },
+      {
+        "line": 30,
+        "text": "3.2 Storage"
+      },
+      {
+        "line": 38,
+        "text": "3.3 Use and Disclosure"
+      },
+      {
+        "line": 44,
+        "text": "4. Access to Personal Information"
+      },
+      {
+        "line": 50,
+        "text": "5. Kinds of Personal Information We Hold"
+      },
+      {
+        "line": 54,
+        "text": "6. Disclosure of Personal Information to Other Organisations"
+      },
+      {
+        "line": 58,
+        "text": "7. Online Privacy"
+      },
+      {
+        "line": 62,
+        "text": "7.1. Automatic Server Logs"
+      },
+      {
+        "line": 68,
+        "text": "7.2. Cookies"
+      },
+      {
+        "line": 72,
+        "text": "7.3. Email and Message Forms"
+      },
+      {
+        "line": 76,
+        "text": "7.4. Storage and Transmission of Personal Information Online"
+      },
+      {
+        "line": 82,
+        "text": "7.5. Other Online Services"
+      },
+      {
+        "line": 86,
+        "text": "8. Changes"
+      },
+      {
+        "line": 90,
+        "text": "9. Complaints"
+      },
+      {
+        "line": 94,
+        "text": "10. Further Information"
+      }
+    ],
+    "contents_gate": "Generate ordered clause anchors from exact body; confirm hierarchy, omit wrapper and never rewrite clauses",
+    "body_has_abn": false,
+    "identity_line_rule": "D03 identity/ABN line outside unchanged supplied clauses",
+    "dangling_here_reference": false
+  },
+  {
+    "item_id": "page-059",
+    "source": "1-pages/059_policy-text.md",
+    "file_sha256": "740A205F53FACFD223FE997823536DCBA0636BF99300AD6C185776D56C4E536C",
+    "body_sha256": "1B8F0F10DD89B217EB71DCA185B391D09E20E37855C7CEE106ED5B7F7289FC21",
+    "body_characters": 5491,
+    "exclude_wrapper_above_separator": true,
+    "existing_page_candidate": "",
+    "required_block": "B37",
+    "generic_2500_budget_exceeded": true,
+    "clause_heading_candidates": [
+      {
+        "line": 2,
+        "text": "Terms and Conditions"
+      },
+      {
+        "line": 6,
+        "text": "Interpretation"
+      },
+      {
+        "line": 32,
+        "text": "Inappropriate Behaviour"
+      },
+      {
+        "line": 38,
+        "text": "Pricing"
+      },
+      {
+        "line": 56,
+        "text": "Access"
+      },
+      {
+        "line": 64,
+        "text": "Job Postponements"
+      },
+      {
+        "line": 68,
+        "text": "Cancellations / Refunds"
+      },
+      {
+        "line": 78,
+        "text": "Payment"
+      },
+      {
+        "line": 82,
+        "text": "Bond Return Guarantee"
+      },
+      {
+        "line": 86,
+        "text": "Claims"
+      },
+      {
+        "line": 90,
+        "text": "Complaints"
+      }
+    ],
+    "contents_gate": "Generate ordered clause anchors from exact body; confirm hierarchy, omit wrapper and never rewrite clauses",
+    "body_has_abn": false,
+    "identity_line_rule": "D03 identity/ABN line outside unchanged supplied clauses",
+    "dangling_here_reference": true
+  }
+]

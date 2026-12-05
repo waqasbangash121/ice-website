@@ -1,0 +1,205 @@
+[
+  {
+    "item_id": "page-039",
+    "source_labels": [
+      "Kitchen checklist: benches, sink and cupboards",
+      "Oven and rangehood checklist: racks to filters",
+      "Bathroom, toilet and laundry cleaning checklist",
+      "Bedroom checklist: wardrobes, doors, skirtings",
+      "Living area and hallway checklist: glass, floors",
+      "Extras checklist: carpets, walls, blinds, more"
+    ],
+    "source_label_count": 6,
+    "candidate_subsections": [
+      {
+        "block": "B19",
+        "field": "Group 1 label",
+        "text": "Kitchen: benches, sink and cupboards"
+      },
+      {
+        "block": "B19",
+        "field": "Group 2 label",
+        "text": "Oven and rangehood: racks to filters"
+      },
+      {
+        "block": "B19",
+        "field": "Group 3 label",
+        "text": "Bathrooms, toilets and the laundry tub"
+      },
+      {
+        "block": "B19",
+        "field": "Group 4 label",
+        "text": "Bedrooms: wardrobes, doors, skirtings"
+      },
+      {
+        "block": "B19",
+        "field": "Group 5 label",
+        "text": "Living areas and hallway: glass, floors"
+      }
+    ],
+    "rule": "Keep authored labels/order; explicit anchors target body subheadings or checklist groups and extras. Generated block-level contents are not equivalent.",
+    "extra_target_note": "page-039 sixth contents label targets the B07 extras section after five B19 room groups"
+  },
+  {
+    "item_id": "page-040",
+    "source_labels": [
+      "Kitchen task list: benches, stovetop and sink",
+      "Bathroom task list: toilets, vanities, showers",
+      "Bedrooms and living rooms: dust, vacuum and mop",
+      "Touchpoints: switches, handles and skirtings",
+      "On rotation: oven, rangehood, windows and more",
+      "Extras: carpets, blinds, fridge, balcony, more"
+    ],
+    "source_label_count": 6,
+    "candidate_subsections": [
+      {
+        "block": "B19",
+        "field": "Group 1 label",
+        "text": "Kitchen: benches, stovetop and the sink"
+      },
+      {
+        "block": "B19",
+        "field": "Group 2 label",
+        "text": "Bathrooms: toilets, vanities, showers"
+      },
+      {
+        "block": "B19",
+        "field": "Group 3 label",
+        "text": "Bedrooms and living rooms: the basics"
+      },
+      {
+        "block": "B19",
+        "field": "Group 4 label",
+        "text": "Touchpoints: switches, handles, edges"
+      },
+      {
+        "block": "B19",
+        "field": "Group 5 label",
+        "text": "On rotation: the deeper cleaning jobs"
+      }
+    ],
+    "rule": "Keep authored labels/order; explicit anchors target body subheadings or checklist groups and extras. Generated block-level contents are not equivalent.",
+    "extra_target_note": "Use source ordered body sections; do not retitle them from contents labels"
+  },
+  {
+    "item_id": "page-041",
+    "source_labels": [
+      "Dust and debris: floors, walls, the ceilings",
+      "Windows and sills: stickers, paint and residue",
+      "Spot cleaning: paint, grout and adhesive marks",
+      "Floors, kitchens and bathrooms: the wet work",
+      "Fixtures: skirtings, light switches, fittings",
+      "On request and extras: garage, carpets, more"
+    ],
+    "source_label_count": 6,
+    "candidate_subsections": [
+      {
+        "block": "B19",
+        "field": "Group 1 label",
+        "text": "Dust and debris, from the ceiling down"
+      },
+      {
+        "block": "B19",
+        "field": "Group 2 label",
+        "text": "Windows and sills, detailed properly"
+      },
+      {
+        "block": "B19",
+        "field": "Group 3 label",
+        "text": "Spot cleaning: paint, grout, adhesive"
+      },
+      {
+        "block": "B19",
+        "field": "Group 4 label",
+        "text": "Floors, the kitchen and the bathrooms"
+      },
+      {
+        "block": "B19",
+        "field": "Group 5 label",
+        "text": "Fixtures: skirtings, switches, fittings"
+      }
+    ],
+    "rule": "Keep authored labels/order; explicit anchors target body subheadings or checklist groups and extras. Generated block-level contents are not equivalent.",
+    "extra_target_note": "Use source ordered body sections; do not retitle them from contents labels"
+  },
+  {
+    "item_id": "page-044",
+    "source_labels": [
+      "Step one: empty the property, one room at a time",
+      "Step two: tell us what the quote should cover",
+      "Step three: pick a date between truck and agent",
+      "Step four: the night before, a short checklist"
+    ],
+    "source_label_count": 4,
+    "candidate_subsections": [
+      {
+        "block": "B21",
+        "field": "Subheading 1",
+        "text": "Empty the House Before the Bond Clean, and Yes, That Means the Couch"
+      },
+      {
+        "block": "B21",
+        "field": "Subheading 2",
+        "text": "Tell Us the Truth About the Place: Carpets, Pets, Grease and Clutter"
+      },
+      {
+        "block": "B21",
+        "field": "Subheading 3",
+        "text": "Book the Clean for the Gap Between the Removalist and the Inspection"
+      },
+      {
+        "block": "B21",
+        "field": "Subheading 4",
+        "text": "The Night Before the End of Lease Cleaners Arrive: A Short To-Do List"
+      }
+    ],
+    "rule": "Keep authored labels/order; explicit anchors target body subheadings or checklist groups and extras. Generated block-level contents are not equivalent.",
+    "extra_target_note": "Use source ordered body sections; do not retitle them from contents labels"
+  },
+  {
+    "item_id": "page-045",
+    "source_labels": [
+      "First: walk the property with your own report",
+      "Second: photograph every room, top to bottom",
+      "Third: lock up, stay out, hand back the keys",
+      "If the agent flags something: the 72-hour window"
+    ],
+    "source_label_count": 4,
+    "candidate_subsections": [
+      {
+        "block": "B21",
+        "field": "Subheading 1",
+        "text": "Rental Inspection After Cleaning: Do Your Own Walk-Through First Up"
+      },
+      {
+        "block": "B21",
+        "field": "Subheading 2",
+        "text": "Photograph Everything, Even the Boring Bits, Before You Lock the Door"
+      },
+      {
+        "block": "B21",
+        "field": "Subheading 3",
+        "text": "Handover After Bond Cleaning: Keep the Place Empty and Return the Keys"
+      },
+      {
+        "block": "B21",
+        "field": "Subheading 4",
+        "text": "If the Agent Flags an Included Item: How to Raise It Within 72 Hours"
+      }
+    ],
+    "rule": "Keep authored labels/order; explicit anchors target body subheadings or checklist groups and extras. Generated block-level contents are not equivalent.",
+    "extra_target_note": "Use source ordered body sections; do not retitle them from contents labels"
+  },
+  {
+    "item_id": "page-060",
+    "source_labels": [
+      "Accessible booking: quotes by phone or email",
+      "Accessibility feedback: report a website barrier",
+      "Review status: what has and has not been tested"
+    ],
+    "source_label_count": 3,
+    "candidate_subsections": [],
+    "rule": "Keep authored labels/order; explicit anchors target body subheadings or checklist groups and extras. Generated block-level contents are not equivalent.",
+    "extra_target_note": "Use source ordered body sections; do not retitle them from contents labels"
+  }
+]

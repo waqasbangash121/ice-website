@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-05T17:23:45.946Z",
+  "current_paths": 33,
+  "supplied_paths": 261,
+  "current_and_missing_http_checks": 273,
+  "aliases": 4,
+  "checks": [
+    "canonical 200 and legacy one-hop 301",
+    "absolute canonical metadata and noindex",
+    "query/repeated/print preservation",
+    "HEAD",
+    "private and missing 404",
+    "alias collision fails closed",
+    "admin/API/robots exclusions",
+    "legacy and canonical quote save/resume with stable locality ID",
+    "CRM delivery disabled",
+    "original private snapshot unchanged"
+  ],
+  "fixture": "disposable local copy of captured state; no database reads/writes",
+  "hosted_acceptance": false
+}

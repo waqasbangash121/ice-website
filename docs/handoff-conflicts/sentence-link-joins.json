@@ -1,0 +1,4048 @@
+[
+  {
+    "row_id": "sentence-001",
+    "item_id": "page-001",
+    "source": "1-pages/001_services_end-of-lease-cleaning.md",
+    "source_line": 236,
+    "block": "B02",
+    "field": "Fact 2 explanation",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "383DAD44C48D55ED7706C655C4F19987B471CD59828048F959523EC7D11E744B",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-002",
+    "item_id": "page-001",
+    "source": "1-pages/001_services_end-of-lease-cleaning.md",
+    "source_line": 237,
+    "block": "B16",
+    "field": "Link 4 anchor label",
+    "anchor": "Carpet cleaning for bedrooms and living rooms",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "FDCB931DAC0995E8432CC6A7CE727895A9192DD8B6B7ED831503E1B33A16EF28",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-011",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-003",
+    "item_id": "page-002",
+    "source": "1-pages/002_services_house-cleaning.md",
+    "source_line": 208,
+    "block": "B15",
+    "field": "Answer 2",
+    "anchor": "end-of-lease clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "29EB4DA12816B73CCB123F3A7A96BECAB01011C12421C5267E520594957B6E7A",
+    "anchor_offsets": [
+      113
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-004",
+    "item_id": "page-002",
+    "source": "1-pages/002_services_house-cleaning.md",
+    "source_line": 209,
+    "block": "B16",
+    "field": "Link 4 anchor label",
+    "anchor": "End-of-lease cleaning for your rental handover",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D10BAD119CC02C45F4562308E63A7627E59BDC0258C2A46877C3A93C116F5A62",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-020",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-005",
+    "item_id": "page-002",
+    "source": "1-pages/002_services_house-cleaning.md",
+    "source_line": 210,
+    "block": "B02",
+    "field": "Fact 3 explanation",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "BF7CEF669E37DD75DB208D36C8B07B57AD5606B0EF3A5896607451CB7895FEFF",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-006",
+    "item_id": "page-002",
+    "source": "1-pages/002_services_house-cleaning.md",
+    "source_line": 211,
+    "block": "B16",
+    "field": "Link 3 anchor label",
+    "anchor": "Carpet cleaning for bedrooms and living rooms",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "FDCB931DAC0995E8432CC6A7CE727895A9192DD8B6B7ED831503E1B33A16EF28",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-019",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-007",
+    "item_id": "page-002",
+    "source": "1-pages/002_services_house-cleaning.md",
+    "source_line": 212,
+    "block": "B15",
+    "field": "Answer 2",
+    "anchor": "Builders cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "29EB4DA12816B73CCB123F3A7A96BECAB01011C12421C5267E520594957B6E7A",
+    "anchor_offsets": [
+      208
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-008",
+    "item_id": "page-003",
+    "source": "1-pages/003_services_carpet-cleaning.md",
+    "source_line": 205,
+    "block": "B15",
+    "field": "Answer 5",
+    "anchor": "end-of-lease clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "FD786C922C52FAB029C5AE98EB832F239006CCDBCA6F19807807329C18EA7781",
+    "anchor_offsets": [
+      138
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-009",
+    "item_id": "page-003",
+    "source": "1-pages/003_services_carpet-cleaning.md",
+    "source_line": 206,
+    "block": "B16",
+    "field": "Link 4 anchor label",
+    "anchor": "End-of-lease cleaning for your rental handover",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D10BAD119CC02C45F4562308E63A7627E59BDC0258C2A46877C3A93C116F5A62",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-029",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-010",
+    "item_id": "page-003",
+    "source": "1-pages/003_services_carpet-cleaning.md",
+    "source_line": 207,
+    "block": "B15",
+    "field": "Answer 2",
+    "anchor": "after builders cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "0DEB9C454C6D4CC766F6B2C8B2DC5A516BB100632C6660638E46A595F2DB9B45",
+    "anchor_offsets": [
+      229
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-011",
+    "item_id": "page-004",
+    "source": "1-pages/004_services_upholstery-cleaning.md",
+    "source_line": 205,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Carpet cleaning for bedrooms and living rooms",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "FDCB931DAC0995E8432CC6A7CE727895A9192DD8B6B7ED831503E1B33A16EF28",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-035",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-012",
+    "item_id": "page-004",
+    "source": "1-pages/004_services_upholstery-cleaning.md",
+    "source_line": 206,
+    "block": "B16",
+    "field": "Link 3 anchor label",
+    "anchor": "House cleaning on a weekly or fortnightly plan",
+    "destination": "/services/house-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "11C7BE78FA49040541570601F7A48376F855A32DB460DACFD71F047BB583AFD0",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-037",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-013",
+    "item_id": "page-004",
+    "source": "1-pages/004_services_upholstery-cleaning.md",
+    "source_line": 207,
+    "block": "B13",
+    "field": "Review introduction",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "47531F95BF422D9CB43530698AE68F2A67D8BF17B867C37AE9D6A534DE6D5F41",
+    "anchor_offsets": [
+      11
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-014",
+    "item_id": "page-005",
+    "source": "1-pages/005_services_window-cleaning.md",
+    "source_line": 205,
+    "block": "B15",
+    "field": "Answer 5",
+    "anchor": "end-of-lease clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "F5DF8896F0B504A7A3C8A98B5378AAECA43E683738506AFBF3B4B553E400DADE",
+    "anchor_offsets": [
+      4
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-015",
+    "item_id": "page-005",
+    "source": "1-pages/005_services_window-cleaning.md",
+    "source_line": 206,
+    "block": "B16",
+    "field": "Link 2 anchor label",
+    "anchor": "End-of-lease cleaning for your rental handover",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D10BAD119CC02C45F4562308E63A7627E59BDC0258C2A46877C3A93C116F5A62",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-045",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-016",
+    "item_id": "page-005",
+    "source": "1-pages/005_services_window-cleaning.md",
+    "source_line": 207,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End-of-construction cleaning after a new build",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "6803E008151D167D73AEFABD85E48E12A2AF22EFE9A7595F47854084A3D0914A",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-044",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-017",
+    "item_id": "page-005",
+    "source": "1-pages/005_services_window-cleaning.md",
+    "source_line": 208,
+    "block": "B16",
+    "field": "Link 4 anchor label",
+    "anchor": "House cleaning on a weekly or fortnightly plan",
+    "destination": "/services/house-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "11C7BE78FA49040541570601F7A48376F855A32DB460DACFD71F047BB583AFD0",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-047",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-018",
+    "item_id": "page-006",
+    "source": "1-pages/006_services_end-of-construction-cleaning.md",
+    "source_line": 205,
+    "block": "B16",
+    "field": "Link 4 anchor label",
+    "anchor": "End-of-lease cleaning for your rental handover",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D10BAD119CC02C45F4562308E63A7627E59BDC0258C2A46877C3A93C116F5A62",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-056",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-019",
+    "item_id": "page-006",
+    "source": "1-pages/006_services_end-of-construction-cleaning.md",
+    "source_line": 206,
+    "block": "B16",
+    "field": "Link 2 anchor label",
+    "anchor": "Carpet cleaning by hot water extraction method",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "392F3230DE73B6A171825860DD7BDE62ADB33D521C971A5FAB0CD89EE667ECE1",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-054",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-020",
+    "item_id": "page-007",
+    "source": "1-pages/007_services_tile-and-grout-cleaning.md",
+    "source_line": 206,
+    "block": "B16",
+    "field": "Link 3 anchor label",
+    "anchor": "End-of-lease cleaning for your rental handover",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D10BAD119CC02C45F4562308E63A7627E59BDC0258C2A46877C3A93C116F5A62",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-064",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-021",
+    "item_id": "page-007",
+    "source": "1-pages/007_services_tile-and-grout-cleaning.md",
+    "source_line": 207,
+    "block": "B16",
+    "field": "Link 4 anchor label",
+    "anchor": "Builders cleaning after a bathroom renovation",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "4A9985B170FB480B95C815D4DB796EAF9D8BF67DDC489A455A53DF0A154AC5F6",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-065",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-022",
+    "item_id": "page-008",
+    "source": "1-pages/008_services_hardwood-floor-cleaning.md",
+    "source_line": 205,
+    "block": "B16",
+    "field": "Link 4 anchor label",
+    "anchor": "Builders cleaning after floors are laid, sanded",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "DB0F454BA8D75AC7E144D13AECC6711630765BB46EC88758320B37F45E2B2801",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-074",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-023",
+    "item_id": "page-008",
+    "source": "1-pages/008_services_hardwood-floor-cleaning.md",
+    "source_line": 206,
+    "block": "B16",
+    "field": "Link 2 anchor label",
+    "anchor": "Carpet cleaning by hot water extraction method",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "392F3230DE73B6A171825860DD7BDE62ADB33D521C971A5FAB0CD89EE667ECE1",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-072",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-024",
+    "item_id": "page-009",
+    "source": "1-pages/009_services_commercial-floor-cleaning.md",
+    "source_line": 205,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Carpet cleaning by hot water extraction method",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "392F3230DE73B6A171825860DD7BDE62ADB33D521C971A5FAB0CD89EE667ECE1",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-080",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-025",
+    "item_id": "page-009",
+    "source": "1-pages/009_services_commercial-floor-cleaning.md",
+    "source_line": 206,
+    "block": "B15",
+    "field": "Answer 5",
+    "anchor": "end of construction cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "2A7EFC0C3E7F4FA9D81BB180A3C51DF2D8B1D451BC671D0EE037081312E0D35B",
+    "anchor_offsets": [
+      208
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-026",
+    "item_id": "page-010",
+    "source": "1-pages/010_services_pressure-washing.md",
+    "source_line": 205,
+    "block": "B15",
+    "field": "Answer 5",
+    "anchor": "end-of-lease clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "98B5BEC3243B128087225AC6B64388CBD834907C3D5F77F02290D066E2665322",
+    "anchor_offsets": [
+      19
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-027",
+    "item_id": "page-010",
+    "source": "1-pages/010_services_pressure-washing.md",
+    "source_line": 206,
+    "block": "B16",
+    "field": "Link 3 anchor label",
+    "anchor": "End-of-lease cleaning for your rental handover",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D10BAD119CC02C45F4562308E63A7627E59BDC0258C2A46877C3A93C116F5A62",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-091",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-028",
+    "item_id": "page-010",
+    "source": "1-pages/010_services_pressure-washing.md",
+    "source_line": 207,
+    "block": "B16",
+    "field": "Link 4 anchor label",
+    "anchor": "Builders cleaning after a new build or a reno",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "8A1CAFEFFED745C4004B801845CAE7667016459F255674B24781E03D1E97F8B2",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-092",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-029",
+    "item_id": "page-011",
+    "source": "1-pages/011_services_disinfection-and-sanitisation.md",
+    "source_line": 206,
+    "block": "B07",
+    "field": "Extra 2 description",
+    "anchor": "vacate clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "DAD29E244793B75E45A672690FE9B8A2B7DDF322259ADA1D7062CBF2ACB94E4A",
+    "anchor_offsets": [
+      43
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-030",
+    "item_id": "page-011",
+    "source": "1-pages/011_services_disinfection-and-sanitisation.md",
+    "source_line": 207,
+    "block": "B16",
+    "field": "Link 2 anchor label",
+    "anchor": "Carpet cleaning by hot water extraction method",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "392F3230DE73B6A171825860DD7BDE62ADB33D521C971A5FAB0CD89EE667ECE1",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-099",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-031",
+    "item_id": "page-011",
+    "source": "1-pages/011_services_disinfection-and-sanitisation.md",
+    "source_line": 208,
+    "block": "B07",
+    "field": "Extra 2 description",
+    "anchor": "house clean",
+    "destination": "/services/house-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "DAD29E244793B75E45A672690FE9B8A2B7DDF322259ADA1D7062CBF2ACB94E4A",
+    "anchor_offsets": [
+      18
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-032",
+    "item_id": "page-011",
+    "source": "1-pages/011_services_disinfection-and-sanitisation.md",
+    "source_line": 209,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "House cleaning on a weekly or fortnightly plan",
+    "destination": "/services/house-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "11C7BE78FA49040541570601F7A48376F855A32DB460DACFD71F047BB583AFD0",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-098",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-033",
+    "item_id": "page-011",
+    "source": "1-pages/011_services_disinfection-and-sanitisation.md",
+    "source_line": 210,
+    "block": "B02",
+    "field": "Fact 1 explanation",
+    "anchor": "post-construction cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "195DFF57F40B9665EF48F16EC2626B8D2DE4C5215281564BCDD3D3C5A02456F8",
+    "anchor_offsets": [
+      54
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-034",
+    "item_id": "page-012",
+    "source": "1-pages/012_services_pet-urine-removal.md",
+    "source_line": 205,
+    "block": "B16",
+    "field": "Link 3 anchor label",
+    "anchor": "End-of-lease cleaning for your rental handover",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D10BAD119CC02C45F4562308E63A7627E59BDC0258C2A46877C3A93C116F5A62",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-109",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-035",
+    "item_id": "page-012",
+    "source": "1-pages/012_services_pet-urine-removal.md",
+    "source_line": 206,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Carpet cleaning by hot water extraction method",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "392F3230DE73B6A171825860DD7BDE62ADB33D521C971A5FAB0CD89EE667ECE1",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-107",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-036",
+    "item_id": "page-013",
+    "source": "1-pages/013_services.md",
+    "source_line": 194,
+    "block": "B07",
+    "field": "Suitability 1 description",
+    "anchor": "vacate clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "EFCDE5018B8DCF344776828DEBB66CFB39D35D7C230CE8517136218DBC045D5B",
+    "anchor_offsets": [
+      59
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-037",
+    "item_id": "page-013",
+    "source": "1-pages/013_services.md",
+    "source_line": 195,
+    "block": "B03",
+    "field": "Card 1 link label",
+    "anchor": "Go to end-of-lease cleaning page",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "74007834793C0A68A99333912516178B43FD771175455EBABAA85AB70B118FC0",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-114",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-038",
+    "item_id": "page-013",
+    "source": "1-pages/013_services.md",
+    "source_line": 196,
+    "block": "B03",
+    "field": "Card 3 link label",
+    "anchor": "Go to the builders cleaning page",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "3281C42EE105DC37A532A405BE41A60EFE6B3AED85BF35C10BB9F3FB5D25E8E6",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-116",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-039",
+    "item_id": "page-013",
+    "source": "1-pages/013_services.md",
+    "source_line": 197,
+    "block": "B03",
+    "field": "Card 4 link label",
+    "anchor": "Go to carpet cleaning service",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "3BDFC0B18493708F9A927CEBB2B771A350E9CA129519BF491F00642E6D21D26F",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-117",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-040",
+    "item_id": "page-013",
+    "source": "1-pages/013_services.md",
+    "source_line": 198,
+    "block": "B03",
+    "field": "Card 2 link label",
+    "anchor": "Go to the house cleaning page",
+    "destination": "/services/house-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "092D136EFB5D436F21E57E7FA46E0449404C3AB0124BE3B76D197484B159D941",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-115",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-041",
+    "item_id": "page-014",
+    "source": "1-pages/014_pricing.md",
+    "source_line": 227,
+    "block": "B02",
+    "field": "Short answer",
+    "anchor": "end-of-lease cleaning",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "13E24AECFE24E0BCEC13175282E67DFC3A791E89E536824A14628D5DCC373629",
+    "anchor_offsets": [
+      46
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-042",
+    "item_id": "page-014",
+    "source": "1-pages/014_pricing.md",
+    "source_line": 228,
+    "block": "B15",
+    "field": "Answer 3",
+    "anchor": "builders clean",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "14B542768152822608EB6C289B6BE20B697DAB7C9AD600910865ACCB5369F804",
+    "anchor_offsets": [
+      200
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-043",
+    "item_id": "page-014",
+    "source": "1-pages/014_pricing.md",
+    "source_line": 229,
+    "block": "B03",
+    "field": "Card 6 link label",
+    "anchor": "See builders cleaning service",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "1867F6348B0E0A16E0333F2403A9933D59E72FDB5AE211851C33058D7237B858",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-136",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-044",
+    "item_id": "page-014",
+    "source": "1-pages/014_pricing.md",
+    "source_line": 230,
+    "block": "B08",
+    "field": "Cost factor 3 explanation",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "A883E285414F31BE923173B55D26FAB97474D28F237DC79419F376CF28E8E259",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-045",
+    "item_id": "page-014",
+    "source": "1-pages/014_pricing.md",
+    "source_line": 231,
+    "block": "B02",
+    "field": "Short answer",
+    "anchor": "regular house cleaning",
+    "destination": "/services/house-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "13E24AECFE24E0BCEC13175282E67DFC3A791E89E536824A14628D5DCC373629",
+    "anchor_offsets": [
+      92
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-046",
+    "item_id": "page-015",
+    "source": "1-pages/015_services_end-of-lease-cleaning_prices.md",
+    "source_line": 188,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End-of-lease cleaning: the full service scope",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D996E6A722802260670BB6C1B742D5CC6ADEC58834F76DE970615C5023498AB5",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-151",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-047",
+    "item_id": "page-015",
+    "source": "1-pages/015_services_end-of-lease-cleaning_prices.md",
+    "source_line": 189,
+    "block": "B08",
+    "field": "Cost factor 3 explanation",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "BD5922913FD306727ED2F6583B0190D03A022F4C4987E515752A215BF84DA46B",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-048",
+    "item_id": "page-016",
+    "source": "1-pages/016_services_house-cleaning_prices.md",
+    "source_line": 178,
+    "block": "B08",
+    "field": "Pricing summary",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "F271A3E32CBE404B5DDE04F23F42BFC4FB3ADC938AF7D6BD5E5F9D58A9A61FB5",
+    "anchor_offsets": [
+      27
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-049",
+    "item_id": "page-016",
+    "source": "1-pages/016_services_house-cleaning_prices.md",
+    "source_line": 179,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "House cleaning: what a regular visit includes",
+    "destination": "/services/house-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "295A8E0435D3AD450FB0E341F8C8E9BEAD1C53F13AD1B11D6754935E446D1756",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-158",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-050",
+    "item_id": "page-017",
+    "source": "1-pages/017_services_carpet-cleaning_prices.md",
+    "source_line": 178,
+    "block": "B15",
+    "field": "Answer 4",
+    "anchor": "end-of-lease clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "9CF47ABE802EAEC684FE6543C110ED9F48A2DE0DA3A13A9B9DE46E544F4E54C4",
+    "anchor_offsets": [
+      51
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 2,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-051",
+    "item_id": "page-017",
+    "source": "1-pages/017_services_carpet-cleaning_prices.md",
+    "source_line": 179,
+    "block": "B02",
+    "field": "Short answer",
+    "anchor": "carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "91039CEE0EE2318DD2F00B5556FBC7D367F68DB0DCF0070AD56FFB9BCD355894",
+    "anchor_offsets": [
+      32
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-052",
+    "item_id": "page-017",
+    "source": "1-pages/017_services_carpet-cleaning_prices.md",
+    "source_line": 180,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Carpet cleaning: the six steps and the limits",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "C4B7137C9DBBAAC7B0D7EA7DDCE6F8DBF5875E24334B5122C493FFCC1B5B9D09",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-165",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-053",
+    "item_id": "page-018",
+    "source": "1-pages/018_locations_nsw_regions_sydney_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B13",
+    "field": "Review introduction",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "63DF606BC4370CA6D51F7BCB0306851793AAFFAD8D7FA7035DF01EFEF0E73DC4",
+    "anchor_offsets": [
+      24
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-054",
+    "item_id": "page-018",
+    "source": "1-pages/018_locations_nsw_regions_sydney_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End-of-lease cleaning: the full national scope",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "26A131A6D662E8BF02F87ED62960130551313A3C4E4638FF47B09A94BB0A0FA6",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-176",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-055",
+    "item_id": "page-018",
+    "source": "1-pages/018_locations_nsw_regions_sydney_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B09",
+    "field": "Extra description 1",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "BC9073D691898A8CA5BE6C7785AC2A3233B8A3FE5363A0FC8AA61AEC8CDE3D43",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-056",
+    "item_id": "page-019",
+    "source": "1-pages/019_locations_nsw_regions_sydney_carpet-cleaning.md",
+    "source_line": 183,
+    "block": "B15",
+    "field": "Answer 4",
+    "anchor": "end-of-lease clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "7C296F6016DA691C779F2E5C46473500DD59EF9DF7F5643FFBBEF691C3B6331A",
+    "anchor_offsets": [
+      132
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-057",
+    "item_id": "page-019",
+    "source": "1-pages/019_locations_nsw_regions_sydney_carpet-cleaning.md",
+    "source_line": 184,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Carpet cleaning: the method and every add-on",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "53F123B254591D2240E030A0BA6E47577FB4BD442AEB881C0F2FF09C06181EF1",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-183",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-058",
+    "item_id": "page-020",
+    "source": "1-pages/020_locations_nsw_regions_sydney.md",
+    "source_line": 185,
+    "block": "B15",
+    "field": "Answer 3",
+    "anchor": "end-of-lease clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "19F749F5E6093E4173621EE183BA4547543EA444908BC067AE9DE7E062BF649C",
+    "anchor_offsets": [
+      43
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-059",
+    "item_id": "page-020",
+    "source": "1-pages/020_locations_nsw_regions_sydney.md",
+    "source_line": 186,
+    "block": "B03",
+    "field": "Card 1 link label",
+    "anchor": "See Sydney end-of-lease cleaning",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "B0FB8F1B22C2FA36FBCB0CBF4C465281DE564AEA074EEB40EF1B685F686C6493",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-190",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-060",
+    "item_id": "page-020",
+    "source": "1-pages/020_locations_nsw_regions_sydney.md",
+    "source_line": 187,
+    "block": "B15",
+    "field": "Answer 3",
+    "anchor": "carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "19F749F5E6093E4173621EE183BA4547543EA444908BC067AE9DE7E062BF649C",
+    "anchor_offsets": [
+      67
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-061",
+    "item_id": "page-020",
+    "source": "1-pages/020_locations_nsw_regions_sydney.md",
+    "source_line": 188,
+    "block": "B03",
+    "field": "Card 2 link label",
+    "anchor": "Sydney carpet cleaning service",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "A703A732CCAFA945D9C6AEA3A849D3B1AC700D696D53F68EFFF2C54EA34109FC",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-191",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-062",
+    "item_id": "page-020",
+    "source": "1-pages/020_locations_nsw_regions_sydney.md",
+    "source_line": 189,
+    "block": "B03",
+    "field": "Card 3 link label",
+    "anchor": "Go to the house cleaning page",
+    "destination": "/services/house-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "092D136EFB5D436F21E57E7FA46E0449404C3AB0124BE3B76D197484B159D941",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-192",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-063",
+    "item_id": "page-020",
+    "source": "1-pages/020_locations_nsw_regions_sydney.md",
+    "source_line": 190,
+    "block": "B03",
+    "field": "Introduction",
+    "anchor": "end of construction cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "08AB62DF15B9BE61D580C825C450A248BF0875153B51269C5CACF69E5C28F170",
+    "anchor_offsets": [
+      94
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-064",
+    "item_id": "page-021",
+    "source": "1-pages/021_locations_qld_regions_brisbane_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B13",
+    "field": "Review introduction",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D31284EA1DFE46F105B64FD8271971884B4BAC777A3BE69E3DBB7C2A784EC04D",
+    "anchor_offsets": [
+      34
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-065",
+    "item_id": "page-021",
+    "source": "1-pages/021_locations_qld_regions_brisbane_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Bond cleaning scope: the national service page",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "B98A2F76063B00557197A0F0370C99105F7445FF95658E534B3A6024DC9228DA",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-209",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-066",
+    "item_id": "page-021",
+    "source": "1-pages/021_locations_qld_regions_brisbane_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B09",
+    "field": "Extra description 1",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "04DAF74CA8231017083954C31A7DB5142A4AD341A4DDA64BF4D0F521CCA6EEEB",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-067",
+    "item_id": "page-022",
+    "source": "1-pages/022_locations_qld_regions_brisbane_carpet-cleaning.md",
+    "source_line": 183,
+    "block": "B15",
+    "field": "Answer 4",
+    "anchor": "bond clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "28640691B75986D25027AC26B137605AACFD9A8084AAE91D14D652A417E0DD51",
+    "anchor_offsets": [
+      118
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-068",
+    "item_id": "page-022",
+    "source": "1-pages/022_locations_qld_regions_brisbane_carpet-cleaning.md",
+    "source_line": 184,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Carpet cleaning: the method and every add-on",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "53F123B254591D2240E030A0BA6E47577FB4BD442AEB881C0F2FF09C06181EF1",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-216",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-069",
+    "item_id": "page-023",
+    "source": "1-pages/023_locations_qld_regions_brisbane.md",
+    "source_line": 182,
+    "block": "B15",
+    "field": "Answer 2",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "5B7D72A9315C762A317F916CD3D5915C93670BE3DCDE46C309F5BB43A1FC9F49",
+    "anchor_offsets": [
+      118
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-070",
+    "item_id": "page-023",
+    "source": "1-pages/023_locations_qld_regions_brisbane.md",
+    "source_line": 183,
+    "block": "B03",
+    "field": "Card 1 link label",
+    "anchor": "See Brisbane bond cleaning page",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "C28BFDAD5ED59F8ADF1AAFB13AFEB32BEDE57EB9C49C8C326F2B7562C9196836",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-223",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-071",
+    "item_id": "page-023",
+    "source": "1-pages/023_locations_qld_regions_brisbane.md",
+    "source_line": 184,
+    "block": "B15",
+    "field": "Answer 3",
+    "anchor": "carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "E791D864C69E37556B20540AE63304593FA829BDA68296F4AD5F6DD4A2C283FC",
+    "anchor_offsets": [
+      23
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-072",
+    "item_id": "page-023",
+    "source": "1-pages/023_locations_qld_regions_brisbane.md",
+    "source_line": 185,
+    "block": "B03",
+    "field": "Card 2 link label",
+    "anchor": "Brisbane carpet cleaning service",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "CDB09BB75CC5B52ECB5801970129ABE30F2527532921C5DB8F4B3CF66A03F730",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-224",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-073",
+    "item_id": "page-023",
+    "source": "1-pages/023_locations_qld_regions_brisbane.md",
+    "source_line": 186,
+    "block": "B03",
+    "field": "Card 3 link label",
+    "anchor": "Go to the house cleaning page",
+    "destination": "/services/house-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "092D136EFB5D436F21E57E7FA46E0449404C3AB0124BE3B76D197484B159D941",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-225",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-074",
+    "item_id": "page-023",
+    "source": "1-pages/023_locations_qld_regions_brisbane.md",
+    "source_line": 187,
+    "block": "B03",
+    "field": "Introduction",
+    "anchor": "builders cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "E6FA2E57D1236FDF894EB75ABA45FF52B4B4D5B573BA81321AF9887FBB6EE695",
+    "anchor_offsets": [
+      104
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-075",
+    "item_id": "page-024",
+    "source": "1-pages/024_locations_qld_regions_gold-coast_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B13",
+    "field": "Review introduction",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D3BDFB5A194A2D44CFB049A24AF4EA3BAE150511DBAA42BFF65C63BB746AE716",
+    "anchor_offsets": [
+      57
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-076",
+    "item_id": "page-024",
+    "source": "1-pages/024_locations_qld_regions_gold-coast_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "The national bond cleaning service, explained",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "035D97B3619EC1F403D0B77D614F679C1A1E9B32AF5C605478540C7190E25FDF",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-242",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-077",
+    "item_id": "page-024",
+    "source": "1-pages/024_locations_qld_regions_gold-coast_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B09",
+    "field": "Extra description 1",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "DD7117479F3D60158ED988323EE182BBBAD0D89D0E75B19031EB528A3741E4AE",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-078",
+    "item_id": "page-025",
+    "source": "1-pages/025_locations_qld_regions_gold-coast_carpet-cleaning.md",
+    "source_line": 183,
+    "block": "B15",
+    "field": "Answer 4",
+    "anchor": "bond clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "E0820669BEBA408EBFE646AD88CF544686AC5039B00A06D0CCCD7D8E5803C56A",
+    "anchor_offsets": [
+      140
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-079",
+    "item_id": "page-025",
+    "source": "1-pages/025_locations_qld_regions_gold-coast_carpet-cleaning.md",
+    "source_line": 184,
+    "block": "B16",
+    "field": "Link 3 anchor label",
+    "anchor": "Bond cleaning on the Gold Coast for a handover",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "780C4A1598E18E241FD6E300DC78F3A7BEA6F68838DA56369681753CB51E33EB",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-251",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-080",
+    "item_id": "page-025",
+    "source": "1-pages/025_locations_qld_regions_gold-coast_carpet-cleaning.md",
+    "source_line": 185,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Carpet cleaning: the method and every add-on",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "53F123B254591D2240E030A0BA6E47577FB4BD442AEB881C0F2FF09C06181EF1",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-249",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-081",
+    "item_id": "page-026",
+    "source": "1-pages/026_locations_qld_regions_gold-coast.md",
+    "source_line": 178,
+    "block": "B15",
+    "field": "Answer 2",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "C72A57E3A6BACE5E2EEA544E21470EA6A93D70AC5BF7CE9A1A9746950737C065",
+    "anchor_offsets": [
+      166
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-082",
+    "item_id": "page-026",
+    "source": "1-pages/026_locations_qld_regions_gold-coast.md",
+    "source_line": 179,
+    "block": "B03",
+    "field": "Card 1 link label",
+    "anchor": "Go to Gold Coast bond cleaning",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "368D00E40913BE3CFDD1D184234FBD97217E56140CA21B21DEC349DA3E8729BD",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-256",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-083",
+    "item_id": "page-026",
+    "source": "1-pages/026_locations_qld_regions_gold-coast.md",
+    "source_line": 180,
+    "block": "B15",
+    "field": "Answer 3",
+    "anchor": "carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "26562F43972DEC5B6FE98B3FA281AF8DBAC43914B522AF4D0656FA21BF23F89D",
+    "anchor_offsets": [
+      95
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-084",
+    "item_id": "page-026",
+    "source": "1-pages/026_locations_qld_regions_gold-coast.md",
+    "source_line": 181,
+    "block": "B03",
+    "field": "Card 2 link label",
+    "anchor": "Gold Coast carpet cleaning page",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "21CFEC2B7F84D26E4D9EF202382DB6BFDA650133A6E2FBE37CFE31FC7BBA0A9A",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-257",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-085",
+    "item_id": "page-026",
+    "source": "1-pages/026_locations_qld_regions_gold-coast.md",
+    "source_line": 182,
+    "block": "B03",
+    "field": "Card 3 link label",
+    "anchor": "Go to the house cleaning page",
+    "destination": "/services/house-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "092D136EFB5D436F21E57E7FA46E0449404C3AB0124BE3B76D197484B159D941",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-258",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-086",
+    "item_id": "page-026",
+    "source": "1-pages/026_locations_qld_regions_gold-coast.md",
+    "source_line": 183,
+    "block": "B03",
+    "field": "Introduction",
+    "anchor": "after builders cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "0891FB2BA02895D7DAD9FCCB6BD35B3AA230592E7ECD2EDC7CA759BBD68C385C",
+    "anchor_offsets": [
+      98
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-087",
+    "item_id": "page-027",
+    "source": "1-pages/027_locations_vic_regions_melbourne_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B02",
+    "field": "Short answer",
+    "anchor": "End of lease cleaning",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "B5C6DC7BFF5C68E325EAE4903977D6B016B86D284C153F2586470F0557B7B582",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-088",
+    "item_id": "page-027",
+    "source": "1-pages/027_locations_vic_regions_melbourne_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Our end of lease cleaning service, nationally",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "AA39DA4A7E23F5B037F2FF293867F237880B3E6CA773ACAA6E447B25293416E1",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-274",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-089",
+    "item_id": "page-027",
+    "source": "1-pages/027_locations_vic_regions_melbourne_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B09",
+    "field": "Extra description 1",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "E072CAFB7A4D2A58438BF975E8C9714F04F8B212347094BA61BDE7F0F713F33A",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-090",
+    "item_id": "page-028",
+    "source": "1-pages/028_locations_wa_regions_perth_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B02",
+    "field": "Fact 2 explanation",
+    "anchor": "end of lease clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "07594E97BECC4D93240EDF9A4666A06EDBF1CA45D7125904441B0B0C792FB92B",
+    "anchor_offsets": [
+      24
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-091",
+    "item_id": "page-028",
+    "source": "1-pages/028_locations_wa_regions_perth_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Vacate cleaning: the national service in full",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "CCFABB336AE04974DB3C796C5DC72EC56D5DBF7028A1823EDF1793F14E862BC9",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-285",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-092",
+    "item_id": "page-028",
+    "source": "1-pages/028_locations_wa_regions_perth_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B08",
+    "field": "Cost factor 3 explanation",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "917E06C181D1670B06A1F83FA34FD365A0926ADF0449EA1605D614E001B7CE88",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-093",
+    "item_id": "page-029",
+    "source": "1-pages/029_locations_sa_regions_adelaide_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B13",
+    "field": "Review introduction",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "A547526FCD4C1C45C300ABC049912389E25FA3181D1EDF3DDE044FDAAA10B2F8",
+    "anchor_offsets": [
+      11
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-094",
+    "item_id": "page-029",
+    "source": "1-pages/029_locations_sa_regions_adelaide_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End of lease cleaning: what the service covers",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "505E88CF1DF8800FC2AAA8D3BD0FAD53E6AAAA20E8A27B337EC84D34BE9BD1AF",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-296",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-095",
+    "item_id": "page-029",
+    "source": "1-pages/029_locations_sa_regions_adelaide_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B09",
+    "field": "Extra description 1",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "6975F64F2DD2F13C3F1335DC963C80AF830E9101EF9E0430C7AA1EAAF32D161B",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-096",
+    "item_id": "page-030",
+    "source": "1-pages/030_locations_act_regions_canberra_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B40",
+    "field": "Context 3 explanation",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "894355398D30C8F87B1641B26075B37BE8544D61CAADE66B09C2775D6BE750B5",
+    "anchor_offsets": [
+      49
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-097",
+    "item_id": "page-030",
+    "source": "1-pages/030_locations_act_regions_canberra_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Our end-of-lease cleaning service, explained",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "AFDF07DA730F6ACA01A09DBA0979D818A245B34D078CE0FAF7680DD3A99C5137",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-307",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-098",
+    "item_id": "page-030",
+    "source": "1-pages/030_locations_act_regions_canberra_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B09",
+    "field": "Extra description 1",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "767156484236950D8A2AF7B31F97A6A0B1121A41D51728A74A2FCDBE706746C2",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-099",
+    "item_id": "page-031",
+    "source": "1-pages/031_locations_vic_regions_geelong_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B40",
+    "field": "Context 3 explanation",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "366DB4E6691C85BB0041D8451809B5AB29EF0BE3AE6C223E415F00C0F32968ED",
+    "anchor_offsets": [
+      30
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-100",
+    "item_id": "page-031",
+    "source": "1-pages/031_locations_vic_regions_geelong_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End of lease cleaning service: scope and extras",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "121834537BCD1FD0C4BC24F9E5B5245566BEA751F794F00F096846F5CE2E9F0B",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-318",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-101",
+    "item_id": "page-031",
+    "source": "1-pages/031_locations_vic_regions_geelong_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B09",
+    "field": "Extra description 1",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "FE078C5CED311B1B517E9B554B569FA9D833119F207626086F8F3E900BBB4F46",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-102",
+    "item_id": "page-032",
+    "source": "1-pages/032_locations_nsw_regions_newcastle_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B40",
+    "field": "Context 3 explanation",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "A5033AB554830F463BE791FD33636C02ADE9C0D5A2EE40D8CFE4836A31FD6B2C",
+    "anchor_offsets": [
+      36
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-103",
+    "item_id": "page-032",
+    "source": "1-pages/032_locations_nsw_regions_newcastle_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End of lease cleaning: inclusions and extras",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "118E0F44674FCDC6521BF797829A4B83914894A2DCBD63BE622C99DCB8D3B161",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-329",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-104",
+    "item_id": "page-032",
+    "source": "1-pages/032_locations_nsw_regions_newcastle_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B09",
+    "field": "Extra description 1",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "57ED0F6AEDE0A5E799160FEFFDCE22D9F6681448CDAB862011AB1A40EDA569B6",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-105",
+    "item_id": "page-033",
+    "source": "1-pages/033_locations_tas_regions_hobart_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B40",
+    "field": "Context 3 explanation",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "27A7EC05226320BE8C61F0A231DB44FC74C9B8C6A1FCE406EFBA091070213ECF",
+    "anchor_offsets": [
+      59
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-106",
+    "item_id": "page-033",
+    "source": "1-pages/033_locations_tas_regions_hobart_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "Our end of lease cleaning service, in detail",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "C073A1FBAF6A6C07A5E7877A1653B4487BDC658C2BA2CABD9B74D619E1CE4B78",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-340",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-107",
+    "item_id": "page-033",
+    "source": "1-pages/033_locations_tas_regions_hobart_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B09",
+    "field": "Extra description 1",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "450799E38B5D4E7EB1D8EDFD921B22385B6BB23EBF86855DF442B59ED2815F07",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-108",
+    "item_id": "page-034",
+    "source": "1-pages/034_locations_nsw_regions_wollongong_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B40",
+    "field": "Context 3 explanation",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "B0C1271F36F440B0DFBD68CFB47DAFE9D60F9F7F8338117610724C0EEFACDA04",
+    "anchor_offsets": [
+      63
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-109",
+    "item_id": "page-034",
+    "source": "1-pages/034_locations_nsw_regions_wollongong_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End-of-lease cleaning, the national service page",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "E9D1B64C9FC3478BDFFB39ABC30AA12A051A9604DA5F8017B4EB8582A249B6AB",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-351",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-110",
+    "item_id": "page-034",
+    "source": "1-pages/034_locations_nsw_regions_wollongong_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B09",
+    "field": "Extra description 1",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "DA5B90CC617AAACEDF60054B6BA829EED19E207490A4ADF560E2404CAA133C75",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-111",
+    "item_id": "page-035",
+    "source": "1-pages/035_locations_qld_regions_sunshine-coast_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B40",
+    "field": "Context 3 explanation",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "FA2D439B69D2A9C677A178029AB7009DD07B4C0B919CE4E3459DFC8AB16D4C52",
+    "anchor_offsets": [
+      46
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-112",
+    "item_id": "page-035",
+    "source": "1-pages/035_locations_qld_regions_sunshine-coast_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "National end-of-lease and bond cleaning page",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "135FC30E4080888913D3F3B25C8B08B2F1F8FC053A6AE771DF296B3FF5C4DD03",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-362",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-113",
+    "item_id": "page-035",
+    "source": "1-pages/035_locations_qld_regions_sunshine-coast_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B06",
+    "field": "Scope note",
+    "anchor": "carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "5B1AA2BDE26F152180940D849A9837A6B28DE6613F0BC142A258FF33650655DD",
+    "anchor_offsets": [
+      122
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-114",
+    "item_id": "page-036",
+    "source": "1-pages/036_locations_nt_regions_darwin_end-of-lease-cleaning.md",
+    "source_line": 214,
+    "block": "B40",
+    "field": "Context 3 explanation",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "76D3F2AF9A661173FD4A2703EC3AF445F78C57CC4E3A45BA06377FBDFAA2C0B7",
+    "anchor_offsets": [
+      49
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-115",
+    "item_id": "page-036",
+    "source": "1-pages/036_locations_nt_regions_darwin_end-of-lease-cleaning.md",
+    "source_line": 215,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End-of-lease cleaning: our main service page",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "27D60F02D19F1372ED2567FED901107BD71F838D580827F5351FD5B253D8A409",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-373",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-116",
+    "item_id": "page-036",
+    "source": "1-pages/036_locations_nt_regions_darwin_end-of-lease-cleaning.md",
+    "source_line": 216,
+    "block": "B09",
+    "field": "Extra description 1",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "65FC7E5CB50B1EC7DE910CE3CE761EDE7ED86EE6D7E0020E338CC7B55842CC07",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-117",
+    "item_id": "page-037",
+    "source": "1-pages/037_home.md",
+    "source_line": 206,
+    "block": "B31",
+    "field": "Brand story paragraph",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "CB0EE37AD309752F49E3F6D273C354FF157462C970F2652E078E8AE12676FA28",
+    "anchor_offsets": [
+      37
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-118",
+    "item_id": "page-037",
+    "source": "1-pages/037_home.md",
+    "source_line": 207,
+    "block": "B03",
+    "field": "Card 1 link label",
+    "anchor": "See end-of-lease cleaning scope",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "7D69BAD96767662612F4B4233389AFA8E9A180CE286336988B99FF3CE30B603F",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-380",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-119",
+    "item_id": "page-037",
+    "source": "1-pages/037_home.md",
+    "source_line": 208,
+    "block": "B03",
+    "field": "Card 6 link label",
+    "anchor": "See builders cleaning inclusions",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "EF1345AC08B6CFB14A49E3C18F9D5DDF3EBB22BB1E916076CF21C099B7F40CE7",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-385",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-120",
+    "item_id": "page-037",
+    "source": "1-pages/037_home.md",
+    "source_line": 209,
+    "block": "B31",
+    "field": "Standard 2 explanation",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "E32BF72259D1D8C7DFE919737725105A19C661E8A56587A93CDE28B0735E6F12",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-121",
+    "item_id": "page-037",
+    "source": "1-pages/037_home.md",
+    "source_line": 210,
+    "block": "B03",
+    "field": "Card 3 link label",
+    "anchor": "See carpet cleaning inclusions",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "EF9D53C73AF9E187C14CEE3CD9E896BA359F777498919AB9C938F5F3C4975C2C",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-382",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-122",
+    "item_id": "page-037",
+    "source": "1-pages/037_home.md",
+    "source_line": 211,
+    "block": "B03",
+    "field": "Card 2 link label",
+    "anchor": "See house cleaning inclusions",
+    "destination": "/services/house-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "E6B2EF11AFA59492DB40A6B49F9E2144F5D02CC9A64323133CF783431F70E77A",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-381",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-123",
+    "item_id": "page-038",
+    "source": "1-pages/038_locations.md",
+    "source_line": 177,
+    "block": "B05",
+    "field": "Group 1 description",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "A6968BDF55D5815BBFE241EBB7E13E67CF963E091162F4ED2FEFDDDEE2CFDC6F",
+    "anchor_offsets": [
+      75
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-124",
+    "item_id": "page-038",
+    "source": "1-pages/038_locations.md",
+    "source_line": 178,
+    "block": "B03",
+    "field": "Card 1 link label",
+    "anchor": "See end-of-lease cleaning page",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "FFCAEB051A8587769B992F276263072BCC597955FBDC97C7BCAB59D8DE7EBECE",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-410",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-125",
+    "item_id": "page-038",
+    "source": "1-pages/038_locations.md",
+    "source_line": 179,
+    "block": "B03",
+    "field": "Card 4 link label",
+    "anchor": "Go to builders cleaning service",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "7ED44E70E0F94A4C80F0FB9C69440DCCB114E81AD1E6E1B52F38A12FF060A4C7",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-413",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-126",
+    "item_id": "page-038",
+    "source": "1-pages/038_locations.md",
+    "source_line": 180,
+    "block": "B03",
+    "field": "Card 3 link label",
+    "anchor": "Go to the carpet cleaning page",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "EBC1A240531C55969BCDBEFCF8F1E070F1F0159F395C0CC339C1A7822F67DCB2",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-412",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-127",
+    "item_id": "page-038",
+    "source": "1-pages/038_locations.md",
+    "source_line": 181,
+    "block": "B03",
+    "field": "Card 2 link label",
+    "anchor": "Go to the house cleaning page",
+    "destination": "/services/house-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "092D136EFB5D436F21E57E7FA46E0449404C3AB0124BE3B76D197484B159D941",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-411",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-128",
+    "item_id": "page-039",
+    "source": "1-pages/039_services_end-of-lease-cleaning_checklist.md",
+    "source_line": 173,
+    "block": "B02",
+    "field": "Short answer",
+    "anchor": "end of lease cleaning",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "0A97629608B3C6859BD9CD0245FCA1872502A2258EFE88AB552DDCF6D0BDF872",
+    "anchor_offsets": [
+      4
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-129",
+    "item_id": "page-039",
+    "source": "1-pages/039_services_end-of-lease-cleaning_checklist.md",
+    "source_line": 174,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End-of-lease cleaning service: scope and booking",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "0FB448303AA319D6E9E864EC649AAA40B2093101092B4EF68FFEB0D9349F21A0",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-427",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-130",
+    "item_id": "page-039",
+    "source": "1-pages/039_services_end-of-lease-cleaning_checklist.md",
+    "source_line": 175,
+    "block": "B19",
+    "field": "Group 4 item 4",
+    "anchor": "carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "2E3D79DFFE14E74E7C93E915CAE16674D9B1E632C0C77642384D0710A7CBDA94",
+    "anchor_offsets": [
+      7
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-131",
+    "item_id": "page-040",
+    "source": "1-pages/040_services_house-cleaning_checklist.md",
+    "source_line": 158,
+    "block": "B02",
+    "field": "Short answer",
+    "anchor": "house cleaning",
+    "destination": "/services/house-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "9A7423DA34F1E17167B61E13FC43ECC9A57DA1912ACD59FD66554B8EE7A286D7",
+    "anchor_offsets": [
+      4
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-132",
+    "item_id": "page-040",
+    "source": "1-pages/040_services_house-cleaning_checklist.md",
+    "source_line": 159,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "House cleaning service: how the visits are run",
+    "destination": "/services/house-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D14912BF22A0FCF4B406342607D0B15010B74DF33950782ACE0FF1F785BD1E07",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-440",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-133",
+    "item_id": "page-040",
+    "source": "1-pages/040_services_house-cleaning_checklist.md",
+    "source_line": 160,
+    "block": "B16",
+    "field": "Link 3 summary",
+    "anchor": "End of lease cleaning",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "B488D67096A6C4892DE34592F2AA9E1D1B324CA297DF046C71FAF82D0BC398ED",
+    "anchor_offsets": [
+      45
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-134",
+    "item_id": "page-041",
+    "source": "1-pages/041_services_end-of-construction-cleaning_checklist.md",
+    "source_line": 157,
+    "block": "B02",
+    "field": "Short answer",
+    "anchor": "post construction cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "378CF768348D41277DA302A16E3D479CFBA2F1836BE6B727108E83BC2FACE941",
+    "anchor_offsets": [
+      4
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-135",
+    "item_id": "page-041",
+    "source": "1-pages/041_services_end-of-construction-cleaning_checklist.md",
+    "source_line": 158,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End-of-construction cleaning: the service page",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "3BF3930B026A6254A80064A502D5C98C5C81BC47C3141A6F354358A482A725EB",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-453",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-136",
+    "item_id": "page-042",
+    "source": "1-pages/042_guides.md",
+    "source_line": 110,
+    "block": "B16",
+    "field": "Link 3 summary",
+    "anchor": "builders cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "6637246380BD507FA0F4EF42348C241CA78B6D71CBAC06BA356308675EF9869C",
+    "anchor_offsets": [
+      75
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-137",
+    "item_id": "page-042",
+    "source": "1-pages/042_guides.md",
+    "source_line": 111,
+    "block": "B01",
+    "field": "Lead paragraph",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "60DF778DE4669624368C8DFA3F491EEF50C92BF44F073AFB3C9887CADC03F49B",
+    "anchor_offsets": [
+      131
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-138",
+    "item_id": "page-043",
+    "source": "1-pages/043_guides_end-of-lease-cleaning.md",
+    "source_line": 99,
+    "block": "B26",
+    "field": "Result 2 link label",
+    "anchor": "What to do after your bond cleaning",
+    "destination": "/guides/end-of-lease-cleaning/aftercare/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/no-record-in-capture",
+    "source_field_present": true,
+    "source_field_sha256": "B33034D56182BA78D85AE7B59BB86FF6C2EA90B6FE7BCCC5BB7F1522E3C08067",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-470",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-139",
+    "item_id": "page-044",
+    "source": "1-pages/044_guides_end-of-lease-cleaning_preparation.md",
+    "source_line": 165,
+    "block": "B21",
+    "field": "Paragraph 4",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "1842AD91D670D0CB7C4AD7CEF7F7AF7CAFD23D47D5347A98F2A5AF77C9669FDE",
+    "anchor_offsets": [
+      146
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-140",
+    "item_id": "page-044",
+    "source": "1-pages/044_guides_end-of-lease-cleaning_preparation.md",
+    "source_line": 166,
+    "block": "B16",
+    "field": "Link 3 anchor label",
+    "anchor": "End-of-lease cleaning service and how to book",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "3C220F04FC75FECE83687276C9F708B0EECC6EAF1B3E9CAB75015F42AB1CC5DE",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-484",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-141",
+    "item_id": "page-044",
+    "source": "1-pages/044_guides_end-of-lease-cleaning_preparation.md",
+    "source_line": 167,
+    "block": "B22",
+    "field": "Row 3 cell 1",
+    "anchor": "carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "634889F2C43AA6069D68FE33047BE7C71DF29B7C08B62D17FBEFE8A6770C2A27",
+    "anchor_offsets": [
+      73
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-142",
+    "item_id": "page-045",
+    "source": "1-pages/045_guides_end-of-lease-cleaning_aftercare.md",
+    "source_line": 165,
+    "block": "B21",
+    "field": "Paragraph 4",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "2CF6D7619DDC5B048C8BECD19042B24B0A62472F29ACD545ED0878A9C1A31689",
+    "anchor_offsets": [
+      184
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-143",
+    "item_id": "page-045",
+    "source": "1-pages/045_guides_end-of-lease-cleaning_aftercare.md",
+    "source_line": 166,
+    "block": "B21",
+    "field": "List item 1",
+    "anchor": "carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "A1B6240334059441FA0547D4B03580E6F91BFAEA4F5098BB77EE3BFCBF15437E",
+    "anchor_offsets": [
+      85
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-144",
+    "item_id": "page-046",
+    "source": "1-pages/046_blog.md",
+    "source_line": 120,
+    "block": "B26",
+    "field": "Result 1 summary",
+    "anchor": "bond clean",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "06FDAFAB748608B6F96CDBCA4F9323741600D8053A57FBC877CE0DCA39156A6F",
+    "anchor_offsets": [
+      12
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-145",
+    "item_id": "page-046",
+    "source": "1-pages/046_blog.md",
+    "source_line": 121,
+    "block": "B26",
+    "field": "Result 2 link label",
+    "anchor": "Read: bond cleaning a furnished rental",
+    "destination": "/blog/furnished-rental-end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/no-record-in-capture",
+    "source_field_present": true,
+    "source_field_sha256": "ABD8643D43DEE8569C7E8527DF0CB0DFA0B2AC990825A59913A714D4F85FF934",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-507",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-146",
+    "item_id": "page-046",
+    "source": "1-pages/046_blog.md",
+    "source_line": 122,
+    "block": "B26",
+    "field": "Result 4 link label",
+    "anchor": "Read: the stages of a builders clean",
+    "destination": "/blog/rough-clean-vs-final-clean/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/no-record-in-capture",
+    "source_field_present": true,
+    "source_field_sha256": "4CCFC34D6F6A93066569D0F5F7C0D19147AD4DD925165F619A7B4E5FEA0E728D",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-509",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-147",
+    "item_id": "page-047",
+    "source": "1-pages/047_blog_when-to-book-end-of-lease-cleaning.md",
+    "source_line": 142,
+    "block": "B21",
+    "field": "Paragraph 3",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "F03F912B4890192F6C1A8057D3B4431C044045783D9112E44087E7A6BB9140ED",
+    "anchor_offsets": [
+      216
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-148",
+    "item_id": "page-047",
+    "source": "1-pages/047_blog_when-to-book-end-of-lease-cleaning.md",
+    "source_line": 143,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End-of-lease cleaning: scope, extras, booking",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "5DBDDE22844263A68A5E34B4A73C32DD18061007C701C89D19DC38AFE684D9B1",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-516",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-149",
+    "item_id": "page-047",
+    "source": "1-pages/047_blog_when-to-book-end-of-lease-cleaning.md",
+    "source_line": 144,
+    "block": "B02",
+    "field": "Short answer",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "BC4AD12051F6722CA0DF2D13E6366AD47D322B5882EA081F23908A873EAD7E71",
+    "anchor_offsets": [
+      56
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-150",
+    "item_id": "page-047",
+    "source": "1-pages/047_blog_when-to-book-end-of-lease-cleaning.md",
+    "source_line": 145,
+    "block": "B16",
+    "field": "Link 3 anchor label",
+    "anchor": "Carpet cleaning: steam cleaning and stain care",
+    "destination": "/services/carpet-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "3D75BDC295A77B0AFF215AD4B2A5071329071785F273D982D0729294BC4A2EBC",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-518",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-151",
+    "item_id": "page-048",
+    "source": "1-pages/048_blog_furnished-rental-end-of-lease-cleaning.md",
+    "source_line": 142,
+    "block": "B02",
+    "field": "Short answer",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "DCC77C1A605116E150EE2A8017BE983331CE9C0509E498A4111293ED8BFED5EE",
+    "anchor_offsets": [
+      97
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-152",
+    "item_id": "page-048",
+    "source": "1-pages/048_blog_furnished-rental-end-of-lease-cleaning.md",
+    "source_line": 143,
+    "block": "B16",
+    "field": "Link 1 anchor label",
+    "anchor": "End-of-lease cleaning: the standard service page",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "0481DBC62F5639A5CD17D1AAD7BEE4448ABA47D3269BF1825331863615FB36E1",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-522",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-153",
+    "item_id": "page-049",
+    "source": "1-pages/049_case-studies.md",
+    "source_line": 111,
+    "block": "B24",
+    "field": "Method paragraph",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "27755324D90AF5D5A6F05DC6EC27E506F47A2F67E2C39711DFA03DDEC3D6FB03",
+    "anchor_offsets": [
+      50
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-154",
+    "item_id": "page-049",
+    "source": "1-pages/049_case-studies.md",
+    "source_line": 112,
+    "block": "B16",
+    "field": "Link 2 anchor label",
+    "anchor": "End-of-lease cleaning: the service and its scope",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "ED6F9E828463ACD201F995AE84A5C1F39F1A56F8F7087628889F91DE4B7F2BFE",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-535",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-155",
+    "item_id": "page-049",
+    "source": "1-pages/049_case-studies.md",
+    "source_line": 113,
+    "block": "B16",
+    "field": "Link 3 summary",
+    "anchor": "end of construction cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "67EBF54E8E62731E9BD77CFCCDB16199E81B778C086AA3C6906A1CF2B12BEC61",
+    "anchor_offsets": [
+      30
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-156",
+    "item_id": "page-050",
+    "source": "1-pages/050_reviews.md",
+    "source_line": 134,
+    "block": "B16",
+    "field": "Link 2 anchor label",
+    "anchor": "End-of-lease cleaning: scope, extras and quotes",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "38DFCD7A64C838ABE71B3E03152BA6866E3F5BC7B7F60E4C48ECD5C1DD223E4E",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-548",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-157",
+    "item_id": "page-050",
+    "source": "1-pages/050_reviews.md",
+    "source_line": 135,
+    "block": "B16",
+    "field": "Link 3 summary",
+    "anchor": "builders cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "7B88995FBE21578A1630DE41C945BBE9392087E872568ED5290DC91C4D65D0AA",
+    "anchor_offsets": [
+      70
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-158",
+    "item_id": "page-051",
+    "source": "1-pages/051_about.md",
+    "source_line": 102,
+    "block": "B31",
+    "field": "Brand story paragraph 1",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "39360E352E5D90BAC13408E7870E05A7ADA6E7953F5B79285D56CDE985CF4272",
+    "anchor_offsets": [
+      144
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-159",
+    "item_id": "page-051",
+    "source": "1-pages/051_about.md",
+    "source_line": 103,
+    "block": "B15",
+    "field": "Answer 1",
+    "anchor": "end of construction cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "7B144C8C8EB1F15EEAA43A2E91907CDB2AB1EA27BB1F258A3B871184E30393B0",
+    "anchor_offsets": [
+      140
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-160",
+    "item_id": "page-052",
+    "source": "1-pages/052_about_partner-with-us.md",
+    "source_line": 99,
+    "block": "B31",
+    "field": "Brand story paragraph 1",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D36AE8CC4A3F225A1A74DA44389FAA682F37449B21291BDAD3B03A07FCDE05A4",
+    "anchor_offsets": [
+      50
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-161",
+    "item_id": "page-052",
+    "source": "1-pages/052_about_partner-with-us.md",
+    "source_line": 100,
+    "block": "B31",
+    "field": "Brand story paragraph 1",
+    "anchor": "end of construction cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "D36AE8CC4A3F225A1A74DA44389FAA682F37449B21291BDAD3B03A07FCDE05A4",
+    "anchor_offsets": [
+      162
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-162",
+    "item_id": "page-053",
+    "source": "1-pages/053_get-a-free-quote.md",
+    "source_line": 127,
+    "block": "B18",
+    "field": "Step 1 explanation",
+    "anchor": "End-of-Lease Cleaning",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "AEDF4F251F49B565FED50E87BBD39124C2078738E400CF09D7C65F47C3E19879",
+    "anchor_offsets": [
+      90
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-163",
+    "item_id": "page-054",
+    "source": "1-pages/054_contact.md",
+    "source_line": 119,
+    "block": "B36",
+    "field": "Pathway 3 helper",
+    "anchor": "Bond cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "28DD8DE8842DAAAEE1064D4A142D3224776B0011536F04DEA6D53C22364D0D11",
+    "anchor_offsets": [
+      85
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-164",
+    "item_id": "page-054",
+    "source": "1-pages/054_contact.md",
+    "source_line": 120,
+    "block": "B16",
+    "field": "Link 3 summary",
+    "anchor": "end of construction cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "A372F3FDD77737A32150787D8AFF539E2EBB723133AF3AD9E29824FB028B3D1F",
+    "anchor_offsets": [
+      41
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-165",
+    "item_id": "page-055",
+    "source": "1-pages/055_faq.md",
+    "source_line": 134,
+    "block": "B15",
+    "field": "Answer 2",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "67976BFD7F1DB8B8DACBECC0461D7261D2D9F4E890E36F5D173CF4B2F1E0743B",
+    "anchor_offsets": [
+      183
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-166",
+    "item_id": "page-055",
+    "source": "1-pages/055_faq.md",
+    "source_line": 135,
+    "block": "B02",
+    "field": "Fact 2 explanation",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "58EF4DECF3B21E60EA3E428EFEAC17E8249396270C03AB8EA1E16DC90B8B9736",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-167",
+    "item_id": "page-055",
+    "source": "1-pages/055_faq.md",
+    "source_line": 136,
+    "block": "B10",
+    "field": "Step 1 body",
+    "anchor": "house clean",
+    "destination": "/services/house-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "93CE584F506A9D062574EDC358F0F226C6F228BD39FF351B17FBCC05ECA0B4BA",
+    "anchor_offsets": [
+      12
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-168",
+    "item_id": "page-055",
+    "source": "1-pages/055_faq.md",
+    "source_line": 137,
+    "block": "B15",
+    "field": "Answer 5",
+    "anchor": "builders cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "1D6793A5931E958182CD28AB948871D1759EFEA89C430A46D4E50385B2898F0A",
+    "anchor_offsets": [
+      91
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-169",
+    "item_id": "page-056",
+    "source": "1-pages/056_services_end-of-lease-cleaning_rectification.md",
+    "source_line": 122,
+    "block": "B18",
+    "field": "Policy link label",
+    "anchor": "Read the End-of-Lease Cleaning Conditions",
+    "destination": "/services/end-of-lease-cleaning/checklist/",
+    "where": "Related links block (already written)",
+    "target_status": "source-inventory/no-record-in-capture",
+    "source_field_present": true,
+    "source_field_sha256": "6334567F44EC853618CFF55A9FDD8EA4F5C8E54450A7347AA685D85DC8E85BFA",
+    "anchor_offsets": [
+      0
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": null,
+    "paired_button_row": "button-588",
+    "flags": []
+  },
+  {
+    "row_id": "sentence-170",
+    "item_id": "page-056",
+    "source": "1-pages/056_services_end-of-lease-cleaning_rectification.md",
+    "source_line": 123,
+    "block": "B15",
+    "field": "Answer 3",
+    "anchor": "Carpet steam cleaning",
+    "destination": "/services/carpet-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "18F0512945ACD2AF8DBE94304DAB9455954C64B0299CAD01C7AF0B30A656F3A8",
+    "anchor_offsets": [
+      120
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-171",
+    "item_id": "page-057",
+    "source": "1-pages/057_report-a-problem.md",
+    "source_line": 110,
+    "block": "B10",
+    "field": "Step 2 body",
+    "anchor": "end-of-lease cleans",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "ACA16BC88FE2C0FC1296B8258181297F2F3CF4B1A4BBE064D94AC03E2FE967F0",
+    "anchor_offsets": [
+      17
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-172",
+    "item_id": "page-057",
+    "source": "1-pages/057_report-a-problem.md",
+    "source_line": 111,
+    "block": "B02",
+    "field": "Short answer",
+    "anchor": "house clean",
+    "destination": "/services/house-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "29ADC87058A1D913F1DBA9E036E50BCB8DCD4F54687D6A437EC3184F84CC9086",
+    "anchor_offsets": [
+      73
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-173",
+    "item_id": "page-059",
+    "source": "1-pages/059_terms-and-conditions.md",
+    "source_line": 81,
+    "block": "B36",
+    "field": "Pathway 3 helper",
+    "anchor": "End-of-Lease Cleaning",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "BD30E9B344D96ADFB1FBBD2D8335E3FF1864F70D8C2809588BB0A54DBCC3FECB",
+    "anchor_offsets": [
+      54
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-174",
+    "item_id": "page-061",
+    "source": "1-pages/061_sitemap.md",
+    "source_line": 76,
+    "block": "B38",
+    "field": "Section 1 introductory line",
+    "anchor": "end of construction cleaning",
+    "destination": "/services/end-of-construction-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "B05B4C22F2B4B7E735C7B1A7670B3F94C4BFD8C5BBAF342D55D5D5FF050D5492",
+    "anchor_offsets": [
+      56
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  },
+  {
+    "row_id": "sentence-175",
+    "item_id": "page-061",
+    "source": "1-pages/061_sitemap.md",
+    "source_line": 77,
+    "block": "B38",
+    "field": "Section 1 introductory line",
+    "anchor": "End of lease cleaning",
+    "destination": "/services/end-of-lease-cleaning/",
+    "where": "In the body copy",
+    "target_status": "source-inventory/exact-normalized-route",
+    "source_field_present": true,
+    "source_field_sha256": "B05B4C22F2B4B7E735C7B1A7670B3F94C4BFD8C5BBAF342D55D5D5FF050D5492",
+    "anchor_offsets": [
+      17
+    ],
+    "anchor_occurrences": 1,
+    "raw_substring_occurrences": 1,
+    "csv_sentence_matches": true,
+    "paired_button_row": null,
+    "flags": [
+      "inline span required; detached link not equivalent"
+    ]
+  }
+]

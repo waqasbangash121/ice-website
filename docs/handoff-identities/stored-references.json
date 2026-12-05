@@ -1,0 +1,1636 @@
+{
+  "string_leaves_scanned": 3813,
+  "references": [
+    {
+      "pointer": "/workspace/payload/pages/lease-sydney",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "lease-sydney"
+          ]
+        }
+      ],
+      "sha256": "08801da55097e353e40a654b31e8905b56d4a73260ff71cfce66683f61ff3eda",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/pages/lease-sydney/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "lease-sydney"
+          ]
+        }
+      ],
+      "sha256": "08801da55097e353e40a654b31e8905b56d4a73260ff71cfce66683f61ff3eda",
+      "characters": 12,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/lease-sydney/draft/path",
+      "location": "string-value",
+      "role": "stored-route",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "f23e1ab3b4089aea45cdc9a1f76cb261f0b5d84171284a04ece04b4aed517b35",
+      "characters": 51,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/lease-sydney/draft/localityId",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "sha256": "7c43079aabb2abbb66b777570a472ffc4cc781c4d7c4d3ddf940795ac02a6407",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/lease-sydney/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "lease-sydney"
+          ]
+        }
+      ],
+      "sha256": "08801da55097e353e40a654b31e8905b56d4a73260ff71cfce66683f61ff3eda",
+      "characters": 12,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/lease-sydney/published/path",
+      "location": "string-value",
+      "role": "stored-route",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "f23e1ab3b4089aea45cdc9a1f76cb261f0b5d84171284a04ece04b4aed517b35",
+      "characters": 51,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/lease-sydney/published/localityId",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "sha256": "7c43079aabb2abbb66b777570a472ffc4cc781c4d7c4d3ddf940795ac02a6407",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/locations-sydney",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "sha256": "41202e94d61536ad0c7056af915ef534ab37df520e441cfaa4ed4d1b09a84aba",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/pages/locations-sydney/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "sha256": "41202e94d61536ad0c7056af915ef534ab37df520e441cfaa4ed4d1b09a84aba",
+      "characters": 16,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/locations-sydney/draft/path",
+      "location": "string-value",
+      "role": "stored-route",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "594e0a4fd44728b53d9d542713e57a875cc14074d1ea4808045ac176271bab56",
+      "characters": 29,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/locations-sydney/draft/template",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "sha256": "8ff4ce81aa460343329865cb3c09e275cb3ff3bd3e37b38bdf7d8c3a87866018",
+      "characters": 23,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/locations-sydney/draft/localityId",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "sha256": "7c43079aabb2abbb66b777570a472ffc4cc781c4d7c4d3ddf940795ac02a6407",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/locations-sydney/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "sha256": "41202e94d61536ad0c7056af915ef534ab37df520e441cfaa4ed4d1b09a84aba",
+      "characters": 16,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/locations-sydney/published/path",
+      "location": "string-value",
+      "role": "stored-route",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "594e0a4fd44728b53d9d542713e57a875cc14074d1ea4808045ac176271bab56",
+      "characters": 29,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/locations-sydney/published/template",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "sha256": "8ff4ce81aa460343329865cb3c09e275cb3ff3bd3e37b38bdf7d8c3a87866018",
+      "characters": 23,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/locations-sydney/published/localityId",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "sha256": "7c43079aabb2abbb66b777570a472ffc4cc781c4d7c4d3ddf940795ac02a6407",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "6e64353c682b87dc2ab49d275404bfac6224df7d0aab0517de1e259601a9dba5",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "6e64353c682b87dc2ab49d275404bfac6224df7d0aab0517de1e259601a9dba5",
+      "characters": 32,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/draft/path",
+      "location": "string-value",
+      "role": "stored-route",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "818a22915adb33dd483f7640a07d35c7c9a5221459a6d47ad84ee8fa0c0fecdf",
+      "characters": 27,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/draft/template",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "2c958acc604c8de09fb86a598b7b170025eb410826cc6496acd6b389b908c01d",
+      "characters": 39,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/draft/serviceId",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "252f81384e6908c08fe8acd845f91b1f94ea5ba6557e0da1a750684cc4905821",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/draft/placements/0/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "dad0978a2e204830bafec3065800f2c7379b0d2a187399d1520c49c7f43db49b",
+      "characters": 38,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/draft/placements/1/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "629e3a53df363624467cfdc058678d1a6d3fa8dda1034afa45876b19cca351c5",
+      "characters": 40,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/draft/placements/2/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "948aae40dd9116456a0c13b67068dabd021e9813c07ecbd8d1df8fca431e43f6",
+      "characters": 38,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "6e64353c682b87dc2ab49d275404bfac6224df7d0aab0517de1e259601a9dba5",
+      "characters": 32,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/published/path",
+      "location": "string-value",
+      "role": "stored-route",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "818a22915adb33dd483f7640a07d35c7c9a5221459a6d47ad84ee8fa0c0fecdf",
+      "characters": 27,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/published/template",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "2c958acc604c8de09fb86a598b7b170025eb410826cc6496acd6b389b908c01d",
+      "characters": 39,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/published/serviceId",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "252f81384e6908c08fe8acd845f91b1f94ea5ba6557e0da1a750684cc4905821",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/published/placements/0/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "dad0978a2e204830bafec3065800f2c7379b0d2a187399d1520c49c7f43db49b",
+      "characters": 38,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/published/placements/1/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "629e3a53df363624467cfdc058678d1a6d3fa8dda1034afa45876b19cca351c5",
+      "characters": 40,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-tile-grout-cleaning/published/placements/2/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "948aae40dd9116456a0c13b67068dabd021e9813c07ecbd8d1df8fca431e43f6",
+      "characters": 38,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "db95f83e2687f2a3b958d519958fb7556d84fb485802faa6655100915fd869c9",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "db95f83e2687f2a3b958d519958fb7556d84fb485802faa6655100915fd869c9",
+      "characters": 38,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/draft/path",
+      "location": "string-value",
+      "role": "stored-route",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "ed02de3a240bc6fd9e73eda740c5122ea048c9850a80f80e593e93b4d57417df",
+      "characters": 33,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/draft/template",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "e45c5f67cb98dd06324b409ce072023070fe9df9c400987f1bce2b38e6d6bab6",
+      "characters": 45,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/draft/serviceId",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "a5275e399b430aac91a6289e4b5b10dcac3ae18a40acd3acf8c8faec23f233b4",
+      "characters": 25,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/draft/placements/0/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "e20a710cb413394664f8bf842df92f1749917b3e334ababf05a40832b48cf780",
+      "characters": 44,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/draft/placements/1/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "154833bfcbd56a771960be43f75098f5540830215bbbfa431a9079775df95c6a",
+      "characters": 46,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/draft/placements/2/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "7620427379613d8ef89609a7469bca5ecb039048135f07797ef4cbcd5be301fb",
+      "characters": 44,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "db95f83e2687f2a3b958d519958fb7556d84fb485802faa6655100915fd869c9",
+      "characters": 38,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/published/path",
+      "location": "string-value",
+      "role": "stored-route",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "ed02de3a240bc6fd9e73eda740c5122ea048c9850a80f80e593e93b4d57417df",
+      "characters": 33,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/published/template",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "e45c5f67cb98dd06324b409ce072023070fe9df9c400987f1bce2b38e6d6bab6",
+      "characters": 45,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/published/serviceId",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "a5275e399b430aac91a6289e4b5b10dcac3ae18a40acd3acf8c8faec23f233b4",
+      "characters": 25,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/published/placements/0/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "e20a710cb413394664f8bf842df92f1749917b3e334ababf05a40832b48cf780",
+      "characters": 44,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/published/placements/1/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "154833bfcbd56a771960be43f75098f5540830215bbbfa431a9079775df95c6a",
+      "characters": 46,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/pages/guides-index-disinfection-sanitisation/published/placements/2/ref",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "7620427379613d8ef89609a7469bca5ecb039048135f07797ef4cbcd5be301fb",
+      "characters": 44,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/nsw-pathways/draft/sections/0/links/0/href",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "594e0a4fd44728b53d9d542713e57a875cc14074d1ea4808045ac176271bab56",
+      "characters": 29,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/nsw-pathways/published/sections/0/links/0/href",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "594e0a4fd44728b53d9d542713e57a875cc14074d1ea4808045ac176271bab56",
+      "characters": 29,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/lease-related/draft/links/0/href",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "f23e1ab3b4089aea45cdc9a1f76cb261f0b5d84171284a04ece04b4aed517b35",
+      "characters": 51,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/lease-related/published/links/0/href",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "f23e1ab3b4089aea45cdc9a1f76cb261f0b5d84171284a04ece04b4aed517b35",
+      "characters": 51,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/locations-browse/draft/sections/1/links/0/href",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "594e0a4fd44728b53d9d542713e57a875cc14074d1ea4808045ac176271bab56",
+      "characters": 29,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/locations-browse/published/sections/1/links/0/href",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "594e0a4fd44728b53d9d542713e57a875cc14074d1ea4808045ac176271bab56",
+      "characters": 29,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/sydney-lease-related/draft/links/1/href",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "594e0a4fd44728b53d9d542713e57a875cc14074d1ea4808045ac176271bab56",
+      "characters": 29,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/sydney-lease-related/published/links/1/href",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "594e0a4fd44728b53d9d542713e57a875cc14074d1ea4808045ac176271bab56",
+      "characters": 29,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/sydney-directory-services/draft/serviceCards/actionOverrides/0/href",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "f23e1ab3b4089aea45cdc9a1f76cb261f0b5d84171284a04ece04b4aed517b35",
+      "characters": 51,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/sydney-directory-services/published/serviceCards/actionOverrides/0/href",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "sha256": "f23e1ab3b4089aea45cdc9a1f76cb261f0b5d84171284a04ece04b4aed517b35",
+      "characters": 51,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-tile-grout-cleaning-intro",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "dad0978a2e204830bafec3065800f2c7379b0d2a187399d1520c49c7f43db49b",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-tile-grout-cleaning-intro/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "dad0978a2e204830bafec3065800f2c7379b0d2a187399d1520c49c7f43db49b",
+      "characters": 38,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-tile-grout-cleaning-intro/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "dad0978a2e204830bafec3065800f2c7379b0d2a187399d1520c49c7f43db49b",
+      "characters": 38,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-tile-grout-cleaning-links",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "948aae40dd9116456a0c13b67068dabd021e9813c07ecbd8d1df8fca431e43f6",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-tile-grout-cleaning-links/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "948aae40dd9116456a0c13b67068dabd021e9813c07ecbd8d1df8fca431e43f6",
+      "characters": 38,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-tile-grout-cleaning-links/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "948aae40dd9116456a0c13b67068dabd021e9813c07ecbd8d1df8fca431e43f6",
+      "characters": 38,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-tile-grout-cleaning-results",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "629e3a53df363624467cfdc058678d1a6d3fa8dda1034afa45876b19cca351c5",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-tile-grout-cleaning-results/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "629e3a53df363624467cfdc058678d1a6d3fa8dda1034afa45876b19cca351c5",
+      "characters": 40,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-tile-grout-cleaning-results/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "629e3a53df363624467cfdc058678d1a6d3fa8dda1034afa45876b19cca351c5",
+      "characters": 40,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-disinfection-sanitisation-intro",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "e20a710cb413394664f8bf842df92f1749917b3e334ababf05a40832b48cf780",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-disinfection-sanitisation-intro/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "e20a710cb413394664f8bf842df92f1749917b3e334ababf05a40832b48cf780",
+      "characters": 44,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-disinfection-sanitisation-intro/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "e20a710cb413394664f8bf842df92f1749917b3e334ababf05a40832b48cf780",
+      "characters": 44,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-disinfection-sanitisation-links",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "7620427379613d8ef89609a7469bca5ecb039048135f07797ef4cbcd5be301fb",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-disinfection-sanitisation-links/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "7620427379613d8ef89609a7469bca5ecb039048135f07797ef4cbcd5be301fb",
+      "characters": 44,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-disinfection-sanitisation-links/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "7620427379613d8ef89609a7469bca5ecb039048135f07797ef4cbcd5be301fb",
+      "characters": 44,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-disinfection-sanitisation-results",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "154833bfcbd56a771960be43f75098f5540830215bbbfa431a9079775df95c6a",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-disinfection-sanitisation-results/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "154833bfcbd56a771960be43f75098f5540830215bbbfa431a9079775df95c6a",
+      "characters": 46,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/blocks/guides-index-disinfection-sanitisation-results/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "154833bfcbd56a771960be43f75098f5540830215bbbfa431a9079775df95c6a",
+      "characters": 46,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/templates/locations-sydney-layout",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "sha256": "8ff4ce81aa460343329865cb3c09e275cb3ff3bd3e37b38bdf7d8c3a87866018",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/templates/locations-sydney-layout/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "sha256": "8ff4ce81aa460343329865cb3c09e275cb3ff3bd3e37b38bdf7d8c3a87866018",
+      "characters": 23,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/templates/locations-sydney-layout/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "sha256": "8ff4ce81aa460343329865cb3c09e275cb3ff3bd3e37b38bdf7d8c3a87866018",
+      "characters": 23,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/templates/guides-index-tile-grout-cleaning-layout",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "2c958acc604c8de09fb86a598b7b170025eb410826cc6496acd6b389b908c01d",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/templates/guides-index-tile-grout-cleaning-layout/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "2c958acc604c8de09fb86a598b7b170025eb410826cc6496acd6b389b908c01d",
+      "characters": 39,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/templates/guides-index-tile-grout-cleaning-layout/draft/name",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "980eb3de0e4c7c1b0479ed18b05ecc5300eb1c37319440361284c159e46575c5",
+      "characters": 35,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/templates/guides-index-tile-grout-cleaning-layout/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "2c958acc604c8de09fb86a598b7b170025eb410826cc6496acd6b389b908c01d",
+      "characters": 39,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/templates/guides-index-tile-grout-cleaning-layout/published/name",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "980eb3de0e4c7c1b0479ed18b05ecc5300eb1c37319440361284c159e46575c5",
+      "characters": 35,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/templates/guides-index-disinfection-sanitisation-layout",
+      "location": "object-key",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "e45c5f67cb98dd06324b409ce072023070fe9df9c400987f1bce2b38e6d6bab6",
+      "action": "preserve identity/map key"
+    },
+    {
+      "pointer": "/workspace/payload/templates/guides-index-disinfection-sanitisation-layout/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "e45c5f67cb98dd06324b409ce072023070fe9df9c400987f1bce2b38e6d6bab6",
+      "characters": 45,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/templates/guides-index-disinfection-sanitisation-layout/draft/name",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "eab302948566fe3cc66ee80e8bd5c8040d8a5d3ce178861ab53d791b55eeba72",
+      "characters": 41,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/workspace/payload/templates/guides-index-disinfection-sanitisation-layout/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "e45c5f67cb98dd06324b409ce072023070fe9df9c400987f1bce2b38e6d6bab6",
+      "characters": 45,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/workspace/payload/templates/guides-index-disinfection-sanitisation-layout/published/name",
+      "location": "string-value",
+      "role": "reference-or-copy",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "eab302948566fe3cc66ee80e8bd5c8040d8a5d3ce178861ab53d791b55eeba72",
+      "characters": 41,
+      "action": "resolve typed URL at import/render boundary; never bulk-replace copy/history"
+    },
+    {
+      "pointer": "/services/2/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "a5275e399b430aac91a6289e4b5b10dcac3ae18a40acd3acf8c8faec23f233b4",
+      "characters": 25,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/services/2/payload/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "a5275e399b430aac91a6289e4b5b10dcac3ae18a40acd3acf8c8faec23f233b4",
+      "characters": 25,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/services/2/payload/draft/slug",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "a5275e399b430aac91a6289e4b5b10dcac3ae18a40acd3acf8c8faec23f233b4",
+      "characters": 25,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/services/2/payload/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "a5275e399b430aac91a6289e4b5b10dcac3ae18a40acd3acf8c8faec23f233b4",
+      "characters": 25,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/services/2/payload/published/slug",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "sha256": "a5275e399b430aac91a6289e4b5b10dcac3ae18a40acd3acf8c8faec23f233b4",
+      "characters": 25,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/services/9/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "252f81384e6908c08fe8acd845f91b1f94ea5ba6557e0da1a750684cc4905821",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/services/9/payload/draft/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "252f81384e6908c08fe8acd845f91b1f94ea5ba6557e0da1a750684cc4905821",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/services/9/payload/draft/slug",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "252f81384e6908c08fe8acd845f91b1f94ea5ba6557e0da1a750684cc4905821",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/services/9/payload/published/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "252f81384e6908c08fe8acd845f91b1f94ea5ba6557e0da1a750684cc4905821",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/services/9/payload/published/slug",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "sha256": "252f81384e6908c08fe8acd845f91b1f94ea5ba6557e0da1a750684cc4905821",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/geography/ice_localities/0/id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "sha256": "7c43079aabb2abbb66b777570a472ffc4cc781c4d7c4d3ddf940795ac02a6407",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    },
+    {
+      "pointer": "/geography/ice_locality_postcodes/0/locality_id",
+      "location": "string-value",
+      "role": "identity",
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "sha256": "7c43079aabb2abbb66b777570a472ffc4cc781c4d7c4d3ddf940795ac02a6407",
+      "characters": 19,
+      "action": "preserve identity/stored route"
+    }
+  ],
+  "private_values_exported": false
+}

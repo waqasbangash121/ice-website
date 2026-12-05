@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "task": "H01.1",
+  "phase_complete": false,
+  "next_task": "H01.2",
+  "passed": [
+    "next typegen and tsc --noEmit",
+    "full eslint",
+    "production next build",
+    "isolated production HTTP regression script; 273 current/missing paths plus aliases/private/collision/query/quote cases",
+    "18 existing content/service/editorial regression tests",
+    "two immutable source files and 379 recursive archive entries verified",
+    "261 tracker IDs/16 retained bindings/72 exact held fields; copy/review states preserved",
+    "first unchecked H01.2 and continuity links verified",
+    "canonical manifest byte-identical replay",
+    "git diff --check"
+  ],
+  "manifest_sha256": "e3f79ad51673c7b220da91d7dc4685b6ccd00f781bec5d69e67139f8fcf6de43",
+  "limits": [
+    "no browser/visual or hosted acceptance",
+    "no active CMS or database write",
+    "no import/publication or backup/apply/rollback",
+    "24 legacy redirects inventoried only; H08 activation/crawl remains",
+    "H01.2-H01.6 and H02-H09 remain open",
+    "no deployment or launch approval"
+  ]
+}

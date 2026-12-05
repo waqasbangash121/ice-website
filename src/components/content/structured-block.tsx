@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import type { BlockContent } from "@/lib/blocks/schema";
 import { blockSectionId } from "@/lib/blocks/structured";
 export function StructuredBlock({ block, blocks, publicPaths = [], path = "" }: { block: BlockContent; blocks: BlockContent[]; publicPaths?: string[]; path?: string }) {

@@ -6,7 +6,7 @@ import { BlockActions } from "./block-actions";
 import { StructuredBlock } from "./structured-block";
 import { blockSectionId } from "@/lib/blocks/structured";
 import type { Service } from "@/types/content";
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import Image from "next/image";
 import { ButtonLink, Container, PageIntro, Section } from "@/components/ui/primitives";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";

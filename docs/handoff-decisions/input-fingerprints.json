@@ -1,0 +1,34 @@
+[
+  {
+    "path": "source-data/handoff/2026-12-05/manifest.json",
+    "sha256": "F80586327B4FF8700C91CB0472251B328573F9A5764B9FD6B05250BA211A7731"
+  },
+  {
+    "path": "docs/handoff-inventory/capture.json",
+    "sha256": "399E269EC44BA054C89FF363DB67D6A4635D6E930D5FB50D3580D6E952060D84"
+  },
+  {
+    "path": "docs/handoff-conflicts/freshness.json",
+    "sha256": "F51755295D670AB0CA8007672F788079BB68A61E75B89ED0C3580CDE07673EBC"
+  },
+  {
+    "path": "docs/handoff-conflicts/summary.json",
+    "sha256": "F7BEB7DF2571F148CC67A3618837A88314374A0A74C90B9666CB023185BD2149"
+  },
+  {
+    "path": "docs/handoff-conflicts/conflict-register.json",
+    "sha256": "0AD51C172E788EB76989EE438C6D91BBFD9E9C54D032B8E86644E6E1B717EB34"
+  },
+  {
+    "path": "docs/handoff-conflicts/input-fingerprints.json",
+    "sha256": "42154C0E283AB43A249E0324C56F63F080245D43C924690178B4EB54502CFD79"
+  },
+  {
+    "path": "docs/handoff-audit/page-fields.csv",
+    "sha256": "4BEC809C25749152C878404D1E8D45658F738E23F733DC2EFECA2A2ABD3DA88F"
+  },
+  {
+    "path": "scripts/resolve-handoff-decisions.py",
+    "sha256": "287327F0D2D21403D4ADF67C118954F311F0A1F970B794DED4A8DB08EFAE20DC"
+  }
+]

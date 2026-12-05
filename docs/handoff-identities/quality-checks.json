@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "task": "H01.2",
+  "result": "passed",
+  "checks": [
+    "seven generated evidence files replay byte-identically",
+    "Python syntax and all offline identity/reference assertions pass",
+    "fresh main revision 9 receipt from eight GET-only requests",
+    "both immutable source SHA256 hashes, 379 archive CRCs and private capture hash pass",
+    "261 tracker rows with unique item IDs, 20 definite bindings, all 72 holds, no imported/reviewed/staging-complete content",
+    "four new bindings match exact captured identities; previous 16 retained",
+    "H01.3 first unchecked task; continuity links and git diff --check pass"
+  ],
+  "evidence_hashes": {
+    "code-references.json": "eadfbaaf4569099c1f00ef5f513c9da6acca147d191f682f1a2d4be283fde06a",
+    "conflicts.json": "18ca08331ab82a138885f7b084920b4621012dfccf65cbad99187c6864a34bc4",
+    "freshness.json": "1138d1aad6fa6f98fd52739373826e4c5efe2160c56fa5262e67790f36a8c9c2",
+    "identity-plan.json": "ccc3949a6f1cb62aa19cb848cde2b5ceeda0416098767ea5d8b7d74b450e200f",
+    "source-references.json": "99196ff66243576882a9d2c3635cc4d18f4e6a4c43b159f4c87490e1fac372c9",
+    "stored-references.json": "9545af11a95d0a4d8f52290c466d986f6e45e5f648aacf72af6af5a5b37314bd",
+    "verification.json": "8f26f8ee2e4ba0b68a7684e47fe63d57eb6e90167795138a4bb71cb80c0238a5"
+  },
+  "runtime_changed": false,
+  "cms_writes": 0,
+  "phase_complete": false,
+  "next_task": "H01.3"
+}

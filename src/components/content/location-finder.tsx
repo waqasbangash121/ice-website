@@ -1,6 +1,6 @@
 "use client";
 import { useId, useState, useRef } from "react";
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import { QuoteLink } from "@/components/quote/quote-link";
 import { defaultFinder, type FinderContent, type FinderLocality } from "@/lib/geography/model";
 export function LocationFinder({ content = defaultFinder, sourcePath = "/locations" }: { content?: FinderContent; sourcePath?: string }) {

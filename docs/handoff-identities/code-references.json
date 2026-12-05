@@ -1,0 +1,2554 @@
+{
+  "files_scanned": 229,
+  "lines_scanned": 9057,
+  "references": [
+    {
+      "file": "src/app/(public)/get-a-free-quote/page.tsx",
+      "line": 1,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "9155a45cbc87460e454056730557304d18418d8ecf1860ff4d53e6a947ef7bd2",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/(public)/get-a-free-quote/page.tsx",
+      "line": 18,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "75219b522ccc22173e8c50e76dade4a810a2be225bdf073fa64efa114740217e",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/(public)/guides/[service]/page.tsx",
+      "line": 5,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "a5f6e0b4d6a3cf590c255ba6ba0c5585377eff3733a77f4f1bc41ec20dbf5633",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/(public)/locations/nsw/suburbs/sydney/end-of-lease-cleaning/page.tsx",
+      "line": 5,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "lease-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "b2f64ce8204200cb64447e6e071ec9ae017c65ed5cdb09e486f68714e8a80648",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/(public)/locations/nsw/suburbs/sydney/page.tsx",
+      "line": 5,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "aab203d5695d584521a701bdbf86eb09e6d76a48045c7384de485c54a75c13ee",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/admin/(workspace)/blocks/[id]/page.tsx",
+      "line": 18,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "cbb1d7efd29545d486d1cad30ffea1dd24137f147580e227e928ce99fade6e13",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/admin/(workspace)/page.tsx",
+      "line": 10,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "63b1f6b5173d89ff3d1fdaf5f4e11d6a5f47610bb3008aaab93af21aecd08857",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/admin/(workspace)/pages/page.tsx",
+      "line": 8,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "lease-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "43f795109e2a547aa1b5a52b5c3d1ccc3542fd7184016377adcd6e0d5e7e2c1b",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/admin/(workspace)/services/page.tsx",
+      "line": 7,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "95f02167fa47672f4ce819237126144a5ebced492359944d04de105e32d72985",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/api/admin/automation/route.ts",
+      "line": 67,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "7fb6a7f38906b0252cbf6c509e4dc972d393fd447292e36347cfb7e8488683e8",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/api/admin/composition/[kind]/[id]/route.ts",
+      "line": 26,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "8fd750fa47a7522a4d943776312fe9f0b29df9c0e44675757eb70b115dafc8cd",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/api/admin/services/[id]/route.ts",
+      "line": 15,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "1d26e3936ff083596fa26f8d70d9ed43ebb0903bfbab5536e26dc192a2f03ae3",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/api/admin/services/[id]/route.ts",
+      "line": 19,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "465a18ca47e1cbaa5724c181d36dd38f6c012955667cfa90b61ece0ccea5ebd6",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/api/admin/services/[id]/route.ts",
+      "line": 22,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": true,
+      "sha256": "60c87eb91883a672eb86517813bb37402908e2f0a70efd708c3df2b326f58cb7",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/api/quote-draft/route.ts",
+      "line": 1,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "9155a45cbc87460e454056730557304d18418d8ecf1860ff4d53e6a947ef7bd2",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/app/api/quote-draft/route.ts",
+      "line": 54,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "64285215b1e0ebbfa9f1c2689d84c4c4ec49c1d93d01b3a5de426bd198157ddd",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/admin/brief-composer.tsx",
+      "line": 23,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "d23846bd1f7ea007f44fed025e138db775bab8e26a3ba8045abd74689df3565d",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/admin/page-builder.tsx",
+      "line": 55,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "lease-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "17b2dd5fd6f8765ed9ae6048700a7e22b976e69318c410570d5e045a29906b07",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/admin/service-editor.tsx",
+      "line": 24,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "9f1cdb6674e5a87c534e22f283e42e17c0ba08591b72c4e69720360201743d11",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/admin/service-editor.tsx",
+      "line": 25,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "a7d86f755139997f0cd7e31f3646365a45719b6ddaa8d2636d61b1248439228e",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/analytics-consent.tsx",
+      "line": 3,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "f55668400034e4323f7563497d3d08479dfd6b642bc5bba13a68c801a4f38ef3",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/analytics-consent.tsx",
+      "line": 37,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "5b64df45c50cafe4e0b6412275b22c358094a7f0fda1caa7e1b7b5fbff290ea5",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/analytics-consent.tsx",
+      "line": 38,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "045dc26ade0c2450470852e41b2bf95ddcc45ebcc586ddc8b520334ba4e7f817",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/analytics-consent.tsx",
+      "line": 45,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "320e40c191034b8fe9ecb663334bf2dacbb893bba080df478646203981f52330",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/analytics-consent.tsx",
+      "line": 46,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "47ac9191c2e1cdbcb712636b14186bf1786adb01be80dc7bbb94b6b4d79f53a8",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/analytics-consent.tsx",
+      "line": 48,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "b4cf33976c8f22d4be440d2a5b759d70be770f27b9a0d1796d01026bf8997b09",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/article-results.tsx",
+      "line": 4,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/block-renderer.tsx",
+      "line": 9,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/block-renderer.tsx",
+      "line": 39,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "e2b9c000f1090a0b5ff79b3146d4fb9ec78981afbae9ae1120fb624f23cdbf08",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/block-renderer.tsx",
+      "line": 40,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "42c3dcedbe24dc26e9ce21e3c199ebcf5e6a886abc8d9a9de1c097687d214d17",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/block-renderer.tsx",
+      "line": 44,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "101b28d650ca7703df53f1fc826ea6642edd2e9fb21792dc5cd60addbfc8b1c8",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/block-renderer.tsx",
+      "line": 51,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "ab9e603b2c2427873278bf895536ec102376c1f452b9b8aa330bff55dfe59490",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/editorial-index.tsx",
+      "line": 1,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/editorial-listing.tsx",
+      "line": 3,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/editorial-listing.tsx",
+      "line": 10,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "f294a07c905cba2fe8f0a0f95921b590160e525dc082afd90e2e08aad6ca1cf9",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/editorial-page.tsx",
+      "line": 5,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/location-finder.tsx",
+      "line": 3,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/location-page.tsx",
+      "line": 2,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/service-catalogue.tsx",
+      "line": 2,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/service-catalogue.tsx",
+      "line": 11,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "8f9d5ec41b7c76dfd58ad8ea72fe85fe583c6f52954a1962c0a4be26383d7e9e",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/service-page.tsx",
+      "line": 4,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "lease-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "2cf558ed3d8ebe384671138bc32fd1c0420b825ca42e5a7237657513282a8ef5",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/content/structured-block.tsx",
+      "line": 1,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/layout/brand.tsx",
+      "line": 2,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/layout/breadcrumbs.tsx",
+      "line": 1,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/layout/mobile-navigation.tsx",
+      "line": 2,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/layout/site-shell.tsx",
+      "line": 1,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/quote/quote-form.tsx",
+      "line": 4,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/quote/quote-link.tsx",
+      "line": 1,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "22fc21370e199836d8c44275604598057f1c5140b8c69142d3923bc163d84d7c",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/quote/quote-link.tsx",
+      "line": 8,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "ac1989c4019b4e05aa17074d6b3e951599650e3ba8ed06aa67d387774420f917",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/ui/primitives.tsx",
+      "line": 1,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "01b896bf41d3ebfd97586807947c71dea76ed0aa67f38296377cdca463ffac78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/ui/public-link.tsx",
+      "line": 3,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "5006b56001c50c365bbe5558cfe0e4d82ad31b1e6f165ef0bb0db58c4c2032b1",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/ui/public-link.tsx",
+      "line": 5,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "955a60940a7be6dbd38917b1833b39b7bb15fb484a4a0171078cb21055c23153",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/components/ui/public-link.tsx",
+      "line": 6,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "d0241bd4af18158f2bc45bb0e0512874bbe987976e8fc9acf89bf470a30ac505",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/data/locations.ts",
+      "line": 6,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "ce4bff72cd61eac6eea4cd35c9c5c89ce355fb8891fe85651f2804e86d00b0b8",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/data/services.ts",
+      "line": 9,
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "3df8a574318e78bc1aee3f9fbe1b1bc8463587ba5453bfa86561693dff543fcf",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/data/services.ts",
+      "line": 13,
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "406db19ddd1598df5cc398cddfa5022647a62fffb701e7b216f7ea3de2eb5a74",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/commands.ts",
+      "line": 3,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "309302fd56b90fbcaf1c84a2fcc0e0f0b4d4d4ff6fa67d5b89f27581732e1477",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/commands.ts",
+      "line": 5,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "13174f5e0ec58478a4b21c4e2085a9d37825e50dd3bb7d8531f6bd198c23bad2",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/commands.ts",
+      "line": 6,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "b7ba73363b13d2af8212dab69939965e06bcf3cdc1658b5f985b8909392067d5",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/commands.ts",
+      "line": 53,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "79d3bf09f7251df798ca763e73330821a4cb4f6e8305ecd6d48e536af89ebcb1",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/commands.ts",
+      "line": 66,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "3acc3eda9ff181adf291f1101782de4db06a5fd9044a48a63ec83252a7a6c69c",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/commands.ts",
+      "line": 67,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "fe23a3cf41ba17798885bca88eb9dbfdc9758638879508c4cc901e2903cc5c53",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/commands.ts",
+      "line": 77,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "fd39f7b7158d5673cafbbd5f01096aa0c6308a6402a6ad14cf33151242fc1f07",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/commands.ts",
+      "line": 91,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "718a8a2a3756a882cd8e1e13d5552e3be1b5d26cdd3c48a56ca05d3daa24d468",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/commands.ts",
+      "line": 92,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "fd2eb7ea5bda09f6c9ab598840f04787bd476f614738e505a155def562a0ed1d",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/draft-import.ts",
+      "line": 2,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "31931685f5f405f0db6518cff48e29e2981d425d3f38063331e5e33c9a81ceea",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/draft-import.ts",
+      "line": 3,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "229deef01a162542850b2babaa2c4bd2c6feda4ff00d3b0706e3653d2b10bbbc",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/draft-import.ts",
+      "line": 31,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "76c48fb2baae95bc807f9da25d9717b992b71dc935dcdb3c4f603c3ead301849",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/draft-import.ts",
+      "line": 32,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "dbc3902eb581abf61b19d7123ef0494852db4a92ea1d48d043efa621ec024b58",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/draft-import.ts",
+      "line": 42,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "f3ba2b185a8da431be7ed4fce8c5cc99cfca518c7c0eb889cbd77e2f57348848",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/draft-import.ts",
+      "line": 48,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "892a503179faea113e9192b5e739d8223635c5297a9e2991ffbf27036df591ae",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/editorial-listing-seed.ts",
+      "line": 6,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "bcee2363700cfb375390fa96506f67b0202568bbfba3bf648af2d5ef2cce6ea8",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/editorial-listing-seed.ts",
+      "line": 16,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "d1c79b101c9e1951b0261b1aa605648266f8e66660aeaa158c0ed36ca827ffc3",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/location-seed.ts",
+      "line": 12,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "1c7ea970a1f7cc552c9b2866e79d57fc668a19768e2ebba91a6b758fd3c14e8d",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/location-seed.ts",
+      "line": 15,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "25928a1c4485c5caada1d98f423d2750a204be13324c9d04e569022c59251466",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/location-seed.ts",
+      "line": 16,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney",
+            "locations-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "26fff0ad2e951feb64adab14733e84b7f67da2e8c6d359e3a702a3e88c32815f",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/location-seed.ts",
+      "line": 18,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "50e418046439f31b19cc6a5890c86dfbb8d3de80f07076a2f96e6f7aefe0db91",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/presentation.ts",
+      "line": 9,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "95898169c62e9919b38f3b995ea46cc2ae04a64f03fcc61826ee14072ab6ee1e",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/presentation.ts",
+      "line": 22,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "cd3f79fd00326a410566056f5a3c73e23a88e641ece8b41362569da50d12b3b3",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/presentation.ts",
+      "line": 45,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "3e1812fe19f5b59bdd865e1dc203d43004efb7a0711090c5ea6f1d67a1a62e77",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/presentation.ts",
+      "line": 50,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "5a59016a1579ec60ba135f32903d9e8fe40ac19713c7dd6b318e4609b5c37704",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/public.ts",
+      "line": 10,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "7a7a30377ff696e6f86480a7c3e8c568d24f9c853f48cffff1eaed690c3c0de8",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/public.ts",
+      "line": 13,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "f75965573f5533359d7c92a8e07daf3f5713f7d176623d8310319ce42238532f",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/public.ts",
+      "line": 28,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "dc25688a5efad8a0d497eedd317a148f10183d92ecc88e3a7c6c28f82b032877",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/public.ts",
+      "line": 32,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "8ddc71aa93e08824135391adecaaafda683076857c826e5e9c7dda0af9e5280f",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/public.ts",
+      "line": 35,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "357c3c779ce3e243f347c6cf62c3442274672bb556812ff6bc53bbf25b4ecb42",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/schema.ts",
+      "line": 32,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "797caf26457bc8d70653dbfee2fa4d85b9652383f9b2d71dfd74ff4732c7c86c",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/schema.ts",
+      "line": 64,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "ff4086328b988205383ff17f978c32e7489bdaa2d1ebf9c92b6558b792e6945d",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/schema.ts",
+      "line": 71,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "d9eea0640e90cf6eb6351fb3214e7a9a5668d7108d4516cc2a63616d95f29bfa",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/schema.ts",
+      "line": 111,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "bc4f4f117723a11f2c46dd4eec5c490f7b6493adafc773805549ae75ad0a96b5",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/schema.ts",
+      "line": 129,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "dff8750e6f28997bbd454553cfd45aa772c29828b2e6e0dc092cb0dd774af487",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/schema.ts",
+      "line": 140,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "c42916f5560208156eea48df30db23174d5e396b46fb53ca98f6cd250eda3442",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/schema.ts",
+      "line": 143,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "c8d9856738e7da17f30e882ab770252fafc7ef52d0eafeec0d5244840caf436d",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/schema.ts",
+      "line": 146,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "ae22e2961928e662cc7b671cd838c60251b3fd45e10c4526be52adc428197024",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/seeds.ts",
+      "line": 12,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "76717010a9f3e015ab16d92f97c37341ebf4a2dab5b71cf656088e19515c3a4a",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/seeds.ts",
+      "line": 31,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "87338ed5e1ff39e6a448b3980e9cdeb2a78950f3c3a24ffc7e1dc4815184e807",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/seeds.ts",
+      "line": 40,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "lease-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "6eeab982eaa0fdfb4ff08044f7c6a9a0a5cd72bbbb8b4ad7bb298c792049b363",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/store.ts",
+      "line": 12,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "8828c573f6cc263a89032c0d21b4c377f18504ed218483b718231d9b73253c09",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/store.ts",
+      "line": 13,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "af78a8badb377db15ae0edf0b6f7a5a6145f73e56569fca114a3012e6aaf37af",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/store.ts",
+      "line": 61,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "48fb63eea446be5266842067dd706063fe77f6588357ece9aed03a3db71b9045",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/blocks/store.ts",
+      "line": 63,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "e5520230b27089945b5a369c613f54dc48a68fe78d85addc40c7b6796503483c",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 4,
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "/services/tile-grout-cleaning",
+            "/services/tile-and-grout-cleaning",
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "90d96a1377348e6ba970f92fc89e48c1d3b0b7c126d5862c06bf74fcdd93594e",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 5,
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "/services/disinfection-sanitisation",
+            "/services/disinfection-and-sanitisation",
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "60d78548c7ed4f114ad2a651e90fd0d94476060b4ec4df8ecd82953480a09402",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 6,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney",
+            "/locations/nsw/regions/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "fdaf604d949d2ec587d4ea3c6048615df68b2bee52581d24d44f51770a93d17f",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 7,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
+            "/locations/nsw/regions/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney",
+            "/locations/nsw/regions/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "686231ae71823897b1ba95fb65c336d8c1ca710c6de3459540174dc653f32874",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 15,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "a2d0566873dd1140bf7fe63937f81eef10825e508e16f673024326ffb100e581",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 21,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "e1199205cc6e5f861fb8b924d28ba7e23dbae4cc95c6129a288bcad3364977b1",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 22,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "3a5283f470b3d3effd35b23409a2c7e3fc76e8d30aa4c8865786f9780081cbc1",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 27,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "0e1113b62e581de068de82f4a68a61de47f8b9a9cb0c8fd16bd515e37beec750",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 29,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "c964449b1dec2ec7294015176c7dfcae31ae287e1ae8a7684953039293c5edd6",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 33,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "3a5283f470b3d3effd35b23409a2c7e3fc76e8d30aa4c8865786f9780081cbc1",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 38,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "5e6adb51c4a7ee1f6ce61bb2aea5931108ee4c32005bbd87e35ae854458d8064",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/canonical-url.ts",
+      "line": 40,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "7b56ca31c05056bb5a631e044fcb1f6e5aad8b270d3c9bd4ae2668ffdd81e63f",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/model.ts",
+      "line": 3,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "c23688a138180ef6ed554993384b077096b9ae8416b844073954fdaa14dfcb6e",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/model.ts",
+      "line": 5,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "8c1028620953a4502fc6c3eea7e35cc34ec74a9a1e4c586de73c65ec5e1677f5",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/model.ts",
+      "line": 9,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "7dbcba16ed7886bd0a05aacba5e4135675a005fe30e8fbb025a507f555aa8b33",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/model.ts",
+      "line": 10,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "a29f913c3b2a1d201bbf58b78f0388bf2b7c58f6e823de4ad06ebd9e8012bb0f",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/model.ts",
+      "line": 12,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "3e8eebe017555494bf1b8b9083dcf5f345db72dd91d6ef5eba0dbfc11769a29a",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/server.ts",
+      "line": 7,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "c0ebdcdeeb83cf1345c47d4f39d3dc38e8bd6c71efabce837d3a2808880e68fa",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/server.ts",
+      "line": 11,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "685324cebdf9d8a4e30c9475d5c074a96e7d93ecc73a076525c0ed60e25fe04e",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/server.ts",
+      "line": 13,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "eb7e0d8f4cce7acd5e2e68e7b85520fc5afe6f563073eb0abefbc34c8b1d69d9",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/server.ts",
+      "line": 15,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "73a8bd32a18d478d325285d627fe45820e2cb5e23a736768c51c5ca86bc69b6c",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/server.ts",
+      "line": 17,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "b1392d705695918526eb718011575c2f3d6f8fdd383ac93c70ca76de836dd67b",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/server.ts",
+      "line": 19,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "0d747ab9589e1e630be1acf84e6db9d17636def866c2250e8b0fca54ddb77d62",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-analytics/server.ts",
+      "line": 25,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "50b63024827bd1780752869fbd4440763fa05d805b93542e9f71ca436af89c78",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-automation/model.ts",
+      "line": 23,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "9d796cf532199146741d2ede38e046eef0e712e99813814e4aad09f5b805a56d",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-automation/worker.ts",
+      "line": 5,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "f96feca5624d42ec4f04c3e038846ffe3343dd7ff28dd913e9a79079146cf764",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-automation/worker.ts",
+      "line": 26,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "ef57a6714f9e135326bb52335fed2762ada2c7cb0a129daf5043518ba7546bd6",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/content-automation/worker.ts",
+      "line": 40,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "19b9e15cebb4c6b34d7c76dd115a108445ad186da13dfd25bb00850751ecdd5e",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/geography/repository.ts",
+      "line": 7,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "816ee20741adfa70c5852bbf6825b0d3ee119070693ac2f0aedc8b8e42d3d0a2",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/geography/repository.ts",
+      "line": 14,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "7e108eb0d59cea6c17a54526ef02fe3ebde8437fea63a3f20d18e593a6db1a5d",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/geography/repository.ts",
+      "line": 16,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "f50c73c91cdb44e28f095b2799a45c5da58121166fcecba11d6467ac757062d1",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/geography/repository.ts",
+      "line": 17,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "0ef27ecd89da8b1e672ea90c2d8888a1e41360d0cce8985bd59086f3f37d9ed6",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/geography/repository.ts",
+      "line": 24,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "87a84ed28b07615d25b9d52f8778965613ddcdaa146748cededc5b2f44cc3c3a",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/quote/schema.ts",
+      "line": 43,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "acf387bc978a98ca296bbc9af10ade2e410939e1db5b949c174b04d13347a9e3",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/quote/source-paths.ts",
+      "line": 2,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "22fc21370e199836d8c44275604598057f1c5140b8c69142d3923bc163d84d7c",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/quote/source-paths.ts",
+      "line": 6,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "489bed84bcfc4b2fe94728844cbbabae23dc38bc84f319e0d085536230a5cb8b",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/quote/source-paths.ts",
+      "line": 8,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "bacbd54961500356cdd9e0a1f48dedc897739f80f6360756c452dfc6c7208a62",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/quote/source-paths.ts",
+      "line": 9,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "e81cba3ff06830dff605988fcd7a06045af1656ed177735ed21e69d8515db853",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/routes.ts",
+      "line": 10,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "cbbeda010e0b7e3499e932c3b22b5c7cbd23aa05fd7aa9d0229552c47ad62107",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/routes.ts",
+      "line": 11,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "0151f2d58b871070e7da0872bd033aadf2af46921aae1acd4b5a04af8eedbed3",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/routes.ts",
+      "line": 16,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "ef1e63db9714a242de587ab5c37968d584b8c039793bb3feb12f85b124a919a1",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/routes.ts",
+      "line": 17,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "eee91124e1bdac7de640162c2b55a839e3be6e701f23891e1b4e8fa7732b2bce",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/routes.ts",
+      "line": 20,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "d2b388f402e1759e70d0fc91aa92151e8d433004b60d8eb7aedb05423e25a8c6",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/lib/routes.ts",
+      "line": 21,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "f17cc36bd8f51814f18ef971d0e34f645c174772f6a886d6c8a9b4ede8c1c29d",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/proxy.ts",
+      "line": 1,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "9d4d8f691c5c5686738d845dd41929f25404af748bc528fe221ca6855b10588a",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/proxy.ts",
+      "line": 12,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "b10b9d68e4fc8fde2d2744e92b50b27d0f42541f9126acfe100bfdb236998ef0",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/proxy.ts",
+      "line": 15,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "ff7b111b85345583415129e1cf42bf5469199ed45570bbb7e702f25d739cac46",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/proxy.ts",
+      "line": 17,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "5c30983de20d009ea3b5a06bfbfe71d7b683987968b0cac6685f253e8683f329",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/proxy.ts",
+      "line": 18,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "38393e438b60f59119f4922aafa2369750173f4c0b5bde2982fc93a307945443",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/proxy.ts",
+      "line": 21,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "ca315d2ceadf841d0550f1c01d3e4c2a84bd2f5bc27a4287d4c14c4130a048dd",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/proxy.ts",
+      "line": 22,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "b71c5a12f5a65999913cb5565afda577952ef324e65f5ec34e316ce7a903ac98",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "src/types/content.ts",
+      "line": 29,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "7f6b04aed54afc8fc84c25eda12994effe5a49615ddfa90413aa81f37f157474",
+      "scope": "runtime",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/admin.test.mjs",
+      "line": 135,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "1dc7ba1e2c8af81f7e0dae377d29cf041640a49c0c5d98c719751a45ce84a543",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/admin.test.mjs",
+      "line": 136,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "dafd060b6ab97a9f2351c4d01c4abeff260969fbe7759214854dc4af69e935e9",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/admin.test.mjs",
+      "line": 141,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "fc65c6577a2bf19b4070da3a1dfe86e8aec07173909ef6a4dfd6d9b9da0d801b",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/admin.test.mjs",
+      "line": 152,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "2c1438a8fa79629adfb5d55896a5d7769b4237160eff971f8bfb29bd85efe9fa",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/admin.test.mjs",
+      "line": 198,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "b8a2c6408cd07db07da8f46eb3fafe33f78bcd469771fdb62e8b589ee5b6ae9c",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/admin.test.mjs",
+      "line": 279,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "bdcdf58d5cc5cdee13411957afd3a3c413cd8b880fc2d7b3d816fdbe0d31271c",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/admin.test.mjs",
+      "line": 281,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "039c79a33b2ed83d98fa2d190bdf5e3867a99cf8f307ae5ee8b542eceb27a33e",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/block-coverage.test.tsx",
+      "line": 43,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "409e313f92c92d2827e8ceea088a71dc880dc5c59ae3ca449de0b563f666c4ae",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 8,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "582813f138c30dd6d51c03e9670680a6f826f95c5331c6bbae5cdffe78ea83d0",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 12,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "22945474bebe5b045fd051e57bb394c8621e7d60f1c911749c4709552073c722",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 13,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "cf6648a2c3fea70a308e8fd48bcf51f0468be92141754570c842cf18d86ce37c",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 14,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "253eaa4db5161791ddc6155c77341a6751260468cd56532f3940717619e9a236",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 16,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "3f3dee051ba1c7fd6819aff2a22c711e2806b0e5aac5f2e7f0382eef48351126",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 17,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "17d3d20e656f8b7f4ab1f8f8bdbb685dc6f9296068004ce391012a1e3de31f31",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 18,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "addbccb711800eaa9ea2595b954e58feea48c5ad1a11687700981624220e8835",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 19,
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "/services/tile-and-grout-cleaning",
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "dynamic_contract": true,
+      "sha256": "2d3c8ba51eef1774e2d9aca28c35cea25b9eba83832dc650878afe04caead03e",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 20,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "b50022a3ea7b3a62fd13dcc52696f50af1ec88803ef564c49fc501f63f9d6a31",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 21,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "c0ba5d5f988430162586d050b766821522cc3b979f77dcc977868f8d5156d1ab",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 22,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "472658f8a39129509f8f172328ca4ac0e59b720c8d68921cbaaf02d5dbbdb569",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 47,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "f5243221abae32b9e5f37a8a0557873f9fbcb4aa2aff2c990b47be3aefc36441",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 55,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/regions/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "32b25d0e8ba4299cfeef6d2b3fb9abf11fdfbfc8e3bdcde1a2723eb72e9c7077",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 56,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/regions/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "7d1ebd60f649db6bbba61727dab059ea65d57fb7d7c76ed648d2a80446688a46",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 57,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
+            "/locations/nsw/regions/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney",
+            "/locations/nsw/regions/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "c8717bd6e084d002cb56cbe0f06e53c75ab7e3ab6fa67fc890b571ba5fabeb8c",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/canonical-routes.mts",
+      "line": 58,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "4e8f2e8e166cf3a3780436823179a8f01edf721ba2ca3f1b268a528b0893ed7d",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/database-schema.mts",
+      "line": 40,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "f15fd5fea5f7a719acd26a8c32f667d8202e2c56752041de8dc4f5c3e594a4af",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/database-schema.mts",
+      "line": 72,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "616da06d97bee91c4844736134ee30540a565740a0f8c20306977f6f35defd8a",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/editorial-listings.test.tsx",
+      "line": 7,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "c85e0980f541bb93461028810d784fb875a0546bc53a38cb8405955e5b720429",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/editorial-listings.test.tsx",
+      "line": 13,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "8f76ded35bac1e03a5cbab74d6364a9108fbcbd743fbb5b089f84069e1c3808c",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/editorial-listings.test.tsx",
+      "line": 15,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "405e2e0deb587310c8bd6e698946704f9a83b13829207b1949335a560c27396d",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/geography.test.ts",
+      "line": 7,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "7d378597120187d13cf9161ec46dd9d6d5aa270ed48f0facc8124de3ce23219a",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/geography.test.ts",
+      "line": 8,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "dc6457e7126e32a20f337acd14811090b577c97b21b972936c766dfb39b7848e",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/geography.test.ts",
+      "line": 19,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": true,
+      "sha256": "26d7a83ea2ba7a69dd8a3b4607b1e0f9242d68a13f07d0b642a4f6cc01907978",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/geography.test.ts",
+      "line": 20,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney",
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "1e5464d9708299e6cb85dba7b42489a53c68163e7ff2f884047373630175ea8c",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/quote-journey.test.mjs",
+      "line": 21,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "dda8697dc8754f99e1c7d783fdde1c416dd4c2bd9e24f64fc3d8faa86cacc8ec",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/quote-journey.test.mjs",
+      "line": 22,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "6f2a82134d2cd9a6c65bf1bc9f3eaa18552979ca57fc31b3ae9fcdf498cbc49f",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/quote-journey.test.mjs",
+      "line": 38,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "f36abefea55b8ff92604b76b96c7595ba12360d001df63300448ebfb0043d556",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/services-directory.test.ts",
+      "line": 5,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "7d378597120187d13cf9161ec46dd9d6d5aa270ed48f0facc8124de3ce23219a",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/services-directory.test.ts",
+      "line": 12,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "2a49e35300a30113b669a1bc62f1ffd79f0e6d7a7a163ad48d66a516f302f6d9",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/services-directory.test.ts",
+      "line": 14,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "17673a9862d5d048009c4451e01ee39fb7474dcaa4bbde0dda1846c77182dc4a",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/services-directory.test.ts",
+      "line": 15,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "86ad42975cbd4d2506dc9a34fa472bfccc33a5ae48391242b6125c8ea7dd27b3",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "tests/supabase.mts",
+      "line": 176,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "bbb9ac385a557cb2d2819dcfe855035dbc27d300c9d11584b3803a1ca4af8e69",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/audit-handoff.py",
+      "line": 175,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "4840299f756ed16c9b66231af367658216d4fa8f0201861846b9e99eb63f733d",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/audit-handoff.py",
+      "line": 186,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "11f67bc9d0ebfd2baa2447c9f2eb492a916a1e4e3e32b1a49002d4d0ab30544f",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/audit-handoff.py",
+      "line": 245,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "2c9684b7dd689d14ae773dd4aef96efde60d62f3d5342d453e350863a0dfd323",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/check-foundation.mjs",
+      "line": 7,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "e975a57b3517f515308ecd0af132f629a0d1a9dae7e2e4b45bc5f7076120086d",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/check-foundation.mjs",
+      "line": 8,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "edfb48340b671a079b22619e686a507675b63d4b01dcaac23c7013db09350d05",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/connect-homepage.mts",
+      "line": 22,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "d851114654ea1cfe970306df75cd96caf6dbc7d1154824089af9e32a9594953a",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/ensure-location-pages.mts",
+      "line": 18,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "cda426456e74b3091d172ac1eab79a1a669741e6e955b77951e1ae3865190add",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/ensure-location-pages.mts",
+      "line": 29,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "locations-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "d9f94a44e23150a52dab028379483c3b8ed44f8483e0a15dd425f4c1f17b17a9",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/inventory-handoff.mts",
+      "line": 108,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "b16935e5e5682d60545783ef5f488be4a7ed9978fae862fbd30d605acddbe03a",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/map-canonical-routes.mts",
+      "line": 4,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "c624ef9238f8cb03f7b15bc2761977fe0ffb42bebd3fcdfb54b018b3f5fb73b0",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/map-canonical-routes.mts",
+      "line": 13,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "aaec68702eee7a14056dc5fb7e9cf2716408138e54e76d3fd3311c25d4da6aef",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/map-canonical-routes.mts",
+      "line": 15,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "8a156ad7d1be9d289a2a803849d040effa7028f5f023d5bdaed80d977e06b275",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/map-canonical-routes.mts",
+      "line": 16,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "deab3d4f91a94ee9dc4e09b6e9522002fe5c547c77a447d837051d2de0ae8b4c",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/map-canonical-routes.mts",
+      "line": 22,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "9a76d5428d67f136b3293603ad9e2b1b4d8b19224da502512f2e5fe57d46dd65",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/map-handoff-inventory.py",
+      "line": 55,
+      "references": [
+        {
+          "item_id": "page-007",
+          "matches": [
+            "/services/tile-grout-cleaning",
+            "/services/tile-and-grout-cleaning",
+            "tile-grout-cleaning"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "4f2b0d4623be5dbafbc4bcb1c9d8ce8f7aa54a2a7db0a70d177b15fc61555cfb",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/map-handoff-inventory.py",
+      "line": 56,
+      "references": [
+        {
+          "item_id": "page-011",
+          "matches": [
+            "/services/disinfection-sanitisation",
+            "/services/disinfection-and-sanitisation",
+            "disinfection-sanitisation"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "25ae10d2dd6a4b89b6da659596afd45cd34f717cbb92afb80c4b88d184f7de32",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/map-handoff-inventory.py",
+      "line": 57,
+      "references": [
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney",
+            "/locations/nsw/regions/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "dc6e8aaf1172fdcba9fb3b14be9c2355444dcd5fd9ba48f7fa200c2c9f4e6fa7",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/map-handoff-inventory.py",
+      "line": 58,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
+            "/locations/nsw/regions/sydney/end-of-lease-cleaning"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "/locations/nsw/suburbs/sydney",
+            "/locations/nsw/regions/sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "35b292267c2fe71b91cca767b349c67ac13c53f83721aef6d1e665231726c27a",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/plan-route-identities.py",
+      "line": 37,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "c20585c916cf04835f191c001b7bf3f89cd2820bfdee075a16f691e4c2ae9886",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/plan-route-identities.py",
+      "line": 61,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "b24eb127f12a7d6660ceca0616c1a4857fb41108d504134e89baf8be91d16d75",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/plan-route-identities.py",
+      "line": 74,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "122cd5d1591dacd0b7e10e1064601b6f66975cc15db4873450452bd64a63b8bf",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/plan-route-identities.py",
+      "line": 119,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "c07602cfe0216617eacdff312f7c34d2f2f0c44ea6a6a8af669870893a3c24c0",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/reconcile-visible-publication.mts",
+      "line": 47,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "lease-sydney"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "08168b4ef85e919a25d74716e91634c1e92c1544803b216b3a7d41a0346e5b01",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "scripts/resolve-handoff-decisions.py",
+      "line": 126,
+      "references": [
+        {
+          "item_id": "page-018",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        },
+        {
+          "item_id": "page-020",
+          "matches": [
+            "planning-sydney-nsw"
+          ]
+        }
+      ],
+      "dynamic_contract": false,
+      "sha256": "22f34b128607039b4ab6674062a16baeeba919fd55003531ef7e3fc55567cb4b",
+      "scope": "test/tooling/schema",
+      "action": "keep identity/internal contract; normalize only typed public URLs and collision comparison in H01.4"
+    },
+    {
+      "file": "next.config.ts",
+      "line": 5,
+      "references": [],
+      "dynamic_contract": true,
+      "sha256": "15a8e7c525183b13076f12a71d274521e501059c300a57b9bad1b2c31f72608f",
+      "scope": "runtime",
+      "action": "retain proxy-owned public canonicalization and private endpoint exclusions"
+    }
+  ]
+}

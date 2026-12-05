@@ -1,0 +1,3763 @@
+{
+  "schema": 1,
+  "canonical_origin": "https://www.instantcleaningexperts.com.au",
+  "workspace_revision": 9,
+  "app_route_inventory": [
+    {
+      "file": "src/app/(public)/[...slug]/page.tsx",
+      "route_pattern": "/[...slug]",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "published composition by path; fallback to published service snapshot",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "e58457219abbda91d57fada1f8d64807d6777ec0a77e540d370e57f0b94e2f87"
+    },
+    {
+      "file": "src/app/(public)/blog/page.tsx",
+      "route_pattern": "/blog",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "published composition by path",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "320f98f1c2bcd3014a6dcb1b2caf530d1fd8994a5c7233bc878c69c2efe662a6"
+    },
+    {
+      "file": "src/app/(public)/get-a-free-quote/page.tsx",
+      "route_pattern": "/get-a-free-quote",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "code-owned quote shell; published service choices; no CMS page content",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "331b08b9ecf122d6dfc82b7dc0db42f9351a72fb39c977d60436fcb2e2c9fbf0"
+    },
+    {
+      "file": "src/app/(public)/guides/[service]/page.tsx",
+      "route_pattern": "/guides/[service]",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "published composition by path",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "0030080a2916bcc879d2b5efd5a225a46d88904758c0efc5cc51149f0fadef4e"
+    },
+    {
+      "file": "src/app/(public)/guides/page.tsx",
+      "route_pattern": "/guides",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "published composition by path",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "3e52ff5c9a854a9fe6facff17ebcbf53444c976916184ac94232f229482f8967"
+    },
+    {
+      "file": "src/app/(public)/layout.tsx",
+      "route_pattern": "/",
+      "kind": "layout.tsx",
+      "scope": "public",
+      "ownership": "shared/convention code",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "692a2747ed8cedeae067fa12b23e7f802ef3919453c7b468c7462723fc63f5f7"
+    },
+    {
+      "file": "src/app/(public)/locations/nsw/page.tsx",
+      "route_pattern": "/locations/nsw",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "published composition by path",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "6d2553bcfd73a60a8a681bdfafb8b6825a488f6c32ab1ebee92d423044883c5d"
+    },
+    {
+      "file": "src/app/(public)/locations/nsw/suburbs/sydney/end-of-lease-cleaning/page.tsx",
+      "route_pattern": "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "published composition by fixed ID",
+      "fixed_page_ids": [
+        "lease-sydney"
+      ],
+      "http_methods": [],
+      "sha256": "5bfd68aecdf05fbee7843dad9129ff23de3cd509ad746d41d55239a49825e4d3"
+    },
+    {
+      "file": "src/app/(public)/locations/nsw/suburbs/sydney/page.tsx",
+      "route_pattern": "/locations/nsw/suburbs/sydney",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "published composition by path",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "1c088f38ec1eff90b27eca9eadfc696786c52907a2f847fddfc85a58cf3b68c6"
+    },
+    {
+      "file": "src/app/(public)/locations/page.tsx",
+      "route_pattern": "/locations",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "published composition by path",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "2d54351485aaaa37a927e9eefda08d15266ddf6a658390e0f26a640a9c22c514"
+    },
+    {
+      "file": "src/app/(public)/page.tsx",
+      "route_pattern": "/",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "published composition by path",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "3ebf0740eaa20aeeda91df0d6b719db028874f41256c44de0e1b45148e2d0b55"
+    },
+    {
+      "file": "src/app/(public)/services/end-of-lease-cleaning/page.tsx",
+      "route_pattern": "/services/end-of-lease-cleaning",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "published composition by fixed ID",
+      "fixed_page_ids": [
+        "lease-national"
+      ],
+      "http_methods": [],
+      "sha256": "d285f8c027d6864265591dc626273216efe02248cbc87d005ffce41f5e49c90a"
+    },
+    {
+      "file": "src/app/(public)/services/page.tsx",
+      "route_pattern": "/services",
+      "kind": "page.tsx",
+      "scope": "public",
+      "ownership": "published composition by path",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "92dde96fd2ca64d93f62878b3a88d4a597d7b6a7a00b23ece6606e5a9276ccb9"
+    },
+    {
+      "file": "src/app/admin/(workspace)/analytics/page.tsx",
+      "route_pattern": "/admin/analytics",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "f30c78c508e8dc3d4b8a0d984b78bbc8a7ed77cd57ce9206430e238585ca35c1"
+    },
+    {
+      "file": "src/app/admin/(workspace)/automation/page.tsx",
+      "route_pattern": "/admin/automation",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "51c7d3fbef3ad20f744a4410132111aafcc07846ad71f16369e81ad6e248252e"
+    },
+    {
+      "file": "src/app/admin/(workspace)/blocks/[id]/page.tsx",
+      "route_pattern": "/admin/blocks/[id]",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "8b32d6f8a363a3d9cb0b67f12c4bf4fa096afc7ab5cd184080d169b0366441fd"
+    },
+    {
+      "file": "src/app/admin/(workspace)/blocks/new/page.tsx",
+      "route_pattern": "/admin/blocks/new",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "fb8dd1dd9a59e68f37afd560f167bdd3c447573e8130f9ab1e2aa99aa70c83ef"
+    },
+    {
+      "file": "src/app/admin/(workspace)/blocks/page.tsx",
+      "route_pattern": "/admin/blocks",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "29d310795d7bce1b0efb6fc1962ac2bccb5030e8bae4624b1f03c02579ca0826"
+    },
+    {
+      "file": "src/app/admin/(workspace)/guide/page.tsx",
+      "route_pattern": "/admin/guide",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "fd781d876c00f88b29b29932700e4aebc0939d1e3128db5d216956d86ae9fb98"
+    },
+    {
+      "file": "src/app/admin/(workspace)/layout.tsx",
+      "route_pattern": "/admin",
+      "kind": "layout.tsx",
+      "scope": "admin",
+      "ownership": "shared/convention code",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "a948d9417782b2d642deb7161b66054a924d6fd4dee0667629bd9e8ca977a51b"
+    },
+    {
+      "file": "src/app/admin/(workspace)/page.tsx",
+      "route_pattern": "/admin",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "7d7d23fdce8d6d3e4f8bbb93bbd1486f86bee48eb80adb9dcdd6f498274bb0a1"
+    },
+    {
+      "file": "src/app/admin/(workspace)/pages/[id]/page.tsx",
+      "route_pattern": "/admin/pages/[id]",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "20c9359a5c82d1c438ca4091d5df0dc634327557d7fbc717f4dfca5b003a575f"
+    },
+    {
+      "file": "src/app/admin/(workspace)/pages/new/page.tsx",
+      "route_pattern": "/admin/pages/new",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "a4f306f4730141886db586a101e5907836dae8162cd17533ff8a731f5fb1ce83"
+    },
+    {
+      "file": "src/app/admin/(workspace)/pages/page.tsx",
+      "route_pattern": "/admin/pages",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "036828d264ab8dc967a0cf7a219e5373eab33e29aeac41d30faa70e0430ba03c"
+    },
+    {
+      "file": "src/app/admin/(workspace)/services/[id]/page.tsx",
+      "route_pattern": "/admin/services/[id]",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "1c958acbf69d03356ef14750abe90b6e1da6c07199d7f1d81b8ccbad75f6219e"
+    },
+    {
+      "file": "src/app/admin/(workspace)/services/new/page.tsx",
+      "route_pattern": "/admin/services/new",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "ac8da25b748234b100faff2da30b2f94ef3367d8c2a96b49b04093878117cf6e"
+    },
+    {
+      "file": "src/app/admin/(workspace)/services/page.tsx",
+      "route_pattern": "/admin/services",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "1773b66fa164bd40a5a270b2716901096b1471cf4d4deb051b04ca9be3610fec"
+    },
+    {
+      "file": "src/app/admin/(workspace)/settings/page.tsx",
+      "route_pattern": "/admin/settings",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "ab99651bab49171e21724f890230625ed8811ed253a304c48339dd30acd65374"
+    },
+    {
+      "file": "src/app/admin/(workspace)/settings/website/page.tsx",
+      "route_pattern": "/admin/settings/website",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "8914867c02a3bb9f1b2e05d5456fe300d430c598e2c4c57e5d6fa3f74a2b920d"
+    },
+    {
+      "file": "src/app/admin/(workspace)/templates/[id]/page.tsx",
+      "route_pattern": "/admin/templates/[id]",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "bd676bd0876eee844bf040f9b49b5519ba2629d0b177b5d539fe8a03c15aff95"
+    },
+    {
+      "file": "src/app/admin/(workspace)/templates/new/page.tsx",
+      "route_pattern": "/admin/templates/new",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "47833bf4f4125c2e0254608af326d8247e5baf8c0421d85b0fbbc91d47466132"
+    },
+    {
+      "file": "src/app/admin/(workspace)/templates/page.tsx",
+      "route_pattern": "/admin/templates",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "eddcc98a3b6d1d516f987d658375cd0dc413b149e2ac8c7367b1018f6ef320ba"
+    },
+    {
+      "file": "src/app/admin/(workspace)/templates/reference/[id]/page.tsx",
+      "route_pattern": "/admin/templates/reference/[id]",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "9686896c614376c8180119b4a7184eaf2a3a47e4d8bffd5ea969aa675fc1ba85"
+    },
+    {
+      "file": "src/app/admin/layout.tsx",
+      "route_pattern": "/admin",
+      "kind": "layout.tsx",
+      "scope": "admin",
+      "ownership": "shared/convention code",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "17156b1b5b2544976d42acfc868db130776dbd06c7c1cb1f317b8f3a4299bd6a"
+    },
+    {
+      "file": "src/app/admin/login/page.tsx",
+      "route_pattern": "/admin/login",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "cc0862ffb592fff113aa86ae16f3f98657d853d7b79857a6f5e766ea22313ecd"
+    },
+    {
+      "file": "src/app/admin/preview/[id]/page.tsx",
+      "route_pattern": "/admin/preview/[id]",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "b0064514cdd568a6f9bf9f30992b07fb0025c91a18a13bdf0740753906e58eeb"
+    },
+    {
+      "file": "src/app/admin/preview/site-settings/page.tsx",
+      "route_pattern": "/admin/preview/site-settings",
+      "kind": "page.tsx",
+      "scope": "admin",
+      "ownership": "protected staff screen",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "55c4c6ed1d88e356d9f390b5c3859207c3132764f3bfa45031b8c82a678417ae"
+    },
+    {
+      "file": "src/app/api/admin/auth/route.ts",
+      "route_pattern": "/api/admin/auth",
+      "kind": "route.ts",
+      "scope": "admin",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "POST"
+      ],
+      "sha256": "076b2bf823c6cb73c5f81900b65c20068c088ba21e0afe604d2736038d27c03a"
+    },
+    {
+      "file": "src/app/api/admin/automation/route.ts",
+      "route_pattern": "/api/admin/automation",
+      "kind": "route.ts",
+      "scope": "admin",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "GET",
+        "POST"
+      ],
+      "sha256": "e53b95c1e35e4fd53d82a763c28ee30d6b6bc4fd38b3e6fc550722d7350cb826"
+    },
+    {
+      "file": "src/app/api/admin/composition/[kind]/[id]/route.ts",
+      "route_pattern": "/api/admin/composition/[kind]/[id]",
+      "kind": "route.ts",
+      "scope": "admin",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "POST"
+      ],
+      "sha256": "f7cad4190d405abfe16811e5f3ff8945494b389c3ae94fa86c00f489abd90b11"
+    },
+    {
+      "file": "src/app/api/admin/media/route.ts",
+      "route_pattern": "/api/admin/media",
+      "kind": "route.ts",
+      "scope": "admin",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "POST"
+      ],
+      "sha256": "f4c4c83e9af1c54a154d35c9187d84866b5235794a906ae5d67d030b351f7531"
+    },
+    {
+      "file": "src/app/api/admin/services/[id]/route.ts",
+      "route_pattern": "/api/admin/services/[id]",
+      "kind": "route.ts",
+      "scope": "admin",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "POST"
+      ],
+      "sha256": "0dc7c7cf3754aa18178369b8f824d837669f0039b9e2ec474c57fe4b337e74f1"
+    },
+    {
+      "file": "src/app/api/admin/site-settings/route.ts",
+      "route_pattern": "/api/admin/site-settings",
+      "kind": "route.ts",
+      "scope": "admin",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "POST",
+        "GET"
+      ],
+      "sha256": "d9bbd10c704f6cd940318ff0204f65a42523dd142d6c847fdeac98625d132c03"
+    },
+    {
+      "file": "src/app/api/content-analytics/route.ts",
+      "route_pattern": "/api/content-analytics",
+      "kind": "route.ts",
+      "scope": "api",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "POST"
+      ],
+      "sha256": "eae772fd64418fdacd99cdef3306ad1ac40412c61c0648cf7602ebfa9a5e934b"
+    },
+    {
+      "file": "src/app/api/internal/content-worker/route.ts",
+      "route_pattern": "/api/internal/content-worker",
+      "kind": "route.ts",
+      "scope": "api",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "POST"
+      ],
+      "sha256": "fc6e3f8c83aea576bd815bee7abc1ea45f69fa88f0f6a78a856f68428711ffc8"
+    },
+    {
+      "file": "src/app/api/locations/search/route.ts",
+      "route_pattern": "/api/locations/search",
+      "kind": "route.ts",
+      "scope": "api",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "GET"
+      ],
+      "sha256": "aa76d3cc0debbd34a64052bdc12be7ec051c05d1586689e77e979c9dd59c0b7c"
+    },
+    {
+      "file": "src/app/api/media/[id]/route.ts",
+      "route_pattern": "/api/media/[id]",
+      "kind": "route.ts",
+      "scope": "api",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "GET"
+      ],
+      "sha256": "b322807247bfc955f2bb6c1e3a165891364f6881a2bc254265443681c32733bd"
+    },
+    {
+      "file": "src/app/api/quote-draft/route.ts",
+      "route_pattern": "/api/quote-draft",
+      "kind": "route.ts",
+      "scope": "api",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "GET",
+        "POST",
+        "DELETE"
+      ],
+      "sha256": "f5082ecfdca81aeadfadcd45cba3927ae588b9ee4490c96e055522e191948f1f"
+    },
+    {
+      "file": "src/app/api/quote-submit/route.ts",
+      "route_pattern": "/api/quote-submit",
+      "kind": "route.ts",
+      "scope": "api",
+      "ownership": "API code; not a content page",
+      "fixed_page_ids": [],
+      "http_methods": [
+        "POST"
+      ],
+      "sha256": "6f960380542cd59e37bd0ec7fff2fe1aa65d4d59824f683d71a206971f0668da"
+    },
+    {
+      "file": "src/app/layout.tsx",
+      "route_pattern": "/",
+      "kind": "layout.tsx",
+      "scope": "root-convention",
+      "ownership": "shared/convention code",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "e90db474690488c2524f0c7cc26c46fec2340115c011ef64b03c8362452eabef"
+    },
+    {
+      "file": "src/app/not-found.tsx",
+      "route_pattern": "/",
+      "kind": "not-found.tsx",
+      "scope": "root-convention",
+      "ownership": "shared/convention code",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "e93b8814d14cf6260f0142828fd04bb93016d9f84824d05907e34921e7cc8e3b"
+    },
+    {
+      "file": "src/app/robots.ts",
+      "route_pattern": "/robots.txt",
+      "kind": "robots.ts",
+      "scope": "root-convention",
+      "ownership": "shared/convention code",
+      "fixed_page_ids": [],
+      "http_methods": [],
+      "sha256": "100c54cedb59c02db6b04e2b1b73b2e4235ab51b5ad5ccfa7427626b8405e320"
+    }
+  ],
+  "actual_query_states": [
+    {
+      "path": "/get-a-free-quote/",
+      "keys": [
+        "service",
+        "area",
+        "from"
+      ],
+      "owner": "src/app/(public)/get-a-free-quote/page.tsx"
+    },
+    {
+      "path": "/api/locations/search",
+      "keys": [
+        "q"
+      ],
+      "public_url_formatting": false,
+      "owner": "src/app/api/locations/search/route.ts"
+    }
+  ],
+  "source_evidence": [
+    "docs/handoff-audit/pages.json",
+    "docs/handoff-audit/blogs.json",
+    "docs/handoff-conflicts/redirect-target-joins.json"
+  ],
+  "existing": [
+    {
+      "path": "/",
+      "route_file": "src/app/(public)/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "homepage",
+      "service_id": "",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/",
+      "canonical": "/",
+      "cms_write": false
+    },
+    {
+      "path": "/blog",
+      "route_file": "src/app/(public)/blog/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "blog-index",
+      "service_id": "",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/blog",
+      "canonical": "/blog/",
+      "cms_write": false
+    },
+    {
+      "path": "/get-a-free-quote",
+      "route_file": "src/app/(public)/get-a-free-quote/page.tsx",
+      "ownership": "code-owned quote journey",
+      "page_id": null,
+      "service_id": null,
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/get-a-free-quote",
+      "canonical": "/get-a-free-quote/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides",
+      "route_file": "src/app/(public)/guides/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index",
+      "service_id": "",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides",
+      "canonical": "/guides/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/carpet-cleaning",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-carpet-cleaning",
+      "service_id": "carpet-cleaning",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/carpet-cleaning",
+      "canonical": "/guides/carpet-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/commercial-floor-cleaning",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-commercial-floor-cleaning",
+      "service_id": "commercial-floor-cleaning",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/commercial-floor-cleaning",
+      "canonical": "/guides/commercial-floor-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/disinfection-sanitisation",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-disinfection-sanitisation",
+      "service_id": "disinfection-sanitisation",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/disinfection-sanitisation",
+      "canonical": "/guides/disinfection-sanitisation/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/end-of-construction-cleaning",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-end-of-construction-cleaning",
+      "service_id": "end-of-construction-cleaning",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/end-of-construction-cleaning",
+      "canonical": "/guides/end-of-construction-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/end-of-lease-cleaning",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-end-of-lease-cleaning",
+      "service_id": "end-of-lease-cleaning",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/end-of-lease-cleaning",
+      "canonical": "/guides/end-of-lease-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/hardwood-floor-cleaning",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-hardwood-floor-cleaning",
+      "service_id": "hardwood-floor-cleaning",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/hardwood-floor-cleaning",
+      "canonical": "/guides/hardwood-floor-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/house-cleaning",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-house-cleaning",
+      "service_id": "house-cleaning",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/house-cleaning",
+      "canonical": "/guides/house-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/pet-urine-removal",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-pet-urine-removal",
+      "service_id": "pet-urine-removal",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/pet-urine-removal",
+      "canonical": "/guides/pet-urine-removal/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/pressure-washing",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-pressure-washing",
+      "service_id": "pressure-washing",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/pressure-washing",
+      "canonical": "/guides/pressure-washing/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/tile-grout-cleaning",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-tile-grout-cleaning",
+      "service_id": "tile-grout-cleaning",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/tile-grout-cleaning",
+      "canonical": "/guides/tile-grout-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/upholstery-cleaning",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-upholstery-cleaning",
+      "service_id": "upholstery-cleaning",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/upholstery-cleaning",
+      "canonical": "/guides/upholstery-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/guides/window-cleaning",
+      "route_file": "src/app/(public)/guides/[service]/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "guides-index-window-cleaning",
+      "service_id": "window-cleaning",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/guides/window-cleaning",
+      "canonical": "/guides/window-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/locations",
+      "route_file": "src/app/(public)/locations/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "locations-directory",
+      "service_id": "",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/locations",
+      "canonical": "/locations/",
+      "cms_write": false
+    },
+    {
+      "path": "/locations/nsw",
+      "route_file": "src/app/(public)/locations/nsw/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "locations-nsw",
+      "service_id": "",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/locations/nsw",
+      "canonical": "/locations/nsw/",
+      "cms_write": false
+    },
+    {
+      "path": "/locations/nsw/suburbs/sydney",
+      "route_file": "src/app/(public)/locations/nsw/suburbs/sydney/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "locations-sydney",
+      "service_id": "",
+      "locality_id": "planning-sydney-nsw",
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/locations/nsw/suburbs/sydney",
+      "canonical": "/locations/nsw/regions/sydney/",
+      "cms_write": false
+    },
+    {
+      "path": "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
+      "route_file": "src/app/(public)/locations/nsw/suburbs/sydney/end-of-lease-cleaning/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "lease-sydney",
+      "service_id": "end-of-lease-cleaning",
+      "locality_id": "planning-sydney-nsw",
+      "page_published_revision": 2,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
+      "canonical": "/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/services",
+      "route_file": "src/app/(public)/services/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "services-directory",
+      "service_id": "",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": null,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services",
+      "canonical": "/services/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/carpet-cleaning",
+      "route_file": "src/app/(public)/[...slug]/page.tsx",
+      "ownership": "published service catalogue fallback",
+      "page_id": null,
+      "service_id": "carpet-cleaning",
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": 3,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/carpet-cleaning",
+      "canonical": "/services/carpet-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/commercial-floor-cleaning",
+      "route_file": "src/app/(public)/[...slug]/page.tsx",
+      "ownership": "published service catalogue fallback",
+      "page_id": null,
+      "service_id": "commercial-floor-cleaning",
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": 2,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/commercial-floor-cleaning",
+      "canonical": "/services/commercial-floor-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/disinfection-sanitisation",
+      "route_file": "src/app/(public)/[...slug]/page.tsx",
+      "ownership": "published service catalogue fallback",
+      "page_id": null,
+      "service_id": "disinfection-sanitisation",
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": 2,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/disinfection-sanitisation",
+      "canonical": "/services/disinfection-and-sanitisation/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/end-of-construction-cleaning",
+      "route_file": "src/app/(public)/[...slug]/page.tsx",
+      "ownership": "published service catalogue fallback",
+      "page_id": null,
+      "service_id": "end-of-construction-cleaning",
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": 2,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/end-of-construction-cleaning",
+      "canonical": "/services/end-of-construction-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/end-of-lease-cleaning",
+      "route_file": "src/app/(public)/services/end-of-lease-cleaning/page.tsx",
+      "ownership": "persisted page composition",
+      "page_id": "lease-national",
+      "service_id": "end-of-lease-cleaning",
+      "locality_id": null,
+      "page_published_revision": 1,
+      "service_document_revision": 2,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/end-of-lease-cleaning",
+      "canonical": "/services/end-of-lease-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/hardwood-floor-cleaning",
+      "route_file": "src/app/(public)/[...slug]/page.tsx",
+      "ownership": "published service catalogue fallback",
+      "page_id": null,
+      "service_id": "hardwood-floor-cleaning",
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": 2,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/hardwood-floor-cleaning",
+      "canonical": "/services/hardwood-floor-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/house-cleaning",
+      "route_file": "src/app/(public)/[...slug]/page.tsx",
+      "ownership": "published service catalogue fallback",
+      "page_id": null,
+      "service_id": "house-cleaning",
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": 2,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/house-cleaning",
+      "canonical": "/services/house-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/pet-urine-removal",
+      "route_file": "src/app/(public)/[...slug]/page.tsx",
+      "ownership": "published service catalogue fallback",
+      "page_id": null,
+      "service_id": "pet-urine-removal",
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": 2,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/pet-urine-removal",
+      "canonical": "/services/pet-urine-removal/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/pressure-washing",
+      "route_file": "src/app/(public)/[...slug]/page.tsx",
+      "ownership": "published service catalogue fallback",
+      "page_id": null,
+      "service_id": "pressure-washing",
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": 2,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/pressure-washing",
+      "canonical": "/services/pressure-washing/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/tile-grout-cleaning",
+      "route_file": "src/app/(public)/[...slug]/page.tsx",
+      "ownership": "published service catalogue fallback",
+      "page_id": null,
+      "service_id": "tile-grout-cleaning",
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": 2,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/tile-grout-cleaning",
+      "canonical": "/services/tile-and-grout-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/upholstery-cleaning",
+      "route_file": "src/app/(public)/[...slug]/page.tsx",
+      "ownership": "published service catalogue fallback",
+      "page_id": null,
+      "service_id": "upholstery-cleaning",
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": 2,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/upholstery-cleaning",
+      "canonical": "/services/upholstery-cleaning/",
+      "cms_write": false
+    },
+    {
+      "path": "/services/window-cleaning",
+      "route_file": "src/app/(public)/[...slug]/page.tsx",
+      "ownership": "published service catalogue fallback",
+      "page_id": null,
+      "service_id": "window-cleaning",
+      "locality_id": null,
+      "page_published_revision": null,
+      "service_document_revision": 2,
+      "code_public_eligibility": true,
+      "http_verified": false,
+      "before": "/services/window-cleaning",
+      "canonical": "/services/window-cleaning/",
+      "cms_write": false
+    }
+  ],
+  "supplied": [
+    {
+      "item_id": "page-001",
+      "path": "/services/end-of-lease-cleaning/",
+      "canonical": "/services/end-of-lease-cleaning/",
+      "existing": [
+        {
+          "path": "/services/end-of-lease-cleaning",
+          "route_file": "src/app/(public)/services/end-of-lease-cleaning/page.tsx",
+          "ownership": "persisted page composition",
+          "page_id": "lease-national",
+          "service_id": "end-of-lease-cleaning",
+          "locality_id": null,
+          "page_published_revision": 1,
+          "service_document_revision": 2,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-002",
+      "path": "/services/house-cleaning/",
+      "canonical": "/services/house-cleaning/",
+      "existing": [
+        {
+          "path": "/services/house-cleaning",
+          "route_file": "src/app/(public)/[...slug]/page.tsx",
+          "ownership": "published service catalogue fallback",
+          "page_id": null,
+          "service_id": "house-cleaning",
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": 2,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-003",
+      "path": "/services/carpet-cleaning/",
+      "canonical": "/services/carpet-cleaning/",
+      "existing": [
+        {
+          "path": "/services/carpet-cleaning",
+          "route_file": "src/app/(public)/[...slug]/page.tsx",
+          "ownership": "published service catalogue fallback",
+          "page_id": null,
+          "service_id": "carpet-cleaning",
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": 3,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-004",
+      "path": "/services/upholstery-cleaning/",
+      "canonical": "/services/upholstery-cleaning/",
+      "existing": [
+        {
+          "path": "/services/upholstery-cleaning",
+          "route_file": "src/app/(public)/[...slug]/page.tsx",
+          "ownership": "published service catalogue fallback",
+          "page_id": null,
+          "service_id": "upholstery-cleaning",
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": 2,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-005",
+      "path": "/services/window-cleaning/",
+      "canonical": "/services/window-cleaning/",
+      "existing": [
+        {
+          "path": "/services/window-cleaning",
+          "route_file": "src/app/(public)/[...slug]/page.tsx",
+          "ownership": "published service catalogue fallback",
+          "page_id": null,
+          "service_id": "window-cleaning",
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": 2,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-006",
+      "path": "/services/end-of-construction-cleaning/",
+      "canonical": "/services/end-of-construction-cleaning/",
+      "existing": [
+        {
+          "path": "/services/end-of-construction-cleaning",
+          "route_file": "src/app/(public)/[...slug]/page.tsx",
+          "ownership": "published service catalogue fallback",
+          "page_id": null,
+          "service_id": "end-of-construction-cleaning",
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": 2,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-007",
+      "path": "/services/tile-and-grout-cleaning/",
+      "canonical": "/services/tile-and-grout-cleaning/",
+      "existing": [
+        {
+          "path": "/services/tile-grout-cleaning",
+          "route_file": "src/app/(public)/[...slug]/page.tsx",
+          "ownership": "published service catalogue fallback",
+          "page_id": null,
+          "service_id": "tile-grout-cleaning",
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": 2,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-008",
+      "path": "/services/hardwood-floor-cleaning/",
+      "canonical": "/services/hardwood-floor-cleaning/",
+      "existing": [
+        {
+          "path": "/services/hardwood-floor-cleaning",
+          "route_file": "src/app/(public)/[...slug]/page.tsx",
+          "ownership": "published service catalogue fallback",
+          "page_id": null,
+          "service_id": "hardwood-floor-cleaning",
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": 2,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-009",
+      "path": "/services/commercial-floor-cleaning/",
+      "canonical": "/services/commercial-floor-cleaning/",
+      "existing": [
+        {
+          "path": "/services/commercial-floor-cleaning",
+          "route_file": "src/app/(public)/[...slug]/page.tsx",
+          "ownership": "published service catalogue fallback",
+          "page_id": null,
+          "service_id": "commercial-floor-cleaning",
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": 2,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-010",
+      "path": "/services/pressure-washing/",
+      "canonical": "/services/pressure-washing/",
+      "existing": [
+        {
+          "path": "/services/pressure-washing",
+          "route_file": "src/app/(public)/[...slug]/page.tsx",
+          "ownership": "published service catalogue fallback",
+          "page_id": null,
+          "service_id": "pressure-washing",
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": 2,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-011",
+      "path": "/services/disinfection-and-sanitisation/",
+      "canonical": "/services/disinfection-and-sanitisation/",
+      "existing": [
+        {
+          "path": "/services/disinfection-sanitisation",
+          "route_file": "src/app/(public)/[...slug]/page.tsx",
+          "ownership": "published service catalogue fallback",
+          "page_id": null,
+          "service_id": "disinfection-sanitisation",
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": 2,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-012",
+      "path": "/services/pet-urine-removal/",
+      "canonical": "/services/pet-urine-removal/",
+      "existing": [
+        {
+          "path": "/services/pet-urine-removal",
+          "route_file": "src/app/(public)/[...slug]/page.tsx",
+          "ownership": "published service catalogue fallback",
+          "page_id": null,
+          "service_id": "pet-urine-removal",
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": 2,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-013",
+      "path": "/services/",
+      "canonical": "/services/",
+      "existing": [
+        {
+          "path": "/services",
+          "route_file": "src/app/(public)/services/page.tsx",
+          "ownership": "persisted page composition",
+          "page_id": "services-directory",
+          "service_id": "",
+          "locality_id": null,
+          "page_published_revision": 1,
+          "service_document_revision": null,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-014",
+      "path": "/pricing/",
+      "canonical": "/pricing/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-015",
+      "path": "/services/end-of-lease-cleaning/prices/",
+      "canonical": "/services/end-of-lease-cleaning/prices/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-016",
+      "path": "/services/house-cleaning/prices/",
+      "canonical": "/services/house-cleaning/prices/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-017",
+      "path": "/services/carpet-cleaning/prices/",
+      "canonical": "/services/carpet-cleaning/prices/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-018",
+      "path": "/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+      "canonical": "/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+      "existing": [
+        {
+          "path": "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
+          "route_file": "src/app/(public)/locations/nsw/suburbs/sydney/end-of-lease-cleaning/page.tsx",
+          "ownership": "persisted page composition",
+          "page_id": "lease-sydney",
+          "service_id": "end-of-lease-cleaning",
+          "locality_id": "planning-sydney-nsw",
+          "page_published_revision": 2,
+          "service_document_revision": null,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-019",
+      "path": "/locations/nsw/regions/sydney/carpet-cleaning/",
+      "canonical": "/locations/nsw/regions/sydney/carpet-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-020",
+      "path": "/locations/nsw/regions/sydney/",
+      "canonical": "/locations/nsw/regions/sydney/",
+      "existing": [
+        {
+          "path": "/locations/nsw/suburbs/sydney",
+          "route_file": "src/app/(public)/locations/nsw/suburbs/sydney/page.tsx",
+          "ownership": "persisted page composition",
+          "page_id": "locations-sydney",
+          "service_id": "",
+          "locality_id": "planning-sydney-nsw",
+          "page_published_revision": 1,
+          "service_document_revision": null,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-021",
+      "path": "/locations/qld/regions/brisbane/end-of-lease-cleaning/",
+      "canonical": "/locations/qld/regions/brisbane/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-022",
+      "path": "/locations/qld/regions/brisbane/carpet-cleaning/",
+      "canonical": "/locations/qld/regions/brisbane/carpet-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-023",
+      "path": "/locations/qld/regions/brisbane/",
+      "canonical": "/locations/qld/regions/brisbane/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-024",
+      "path": "/locations/qld/regions/gold-coast/end-of-lease-cleaning/",
+      "canonical": "/locations/qld/regions/gold-coast/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-025",
+      "path": "/locations/qld/regions/gold-coast/carpet-cleaning/",
+      "canonical": "/locations/qld/regions/gold-coast/carpet-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-026",
+      "path": "/locations/qld/regions/gold-coast/",
+      "canonical": "/locations/qld/regions/gold-coast/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-027",
+      "path": "/locations/vic/regions/melbourne/end-of-lease-cleaning/",
+      "canonical": "/locations/vic/regions/melbourne/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-028",
+      "path": "/locations/wa/regions/perth/end-of-lease-cleaning/",
+      "canonical": "/locations/wa/regions/perth/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-029",
+      "path": "/locations/sa/regions/adelaide/end-of-lease-cleaning/",
+      "canonical": "/locations/sa/regions/adelaide/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-030",
+      "path": "/locations/act/regions/canberra/end-of-lease-cleaning/",
+      "canonical": "/locations/act/regions/canberra/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-031",
+      "path": "/locations/vic/regions/geelong/end-of-lease-cleaning/",
+      "canonical": "/locations/vic/regions/geelong/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-032",
+      "path": "/locations/nsw/regions/newcastle/end-of-lease-cleaning/",
+      "canonical": "/locations/nsw/regions/newcastle/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-033",
+      "path": "/locations/tas/regions/hobart/end-of-lease-cleaning/",
+      "canonical": "/locations/tas/regions/hobart/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-034",
+      "path": "/locations/nsw/regions/wollongong/end-of-lease-cleaning/",
+      "canonical": "/locations/nsw/regions/wollongong/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-035",
+      "path": "/locations/qld/regions/sunshine-coast/end-of-lease-cleaning/",
+      "canonical": "/locations/qld/regions/sunshine-coast/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-036",
+      "path": "/locations/nt/regions/darwin/end-of-lease-cleaning/",
+      "canonical": "/locations/nt/regions/darwin/end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-037",
+      "path": "/",
+      "canonical": "/",
+      "existing": [
+        {
+          "path": "/",
+          "route_file": "src/app/(public)/page.tsx",
+          "ownership": "persisted page composition",
+          "page_id": "homepage",
+          "service_id": "",
+          "locality_id": null,
+          "page_published_revision": 1,
+          "service_document_revision": null,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-038",
+      "path": "/locations/",
+      "canonical": "/locations/",
+      "existing": [
+        {
+          "path": "/locations",
+          "route_file": "src/app/(public)/locations/page.tsx",
+          "ownership": "persisted page composition",
+          "page_id": "locations-directory",
+          "service_id": "",
+          "locality_id": null,
+          "page_published_revision": 1,
+          "service_document_revision": null,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-039",
+      "path": "/services/end-of-lease-cleaning/checklist/",
+      "canonical": "/services/end-of-lease-cleaning/checklist/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-040",
+      "path": "/services/house-cleaning/checklist/",
+      "canonical": "/services/house-cleaning/checklist/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-041",
+      "path": "/services/end-of-construction-cleaning/checklist/",
+      "canonical": "/services/end-of-construction-cleaning/checklist/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-042",
+      "path": "/guides/",
+      "canonical": "/guides/",
+      "existing": [
+        {
+          "path": "/guides",
+          "route_file": "src/app/(public)/guides/page.tsx",
+          "ownership": "persisted page composition",
+          "page_id": "guides-index",
+          "service_id": "",
+          "locality_id": null,
+          "page_published_revision": 1,
+          "service_document_revision": null,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-043",
+      "path": "/guides/end-of-lease-cleaning/",
+      "canonical": "/guides/end-of-lease-cleaning/",
+      "existing": [
+        {
+          "path": "/guides/end-of-lease-cleaning",
+          "route_file": "src/app/(public)/guides/[service]/page.tsx",
+          "ownership": "persisted page composition",
+          "page_id": "guides-index-end-of-lease-cleaning",
+          "service_id": "end-of-lease-cleaning",
+          "locality_id": null,
+          "page_published_revision": 1,
+          "service_document_revision": null,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-044",
+      "path": "/guides/end-of-lease-cleaning/preparation/",
+      "canonical": "/guides/end-of-lease-cleaning/preparation/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-045",
+      "path": "/guides/end-of-lease-cleaning/aftercare/",
+      "canonical": "/guides/end-of-lease-cleaning/aftercare/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-046",
+      "path": "/blog/",
+      "canonical": "/blog/",
+      "existing": [
+        {
+          "path": "/blog",
+          "route_file": "src/app/(public)/blog/page.tsx",
+          "ownership": "persisted page composition",
+          "page_id": "blog-index",
+          "service_id": "",
+          "locality_id": null,
+          "page_published_revision": 1,
+          "service_document_revision": null,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-047",
+      "path": "/blog/when-to-book-end-of-lease-cleaning/",
+      "canonical": "/blog/when-to-book-end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-048",
+      "path": "/blog/furnished-rental-end-of-lease-cleaning/",
+      "canonical": "/blog/furnished-rental-end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-049",
+      "path": "/case-studies/",
+      "canonical": "/case-studies/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-050",
+      "path": "/reviews/",
+      "canonical": "/reviews/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-051",
+      "path": "/about/",
+      "canonical": "/about/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-052",
+      "path": "/about/partner-with-us/",
+      "canonical": "/about/partner-with-us/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-053",
+      "path": "/get-a-free-quote/",
+      "canonical": "/get-a-free-quote/",
+      "existing": [
+        {
+          "path": "/get-a-free-quote",
+          "route_file": "src/app/(public)/get-a-free-quote/page.tsx",
+          "ownership": "code-owned quote journey",
+          "page_id": null,
+          "service_id": null,
+          "locality_id": null,
+          "page_published_revision": null,
+          "service_document_revision": null,
+          "code_public_eligibility": true,
+          "http_verified": false
+        }
+      ],
+      "status": "existing-public-runtime;source-not-imported",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-054",
+      "path": "/contact/",
+      "canonical": "/contact/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-055",
+      "path": "/faq/",
+      "canonical": "/faq/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-056",
+      "path": "/services/end-of-lease-cleaning/rectification/",
+      "canonical": "/services/end-of-lease-cleaning/rectification/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-057",
+      "path": "/report-a-problem/",
+      "canonical": "/report-a-problem/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-058",
+      "path": "/privacy-policy/",
+      "canonical": "/privacy-policy/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-059",
+      "path": "/terms-and-conditions/",
+      "canonical": "/terms-and-conditions/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-060",
+      "path": "/accessibility/",
+      "canonical": "/accessibility/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "page-061",
+      "path": "/sitemap/",
+      "canonical": "/sitemap/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A1",
+      "path": "/blog/who-pays-for-end-of-lease-cleaning/",
+      "canonical": "/blog/who-pays-for-end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A2",
+      "path": "/blog/is-professional-end-of-lease-cleaning-required/",
+      "canonical": "/blog/is-professional-end-of-lease-cleaning-required/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A3",
+      "path": "/blog/end-of-lease-clean-vs-deep-clean/",
+      "canonical": "/blog/end-of-lease-clean-vs-deep-clean/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A4",
+      "path": "/blog/how-long-does-end-of-lease-cleaning-take/",
+      "canonical": "/blog/how-long-does-end-of-lease-cleaning-take/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A5",
+      "path": "/blog/fair-wear-and-tear-vs-damage/",
+      "canonical": "/blog/fair-wear-and-tear-vs-damage/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A6",
+      "path": "/blog/what-agents-check-at-final-inspection/",
+      "canonical": "/blog/what-agents-check-at-final-inspection/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A7",
+      "path": "/blog/end-of-lease-oven-cleaning/",
+      "canonical": "/blog/end-of-lease-oven-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A8",
+      "path": "/blog/end-of-lease-kitchen-cleaning/",
+      "canonical": "/blog/end-of-lease-kitchen-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A9",
+      "path": "/blog/end-of-lease-bathroom-cleaning/",
+      "canonical": "/blog/end-of-lease-bathroom-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A10",
+      "path": "/blog/remove-blu-tack-and-scuff-marks-from-walls/",
+      "canonical": "/blog/remove-blu-tack-and-scuff-marks-from-walls/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A11",
+      "path": "/blog/how-to-clean-blinds-before-rental-inspection/",
+      "canonical": "/blog/how-to-clean-blinds-before-rental-inspection/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A12",
+      "path": "/blog/end-of-lease-cleaning-with-pets/",
+      "canonical": "/blog/end-of-lease-cleaning-with-pets/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A13",
+      "path": "/blog/mould-in-rental-at-move-out/",
+      "canonical": "/blog/mould-in-rental-at-move-out/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A14",
+      "path": "/blog/do-you-need-carpet-steam-cleaning-when-moving-out/",
+      "canonical": "/blog/do-you-need-carpet-steam-cleaning-when-moving-out/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A15",
+      "path": "/blog/share-house-end-of-lease-cleaning/",
+      "canonical": "/blog/share-house-end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A16",
+      "path": "/blog/breaking-lease-early-cleaning/",
+      "canonical": "/blog/breaking-lease-early-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A17",
+      "path": "/blog/diy-vs-professional-end-of-lease-cleaning/",
+      "canonical": "/blog/diy-vs-professional-end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A18",
+      "path": "/blog/apartment-end-of-lease-cleaning/",
+      "canonical": "/blog/apartment-end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A19",
+      "path": "/blog/end-of-lease-cleaning-when-moving-interstate/",
+      "canonical": "/blog/end-of-lease-cleaning-when-moving-interstate/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A20",
+      "path": "/blog/best-products-for-end-of-lease-cleaning/",
+      "canonical": "/blog/best-products-for-end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A21",
+      "path": "/blog/cleaning-between-tenants-for-landlords/",
+      "canonical": "/blog/cleaning-between-tenants-for-landlords/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A22",
+      "path": "/blog/clean-fridge-and-dishwasher-before-moving-out/",
+      "canonical": "/blog/clean-fridge-and-dishwasher-before-moving-out/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A23",
+      "path": "/blog/how-to-clean-shower-glass-soap-scum/",
+      "canonical": "/blog/how-to-clean-shower-glass-soap-scum/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A24",
+      "path": "/blog/clean-light-fittings-fans-and-air-con-filters/",
+      "canonical": "/blog/clean-light-fittings-fans-and-air-con-filters/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A25",
+      "path": "/blog/clean-skirting-boards-doors-and-switches/",
+      "canonical": "/blog/clean-skirting-boards-doors-and-switches/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A26",
+      "path": "/blog/remove-carpet-stains-before-moving-out/",
+      "canonical": "/blog/remove-carpet-stains-before-moving-out/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A27",
+      "path": "/blog/studio-and-granny-flat-end-of-lease-cleaning/",
+      "canonical": "/blog/studio-and-granny-flat-end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A28",
+      "path": "/blog/end-of-lease-clean-when-you-cannot-attend/",
+      "canonical": "/blog/end-of-lease-clean-when-you-cannot-attend/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A29",
+      "path": "/blog/how-to-choose-an-end-of-lease-cleaner/",
+      "canonical": "/blog/how-to-choose-an-end-of-lease-cleaner/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A30",
+      "path": "/blog/end-of-lease-cleaning-receipts-and-invoices/",
+      "canonical": "/blog/end-of-lease-cleaning-receipts-and-invoices/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A31",
+      "path": "/blog/smoke-odour-and-nicotine-stains-in-rentals/",
+      "canonical": "/blog/smoke-odour-and-nicotine-stains-in-rentals/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-A32",
+      "path": "/blog/limescale-and-hard-water-stains-in-rentals/",
+      "canonical": "/blog/limescale-and-hard-water-stains-in-rentals/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B1",
+      "path": "/blog/how-to-get-your-full-bond-back/",
+      "canonical": "/blog/how-to-get-your-full-bond-back/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B2",
+      "path": "/blog/how-long-to-get-bond-back-by-state/",
+      "canonical": "/blog/how-long-to-get-bond-back-by-state/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B3",
+      "path": "/blog/dispute-bond-deduction-for-cleaning/",
+      "canonical": "/blog/dispute-bond-deduction-for-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B4",
+      "path": "/blog/can-landlord-keep-bond-for-cleaning/",
+      "canonical": "/blog/can-landlord-keep-bond-for-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B5",
+      "path": "/blog/qld-exit-condition-report-and-bond-clean/",
+      "canonical": "/blog/qld-exit-condition-report-and-bond-clean/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B6",
+      "path": "/blog/bond-back-guarantee-explained/",
+      "canonical": "/blog/bond-back-guarantee-explained/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B7",
+      "path": "/blog/what-bond-cleaning-does-not-include/",
+      "canonical": "/blog/what-bond-cleaning-does-not-include/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B8",
+      "path": "/blog/bond-cleaning-outdoor-areas/",
+      "canonical": "/blog/bond-cleaning-outdoor-areas/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B9",
+      "path": "/blog/wall-washing-for-bond-cleans/",
+      "canonical": "/blog/wall-washing-for-bond-cleans/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B10",
+      "path": "/blog/window-tracks-and-fly-screens-bond-clean/",
+      "canonical": "/blog/window-tracks-and-fly-screens-bond-clean/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B11",
+      "path": "/blog/bond-cleaning-after-a-long-tenancy/",
+      "canonical": "/blog/bond-cleaning-after-a-long-tenancy/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B12",
+      "path": "/blog/what-is-a-vacate-clean/",
+      "canonical": "/blog/what-is-a-vacate-clean/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B13",
+      "path": "/blog/bond-cleaning-tips-for-students/",
+      "canonical": "/blog/bond-cleaning-tips-for-students/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B14",
+      "path": "/blog/nsw-rental-bond-claims-and-cleaning/",
+      "canonical": "/blog/nsw-rental-bond-claims-and-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B15",
+      "path": "/blog/victorian-bond-claims-and-cleaning/",
+      "canonical": "/blog/victorian-bond-claims-and-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B16",
+      "path": "/blog/sa-bond-refunds-and-cleaning/",
+      "canonical": "/blog/sa-bond-refunds-and-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B17",
+      "path": "/blog/act-bond-returns-and-cleaning/",
+      "canonical": "/blog/act-bond-returns-and-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B18",
+      "path": "/blog/tasmanian-bond-claims-and-cleaning/",
+      "canonical": "/blog/tasmanian-bond-claims-and-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B19",
+      "path": "/blog/nt-bond-returns-and-cleaning/",
+      "canonical": "/blog/nt-bond-returns-and-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B20",
+      "path": "/blog/wa-bond-disposal-and-cleaning/",
+      "canonical": "/blog/wa-bond-disposal-and-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B21",
+      "path": "/blog/entry-condition-report-protect-your-bond/",
+      "canonical": "/blog/entry-condition-report-protect-your-bond/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B22",
+      "path": "/blog/photos-as-evidence-for-your-bond/",
+      "canonical": "/blog/photos-as-evidence-for-your-bond/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B23",
+      "path": "/blog/what-does-reasonably-clean-mean/",
+      "canonical": "/blog/what-does-reasonably-clean-mean/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B24",
+      "path": "/blog/bond-cleaning-myths/",
+      "canonical": "/blog/bond-cleaning-myths/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B25",
+      "path": "/blog/bond-cleaning-for-property-managers/",
+      "canonical": "/blog/bond-cleaning-for-property-managers/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B26",
+      "path": "/blog/does-landlord-have-to-clean-before-you-move-in/",
+      "canonical": "/blog/does-landlord-have-to-clean-before-you-move-in/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B27",
+      "path": "/blog/bond-cleaning-with-kids/",
+      "canonical": "/blog/bond-cleaning-with-kids/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B28",
+      "path": "/blog/routine-inspection-vs-final-inspection/",
+      "canonical": "/blog/routine-inspection-vs-final-inspection/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B29",
+      "path": "/blog/gardens-lawns-and-your-bond/",
+      "canonical": "/blog/gardens-lawns-and-your-bond/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-B30",
+      "path": "/blog/rubbish-and-left-items-bond-deductions/",
+      "canonical": "/blog/rubbish-and-left-items-bond-deductions/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C1",
+      "path": "/blog/rough-clean-vs-final-clean/",
+      "canonical": "/blog/rough-clean-vs-final-clean/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C2",
+      "path": "/blog/how-to-clean-construction-dust/",
+      "canonical": "/blog/how-to-clean-construction-dust/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C3",
+      "path": "/blog/silica-dust-after-renovations/",
+      "canonical": "/blog/silica-dust-after-renovations/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C4",
+      "path": "/blog/post-renovation-cleaning-what-to-expect/",
+      "canonical": "/blog/post-renovation-cleaning-what-to-expect/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C5",
+      "path": "/blog/cleaning-a-new-build-before-moving-in/",
+      "canonical": "/blog/cleaning-a-new-build-before-moving-in/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C6",
+      "path": "/blog/how-to-remove-grout-haze/",
+      "canonical": "/blog/how-to-remove-grout-haze/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C7",
+      "path": "/blog/remove-paint-and-plaster-splatter/",
+      "canonical": "/blog/remove-paint-and-plaster-splatter/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C8",
+      "path": "/blog/practical-completion-cleaning/",
+      "canonical": "/blog/practical-completion-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C9",
+      "path": "/blog/cleaning-new-windows-after-construction/",
+      "canonical": "/blog/cleaning-new-windows-after-construction/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C10",
+      "path": "/blog/what-affects-a-builders-clean-quote/",
+      "canonical": "/blog/what-affects-a-builders-clean-quote/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C11",
+      "path": "/blog/cleaning-after-kitchen-or-bathroom-renovation/",
+      "canonical": "/blog/cleaning-after-kitchen-or-bathroom-renovation/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C12",
+      "path": "/blog/what-builders-should-ask-a-cleaning-company/",
+      "canonical": "/blog/what-builders-should-ask-a-cleaning-company/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C13",
+      "path": "/blog/cleaning-concrete-after-construction/",
+      "canonical": "/blog/cleaning-concrete-after-construction/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C14",
+      "path": "/blog/timber-floors-after-building-work/",
+      "canonical": "/blog/timber-floors-after-building-work/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C15",
+      "path": "/blog/do-cleaners-need-a-white-card/",
+      "canonical": "/blog/do-cleaners-need-a-white-card/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C16",
+      "path": "/blog/builders-cleaning-for-apartment-developments/",
+      "canonical": "/blog/builders-cleaning-for-apartment-developments/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C17",
+      "path": "/blog/dust-control-when-renovating-while-living-in/",
+      "canonical": "/blog/dust-control-when-renovating-while-living-in/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C18",
+      "path": "/blog/cleaning-after-floor-sanding/",
+      "canonical": "/blog/cleaning-after-floor-sanding/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C19",
+      "path": "/blog/cleaning-after-painting/",
+      "canonical": "/blog/cleaning-after-painting/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C20",
+      "path": "/blog/new-appliances-protective-film-and-residue/",
+      "canonical": "/blog/new-appliances-protective-film-and-residue/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C21",
+      "path": "/blog/cleaning-new-stone-benchtops/",
+      "canonical": "/blog/cleaning-new-stone-benchtops/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C22",
+      "path": "/blog/cleaning-vents-and-ducted-air-after-renovation/",
+      "canonical": "/blog/cleaning-vents-and-ducted-air-after-renovation/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C23",
+      "path": "/blog/shop-fitout-and-commercial-construction-cleaning/",
+      "canonical": "/blog/shop-fitout-and-commercial-construction-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C24",
+      "path": "/blog/how-long-does-a-builders-clean-take/",
+      "canonical": "/blog/how-long-does-a-builders-clean-take/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C25",
+      "path": "/blog/when-to-book-a-builders-clean/",
+      "canonical": "/blog/when-to-book-a-builders-clean/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C26",
+      "path": "/blog/defects-vs-dirt-after-a-build/",
+      "canonical": "/blog/defects-vs-dirt-after-a-build/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C27",
+      "path": "/blog/cleaning-after-a-home-extension/",
+      "canonical": "/blog/cleaning-after-a-home-extension/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C28",
+      "path": "/blog/owner-builder-cleaning-diy-or-hire/",
+      "canonical": "/blog/owner-builder-cleaning-diy-or-hire/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C29",
+      "path": "/blog/remove-silicone-and-sticker-residue/",
+      "canonical": "/blog/remove-silicone-and-sticker-residue/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-C30",
+      "path": "/blog/cleaning-new-carpet-after-construction/",
+      "canonical": "/blog/cleaning-new-carpet-after-construction/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-D1",
+      "path": "/blog/move-in-cleaning-before-you-unpack/",
+      "canonical": "/blog/move-in-cleaning-before-you-unpack/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-D2",
+      "path": "/blog/pre-settlement-cleaning-when-selling/",
+      "canonical": "/blog/pre-settlement-cleaning-when-selling/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-D3",
+      "path": "/blog/commercial-make-good-cleaning/",
+      "canonical": "/blog/commercial-make-good-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-D4",
+      "path": "/blog/eco-friendly-end-of-lease-cleaning/",
+      "canonical": "/blog/eco-friendly-end-of-lease-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-D5",
+      "path": "/blog/who-cleans-gutters-windows-and-driveways-in-a-rental/",
+      "canonical": "/blog/who-cleans-gutters-windows-and-driveways-in-a-rental/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-D6",
+      "path": "/blog/first-time-renters-cleaning-habits/",
+      "canonical": "/blog/first-time-renters-cleaning-habits/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-D7",
+      "path": "/blog/remove-oil-stains-from-driveway-and-garage/",
+      "canonical": "/blog/remove-oil-stains-from-driveway-and-garage/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-D8",
+      "path": "/blog/salt-spray-on-coastal-rental-windows/",
+      "canonical": "/blog/salt-spray-on-coastal-rental-windows/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E1",
+      "path": "/blog/how-professional-carpet-cleaning-works/",
+      "canonical": "/blog/how-professional-carpet-cleaning-works/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E2",
+      "path": "/blog/steam-vs-dry-carpet-cleaning/",
+      "canonical": "/blog/steam-vs-dry-carpet-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E3",
+      "path": "/blog/how-often-should-carpets-be-cleaned/",
+      "canonical": "/blog/how-often-should-carpets-be-cleaned/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E4",
+      "path": "/blog/how-long-carpet-takes-to-dry-after-cleaning/",
+      "canonical": "/blog/how-long-carpet-takes-to-dry-after-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E5",
+      "path": "/blog/how-to-clean-wool-carpet/",
+      "canonical": "/blog/how-to-clean-wool-carpet/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E6",
+      "path": "/blog/red-wine-coffee-and-tea-on-carpet/",
+      "canonical": "/blog/red-wine-coffee-and-tea-on-carpet/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E7",
+      "path": "/blog/why-carpet-stains-come-back/",
+      "canonical": "/blog/why-carpet-stains-come-back/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E8",
+      "path": "/blog/wet-carpet-after-a-leak-or-flood/",
+      "canonical": "/blog/wet-carpet-after-a-leak-or-flood/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E9",
+      "path": "/blog/carpet-cleaning-for-allergies-and-dust-mites/",
+      "canonical": "/blog/carpet-cleaning-for-allergies-and-dust-mites/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E10",
+      "path": "/blog/carpet-cleaning-machine-hire-vs-professional/",
+      "canonical": "/blog/carpet-cleaning-machine-hire-vs-professional/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E11",
+      "path": "/blog/how-to-clean-a-rug-at-home/",
+      "canonical": "/blog/how-to-clean-a-rug-at-home/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E12",
+      "path": "/blog/carpet-smells-after-cleaning/",
+      "canonical": "/blog/carpet-smells-after-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E13",
+      "path": "/blog/dog-urine-smell-out-of-carpet/",
+      "canonical": "/blog/dog-urine-smell-out-of-carpet/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E14",
+      "path": "/blog/finding-old-pet-urine-with-uv-light/",
+      "canonical": "/blog/finding-old-pet-urine-with-uv-light/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E15",
+      "path": "/blog/pet-urine-on-timber-floors/",
+      "canonical": "/blog/pet-urine-on-timber-floors/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E16",
+      "path": "/blog/do-enzyme-cleaners-work/",
+      "canonical": "/blog/do-enzyme-cleaners-work/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E17",
+      "path": "/blog/pet-vomit-and-accidents-on-carpet-and-couches/",
+      "canonical": "/blog/pet-vomit-and-accidents-on-carpet-and-couches/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E18",
+      "path": "/blog/how-to-clean-a-fabric-couch/",
+      "canonical": "/blog/how-to-clean-a-fabric-couch/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E19",
+      "path": "/blog/upholstery-cleaning-codes/",
+      "canonical": "/blog/upholstery-cleaning-codes/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E20",
+      "path": "/blog/how-to-clean-a-leather-couch/",
+      "canonical": "/blog/how-to-clean-a-leather-couch/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E21",
+      "path": "/blog/how-to-clean-a-mattress/",
+      "canonical": "/blog/how-to-clean-a-mattress/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E22",
+      "path": "/blog/fabric-dining-chairs-and-bedheads/",
+      "canonical": "/blog/fabric-dining-chairs-and-bedheads/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E23",
+      "path": "/blog/remove-stains-from-a-couch/",
+      "canonical": "/blog/remove-stains-from-a-couch/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E24",
+      "path": "/blog/how-often-to-clean-upholstery/",
+      "canonical": "/blog/how-often-to-clean-upholstery/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-E25",
+      "path": "/blog/microfibre-and-velvet-couches/",
+      "canonical": "/blog/microfibre-and-velvet-couches/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F1",
+      "path": "/blog/how-often-should-you-clean-your-house/",
+      "canonical": "/blog/how-often-should-you-clean-your-house/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F2",
+      "path": "/blog/weekly-or-fortnightly-cleaner/",
+      "canonical": "/blog/weekly-or-fortnightly-cleaner/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F3",
+      "path": "/blog/what-does-a-house-cleaner-do/",
+      "canonical": "/blog/what-does-a-house-cleaner-do/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F4",
+      "path": "/blog/how-to-prepare-for-a-house-cleaner/",
+      "canonical": "/blog/how-to-prepare-for-a-house-cleaner/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F5",
+      "path": "/blog/regular-clean-vs-deep-clean-vs-spring-clean/",
+      "canonical": "/blog/regular-clean-vs-deep-clean-vs-spring-clean/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F6",
+      "path": "/blog/spring-cleaning-plan-for-australian-homes/",
+      "canonical": "/blog/spring-cleaning-plan-for-australian-homes/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F7",
+      "path": "/blog/how-long-does-it-take-to-clean-a-house/",
+      "canonical": "/blog/how-long-does-it-take-to-clean-a-house/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F8",
+      "path": "/blog/daily-cleaning-routine-for-busy-households/",
+      "canonical": "/blog/daily-cleaning-routine-for-busy-households/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F9",
+      "path": "/blog/cleaning-help-for-elderly-parents/",
+      "canonical": "/blog/cleaning-help-for-elderly-parents/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F10",
+      "path": "/blog/how-to-reduce-dust-at-home/",
+      "canonical": "/blog/how-to-reduce-dust-at-home/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F11",
+      "path": "/blog/kitchen-hygiene-sponges-boards-and-benches/",
+      "canonical": "/blog/kitchen-hygiene-sponges-boards-and-benches/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F12",
+      "path": "/blog/cleaning-up-after-a-party/",
+      "canonical": "/blog/cleaning-up-after-a-party/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F13",
+      "path": "/blog/how-to-hire-a-house-cleaner/",
+      "canonical": "/blog/how-to-hire-a-house-cleaner/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F14",
+      "path": "/blog/giving-a-cleaner-keys-alarms-and-pets/",
+      "canonical": "/blog/giving-a-cleaner-keys-alarms-and-pets/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F15",
+      "path": "/blog/cleaning-a-home-office-and-electronics/",
+      "canonical": "/blog/cleaning-a-home-office-and-electronics/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F16",
+      "path": "/blog/cleaning-vs-sanitising-vs-disinfecting/",
+      "canonical": "/blog/cleaning-vs-sanitising-vs-disinfecting/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F17",
+      "path": "/blog/disinfect-house-after-gastro-or-flu/",
+      "canonical": "/blog/disinfect-house-after-gastro-or-flu/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F18",
+      "path": "/blog/high-touch-surfaces-at-home-and-work/",
+      "canonical": "/blog/high-touch-surfaces-at-home-and-work/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F19",
+      "path": "/blog/disinfectant-contact-time/",
+      "canonical": "/blog/disinfectant-contact-time/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F20",
+      "path": "/blog/how-to-dilute-bleach-safely/",
+      "canonical": "/blog/how-to-dilute-bleach-safely/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F21",
+      "path": "/blog/workplace-disinfection-when-it-is-needed/",
+      "canonical": "/blog/workplace-disinfection-when-it-is-needed/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F22",
+      "path": "/blog/how-to-disinfect-toys/",
+      "canonical": "/blog/how-to-disinfect-toys/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F23",
+      "path": "/blog/how-to-get-rid-of-bathroom-mould/",
+      "canonical": "/blog/how-to-get-rid-of-bathroom-mould/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F24",
+      "path": "/blog/musty-smell-in-house/",
+      "canonical": "/blog/musty-smell-in-house/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-F25",
+      "path": "/blog/disinfectant-fogging-does-it-work/",
+      "canonical": "/blog/disinfectant-fogging-does-it-work/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G1",
+      "path": "/blog/how-to-clean-windows-without-streaks/",
+      "canonical": "/blog/how-to-clean-windows-without-streaks/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G2",
+      "path": "/blog/how-often-should-windows-be-cleaned/",
+      "canonical": "/blog/how-often-should-windows-be-cleaned/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G3",
+      "path": "/blog/how-to-clean-security-screens/",
+      "canonical": "/blog/how-to-clean-security-screens/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G4",
+      "path": "/blog/hard-water-stains-on-windows/",
+      "canonical": "/blog/hard-water-stains-on-windows/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G5",
+      "path": "/blog/how-to-clean-second-storey-windows/",
+      "canonical": "/blog/how-to-clean-second-storey-windows/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G6",
+      "path": "/blog/how-to-clean-skylights/",
+      "canonical": "/blog/how-to-clean-skylights/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G7",
+      "path": "/blog/tinted-and-double-glazed-window-care/",
+      "canonical": "/blog/tinted-and-double-glazed-window-care/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G8",
+      "path": "/blog/how-to-clean-a-glass-pool-fence/",
+      "canonical": "/blog/how-to-clean-a-glass-pool-fence/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G9",
+      "path": "/blog/how-to-clean-aluminium-window-frames/",
+      "canonical": "/blog/how-to-clean-aluminium-window-frames/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G10",
+      "path": "/blog/best-time-to-clean-windows/",
+      "canonical": "/blog/best-time-to-clean-windows/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G11",
+      "path": "/blog/how-to-clean-mirrors-without-streaks/",
+      "canonical": "/blog/how-to-clean-mirrors-without-streaks/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G12",
+      "path": "/blog/shopfront-window-cleaning/",
+      "canonical": "/blog/shopfront-window-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G13",
+      "path": "/blog/pressure-washing-vs-soft-washing/",
+      "canonical": "/blog/pressure-washing-vs-soft-washing/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G14",
+      "path": "/blog/can-you-pressure-wash-a-house/",
+      "canonical": "/blog/can-you-pressure-wash-a-house/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G15",
+      "path": "/blog/how-to-clean-a-concrete-driveway/",
+      "canonical": "/blog/how-to-clean-a-concrete-driveway/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G16",
+      "path": "/blog/how-to-clean-a-timber-deck/",
+      "canonical": "/blog/how-to-clean-a-timber-deck/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G17",
+      "path": "/blog/remove-moss-and-algae-from-pavers/",
+      "canonical": "/blog/remove-moss-and-algae-from-pavers/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G18",
+      "path": "/blog/what-not-to-pressure-wash/",
+      "canonical": "/blog/what-not-to-pressure-wash/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G19",
+      "path": "/blog/how-to-clean-outdoor-tiles/",
+      "canonical": "/blog/how-to-clean-outdoor-tiles/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G20",
+      "path": "/blog/how-to-clean-a-fence/",
+      "canonical": "/blog/how-to-clean-a-fence/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G21",
+      "path": "/blog/how-to-clean-outdoor-furniture/",
+      "canonical": "/blog/how-to-clean-outdoor-furniture/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G22",
+      "path": "/blog/pressure-cleaning-and-water-restrictions/",
+      "canonical": "/blog/pressure-cleaning-and-water-restrictions/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G23",
+      "path": "/blog/pressure-washer-hire-vs-professional/",
+      "canonical": "/blog/pressure-washer-hire-vs-professional/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G24",
+      "path": "/blog/exterior-cleaning-before-selling/",
+      "canonical": "/blog/exterior-cleaning-before-selling/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-G25",
+      "path": "/blog/remove-rust-and-tyre-marks-from-concrete/",
+      "canonical": "/blog/remove-rust-and-tyre-marks-from-concrete/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H1",
+      "path": "/blog/how-to-clean-grout/",
+      "canonical": "/blog/how-to-clean-grout/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H2",
+      "path": "/blog/should-you-seal-grout/",
+      "canonical": "/blog/should-you-seal-grout/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H3",
+      "path": "/blog/how-to-clean-porcelain-and-ceramic-tiles/",
+      "canonical": "/blog/how-to-clean-porcelain-and-ceramic-tiles/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H4",
+      "path": "/blog/tiles-look-dirty-after-mopping/",
+      "canonical": "/blog/tiles-look-dirty-after-mopping/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H5",
+      "path": "/blog/how-to-mop-floors-properly/",
+      "canonical": "/blog/how-to-mop-floors-properly/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H6",
+      "path": "/blog/are-steam-mops-safe/",
+      "canonical": "/blog/are-steam-mops-safe/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H7",
+      "path": "/blog/how-to-clean-natural-stone-floors/",
+      "canonical": "/blog/how-to-clean-natural-stone-floors/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H8",
+      "path": "/blog/how-to-make-tiles-less-slippery/",
+      "canonical": "/blog/how-to-make-tiles-less-slippery/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H9",
+      "path": "/blog/regrout-or-clean-grout/",
+      "canonical": "/blog/regrout-or-clean-grout/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H10",
+      "path": "/blog/how-to-clean-timber-floors/",
+      "canonical": "/blog/how-to-clean-timber-floors/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H11",
+      "path": "/blog/how-to-clean-hybrid-and-laminate-flooring/",
+      "canonical": "/blog/how-to-clean-hybrid-and-laminate-flooring/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H12",
+      "path": "/blog/restore-shine-to-dull-timber-floors/",
+      "canonical": "/blog/restore-shine-to-dull-timber-floors/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H13",
+      "path": "/blog/vinegar-and-timber-floors/",
+      "canonical": "/blog/vinegar-and-timber-floors/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H14",
+      "path": "/blog/protect-timber-floors-from-furniture-and-pets/",
+      "canonical": "/blog/protect-timber-floors-from-furniture-and-pets/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H15",
+      "path": "/blog/how-to-clean-bamboo-and-cork-floors/",
+      "canonical": "/blog/how-to-clean-bamboo-and-cork-floors/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H16",
+      "path": "/blog/timber-floor-cupping-and-water-damage/",
+      "canonical": "/blog/timber-floor-cupping-and-water-damage/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H17",
+      "path": "/blog/how-to-clean-polished-concrete-floors/",
+      "canonical": "/blog/how-to-clean-polished-concrete-floors/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H18",
+      "path": "/blog/strip-and-seal-vinyl-floors/",
+      "canonical": "/blog/strip-and-seal-vinyl-floors/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H19",
+      "path": "/blog/commercial-floor-cleaning-schedule/",
+      "canonical": "/blog/commercial-floor-cleaning-schedule/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H20",
+      "path": "/blog/floor-scrubber-vs-mop/",
+      "canonical": "/blog/floor-scrubber-vs-mop/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H21",
+      "path": "/blog/wet-floors-and-slip-safety-at-work/",
+      "canonical": "/blog/wet-floors-and-slip-safety-at-work/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H22",
+      "path": "/blog/how-to-clean-a-warehouse-floor/",
+      "canonical": "/blog/how-to-clean-a-warehouse-floor/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H23",
+      "path": "/blog/commercial-kitchen-floor-cleaning/",
+      "canonical": "/blog/commercial-kitchen-floor-cleaning/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H24",
+      "path": "/blog/office-carpet-cleaning-how-often/",
+      "canonical": "/blog/office-carpet-cleaning-how-often/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    },
+    {
+      "item_id": "blog-H25",
+      "path": "/blog/entrance-mats-and-keeping-dirt-out/",
+      "canonical": "/blog/entrance-mats-and-keeping-dirt-out/",
+      "existing": [],
+      "status": "not-published;must-return-404",
+      "http_acceptance": false
+    }
+  ],
+  "aliases": [
+    {
+      "before": "/services/tile-grout-cleaning",
+      "canonical": "/services/tile-and-grout-cleaning/",
+      "stable_identity": {
+        "path": "/services/tile-grout-cleaning",
+        "route_file": "src/app/(public)/[...slug]/page.tsx",
+        "ownership": "published service catalogue fallback",
+        "page_id": null,
+        "service_id": "tile-grout-cleaning",
+        "locality_id": null,
+        "page_published_revision": null,
+        "service_document_revision": 2,
+        "code_public_eligibility": true,
+        "http_verified": false
+      },
+      "mode": "runtime-rewrite-to-existing-published-record;no-CMS-rename"
+    },
+    {
+      "before": "/services/disinfection-sanitisation",
+      "canonical": "/services/disinfection-and-sanitisation/",
+      "stable_identity": {
+        "path": "/services/disinfection-sanitisation",
+        "route_file": "src/app/(public)/[...slug]/page.tsx",
+        "ownership": "published service catalogue fallback",
+        "page_id": null,
+        "service_id": "disinfection-sanitisation",
+        "locality_id": null,
+        "page_published_revision": null,
+        "service_document_revision": 2,
+        "code_public_eligibility": true,
+        "http_verified": false
+      },
+      "mode": "runtime-rewrite-to-existing-published-record;no-CMS-rename"
+    },
+    {
+      "before": "/locations/nsw/suburbs/sydney",
+      "canonical": "/locations/nsw/regions/sydney/",
+      "stable_identity": {
+        "path": "/locations/nsw/suburbs/sydney",
+        "route_file": "src/app/(public)/locations/nsw/suburbs/sydney/page.tsx",
+        "ownership": "persisted page composition",
+        "page_id": "locations-sydney",
+        "service_id": "",
+        "locality_id": "planning-sydney-nsw",
+        "page_published_revision": 1,
+        "service_document_revision": null,
+        "code_public_eligibility": true,
+        "http_verified": false
+      },
+      "mode": "runtime-rewrite-to-existing-published-record;no-CMS-rename"
+    },
+    {
+      "before": "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
+      "canonical": "/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+      "stable_identity": {
+        "path": "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
+        "route_file": "src/app/(public)/locations/nsw/suburbs/sydney/end-of-lease-cleaning/page.tsx",
+        "ownership": "persisted page composition",
+        "page_id": "lease-sydney",
+        "service_id": "end-of-lease-cleaning",
+        "locality_id": "planning-sydney-nsw",
+        "page_published_revision": 2,
+        "service_document_revision": null,
+        "code_public_eligibility": true,
+        "http_verified": false
+      },
+      "mode": "runtime-rewrite-to-existing-published-record;no-CMS-rename"
+    }
+  ],
+  "legacy_redirects": [
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/end-of-lease-cleaning-bond-cleaning/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/end-of-lease-cleaning/",
+      "Status": "301",
+      "Page": "End-of-Lease Cleaning",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/end-of-lease-cleaning/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/general-cleaning/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/house-cleaning/",
+      "Status": "301",
+      "Page": "House Cleaning",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/house-cleaning/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/general-cleaning-2/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/house-cleaning/",
+      "Status": "301",
+      "Page": "House Cleaning",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/house-cleaning/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/carpet-cleaning/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/carpet-cleaning/",
+      "Status": "301",
+      "Page": "Carpet Cleaning",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/carpet-cleaning/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/upholstery-cleaning/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/upholstery-cleaning/",
+      "Status": "301",
+      "Page": "Upholstery Cleaning",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/upholstery-cleaning/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/window-cleaning/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/window-cleaning/",
+      "Status": "301",
+      "Page": "Window Cleaning",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/window-cleaning/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/end-of-construction-cleaning/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/end-of-construction-cleaning/",
+      "Status": "301",
+      "Page": "End-of-Construction Cleaning",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/end-of-construction-cleaning/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/tile-and-grout-cleaning/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/tile-and-grout-cleaning/",
+      "Status": "301",
+      "Page": "Tile and Grout Cleaning",
+      "target_status": "source-inventory/alias-candidate-review-required",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/tile-and-grout-cleaning/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/hardwood-floor-cleaning/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/hardwood-floor-cleaning/",
+      "Status": "301",
+      "Page": "Hardwood Floor Cleaning",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/hardwood-floor-cleaning/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/commercial-flooring-care/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/commercial-floor-cleaning/",
+      "Status": "301",
+      "Page": "Commercial Floor Care",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/commercial-floor-cleaning/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/pressure-wadhing/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/pressure-washing/",
+      "Status": "301",
+      "Page": "Pressure Washing",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/pressure-washing/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/disinfection-and-sanitization/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/disinfection-and-sanitisation/",
+      "Status": "301",
+      "Page": "Disinfection and Sanitisation",
+      "target_status": "source-inventory/alias-candidate-review-required",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/disinfection-and-sanitisation/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/pet-urine-removal/",
+      "New address": "https://www.instantcleaningexperts.com.au/services/pet-urine-removal/",
+      "Status": "301",
+      "Page": "Pet Urine and Odour Treatment",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/services/pet-urine-removal/"
+    },
+    {
+      "Old address": "https://sydney.instantcleaningexperts.com.au/",
+      "New address": "https://www.instantcleaningexperts.com.au/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+      "Status": "301",
+      "Page": "End-of-Lease Cleaning in Sydney",
+      "target_status": "source-inventory/alias-candidate-review-required",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/locations/nsw/regions/sydney/end-of-lease-cleaning/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/resources/",
+      "New address": "https://www.instantcleaningexperts.com.au/guides/",
+      "Status": "301",
+      "Page": "Cleaning Guides",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/guides/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/gallery/",
+      "New address": "https://www.instantcleaningexperts.com.au/case-studies/",
+      "Status": "301",
+      "Page": "Cleaning Case Studies",
+      "target_status": "source-inventory/no-record-in-capture",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/case-studies/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/about-us/",
+      "New address": "https://www.instantcleaningexperts.com.au/about/",
+      "Status": "301",
+      "Page": "About Instant Cleaning Experts",
+      "target_status": "source-inventory/no-record-in-capture",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/about/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/what-makes-us-different/",
+      "New address": "https://www.instantcleaningexperts.com.au/about/",
+      "Status": "301",
+      "Page": "About Instant Cleaning Experts",
+      "target_status": "source-inventory/no-record-in-capture",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/about/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/partner-with-us/",
+      "New address": "https://www.instantcleaningexperts.com.au/about/partner-with-us/",
+      "Status": "301",
+      "Page": "Partner with Instant Cleaning Experts",
+      "target_status": "source-inventory/no-record-in-capture",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/about/partner-with-us/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/free-quote/",
+      "New address": "https://www.instantcleaningexperts.com.au/get-a-free-quote/",
+      "Status": "301",
+      "Page": "Get a Free Cleaning Quote",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/get-a-free-quote/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/book-now/",
+      "New address": "https://www.instantcleaningexperts.com.au/get-a-free-quote/",
+      "Status": "301",
+      "Page": "Get a Free Cleaning Quote",
+      "target_status": "source-inventory/exact-normalized-route",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/get-a-free-quote/"
+    },
+    {
+      "Old address": "https://www.instantcleaningexperts.com.au/contact-us/",
+      "New address": "https://www.instantcleaningexperts.com.au/contact/",
+      "Status": "301",
+      "Page": "Contact Instant Cleaning Experts",
+      "target_status": "source-inventory/no-record-in-capture",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/contact/"
+    },
+    {
+      "Old address": "https://sydney.instantcleaningexperts.com.au/privacy-policy.html",
+      "New address": "https://www.instantcleaningexperts.com.au/privacy-policy/",
+      "Status": "301",
+      "Page": "Privacy Policy",
+      "target_status": "source-inventory/no-record-in-capture",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/privacy-policy/"
+    },
+    {
+      "Old address": "https://sydney.instantcleaningexperts.com.au/terms-condition.html",
+      "New address": "https://www.instantcleaningexperts.com.au/terms-and-conditions/",
+      "Status": "301",
+      "Page": "Terms and Conditions",
+      "target_status": "source-inventory/no-record-in-capture",
+      "implementation": "inventoried;activation-and-crawl-remain-H08",
+      "canonical_target": "/terms-and-conditions/"
+    }
+  ],
+  "collisions": [],
+  "states": [
+    {
+      "state": "query and repeated parameters",
+      "rule": "301 and internal rewrite preserve the original search string; canonical metadata excludes it"
+    },
+    {
+      "state": "quote service/area/from",
+      "rule": "service IDs unchanged; canonical and legacy published source paths accepted; cookie/version/entry-key preserved"
+    },
+    {
+      "state": "fragments and section anchors",
+      "rule": "rendered links retain fragment exactly; browser handles fragments; server receives no fragment"
+    },
+    {
+      "state": "print",
+      "rule": "no dedicated print route or print action currently implemented; print query remains same-page; supplied controls remain later feature work"
+    },
+    {
+      "state": "admin/API/assets/media",
+      "rule": "excluded from public formatting; existing private/auth/media handlers remain authority"
+    },
+    {
+      "state": "drafts and missing source targets",
+      "rule": "source inventory cannot grant public eligibility; ambiguous published aliases fail closed"
+    },
+    {
+      "state": "HTTPS/www",
+      "rule": "canonical metadata uses supplied public origin; request host normalization only on public apex/www; staging/local stay on their own origins"
+    }
+  ],
+  "limits": "Local implementation evidence only. No source content import, hosted acceptance, full redirect activation, CMS apply, publication or launch approval."
+}

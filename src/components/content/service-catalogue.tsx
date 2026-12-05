@@ -1,5 +1,5 @@
 import { quoteHref } from "@/components/quote/quote-link";
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import type { Service } from "@/types/content";
 import type { BlockContent } from "@/lib/blocks/schema";
 export function ServiceCatalogue({ services, settings, directory = false, locationLabel, sourcePath }: { locationLabel?: string; sourcePath?: string; services: Service[]; settings?: BlockContent["serviceCards"]; directory?: boolean }) {

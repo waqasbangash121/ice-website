@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "task": "H01.3",
+  "source": {
+    "zip": "Instant_Cleaning_Experts_developer_handoff (1).zip",
+    "entry": "Instant_Cleaning_Experts_developer_handoff/5-site-wide/suburb-postcode-checker.csv",
+    "csv_sha256": "c8f66ace1555a73a453fd8424db9c2c247c04aad2979fd7057f4acfd1f32e7bc",
+    "rows": 15648
+  },
+  "workspace_revision": 9,
+  "counts": {
+    "new-source-candidate": 15350,
+    "ambiguous-held": 297,
+    "matched-existing-planning": 1
+  },
+  "candidate_localities": 15350,
+  "ambiguous_groups": 144,
+  "same_name_state_groups": 139,
+  "missing_postcodes": 330,
+  "missing_postcodes_yes": 21,
+  "cross_state_postcodes": 15,
+  "checker_results": {
+    "Yes": 4017,
+    "Ask": 11631
+  },
+  "state_counts": {
+    "ACT": 121,
+    "NSW": 4607,
+    "NT": 307,
+    "OT": 5,
+    "QLD": 3250,
+    "SA": 1895,
+    "TAS": 777,
+    "VIC": 2974,
+    "WA": 1712
+  },
+  "destination_count": 13,
+  "new_regions": 0,
+  "new_memberships": 0,
+  "apply": false,
+  "next_task": "H01.4",
+  "identity_contract": {
+    "namespace": "1b379ab3-262b-5e6d-a987-9946749a28b8",
+    "seed": "lowercase state + U+001F + NFKC/casefold/whitespace-normalized source name",
+    "no_postcode_or_coverage_in_id": true,
+    "assigned_only_to_single_row_unambiguous_source_groups": true,
+    "candidate_not_official_identity": true,
+    "source_update_rule": "reuse existing/receipt IDs; suspend changed or newly ambiguous keys for review, never regenerate/rename committed IDs"
+  }
+}

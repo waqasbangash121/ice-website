@@ -1,0 +1,742 @@
+[
+  {
+    "page": "002",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 95,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for house cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for house cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "002",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 113,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved house cleaning job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved house cleaning job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "002",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 129,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "003",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 92,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for carpet cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for carpet cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "003",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 110,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved carpet cleaning job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved carpet cleaning job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "003",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 126,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "004",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 92,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for upholstery cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for upholstery cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "004",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 110,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved upholstery cleaning job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved upholstery cleaning job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "004",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 126,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "005",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 92,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for window cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for window cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "005",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 110,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved window cleaning job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved window cleaning job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "005",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 126,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "006",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 92,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for builders cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for builders cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "006",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 110,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved builders cleaning job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved builders cleaning job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "006",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 126,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "007",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 93,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for tile and grout cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for tile and grout cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "007",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 111,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved tile and grout cleaning job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved tile and grout cleaning job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "007",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 127,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "008",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 92,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for hardwood floor cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for hardwood floor cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "008",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 110,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved hardwood floor cleaning job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved hardwood floor cleaning job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "008",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 126,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "009",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 92,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for commercial floor cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for commercial floor cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "009",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 110,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved commercial floor cleaning job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved commercial floor cleaning job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "009",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 126,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "010",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 92,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for pressure washing, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for pressure washing, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "010",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 110,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved pressure washing job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved pressure washing job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "010",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 126,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "011",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 93,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for disinfection services, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for disinfection services, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "011",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 111,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved disinfection services job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved disinfection services job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "011",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 127,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "012",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 92,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for pet urine treatment, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for pet urine treatment, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "012",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 110,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved pet urine treatment job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved pet urine treatment job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "012",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 126,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "014",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 142,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no approved national calculator exists. The only estimator design reference is for end-of-lease cleaning, so no calculator copy is written here.",
+    "csv_value": "NOT APPLICABLE YET: no approved national calculator exists. The only estimator design reference is for end-of-lease cleaning, so no calculator copy is written here.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "015",
+    "block": "B03",
+    "field": "Service selection cards",
+    "line": 48,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the service selector is the national pricing variant only. This page covers one service.",
+    "csv_value": "NOT APPLICABLE: the service selector is the national pricing variant only. This page covers one service.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "016",
+    "block": "B03",
+    "field": "Service selection cards",
+    "line": 48,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the service selector is the national pricing variant only. This page covers one service.",
+    "csv_value": "NOT APPLICABLE: the service selector is the national pricing variant only. This page covers one service.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "016",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 105,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for house cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for house cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "017",
+    "block": "B03",
+    "field": "Service selection cards",
+    "line": 48,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the service selector is the national pricing variant only. This page covers one service.",
+    "csv_value": "NOT APPLICABLE: the service selector is the national pricing variant only. This page covers one service.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "017",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 105,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for carpet cleaning alone, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for carpet cleaning alone, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "019",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 90,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for carpet cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for carpet cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "019",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 108,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved Sydney carpet cleaning job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved Sydney carpet cleaning job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "019",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 124,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "022",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 90,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for carpet cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for carpet cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "022",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 108,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved Brisbane carpet cleaning job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved Brisbane carpet cleaning job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "022",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 124,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "023",
+    "block": "B13",
+    "field": "Review display",
+    "line": 129,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: no review on file names a Brisbane suburb. The template forbids relabelling a review from another area, so none is shown.",
+    "csv_value": "FIELD_HOLD: no review on file names a Brisbane suburb. The template forbids relabelling a review from another area, so none is shown.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "025",
+    "block": "B09",
+    "field": "Estimate component",
+    "line": 90,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for carpet cleaning, so no calculator copy is written.",
+    "csv_value": "NOT APPLICABLE YET: no verified estimator inputs or pricing rules exist for carpet cleaning, so no calculator copy is written.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "025",
+    "block": "B11",
+    "field": "Case study cards",
+    "line": 108,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: needs an approved Gold Coast carpet cleaning job record with locality, date, outcome and photo permission.",
+    "csv_value": "FIELD_HOLD: needs an approved Gold Coast carpet cleaning job record with locality, date, outcome and photo permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "025",
+    "block": "B18",
+    "field": "Policy and reassurance",
+    "line": 124,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "csv_value": "NOT APPLICABLE: the eligible 72-hour rectification process is approved for end-of-lease cleaning only.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "026",
+    "block": "B13",
+    "field": "Review display",
+    "line": 126,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. FIELD_HOLD: no review on file names a Gold Coast suburb. The template forbids relabelling a review from another area, so none is shown.",
+    "csv_value": "FIELD_HOLD: no review on file names a Gold Coast suburb. The template forbids relabelling a review from another area, so none is shown.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "049",
+    "block": "B26",
+    "field": "Result 1 title",
+    "line": 49,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: no approved case. Lead from the quote page gallery: \"Kitchen Deep Clean\" (Sydney end-of-lease). Needs job record and customer permission.",
+    "csv_value": "HOLD: no approved case. Lead from the quote page gallery: \"Kitchen Deep Clean\" (Sydney end-of-lease). Needs job record and customer permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "049",
+    "block": "B26",
+    "field": "Result 1 summary",
+    "line": 50,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: service, locality, challenge and observed outcome to come from the approved job record. Nothing invented.",
+    "csv_value": "HOLD: service, locality, challenge and observed outcome to come from the approved job record. Nothing invented.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "049",
+    "block": "B26",
+    "field": "Result 1 link label",
+    "line": 51,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: link label once the case detail page exists.",
+    "csv_value": "HOLD: link label once the case detail page exists.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "049",
+    "block": "B26",
+    "field": "Result 2 title",
+    "line": 52,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: no approved case. Lead: \"Living Area & Floor Cleaning\" (quote page gallery). Needs job record and permission.",
+    "csv_value": "HOLD: no approved case. Lead: \"Living Area & Floor Cleaning\" (quote page gallery). Needs job record and permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "049",
+    "block": "B26",
+    "field": "Result 2 summary",
+    "line": 53,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: as above.",
+    "csv_value": "HOLD: as above.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "049",
+    "block": "B26",
+    "field": "Result 2 link label",
+    "line": 54,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: as above.",
+    "csv_value": "HOLD: as above.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "049",
+    "block": "B26",
+    "field": "Result 3 title",
+    "line": 55,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: no approved case. Lead: \"Sink & Benchtop Restoration\" (quote page gallery). Needs job record and permission.",
+    "csv_value": "HOLD: no approved case. Lead: \"Sink & Benchtop Restoration\" (quote page gallery). Needs job record and permission.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "049",
+    "block": "B26",
+    "field": "Result 3 summary",
+    "line": 56,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: as above.",
+    "csv_value": "HOLD: as above.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "049",
+    "block": "B26",
+    "field": "Result 3 link label",
+    "line": 57,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: as above.",
+    "csv_value": "HOLD: as above.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "050",
+    "block": "B13",
+    "field": "Review source and date (each card)",
+    "line": 75,
+    "page_value": "DO NOT BUILD. Leave this element off this page. NOT APPLICABLE: Haider decided on 5 December 2026 that a source and date line is not needed on review cards.",
+    "csv_value": "NOT APPLICABLE: Haider decided on 5 December 2026 that a source and date line is not needed on review cards.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "051",
+    "block": "B14",
+    "field": "Heading",
+    "line": 51,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: heading written once real accountable people and credentials are supplied.",
+    "csv_value": "HOLD: heading written once real accountable people and credentials are supplied.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "051",
+    "block": "B14",
+    "field": "Credential 1 label",
+    "line": 52,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: the real responsible person (name and role) and the registered business name and ABN.",
+    "csv_value": "HOLD: the real responsible person (name and role) and the registered business name and ABN.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "051",
+    "block": "B14",
+    "field": "Credential 1 evidence context",
+    "line": 53,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: evidence for each credential (insurer and policy, any police checks or training). Nothing invented.",
+    "csv_value": "HOLD: evidence for each credential (insurer and policy, any police checks or training). Nothing invented.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "052",
+    "block": "B32",
+    "field": "Criteria item 3",
+    "line": 52,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: approved fit criteria (insurance level, licences, service types, regions) required from Haider.",
+    "csv_value": "HOLD: approved fit criteria (insurance level, licences, service types, regions) required from Haider.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "058",
+    "block": "B01",
+    "field": "Photo caption",
+    "line": 29,
+    "page_value": "DO NOT BUILD. Leave this element off this page. HOLD: no photo on a policy page (the template asks for no promotional hero).",
+    "csv_value": "HOLD: no photo on a policy page (the template asks for no promotional hero).",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "058",
+    "block": "B20",
+    "field": "Contents link 1 label",
+    "line": 36,
+    "page_value": "BUILD FROM THE POLICY TEXT. Make one contents link per clause heading in the policy text for this page, in order, each jumping to its clause.",
+    "csv_value": "HOLD: one contents link per clause heading, written once the approved policy text is supplied.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "058",
+    "block": "B37",
+    "field": "Policy text",
+    "line": 43,
+    "page_value": "See the file `058_policy-text.md` in this folder. Paste it word for word.",
+    "csv_value": "SUPPLIED: full text in Page 058_policy_text.md, copied word for word from the Sydney site on Haider's instruction (5 December 2026). Not part of the scored text.",
+    "classification": "policy-file-reference",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "059",
+    "block": "B01",
+    "field": "Photo caption",
+    "line": 29,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: no photo on a terms page (the template asks for no promotional hero).",
+    "csv_value": "HOLD: no photo on a terms page (the template asks for no promotional hero).",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "059",
+    "block": "B20",
+    "field": "Contents link 1 label",
+    "line": 36,
+    "page_value": "BUILD FROM THE POLICY TEXT. Make one contents link per clause heading in the policy text for this page, in order, each jumping to its clause.",
+    "csv_value": "HOLD: one contents link per clause heading, written once the approved terms are supplied.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "059",
+    "block": "B37",
+    "field": "Policy text",
+    "line": 43,
+    "page_value": "See the file `059_policy-text.md` in this folder. Paste it word for word.",
+    "csv_value": "SUPPLIED: full text in Page 059_policy_text.md, copied word for word from the Sydney site on Haider's instruction (5 December 2026). Not part of the scored text.",
+    "classification": "policy-file-reference",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "060",
+    "block": "B01",
+    "field": "Photo caption",
+    "line": 29,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: no photo on a statement page (the template asks for no promotional hero).",
+    "csv_value": "HOLD: no photo on a statement page (the template asks for no promotional hero).",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "060",
+    "block": "B37",
+    "field": "Policy text",
+    "line": 45,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: the site owner's accessibility statement. No statement, audit or test result has been supplied, so no commitments or conformance wording are drafted.",
+    "csv_value": "HOLD: the site owner's accessibility statement. No statement, audit or test result has been supplied, so no commitments or conformance wording are drafted.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "060",
+    "block": "B37",
+    "field": "Owner and effective date",
+    "line": 46,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: who owns accessibility for the website (name or role), effective date and last reviewed date.",
+    "csv_value": "HOLD: who owns accessibility for the website (name or role), effective date and last reviewed date.",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  },
+  {
+    "page": "061",
+    "block": "B01",
+    "field": "Photo caption",
+    "line": 29,
+    "page_value": "LEAVE BLANK. Build the element but publish nothing in it. HOLD: no photo on a sitemap page (the template asks for no promotional hero).",
+    "csv_value": "HOLD: no photo on a sitemap page (the template asks for no promotional hero).",
+    "classification": "explicit-hold-instruction",
+    "disposition": "Page file controls; preserve both source values; never publish instructions as visitor copy"
+  }
+]

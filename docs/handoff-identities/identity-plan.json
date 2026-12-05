@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "workspace_revision": 9,
+  "bindings": [
+    {
+      "item_id": "page-007",
+      "stored_path": "/services/tile-grout-cleaning",
+      "canonical_path": "/services/tile-and-grout-cleaning/",
+      "page_id": null,
+      "service_id": "tile-grout-cleaning",
+      "locality_id": null,
+      "tracker_binding": "service:tile-grout-cleaning",
+      "disposition": "retain stored IDs, slugs, paths and revisions; resolve canonical URL through existing adapter",
+      "cms_rename": false,
+      "publication_change": false
+    },
+    {
+      "item_id": "page-011",
+      "stored_path": "/services/disinfection-sanitisation",
+      "canonical_path": "/services/disinfection-and-sanitisation/",
+      "page_id": null,
+      "service_id": "disinfection-sanitisation",
+      "locality_id": null,
+      "tracker_binding": "service:disinfection-sanitisation",
+      "disposition": "retain stored IDs, slugs, paths and revisions; resolve canonical URL through existing adapter",
+      "cms_rename": false,
+      "publication_change": false
+    },
+    {
+      "item_id": "page-018",
+      "stored_path": "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
+      "canonical_path": "/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+      "page_id": "lease-sydney",
+      "service_id": "end-of-lease-cleaning",
+      "locality_id": "planning-sydney-nsw",
+      "tracker_binding": "page:lease-sydney",
+      "disposition": "retain stored IDs, slugs, paths and revisions; resolve canonical URL through existing adapter",
+      "cms_rename": false,
+      "publication_change": false
+    },
+    {
+      "item_id": "page-020",
+      "stored_path": "/locations/nsw/suburbs/sydney",
+      "canonical_path": "/locations/nsw/regions/sydney/",
+      "page_id": "locations-sydney",
+      "service_id": null,
+      "locality_id": "planning-sydney-nsw",
+      "tracker_binding": "page:locations-sydney",
+      "disposition": "retain stored IDs, slugs, paths and revisions; resolve canonical URL through existing adapter",
+      "cms_rename": false,
+      "publication_change": false
+    }
+  ],
+  "geography": {
+    "locality_id": "planning-sydney-nsw",
+    "status": "planning",
+    "postcode_attribute": "2000",
+    "region_records": 0,
+    "region_memberships": 0,
+    "derive_region_from_url": false
+  },
+  "strategy": "retain persisted identity and internal routes; supplied public URL contract is the existing canonical adapter",
+  "apply": false
+}

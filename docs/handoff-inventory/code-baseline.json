@@ -1,0 +1,58 @@
+[
+  {
+    "path": "scripts/inventory-handoff.mts",
+    "sha256": "fdaed62aea4692c29422c4cc1035cea8c774fe6ac3bc23626176f818ea10df2b"
+  },
+  {
+    "path": "src/lib/blocks/store.ts",
+    "sha256": "ab104d963286c535321c8bb57c6e416e07a5348fe18ccf1947683facabd20932"
+  },
+  {
+    "path": "src/lib/blocks/public.ts",
+    "sha256": "72a05ab14e1f1b11146c31b9aa9f2ce243b4fd60babfc998b4d6f54ae2e4b663"
+  },
+  {
+    "path": "src/lib/blocks/commands.ts",
+    "sha256": "a5d4a954e42ee1350f6cea37189f44021fee8ce4659b1121e1efe71a2838f7d9"
+  },
+  {
+    "path": "src/lib/admin/content-store.ts",
+    "sha256": "345001f39f84c281a56cb69f7bb21d73e7fbb48ccfc7354c14fbe016472ed584"
+  },
+  {
+    "path": "src/lib/geography/repository.ts",
+    "sha256": "e60ca215896267166d1b1266a0e64b69538ea8260464108dc421e72157e507cb"
+  },
+  {
+    "path": "src/lib/site-settings/schema.ts",
+    "sha256": "cda38f274c0d45405643b796d181797eb064844baf64325e94ba4bfcf2d23ad7"
+  },
+  {
+    "path": "src/lib/blocks/services-directory-seed.ts",
+    "sha256": "f6c3e97b19021081ab42e3eb9c8aec2497291a224b3dd72eee29fd9314f98d68"
+  },
+  {
+    "path": "src/lib/blocks/location-seed.ts",
+    "sha256": "1853f0fd6f6c3015b1817fdf18d2a7522e66325ea9ca7d534c871df522f3769c"
+  },
+  {
+    "path": "src/lib/blocks/editorial-listing-seed.ts",
+    "sha256": "5cad6523061bfbb7b11ef68bf7d70dd8f8dc18c6865b8b64a94a1bfa6779f885"
+  },
+  {
+    "path": "src/lib/supabase/storage.ts",
+    "sha256": "0805aa604894d50cb57a6958e38fbc0d76bc8d3541ca11923fda50ac35746d02"
+  },
+  {
+    "path": "src/data/services.ts",
+    "sha256": "b93e329bd9a47edbba7fa281b93115ecd298bf383dd1ab7a07c074bddce6c954"
+  },
+  {
+    "path": "src/proxy.ts",
+    "sha256": "ed8341188fb8e6b52ca200464b6a097c5e4fe29c818dabe1f2af07370e8cdba3"
+  },
+  {
+    "path": "next.config.ts",
+    "sha256": "17145a9822ec351b92b8a5f8d3a709a531c8690ed92d397a4405ae084ea9acc7"
+  }
+]

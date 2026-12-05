@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/public-link";
 import { getPublishedArticles } from "@/lib/blocks/public";
 import { ArticleResults } from "./article-results";
 import { Container, PageIntro, Section } from "@/components/ui/primitives";

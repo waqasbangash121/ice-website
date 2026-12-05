@@ -1,0 +1,4997 @@
+[
+  {
+    "state": "nsw",
+    "name": "Alison",
+    "proposed_slug": "alison",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 156,
+        "Suburb": "Alison",
+        "Postcode": "2259",
+        "State": "NSW",
+        "Council area": "Central Coast (NSW)",
+        "Region": "Central Coast",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      },
+      {
+        "source_line": 157,
+        "Suburb": "Alison",
+        "Postcode": "2420",
+        "State": "NSW",
+        "Council area": "Dungog",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Back Creek",
+    "proposed_slug": "back-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 247,
+        "Suburb": "Back Creek",
+        "Postcode": "2372",
+        "State": "NSW",
+        "Council area": "Tenterfield",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 248,
+        "Suburb": "Back Creek",
+        "Postcode": "2484",
+        "State": "NSW",
+        "Council area": "Tweed",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 249,
+        "Suburb": "Back Creek",
+        "Postcode": "2422",
+        "State": "NSW",
+        "Council area": "Mid-Coast",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 250,
+        "Suburb": "Back Creek",
+        "Postcode": "2390",
+        "State": "NSW",
+        "Council area": "Gwydir",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 251,
+        "Suburb": "Back Creek",
+        "Postcode": "2671",
+        "State": "NSW",
+        "Council area": "Bland",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Bakers Creek",
+    "proposed_slug": "bakers-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 263,
+        "Suburb": "Bakers Creek",
+        "Postcode": "2359",
+        "State": "NSW",
+        "Council area": "Uralla",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 264,
+        "Suburb": "Bakers Creek",
+        "Postcode": "2422",
+        "State": "NSW",
+        "Council area": "Mid-Coast",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 265,
+        "Suburb": "Bakers Creek",
+        "Postcode": "2447",
+        "State": "NSW",
+        "Council area": "Nambucca Valley",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Barry",
+    "proposed_slug": "barry",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 344,
+        "Suburb": "Barry",
+        "Postcode": "2340",
+        "State": "NSW",
+        "Council area": "Tamworth; Upper Hunter",
+        "Region": "Hunter Valley exc Newcastle; New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 345,
+        "Suburb": "Barry",
+        "Postcode": "2799",
+        "State": "NSW",
+        "Council area": "Blayney",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Black Creek",
+    "proposed_slug": "black-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 511,
+        "Suburb": "Black Creek",
+        "Postcode": "2439",
+        "State": "NSW",
+        "Council area": "Port Macquarie-Hastings",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 512,
+        "Suburb": "Black Creek",
+        "Postcode": "2729",
+        "State": "NSW",
+        "Council area": "Snowy Valleys",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Boat Harbour",
+    "proposed_slug": "boat-harbour",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 554,
+        "Suburb": "Boat Harbour",
+        "Postcode": "2316",
+        "State": "NSW",
+        "Council area": "Port Stephens",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 555,
+        "Suburb": "Boat Harbour",
+        "Postcode": "2480",
+        "State": "NSW",
+        "Council area": "",
+        "Region": "",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Broadwater",
+    "proposed_slug": "broadwater",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 712,
+        "Suburb": "Broadwater",
+        "Postcode": "2549",
+        "State": "NSW",
+        "Council area": "Bega Valley",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 713,
+        "Suburb": "Broadwater",
+        "Postcode": "2472",
+        "State": "NSW",
+        "Council area": "Lismore; Richmond Valley",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Burra",
+    "proposed_slug": "burra",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 833,
+        "Suburb": "Burra",
+        "Postcode": "2653",
+        "State": "NSW",
+        "Council area": "Snowy Valleys",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 834,
+        "Suburb": "Burra",
+        "Postcode": "2620",
+        "State": "NSW",
+        "Council area": "Queanbeyan-Palerang; Snowy Monaro",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Cabbage Tree Island",
+    "proposed_slug": "cabbage-tree-island",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 877,
+        "Suburb": "Cabbage Tree Island",
+        "Postcode": "2477",
+        "State": "NSW",
+        "Council area": "Ballina",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 878,
+        "Suburb": "Cabbage Tree Island",
+        "Postcode": "2430",
+        "State": "NSW",
+        "Council area": "Mid-Coast",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Carrington",
+    "proposed_slug": "carrington",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 970,
+        "Suburb": "Carrington",
+        "Postcode": "2294",
+        "State": "NSW",
+        "Council area": "Newcastle",
+        "Region": "Newcastle and Lake Macquarie",
+        "Instant Cleaning Experts city": "Newcastle",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/newcastle/end-of-lease-cleaning/"
+      },
+      {
+        "source_line": 971,
+        "Suburb": "Carrington",
+        "Postcode": "2324",
+        "State": "NSW",
+        "Council area": "Mid-Coast",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Cedar Creek",
+    "proposed_slug": "cedar-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1010,
+        "Suburb": "Cedar Creek",
+        "Postcode": "2484",
+        "State": "NSW",
+        "Council area": "Tweed",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1011,
+        "Suburb": "Cedar Creek",
+        "Postcode": "2325",
+        "State": "NSW",
+        "Council area": "Cessnock",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Colo",
+    "proposed_slug": "colo",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1127,
+        "Suburb": "Colo",
+        "Postcode": "2756",
+        "State": "NSW",
+        "Council area": "Hawkesbury",
+        "Region": "Sydney - Baulkham Hills and Hawkesbury",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      },
+      {
+        "source_line": 1128,
+        "Suburb": "Colo",
+        "Postcode": "2795",
+        "State": "NSW",
+        "Council area": "Bathurst",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Dalwood",
+    "proposed_slug": "dalwood",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1344,
+        "Suburb": "Dalwood",
+        "Postcode": "2335",
+        "State": "NSW",
+        "Council area": "Singleton",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1345,
+        "Suburb": "Dalwood",
+        "Postcode": "2477",
+        "State": "NSW",
+        "Council area": "Ballina",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Darlington",
+    "proposed_slug": "darlington",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1362,
+        "Suburb": "Darlington",
+        "Postcode": "2008",
+        "State": "NSW",
+        "Council area": "Sydney",
+        "Region": "Sydney - City and Inner South",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      },
+      {
+        "source_line": 1363,
+        "Suburb": "Darlington",
+        "Postcode": "2330",
+        "State": "NSW",
+        "Council area": "",
+        "Region": "",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Deep Creek",
+    "proposed_slug": "deep-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1378,
+        "Suburb": "Deep Creek",
+        "Postcode": "2460",
+        "State": "NSW",
+        "Council area": "Clarence Valley",
+        "Region": "Coffs Harbour - Grafton",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1379,
+        "Suburb": "Deep Creek",
+        "Postcode": "2440",
+        "State": "NSW",
+        "Council area": "Kempsey",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1380,
+        "Suburb": "Deep Creek",
+        "Postcode": "2469",
+        "State": "NSW",
+        "Council area": "Kyogle",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Dural",
+    "proposed_slug": "dural",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1480,
+        "Suburb": "Dural",
+        "Postcode": "2158",
+        "State": "NSW",
+        "Council area": "Hornsby; The Hills",
+        "Region": "Sydney - Baulkham Hills and Hawkesbury",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      },
+      {
+        "source_line": 1481,
+        "Suburb": "Dural",
+        "Postcode": "",
+        "State": "NSW",
+        "Council area": "Singleton",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Elderslie",
+    "proposed_slug": "elderslie",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1543,
+        "Suburb": "Elderslie",
+        "Postcode": "2335",
+        "State": "NSW",
+        "Council area": "Singleton",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1544,
+        "Suburb": "Elderslie",
+        "Postcode": "2570",
+        "State": "NSW",
+        "Council area": "Camden",
+        "Region": "Sydney - Outer South West",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Ellerslie",
+    "proposed_slug": "ellerslie",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1554,
+        "Suburb": "Ellerslie",
+        "Postcode": "2729",
+        "State": "NSW",
+        "Council area": "Snowy Valleys",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1555,
+        "Suburb": "Ellerslie",
+        "Postcode": "2648",
+        "State": "NSW",
+        "Council area": "Wentworth",
+        "Region": "Murray",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Enmore",
+    "proposed_slug": "enmore",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1576,
+        "Suburb": "Enmore",
+        "Postcode": "2350",
+        "State": "NSW",
+        "Council area": "Armidale",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1577,
+        "Suburb": "Enmore",
+        "Postcode": "2042",
+        "State": "NSW",
+        "Council area": "Inner West",
+        "Region": "Sydney - City and Inner South",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Glenroy",
+    "proposed_slug": "glenroy",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1832,
+        "Suburb": "Glenroy",
+        "Postcode": "2653",
+        "State": "NSW",
+        "Council area": "Snowy Valleys",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1833,
+        "Suburb": "Glenroy",
+        "Postcode": "2640",
+        "State": "NSW",
+        "Council area": "Albury",
+        "Region": "Murray",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Gowrie",
+    "proposed_slug": "gowrie",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1887,
+        "Suburb": "Gowrie",
+        "Postcode": "2330",
+        "State": "NSW",
+        "Council area": "Singleton",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1888,
+        "Suburb": "Gowrie",
+        "Postcode": "2340",
+        "State": "NSW",
+        "Council area": "Liverpool Plains; Tamworth",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Green Hills",
+    "proposed_slug": "green-hills",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1910,
+        "Suburb": "Green Hills",
+        "Postcode": "2730",
+        "State": "NSW",
+        "Council area": "Snowy Valleys",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1911,
+        "Suburb": "Green Hills",
+        "Postcode": "2365",
+        "State": "NSW",
+        "Council area": "Armidale",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Green Point",
+    "proposed_slug": "green-point",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1913,
+        "Suburb": "Green Point",
+        "Postcode": "2251",
+        "State": "NSW",
+        "Council area": "Central Coast (NSW)",
+        "Region": "Central Coast",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      },
+      {
+        "source_line": 1914,
+        "Suburb": "Green Point",
+        "Postcode": "2428",
+        "State": "NSW",
+        "Council area": "Mid-Coast",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Greendale",
+    "proposed_slug": "greendale",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1917,
+        "Suburb": "Greendale",
+        "Postcode": "2550",
+        "State": "NSW",
+        "Council area": "Bega Valley",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1918,
+        "Suburb": "Greendale",
+        "Postcode": "2745",
+        "State": "NSW",
+        "Council area": "Liverpool",
+        "Region": "Sydney - South West",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Greenlands",
+    "proposed_slug": "greenlands",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 1924,
+        "Suburb": "Greenlands",
+        "Postcode": "2330",
+        "State": "NSW",
+        "Council area": "Singleton",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 1925,
+        "Suburb": "Greenlands",
+        "Postcode": "2631",
+        "State": "NSW",
+        "Council area": "Bega Valley; Snowy Monaro",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Hill Top",
+    "proposed_slug": "hill-top",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2065,
+        "Suburb": "Hill Top",
+        "Postcode": "2628",
+        "State": "NSW",
+        "Council area": "Snowy Monaro",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2066,
+        "Suburb": "Hill Top",
+        "Postcode": "2575",
+        "State": "NSW",
+        "Council area": "Wingecarribee",
+        "Region": "Southern Highlands and Shoalhaven",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Hillgrove",
+    "proposed_slug": "hillgrove",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2068,
+        "Suburb": "Hillgrove",
+        "Postcode": "2650",
+        "State": "NSW",
+        "Council area": "Wagga Wagga",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2069,
+        "Suburb": "Hillgrove",
+        "Postcode": "2350",
+        "State": "NSW",
+        "Council area": "Armidale",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Hillsborough",
+    "proposed_slug": "hillsborough",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2070,
+        "Suburb": "Hillsborough",
+        "Postcode": "2320",
+        "State": "NSW",
+        "Council area": "Maitland",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2071,
+        "Suburb": "Hillsborough",
+        "Postcode": "2290",
+        "State": "NSW",
+        "Council area": "Lake Macquarie",
+        "Region": "Newcastle and Lake Macquarie",
+        "Instant Cleaning Experts city": "Newcastle",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/newcastle/end-of-lease-cleaning/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Huntley",
+    "proposed_slug": "huntley",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2119,
+        "Suburb": "Huntley",
+        "Postcode": "2530",
+        "State": "NSW",
+        "Council area": "Wollongong",
+        "Region": "Illawarra",
+        "Instant Cleaning Experts city": "Wollongong",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/wollongong/end-of-lease-cleaning/"
+      },
+      {
+        "source_line": 2120,
+        "Suburb": "Huntley",
+        "Postcode": "2800",
+        "State": "NSW",
+        "Council area": "Orange",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Kings Plains",
+    "proposed_slug": "kings-plains",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2324,
+        "Suburb": "Kings Plains",
+        "Postcode": "2360",
+        "State": "NSW",
+        "Council area": "Inverell",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2325,
+        "Suburb": "Kings Plains",
+        "Postcode": "2799",
+        "State": "NSW",
+        "Council area": "Blayney",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Kingswood",
+    "proposed_slug": "kingswood",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2335,
+        "Suburb": "Kingswood",
+        "Postcode": "2747",
+        "State": "NSW",
+        "Council area": "Penrith",
+        "Region": "Sydney - Outer West and Blue Mountains",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      },
+      {
+        "source_line": 2336,
+        "Suburb": "Kingswood",
+        "Postcode": "2340",
+        "State": "NSW",
+        "Council area": "Tamworth",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2337,
+        "Suburb": "Kingswood",
+        "Postcode": "2550",
+        "State": "NSW",
+        "Council area": "Bega Valley",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Lambs Valley",
+    "proposed_slug": "lambs-valley",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2437,
+        "Suburb": "Lambs Valley",
+        "Postcode": "2370",
+        "State": "NSW",
+        "Council area": "Glen Innes Severn",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2438,
+        "Suburb": "Lambs Valley",
+        "Postcode": "2335",
+        "State": "NSW",
+        "Council area": "Maitland; Singleton",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Lansdowne",
+    "proposed_slug": "lansdowne",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2447,
+        "Suburb": "Lansdowne",
+        "Postcode": "2430",
+        "State": "NSW",
+        "Council area": "Mid-Coast",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2448,
+        "Suburb": "Lansdowne",
+        "Postcode": "2163",
+        "State": "NSW",
+        "Council area": "Canterbury-Bankstown",
+        "Region": "Sydney - Inner South West",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Lilli Pilli",
+    "proposed_slug": "lilli-pilli",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2496,
+        "Suburb": "Lilli Pilli",
+        "Postcode": "2229",
+        "State": "NSW",
+        "Council area": "Sutherland",
+        "Region": "Sydney - Sutherland",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      },
+      {
+        "source_line": 2497,
+        "Suburb": "Lilli Pilli",
+        "Postcode": "2536",
+        "State": "NSW",
+        "Council area": "Eurobodalla",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Limeburners Creek",
+    "proposed_slug": "limeburners-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2503,
+        "Suburb": "Limeburners Creek",
+        "Postcode": "2324",
+        "State": "NSW",
+        "Council area": "Mid-Coast",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2504,
+        "Suburb": "Limeburners Creek",
+        "Postcode": "2444",
+        "State": "NSW",
+        "Council area": "Port Macquarie-Hastings",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Long Plain",
+    "proposed_slug": "long-plain",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2554,
+        "Suburb": "Long Plain",
+        "Postcode": "",
+        "State": "NSW",
+        "Council area": "Snowy Monaro; Snowy Valleys",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2555,
+        "Suburb": "Long Plain",
+        "Postcode": "2360",
+        "State": "NSW",
+        "Council area": "Inverell",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Long Point",
+    "proposed_slug": "long-point",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2556,
+        "Suburb": "Long Point",
+        "Postcode": "2330",
+        "State": "NSW",
+        "Council area": "Singleton",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2557,
+        "Suburb": "Long Point",
+        "Postcode": "2564",
+        "State": "NSW",
+        "Council area": "Campbelltown (NSW)",
+        "Region": "Sydney - Outer South West",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Lyndhurst",
+    "proposed_slug": "lyndhurst",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2600,
+        "Suburb": "Lyndhurst",
+        "Postcode": "2797",
+        "State": "NSW",
+        "Council area": "Blayney",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2601,
+        "Suburb": "Lyndhurst",
+        "Postcode": "2350",
+        "State": "NSW",
+        "Council area": "Armidale",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Maryland",
+    "proposed_slug": "maryland",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2691,
+        "Suburb": "Maryland",
+        "Postcode": "4377",
+        "State": "NSW",
+        "Council area": "Tenterfield",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2692,
+        "Suburb": "Maryland",
+        "Postcode": "2287",
+        "State": "NSW",
+        "Council area": "Newcastle",
+        "Region": "Newcastle and Lake Macquarie",
+        "Instant Cleaning Experts city": "Newcastle",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/newcastle/end-of-lease-cleaning/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Mayfield",
+    "proposed_slug": "mayfield",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2708,
+        "Suburb": "Mayfield",
+        "Postcode": "2787",
+        "State": "NSW",
+        "Council area": "Oberon",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2709,
+        "Suburb": "Mayfield",
+        "Postcode": "2580",
+        "State": "NSW",
+        "Council area": "Queanbeyan-Palerang",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2710,
+        "Suburb": "Mayfield",
+        "Postcode": "2304",
+        "State": "NSW",
+        "Council area": "Newcastle",
+        "Region": "Newcastle and Lake Macquarie",
+        "Instant Cleaning Experts city": "Newcastle",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/newcastle/end-of-lease-cleaning/"
+      },
+      {
+        "source_line": 2711,
+        "Suburb": "Mayfield",
+        "Postcode": "2540",
+        "State": "NSW",
+        "Council area": "Shoalhaven",
+        "Region": "Southern Highlands and Shoalhaven",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Milroy",
+    "proposed_slug": "milroy",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2807,
+        "Suburb": "Milroy",
+        "Postcode": "2380",
+        "State": "NSW",
+        "Council area": "Gunnedah",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2808,
+        "Suburb": "Milroy",
+        "Postcode": "2850",
+        "State": "NSW",
+        "Council area": "Mid-Western",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Mogo",
+    "proposed_slug": "mogo",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2841,
+        "Suburb": "Mogo",
+        "Postcode": "2536",
+        "State": "NSW",
+        "Council area": "Eurobodalla",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2842,
+        "Suburb": "Mogo",
+        "Postcode": "2850",
+        "State": "NSW",
+        "Council area": "Mid-Western; Upper Hunter",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Morven",
+    "proposed_slug": "morven",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2917,
+        "Suburb": "Morven",
+        "Postcode": "2370",
+        "State": "NSW",
+        "Council area": "Glen Innes Severn",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2918,
+        "Suburb": "Morven",
+        "Postcode": "2660",
+        "State": "NSW",
+        "Council area": "Greater Hume",
+        "Region": "Murray",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Mount Olive",
+    "proposed_slug": "mount-olive",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 2961,
+        "Suburb": "Mount Olive",
+        "Postcode": "2787",
+        "State": "NSW",
+        "Council area": "Oberon",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 2962,
+        "Suburb": "Mount Olive",
+        "Postcode": "2330",
+        "State": "NSW",
+        "Council area": "Singleton",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Nelson",
+    "proposed_slug": "nelson",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3103,
+        "Suburb": "Nelson",
+        "Postcode": "2550",
+        "State": "NSW",
+        "Council area": "Bega Valley",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3104,
+        "Suburb": "Nelson",
+        "Postcode": "2765",
+        "State": "NSW",
+        "Council area": "The Hills",
+        "Region": "Sydney - Baulkham Hills and Hawkesbury",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Oxley",
+    "proposed_slug": "oxley",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3294,
+        "Suburb": "Oxley",
+        "Postcode": "2824",
+        "State": "NSW",
+        "Council area": "Warren",
+        "Region": "Far West and Orana",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3295,
+        "Suburb": "Oxley",
+        "Postcode": "2711",
+        "State": "NSW",
+        "Council area": "Balranald",
+        "Region": "Murray",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Paddys Flat",
+    "proposed_slug": "paddys-flat",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3303,
+        "Suburb": "Paddys Flat",
+        "Postcode": "2632",
+        "State": "NSW",
+        "Council area": "Snowy Monaro",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3304,
+        "Suburb": "Paddys Flat",
+        "Postcode": "2469",
+        "State": "NSW",
+        "Council area": "Kyogle",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Paddys River",
+    "proposed_slug": "paddys-river",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3305,
+        "Suburb": "Paddys River",
+        "Postcode": "2653",
+        "State": "NSW",
+        "Council area": "Snowy Valleys",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3306,
+        "Suburb": "Paddys River",
+        "Postcode": "2577",
+        "State": "NSW",
+        "Council area": "Wingecarribee",
+        "Region": "Southern Highlands and Shoalhaven",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Paling Yards",
+    "proposed_slug": "paling-yards",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3315,
+        "Suburb": "Paling Yards",
+        "Postcode": "2580",
+        "State": "NSW",
+        "Council area": "Oberon",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3316,
+        "Suburb": "Paling Yards",
+        "Postcode": "2795",
+        "State": "NSW",
+        "Council area": "Bathurst",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Pretty Beach",
+    "proposed_slug": "pretty-beach",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3451,
+        "Suburb": "Pretty Beach",
+        "Postcode": "2257",
+        "State": "NSW",
+        "Council area": "Central Coast (NSW)",
+        "Region": "Central Coast",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      },
+      {
+        "source_line": 3452,
+        "Suburb": "Pretty Beach",
+        "Postcode": "2539",
+        "State": "NSW",
+        "Council area": "Shoalhaven",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Punchbowl",
+    "proposed_slug": "punchbowl",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3464,
+        "Suburb": "Punchbowl",
+        "Postcode": "2196",
+        "State": "NSW",
+        "Council area": "Canterbury-Bankstown",
+        "Region": "Sydney - Inner South West",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      },
+      {
+        "source_line": 3465,
+        "Suburb": "Punchbowl",
+        "Postcode": "2460",
+        "State": "NSW",
+        "Council area": "Clarence Valley",
+        "Region": "Coffs Harbour - Grafton",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Red Hill",
+    "proposed_slug": "red-hill",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3521,
+        "Suburb": "Red Hill",
+        "Postcode": "2720",
+        "State": "NSW",
+        "Council area": "Snowy Valleys",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3522,
+        "Suburb": "Red Hill",
+        "Postcode": "2347",
+        "State": "NSW",
+        "Council area": "Tamworth",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3523,
+        "Suburb": "Red Hill",
+        "Postcode": "2824",
+        "State": "NSW",
+        "Council area": "Warren",
+        "Region": "Far West and Orana",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Rocky Creek",
+    "proposed_slug": "rocky-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3577,
+        "Suburb": "Rocky Creek",
+        "Postcode": "2371",
+        "State": "NSW",
+        "Council area": "Inverell",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3578,
+        "Suburb": "Rocky Creek",
+        "Postcode": "2390",
+        "State": "NSW",
+        "Council area": "Gwydir; Moree Plains",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Rocky River",
+    "proposed_slug": "rocky-river",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3583,
+        "Suburb": "Rocky River",
+        "Postcode": "2358",
+        "State": "NSW",
+        "Council area": "Uralla",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3584,
+        "Suburb": "Rocky River",
+        "Postcode": "2372",
+        "State": "NSW",
+        "Council area": "Tenterfield",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Rose Valley",
+    "proposed_slug": "rose-valley",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3592,
+        "Suburb": "Rose Valley",
+        "Postcode": "2534",
+        "State": "NSW",
+        "Council area": "Kiama",
+        "Region": "Illawarra",
+        "Instant Cleaning Experts city": "Wollongong",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/wollongong/end-of-lease-cleaning/"
+      },
+      {
+        "source_line": 3593,
+        "Suburb": "Rose Valley",
+        "Postcode": "2630",
+        "State": "NSW",
+        "Council area": "Snowy Monaro",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Rosewood",
+    "proposed_slug": "rosewood",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3607,
+        "Suburb": "Rosewood",
+        "Postcode": "2446",
+        "State": "NSW",
+        "Council area": "Port Macquarie-Hastings",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3608,
+        "Suburb": "Rosewood",
+        "Postcode": "2652",
+        "State": "NSW",
+        "Council area": "Greater Hume; Snowy Valleys",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Sandy Creek",
+    "proposed_slug": "sandy-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3673,
+        "Suburb": "Sandy Creek",
+        "Postcode": "2835",
+        "State": "NSW",
+        "Council area": "Cobar",
+        "Region": "Far West and Orana",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3674,
+        "Suburb": "Sandy Creek",
+        "Postcode": "2338",
+        "State": "NSW",
+        "Council area": "Upper Hunter",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Sherwood",
+    "proposed_slug": "sherwood",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3729,
+        "Suburb": "Sherwood",
+        "Postcode": "2474",
+        "State": "NSW",
+        "Council area": "Kyogle",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3730,
+        "Suburb": "Sherwood",
+        "Postcode": "2450",
+        "State": "NSW",
+        "Council area": "Clarence Valley; Coffs Harbour",
+        "Region": "Coffs Harbour - Grafton",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3731,
+        "Suburb": "Sherwood",
+        "Postcode": "2440",
+        "State": "NSW",
+        "Council area": "Kempsey",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Silverwater",
+    "proposed_slug": "silverwater",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3739,
+        "Suburb": "Silverwater",
+        "Postcode": "2264",
+        "State": "NSW",
+        "Council area": "Lake Macquarie",
+        "Region": "Newcastle and Lake Macquarie",
+        "Instant Cleaning Experts city": "Newcastle",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/newcastle/end-of-lease-cleaning/"
+      },
+      {
+        "source_line": 3740,
+        "Suburb": "Silverwater",
+        "Postcode": "2128",
+        "State": "NSW",
+        "Council area": "Parramatta",
+        "Region": "Sydney - Parramatta",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Smiths Creek",
+    "proposed_slug": "smiths-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3754,
+        "Suburb": "Smiths Creek",
+        "Postcode": "2474",
+        "State": "NSW",
+        "Council area": "Kyogle",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3755,
+        "Suburb": "Smiths Creek",
+        "Postcode": "2460",
+        "State": "NSW",
+        "Council area": "Clarence Valley",
+        "Region": "Coffs Harbour - Grafton",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3756,
+        "Suburb": "Smiths Creek",
+        "Postcode": "2484",
+        "State": "NSW",
+        "Council area": "Tweed",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "South Arm",
+    "proposed_slug": "south-arm",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3768,
+        "Suburb": "South Arm",
+        "Postcode": "2460",
+        "State": "NSW",
+        "Council area": "Clarence Valley",
+        "Region": "Coffs Harbour - Grafton",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3769,
+        "Suburb": "South Arm",
+        "Postcode": "2449",
+        "State": "NSW",
+        "Council area": "Nambucca Valley",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Spring Hill",
+    "proposed_slug": "spring-hill",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3809,
+        "Suburb": "Spring Hill",
+        "Postcode": "2500",
+        "State": "NSW",
+        "Council area": "Wollongong",
+        "Region": "Illawarra",
+        "Instant Cleaning Experts city": "Wollongong",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/wollongong/end-of-lease-cleaning/"
+      },
+      {
+        "source_line": 3810,
+        "Suburb": "Spring Hill",
+        "Postcode": "2800",
+        "State": "NSW",
+        "Council area": "Cabonne; Orange",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Springfield",
+    "proposed_slug": "springfield",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3817,
+        "Suburb": "Springfield",
+        "Postcode": "2630",
+        "State": "NSW",
+        "Council area": "Snowy Monaro",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3818,
+        "Suburb": "Springfield",
+        "Postcode": "2250",
+        "State": "NSW",
+        "Council area": "Central Coast (NSW)",
+        "Region": "Central Coast",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "St Clair",
+    "proposed_slug": "st-clair",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3825,
+        "Suburb": "St Clair",
+        "Postcode": "2330",
+        "State": "NSW",
+        "Council area": "Singleton",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3826,
+        "Suburb": "St Clair",
+        "Postcode": "2759",
+        "State": "NSW",
+        "Council area": "Penrith",
+        "Region": "Sydney - Outer West and Blue Mountains",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Stony Creek",
+    "proposed_slug": "stony-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3862,
+        "Suburb": "Stony Creek",
+        "Postcode": "2850",
+        "State": "NSW",
+        "Council area": "Mid-Western",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3863,
+        "Suburb": "Stony Creek",
+        "Postcode": "2550",
+        "State": "NSW",
+        "Council area": "Bega Valley",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Summer Hill",
+    "proposed_slug": "summer-hill",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3881,
+        "Suburb": "Summer Hill",
+        "Postcode": "2130",
+        "State": "NSW",
+        "Council area": "Inner West",
+        "Region": "Sydney - Inner West",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      },
+      {
+        "source_line": 3882,
+        "Suburb": "Summer Hill",
+        "Postcode": "2421",
+        "State": "NSW",
+        "Council area": "Dungog",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Swan Bay",
+    "proposed_slug": "swan-bay",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 3899,
+        "Suburb": "Swan Bay",
+        "Postcode": "2471",
+        "State": "NSW",
+        "Council area": "Richmond Valley",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 3900,
+        "Suburb": "Swan Bay",
+        "Postcode": "2324",
+        "State": "NSW",
+        "Council area": "Port Stephens",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "The Gap",
+    "proposed_slug": "the-gap",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4018,
+        "Suburb": "The Gap",
+        "Postcode": "2472",
+        "State": "NSW",
+        "Council area": "",
+        "Region": "",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4019,
+        "Suburb": "The Gap",
+        "Postcode": "2650",
+        "State": "NSW",
+        "Council area": "Wagga Wagga",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "The Rocks",
+    "proposed_slug": "the-rocks",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4036,
+        "Suburb": "The Rocks",
+        "Postcode": "2795",
+        "State": "NSW",
+        "Council area": "Bathurst",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4037,
+        "Suburb": "The Rocks",
+        "Postcode": "2000",
+        "State": "NSW",
+        "Council area": "Sydney",
+        "Region": "Sydney - City and Inner South",
+        "Instant Cleaning Experts city": "Sydney",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/sydney/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Torryburn",
+    "proposed_slug": "torryburn",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4119,
+        "Suburb": "Torryburn",
+        "Postcode": "2421",
+        "State": "NSW",
+        "Council area": "Dungog",
+        "Region": "Hunter Valley exc Newcastle",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4120,
+        "Suburb": "Torryburn",
+        "Postcode": "2358",
+        "State": "NSW",
+        "Council area": "Uralla",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Washpool",
+    "proposed_slug": "washpool",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4380,
+        "Suburb": "Washpool",
+        "Postcode": "2425",
+        "State": "NSW",
+        "Council area": "Mid-Coast",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4381,
+        "Suburb": "Washpool",
+        "Postcode": "",
+        "State": "NSW",
+        "Council area": "Clarence Valley",
+        "Region": "Coffs Harbour - Grafton",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Wattamolla",
+    "proposed_slug": "wattamolla",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4391,
+        "Suburb": "Wattamolla",
+        "Postcode": "2232",
+        "State": "NSW",
+        "Council area": "",
+        "Region": "",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4392,
+        "Suburb": "Wattamolla",
+        "Postcode": "2535",
+        "State": "NSW",
+        "Council area": "Shoalhaven",
+        "Region": "Southern Highlands and Shoalhaven",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Westdale",
+    "proposed_slug": "westdale",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4460,
+        "Suburb": "Westdale",
+        "Postcode": "2653",
+        "State": "NSW",
+        "Council area": "Snowy Valleys",
+        "Region": "Riverina",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4461,
+        "Suburb": "Westdale",
+        "Postcode": "2340",
+        "State": "NSW",
+        "Council area": "Tamworth",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Willow Vale",
+    "proposed_slug": "willow-vale",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4508,
+        "Suburb": "Willow Vale",
+        "Postcode": "2534",
+        "State": "NSW",
+        "Council area": "Kiama",
+        "Region": "Illawarra",
+        "Instant Cleaning Experts city": "Wollongong",
+        "Checker result": "Yes",
+        "City page": "/locations/nsw/regions/wollongong/end-of-lease-cleaning/"
+      },
+      {
+        "source_line": 4509,
+        "Suburb": "Willow Vale",
+        "Postcode": "2575",
+        "State": "NSW",
+        "Council area": "Wingecarribee",
+        "Region": "Southern Highlands and Shoalhaven",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Wog Wog",
+    "proposed_slug": "wog-wog",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4550,
+        "Suburb": "Wog Wog",
+        "Postcode": "",
+        "State": "NSW",
+        "Council area": "Bega Valley",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4551,
+        "Suburb": "Wog Wog",
+        "Postcode": "2622",
+        "State": "NSW",
+        "Council area": "Queanbeyan-Palerang",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Woodburn",
+    "proposed_slug": "woodburn",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4583,
+        "Suburb": "Woodburn",
+        "Postcode": "2538",
+        "State": "NSW",
+        "Council area": "Shoalhaven",
+        "Region": "Southern Highlands and Shoalhaven",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4584,
+        "Suburb": "Woodburn",
+        "Postcode": "2472",
+        "State": "NSW",
+        "Council area": "Richmond Valley",
+        "Region": "Richmond - Tweed",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Woodlands",
+    "proposed_slug": "woodlands",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4591,
+        "Suburb": "Woodlands",
+        "Postcode": "2536",
+        "State": "NSW",
+        "Council area": "Eurobodalla",
+        "Region": "Capital Region",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4592,
+        "Suburb": "Woodlands",
+        "Postcode": "2575",
+        "State": "NSW",
+        "Council area": "Wingecarribee",
+        "Region": "Southern Highlands and Shoalhaven",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Woodstock",
+    "proposed_slug": "woodstock",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4598,
+        "Suburb": "Woodstock",
+        "Postcode": "2538",
+        "State": "NSW",
+        "Council area": "Shoalhaven",
+        "Region": "Southern Highlands and Shoalhaven",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4599,
+        "Suburb": "Woodstock",
+        "Postcode": "2793",
+        "State": "NSW",
+        "Council area": "Cowra",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4600,
+        "Suburb": "Woodstock",
+        "Postcode": "2360",
+        "State": "NSW",
+        "Council area": "Inverell",
+        "Region": "New England and North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "nsw",
+    "name": "Yarras",
+    "proposed_slug": "yarras",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 4684,
+        "Suburb": "Yarras",
+        "Postcode": "2795",
+        "State": "NSW",
+        "Council area": "Bathurst",
+        "Region": "Central West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 4685,
+        "Suburb": "Yarras",
+        "Postcode": "2446",
+        "State": "NSW",
+        "Council area": "Port Macquarie-Hastings",
+        "Region": "Mid North Coast",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "ot",
+    "name": "Christmas Island",
+    "proposed_slug": "christmas-island",
+    "issues": [
+      "other-territories-model-needs-explicit-disposition"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5037,
+        "Suburb": "Christmas Island",
+        "Postcode": "6798",
+        "State": "OT",
+        "Council area": "Christmas Island",
+        "Region": "Other Territories",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "ot",
+    "name": "Home Island",
+    "proposed_slug": "home-island",
+    "issues": [
+      "other-territories-model-needs-explicit-disposition"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5038,
+        "Suburb": "Home Island",
+        "Postcode": "6799",
+        "State": "OT",
+        "Council area": "Cocos (Keeling) Islands",
+        "Region": "Other Territories",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "ot",
+    "name": "Jervis Bay",
+    "proposed_slug": "jervis-bay",
+    "issues": [
+      "other-territories-model-needs-explicit-disposition"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5039,
+        "Suburb": "Jervis Bay",
+        "Postcode": "2540",
+        "State": "OT",
+        "Council area": "Unincorporated OT",
+        "Region": "Other Territories",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "ot",
+    "name": "Norfolk Island",
+    "proposed_slug": "norfolk-island",
+    "issues": [
+      "other-territories-model-needs-explicit-disposition"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5040,
+        "Suburb": "Norfolk Island",
+        "Postcode": "2899",
+        "State": "OT",
+        "Council area": "Unincorporated OT",
+        "Region": "Other Territories",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "ot",
+    "name": "West Island",
+    "proposed_slug": "west-island",
+    "issues": [
+      "other-territories-model-needs-explicit-disposition"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5041,
+        "Suburb": "West Island",
+        "Postcode": "6799",
+        "State": "OT",
+        "Council area": "Cocos (Keeling) Islands",
+        "Region": "Other Territories",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Albion",
+    "proposed_slug": "albion",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5065,
+        "Suburb": "Albion",
+        "Postcode": "4822",
+        "State": "QLD",
+        "Council area": "Richmond",
+        "Region": "Queensland - Outback",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 5066,
+        "Suburb": "Albion",
+        "Postcode": "4010",
+        "State": "QLD",
+        "Council area": "Brisbane",
+        "Region": "Brisbane Inner City",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Alligator Creek",
+    "proposed_slug": "alligator-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5080,
+        "Suburb": "Alligator Creek",
+        "Postcode": "4816",
+        "State": "QLD",
+        "Council area": "Townsville",
+        "Region": "Townsville",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 5081,
+        "Suburb": "Alligator Creek",
+        "Postcode": "4740",
+        "State": "QLD",
+        "Council area": "Mackay",
+        "Region": "Mackay - Isaac - Whitsunday",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Ascot",
+    "proposed_slug": "ascot",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5130,
+        "Suburb": "Ascot",
+        "Postcode": "4359",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 5131,
+        "Suburb": "Ascot",
+        "Postcode": "4007",
+        "State": "QLD",
+        "Council area": "Brisbane",
+        "Region": "Brisbane - North; Brisbane Inner City",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Birnam",
+    "proposed_slug": "birnam",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5305,
+        "Suburb": "Birnam",
+        "Postcode": "4352",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Toowoomba",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 5306,
+        "Suburb": "Birnam",
+        "Postcode": "4285",
+        "State": "QLD",
+        "Council area": "Scenic Rim",
+        "Region": "Logan - Beaudesert",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Cannon Creek",
+    "proposed_slug": "cannon-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5561,
+        "Suburb": "Cannon Creek",
+        "Postcode": "4310",
+        "State": "QLD",
+        "Council area": "Scenic Rim",
+        "Region": "Ipswich",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      },
+      {
+        "source_line": 5562,
+        "Suburb": "Cannon Creek",
+        "Postcode": "4380",
+        "State": "QLD",
+        "Council area": "Southern Downs",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Cattle Creek",
+    "proposed_slug": "cattle-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5605,
+        "Suburb": "Cattle Creek",
+        "Postcode": "4626",
+        "State": "QLD",
+        "Council area": "North Burnett",
+        "Region": "Wide Bay",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 5606,
+        "Suburb": "Cattle Creek",
+        "Postcode": "4407",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Cedar Creek",
+    "proposed_slug": "cedar-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5611,
+        "Suburb": "Cedar Creek",
+        "Postcode": "4207",
+        "State": "QLD",
+        "Council area": "Gold Coast; Logan",
+        "Region": "Gold Coast; Logan - Beaudesert",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      },
+      {
+        "source_line": 5612,
+        "Suburb": "Cedar Creek",
+        "Postcode": "4520",
+        "State": "QLD",
+        "Council area": "Moreton Bay",
+        "Region": "Moreton Bay - South",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Clontarf",
+    "proposed_slug": "clontarf",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5673,
+        "Suburb": "Clontarf",
+        "Postcode": "4357",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 5674,
+        "Suburb": "Clontarf",
+        "Postcode": "4019",
+        "State": "QLD",
+        "Council area": "Moreton Bay",
+        "Region": "Moreton Bay - North",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Crystal Brook",
+    "proposed_slug": "crystal-brook",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5807,
+        "Suburb": "Crystal Brook",
+        "Postcode": "4871",
+        "State": "QLD",
+        "Council area": "Mareeba",
+        "Region": "Queensland - Outback",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 5808,
+        "Suburb": "Crystal Brook",
+        "Postcode": "4800",
+        "State": "QLD",
+        "Council area": "Whitsunday",
+        "Region": "Mackay - Isaac - Whitsunday",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Douglas",
+    "proposed_slug": "douglas",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 5915,
+        "Suburb": "Douglas",
+        "Postcode": "4814",
+        "State": "QLD",
+        "Council area": "Townsville",
+        "Region": "Townsville",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 5916,
+        "Suburb": "Douglas",
+        "Postcode": "4354",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Elphinstone",
+    "proposed_slug": "elphinstone",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 6016,
+        "Suburb": "Elphinstone",
+        "Postcode": "4742",
+        "State": "QLD",
+        "Council area": "Isaac",
+        "Region": "Mackay - Isaac - Whitsunday",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 6017,
+        "Suburb": "Elphinstone",
+        "Postcode": "4361",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Gilberton",
+    "proposed_slug": "gilberton",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 6165,
+        "Suburb": "Gilberton",
+        "Postcode": "4208",
+        "State": "QLD",
+        "Council area": "Gold Coast",
+        "Region": "Gold Coast",
+        "Instant Cleaning Experts city": "Gold Coast",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/gold-coast/"
+      },
+      {
+        "source_line": 6166,
+        "Suburb": "Gilberton",
+        "Postcode": "4871",
+        "State": "QLD",
+        "Council area": "Etheridge",
+        "Region": "Queensland - Outback",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Greenmount",
+    "proposed_slug": "greenmount",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 6285,
+        "Suburb": "Greenmount",
+        "Postcode": "4359",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 6286,
+        "Suburb": "Greenmount",
+        "Postcode": "4751",
+        "State": "QLD",
+        "Council area": "Mackay",
+        "Region": "Mackay - Isaac - Whitsunday",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Gregory River",
+    "proposed_slug": "gregory-river",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 6297,
+        "Suburb": "Gregory River",
+        "Postcode": "4800",
+        "State": "QLD",
+        "Council area": "Whitsunday",
+        "Region": "Mackay - Isaac - Whitsunday",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 6298,
+        "Suburb": "Gregory River",
+        "Postcode": "4660",
+        "State": "QLD",
+        "Council area": "Bundaberg",
+        "Region": "Wide Bay",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Highland Plains",
+    "proposed_slug": "highland-plains",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 6381,
+        "Suburb": "Highland Plains",
+        "Postcode": "4454",
+        "State": "QLD",
+        "Council area": "Maranoa",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 6382,
+        "Suburb": "Highland Plains",
+        "Postcode": "4401",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Ironpot",
+    "proposed_slug": "ironpot",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 6457,
+        "Suburb": "Ironpot",
+        "Postcode": "4610",
+        "State": "QLD",
+        "Council area": "South Burnett",
+        "Region": "Wide Bay",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 6458,
+        "Suburb": "Ironpot",
+        "Postcode": "4701",
+        "State": "QLD",
+        "Council area": "Livingstone",
+        "Region": "Central Queensland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Lilyvale",
+    "proposed_slug": "lilyvale",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 6707,
+        "Suburb": "Lilyvale",
+        "Postcode": "4352",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Toowoomba",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 6708,
+        "Suburb": "Lilyvale",
+        "Postcode": "4723",
+        "State": "QLD",
+        "Council area": "Central Highlands (Qld)",
+        "Region": "Central Queensland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Mackenzie",
+    "proposed_slug": "mackenzie",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 6777,
+        "Suburb": "Mackenzie",
+        "Postcode": "4702",
+        "State": "QLD",
+        "Council area": "Central Highlands (Qld)",
+        "Region": "Central Queensland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 6778,
+        "Suburb": "Mackenzie",
+        "Postcode": "4156",
+        "State": "QLD",
+        "Council area": "Brisbane",
+        "Region": "Brisbane - South",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Maryvale",
+    "proposed_slug": "maryvale",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 6833,
+        "Suburb": "Maryvale",
+        "Postcode": "4370",
+        "State": "QLD",
+        "Council area": "Southern Downs",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 6834,
+        "Suburb": "Maryvale",
+        "Postcode": "4703",
+        "State": "QLD",
+        "Council area": "Livingstone",
+        "Region": "Central Queensland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Montrose",
+    "proposed_slug": "montrose",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 6938,
+        "Suburb": "Montrose",
+        "Postcode": "4370",
+        "State": "QLD",
+        "Council area": "Southern Downs",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 6939,
+        "Suburb": "Montrose",
+        "Postcode": "4413",
+        "State": "QLD",
+        "Council area": "Western Downs",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Mount Archer",
+    "proposed_slug": "mount-archer",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 6988,
+        "Suburb": "Mount Archer",
+        "Postcode": "4701",
+        "State": "QLD",
+        "Council area": "Rockhampton",
+        "Region": "Central Queensland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 6989,
+        "Suburb": "Mount Archer",
+        "Postcode": "4514",
+        "State": "QLD",
+        "Council area": "Somerset",
+        "Region": "Moreton Bay - North",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Mount Pleasant",
+    "proposed_slug": "mount-pleasant",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7066,
+        "Suburb": "Mount Pleasant",
+        "Postcode": "4521",
+        "State": "QLD",
+        "Council area": "Moreton Bay",
+        "Region": "Moreton Bay - South",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      },
+      {
+        "source_line": 7067,
+        "Suburb": "Mount Pleasant",
+        "Postcode": "4740",
+        "State": "QLD",
+        "Council area": "Mackay",
+        "Region": "Mackay - Isaac - Whitsunday",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Newtown",
+    "proposed_slug": "newtown",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7191,
+        "Suburb": "Newtown",
+        "Postcode": "4350",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Toowoomba",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7192,
+        "Suburb": "Newtown",
+        "Postcode": "4305",
+        "State": "QLD",
+        "Council area": "Ipswich",
+        "Region": "Ipswich",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "North Branch",
+    "proposed_slug": "north-branch",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7222,
+        "Suburb": "North Branch",
+        "Postcode": "4356",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7223,
+        "Suburb": "North Branch",
+        "Postcode": "4370",
+        "State": "QLD",
+        "Council area": "Southern Downs",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Preston",
+    "proposed_slug": "preston",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7415,
+        "Suburb": "Preston",
+        "Postcode": "4352",
+        "State": "QLD",
+        "Council area": "Lockyer Valley; Toowoomba",
+        "Region": "Toowoomba",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7416,
+        "Suburb": "Preston",
+        "Postcode": "4800",
+        "State": "QLD",
+        "Council area": "Whitsunday",
+        "Region": "Mackay - Isaac - Whitsunday",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Rangemore",
+    "proposed_slug": "rangemore",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7441,
+        "Suburb": "Rangemore",
+        "Postcode": "4806",
+        "State": "QLD",
+        "Council area": "Burdekin",
+        "Region": "Townsville",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7442,
+        "Suburb": "Rangemore",
+        "Postcode": "4352",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Red Hill",
+    "proposed_slug": "red-hill",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7454,
+        "Suburb": "Red Hill",
+        "Postcode": "4413",
+        "State": "QLD",
+        "Council area": "Western Downs",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7455,
+        "Suburb": "Red Hill",
+        "Postcode": "4059",
+        "State": "QLD",
+        "Council area": "Brisbane",
+        "Region": "Brisbane Inner City",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Richmond",
+    "proposed_slug": "richmond",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7478,
+        "Suburb": "Richmond",
+        "Postcode": "4822",
+        "State": "QLD",
+        "Council area": "Richmond",
+        "Region": "Queensland - Outback",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7479,
+        "Suburb": "Richmond",
+        "Postcode": "4740",
+        "State": "QLD",
+        "Council area": "Mackay",
+        "Region": "Mackay - Isaac - Whitsunday",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Rocky Point",
+    "proposed_slug": "rocky-point",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7511,
+        "Suburb": "Rocky Point",
+        "Postcode": "4874",
+        "State": "QLD",
+        "Council area": "Weipa",
+        "Region": "Queensland - Outback",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7512,
+        "Suburb": "Rocky Point",
+        "Postcode": "4873",
+        "State": "QLD",
+        "Council area": "Douglas",
+        "Region": "Cairns",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Scrubby Creek",
+    "proposed_slug": "scrubby-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7584,
+        "Suburb": "Scrubby Creek",
+        "Postcode": "4478",
+        "State": "QLD",
+        "Council area": "Blackall Tambo",
+        "Region": "Queensland - Outback",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7585,
+        "Suburb": "Scrubby Creek",
+        "Postcode": "4570",
+        "State": "QLD",
+        "Council area": "Gympie",
+        "Region": "Wide Bay",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Shelly Beach",
+    "proposed_slug": "shelly-beach",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7607,
+        "Suburb": "Shelly Beach",
+        "Postcode": "",
+        "State": "QLD",
+        "Council area": "Townsville",
+        "Region": "Townsville",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7608,
+        "Suburb": "Shelly Beach",
+        "Postcode": "4551",
+        "State": "QLD",
+        "Council area": "Sunshine Coast",
+        "Region": "Sunshine Coast",
+        "Instant Cleaning Experts city": "Sunshine Coast",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/sunshine-coast/end-of-lease-cleaning/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Spring Creek",
+    "proposed_slug": "spring-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7674,
+        "Suburb": "Spring Creek",
+        "Postcode": "4420",
+        "State": "QLD",
+        "Council area": "Banana",
+        "Region": "Central Queensland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7675,
+        "Suburb": "Spring Creek",
+        "Postcode": "4361",
+        "State": "QLD",
+        "Council area": "Southern Downs; Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7676,
+        "Suburb": "Spring Creek",
+        "Postcode": "4343",
+        "State": "QLD",
+        "Council area": "Lockyer Valley",
+        "Region": "Ipswich",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Springfield",
+    "proposed_slug": "springfield",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7681,
+        "Suburb": "Springfield",
+        "Postcode": "4300",
+        "State": "QLD",
+        "Council area": "Ipswich",
+        "Region": "Ipswich",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      },
+      {
+        "source_line": 7682,
+        "Suburb": "Springfield",
+        "Postcode": "4871",
+        "State": "QLD",
+        "Council area": "Mareeba",
+        "Region": "Queensland - Outback",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "St Helens",
+    "proposed_slug": "st-helens",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7694,
+        "Suburb": "St Helens",
+        "Postcode": "4650",
+        "State": "QLD",
+        "Council area": "Fraser Coast",
+        "Region": "Wide Bay",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7695,
+        "Suburb": "St Helens",
+        "Postcode": "4356",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Stockyard",
+    "proposed_slug": "stockyard",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7719,
+        "Suburb": "Stockyard",
+        "Postcode": "4344",
+        "State": "QLD",
+        "Council area": "Lockyer Valley",
+        "Region": "Toowoomba",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7720,
+        "Suburb": "Stockyard",
+        "Postcode": "4703",
+        "State": "QLD",
+        "Council area": "Livingstone",
+        "Region": "Central Queensland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Stonehenge",
+    "proposed_slug": "stonehenge",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7722,
+        "Suburb": "Stonehenge",
+        "Postcode": "4357",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7723,
+        "Suburb": "Stonehenge",
+        "Postcode": "4730",
+        "State": "QLD",
+        "Council area": "Barcoo",
+        "Region": "Queensland - Outback",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Sugarloaf",
+    "proposed_slug": "sugarloaf",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7739,
+        "Suburb": "Sugarloaf",
+        "Postcode": "4800",
+        "State": "QLD",
+        "Council area": "Whitsunday",
+        "Region": "Mackay - Isaac - Whitsunday",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7740,
+        "Suburb": "Sugarloaf",
+        "Postcode": "4380",
+        "State": "QLD",
+        "Council area": "Southern Downs",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Sundown",
+    "proposed_slug": "sundown",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7745,
+        "Suburb": "Sundown",
+        "Postcode": "4382",
+        "State": "QLD",
+        "Council area": "Southern Downs",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7746,
+        "Suburb": "Sundown",
+        "Postcode": "4860",
+        "State": "QLD",
+        "Council area": "Cassowary Coast",
+        "Region": "Cairns",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Tablelands",
+    "proposed_slug": "tablelands",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7767,
+        "Suburb": "Tablelands",
+        "Postcode": "4680",
+        "State": "QLD",
+        "Council area": "Gladstone",
+        "Region": "Central Queensland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 7768,
+        "Suburb": "Tablelands",
+        "Postcode": "4605",
+        "State": "QLD",
+        "Council area": "South Burnett",
+        "Region": "Wide Bay",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "The Bluff",
+    "proposed_slug": "the-bluff",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7838,
+        "Suburb": "The Bluff",
+        "Postcode": "4340",
+        "State": "QLD",
+        "Council area": "Ipswich",
+        "Region": "Ipswich",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      },
+      {
+        "source_line": 7839,
+        "Suburb": "The Bluff",
+        "Postcode": "4355",
+        "State": "QLD",
+        "Council area": "Toowoomba",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "The Gap",
+    "proposed_slug": "the-gap",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 7845,
+        "Suburb": "The Gap",
+        "Postcode": "4061",
+        "State": "QLD",
+        "Council area": "Brisbane",
+        "Region": "Brisbane - West; Brisbane Inner City",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      },
+      {
+        "source_line": 7846,
+        "Suburb": "The Gap",
+        "Postcode": "4825",
+        "State": "QLD",
+        "Council area": "Mount Isa",
+        "Region": "Queensland - Outback",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "West End",
+    "proposed_slug": "west-end",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 8090,
+        "Suburb": "West End",
+        "Postcode": "4810",
+        "State": "QLD",
+        "Council area": "Townsville",
+        "Region": "Townsville",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 8091,
+        "Suburb": "West End",
+        "Postcode": "4101",
+        "State": "QLD",
+        "Council area": "Brisbane",
+        "Region": "Brisbane Inner City",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "White Rock",
+    "proposed_slug": "white-rock",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 8119,
+        "Suburb": "White Rock",
+        "Postcode": "4868",
+        "State": "QLD",
+        "Council area": "Cairns",
+        "Region": "Cairns",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 8120,
+        "Suburb": "White Rock",
+        "Postcode": "4306",
+        "State": "QLD",
+        "Council area": "Ipswich",
+        "Region": "Ipswich",
+        "Instant Cleaning Experts city": "Brisbane",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/brisbane/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "qld",
+    "name": "Willow Vale",
+    "proposed_slug": "willow-vale",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 8135,
+        "Suburb": "Willow Vale",
+        "Postcode": "4209",
+        "State": "QLD",
+        "Council area": "Gold Coast",
+        "Region": "Gold Coast",
+        "Instant Cleaning Experts city": "Gold Coast",
+        "Checker result": "Yes",
+        "City page": "/locations/qld/regions/gold-coast/"
+      },
+      {
+        "source_line": 8136,
+        "Suburb": "Willow Vale",
+        "Postcode": "4370",
+        "State": "QLD",
+        "Council area": "Southern Downs",
+        "Region": "Darling Downs - Maranoa",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Ascot",
+    "proposed_slug": "ascot",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 11037,
+        "Suburb": "Ascot",
+        "Postcode": "3551",
+        "State": "VIC",
+        "Council area": "Greater Bendigo",
+        "Region": "Bendigo",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 11038,
+        "Suburb": "Ascot",
+        "Postcode": "3364",
+        "State": "VIC",
+        "Council area": "Ballarat",
+        "Region": "Ballarat",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Bellfield",
+    "proposed_slug": "bellfield",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 11164,
+        "Suburb": "Bellfield",
+        "Postcode": "3081",
+        "State": "VIC",
+        "Council area": "Banyule",
+        "Region": "Melbourne - North East",
+        "Instant Cleaning Experts city": "Melbourne",
+        "Checker result": "Yes",
+        "City page": "/locations/vic/regions/melbourne/end-of-lease-cleaning/"
+      },
+      {
+        "source_line": 11165,
+        "Suburb": "Bellfield",
+        "Postcode": "",
+        "State": "VIC",
+        "Council area": "Northern Grampians",
+        "Region": "North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Big Hill",
+    "proposed_slug": "big-hill",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 11201,
+        "Suburb": "Big Hill",
+        "Postcode": "3555",
+        "State": "VIC",
+        "Council area": "Greater Bendigo",
+        "Region": "Bendigo",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 11202,
+        "Suburb": "Big Hill",
+        "Postcode": "3231",
+        "State": "VIC",
+        "Council area": "Surf Coast",
+        "Region": "Geelong",
+        "Instant Cleaning Experts city": "Geelong",
+        "Checker result": "Yes",
+        "City page": "/locations/vic/regions/geelong/end-of-lease-cleaning/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Fairy Dell",
+    "proposed_slug": "fairy-dell",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 11874,
+        "Suburb": "Fairy Dell",
+        "Postcode": "3875",
+        "State": "VIC",
+        "Council area": "East Gippsland",
+        "Region": "Latrobe - Gippsland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 11875,
+        "Suburb": "Fairy Dell",
+        "Postcode": "3561",
+        "State": "VIC",
+        "Council area": "Campaspe",
+        "Region": "Shepparton",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Golden Point",
+    "proposed_slug": "golden-point",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 12027,
+        "Suburb": "Golden Point",
+        "Postcode": "3465",
+        "State": "VIC",
+        "Council area": "",
+        "Region": "",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 12028,
+        "Suburb": "Golden Point",
+        "Postcode": "3451",
+        "State": "VIC",
+        "Council area": "Mount Alexander",
+        "Region": "Bendigo",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 12029,
+        "Suburb": "Golden Point",
+        "Postcode": "3350",
+        "State": "VIC",
+        "Council area": "Ballarat",
+        "Region": "Ballarat",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Happy Valley",
+    "proposed_slug": "happy-valley",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 12109,
+        "Suburb": "Happy Valley",
+        "Postcode": "3549",
+        "State": "VIC",
+        "Council area": "Swan Hill",
+        "Region": "North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 12110,
+        "Suburb": "Happy Valley",
+        "Postcode": "3360",
+        "State": "VIC",
+        "Council area": "Golden Plains",
+        "Region": "Ballarat",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Hillside",
+    "proposed_slug": "hillside",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 12166,
+        "Suburb": "Hillside",
+        "Postcode": "3875",
+        "State": "VIC",
+        "Council area": "East Gippsland",
+        "Region": "Latrobe - Gippsland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 12167,
+        "Suburb": "Hillside",
+        "Postcode": "3037",
+        "State": "VIC",
+        "Council area": "Brimbank; Melton",
+        "Region": "Melbourne - West",
+        "Instant Cleaning Experts city": "Melbourne",
+        "Checker result": "Yes",
+        "City page": "/locations/vic/regions/melbourne/end-of-lease-cleaning/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Killara",
+    "proposed_slug": "killara",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 12323,
+        "Suburb": "Killara",
+        "Postcode": "3312",
+        "State": "VIC",
+        "Council area": "Glenelg",
+        "Region": "Warrnambool and South West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 12324,
+        "Suburb": "Killara",
+        "Postcode": "3691",
+        "State": "VIC",
+        "Council area": "Wodonga",
+        "Region": "Hume",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Melbourne",
+    "proposed_slug": "melbourne",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 12619,
+        "Suburb": "Melbourne",
+        "Postcode": "3000",
+        "State": "VIC",
+        "Council area": "Melbourne; Port Phillip",
+        "Region": "Melbourne - Inner",
+        "Instant Cleaning Experts city": "Melbourne",
+        "Checker result": "Yes",
+        "City page": "/locations/vic/regions/melbourne/end-of-lease-cleaning/"
+      },
+      {
+        "source_line": 12620,
+        "Suburb": "Melbourne",
+        "Postcode": "3004",
+        "State": "VIC",
+        "Council area": "Melbourne; Port Phillip",
+        "Region": "Melbourne - Inner",
+        "Instant Cleaning Experts city": "Melbourne",
+        "Checker result": "Yes",
+        "City page": "/locations/vic/regions/melbourne/end-of-lease-cleaning/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Merrijig",
+    "proposed_slug": "merrijig",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 12646,
+        "Suburb": "Merrijig",
+        "Postcode": "3875",
+        "State": "VIC",
+        "Council area": "East Gippsland",
+        "Region": "Latrobe - Gippsland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 12647,
+        "Suburb": "Merrijig",
+        "Postcode": "3723",
+        "State": "VIC",
+        "Council area": "Mansfield",
+        "Region": "Hume",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Moonlight Flat",
+    "proposed_slug": "moonlight-flat",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 12723,
+        "Suburb": "Moonlight Flat",
+        "Postcode": "3465",
+        "State": "VIC",
+        "Council area": "Central Goldfields",
+        "Region": "Ballarat",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 12724,
+        "Suburb": "Moonlight Flat",
+        "Postcode": "3450",
+        "State": "VIC",
+        "Council area": "Mount Alexander",
+        "Region": "Bendigo",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Myall",
+    "proposed_slug": "myall",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 12836,
+        "Suburb": "Myall",
+        "Postcode": "3579",
+        "State": "VIC",
+        "Council area": "Gannawarra",
+        "Region": "North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 12837,
+        "Suburb": "Myall",
+        "Postcode": "3533",
+        "State": "VIC",
+        "Council area": "Buloke",
+        "Region": "North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Newtown",
+    "proposed_slug": "newtown",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 12919,
+        "Suburb": "Newtown",
+        "Postcode": "3220",
+        "State": "VIC",
+        "Council area": "Greater Geelong",
+        "Region": "Geelong",
+        "Instant Cleaning Experts city": "Geelong",
+        "Checker result": "Yes",
+        "City page": "/locations/vic/regions/geelong/end-of-lease-cleaning/"
+      },
+      {
+        "source_line": 12920,
+        "Suburb": "Newtown",
+        "Postcode": "3351",
+        "State": "VIC",
+        "Council area": "Golden Plains",
+        "Region": "Ballarat",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Springfield",
+    "proposed_slug": "springfield",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 13309,
+        "Suburb": "Springfield",
+        "Postcode": "3544",
+        "State": "VIC",
+        "Council area": "Buloke",
+        "Region": "North West",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 13310,
+        "Suburb": "Springfield",
+        "Postcode": "3434",
+        "State": "VIC",
+        "Council area": "Macedon Ranges",
+        "Region": "Melbourne - North West",
+        "Instant Cleaning Experts city": "Melbourne",
+        "Checker result": "Yes",
+        "City page": "/locations/vic/regions/melbourne/end-of-lease-cleaning/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Stony Creek",
+    "proposed_slug": "stony-creek",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 13349,
+        "Suburb": "Stony Creek",
+        "Postcode": "3371",
+        "State": "VIC",
+        "Council area": "Central Goldfields",
+        "Region": "Ballarat",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 13350,
+        "Suburb": "Stony Creek",
+        "Postcode": "3957",
+        "State": "VIC",
+        "Council area": "South Gippsland",
+        "Region": "Latrobe - Gippsland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  },
+  {
+    "state": "vic",
+    "name": "Thomson",
+    "proposed_slug": "thomson",
+    "issues": [
+      "same-name-state-multiple-source-rows;do-not-merge-by-postcode"
+    ],
+    "source_rows": [
+      {
+        "source_line": 13493,
+        "Suburb": "Thomson",
+        "Postcode": "",
+        "State": "VIC",
+        "Council area": "Baw Baw",
+        "Region": "Latrobe - Gippsland",
+        "Instant Cleaning Experts city": "",
+        "Checker result": "Ask",
+        "City page": ""
+      },
+      {
+        "source_line": 13494,
+        "Suburb": "Thomson",
+        "Postcode": "3219",
+        "State": "VIC",
+        "Council area": "Greater Geelong",
+        "Region": "Geelong",
+        "Instant Cleaning Experts city": "Geelong",
+        "Checker result": "Yes",
+        "City page": "/locations/vic/regions/geelong/end-of-lease-cleaning/"
+      }
+    ],
+    "existing_candidate_ids": [],
+    "resolution": "retain source rows separately for checker ambiguity; assign no locality ID until sourced disambiguation/model decision; do not invent region membership"
+  }
+]
