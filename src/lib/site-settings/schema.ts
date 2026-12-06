@@ -21,6 +21,10 @@ export const defaultSiteSettings: SiteSettings = {
 export function settingsRecord(store: Pick<CompositionStore, "siteSettings">): Revision<SiteSettings> {
   return store.siteSettings ?? { draft: structuredClone(defaultSiteSettings), published: structuredClone(defaultSiteSettings), publishedRevision: 1, status: "published", version: 0, owner: "", source: "", history: [] };
 }
+/** A placeholder snapshot on a private record is not published shell content. */
+export function publishedSiteSettings(store: Pick<CompositionStore, "siteSettings">): SiteSettings {
+  return store.siteSettings && store.siteSettings.publishedRevision > 0 ? store.siteSettings.published : defaultSiteSettings;
+}
 export function validateSiteSettings(input: unknown, paths: string[]): SiteSettings {
   if (!input || typeof input !== "object") throw new Error("Invalid website settings.");
   const value = input as Record<string, unknown>;

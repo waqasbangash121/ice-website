@@ -1,3 +1,4 @@
+import { publishedScopeSources } from "./scope";
 import { localityLabel } from "@/lib/geography/repository";
 import { getServices } from "@/lib/content";
 import "server-only";
@@ -25,12 +26,12 @@ export async function getPublishedPage(id: string) {
   const store = await publishedStore(process.env.ADMIN_DATA_DIR || "");
   if (!Object.hasOwn(store.pages, id)) throw new Error("Unknown composed page.");
   const page = store.pages[id].published;
-  return { page, locationLabel: await localityLabel(page.localityId), family: store.templates[page.template]?.published.referenceId || page.template, contentStamp: contentStamp(store.pages[id], store), articles: articleCards(store), publicPaths: publicLinks(store, (await getServices()).map(service => `/services/${service.slug}`)), services: await getServices(), blocks: page.placements.filter((p) => p.enabled).map((p) => store.blocks[p.ref].published) };
+  return { page, scopeSources: publishedScopeSources(store), locationLabel: await localityLabel(page.localityId), family: store.templates[page.template]?.published.referenceId || page.template, contentStamp: contentStamp(store.pages[id], store), articles: articleCards(store), publicPaths: publicLinks(store, (await getServices()).map(service => `/services/${service.slug}`)), services: await getServices(), blocks: page.placements.filter((p) => p.enabled).map((p) => store.blocks[p.ref].published) };
 }
 export async function getPublishedPageByPath(publicPath: string) {
   const store = await publishedStore(process.env.ADMIN_DATA_DIR || "");
   const record = Object.values(store.pages).find((record) => record.publishedRevision > 0 && record.published.path === publicPath);
   if (!record) return null;
   const page = record.published;
-  return { page, locationLabel: await localityLabel(page.localityId), family: store.templates[page.template]?.published.referenceId || page.template, contentStamp: contentStamp(record, store), articles: articleCards(store), publicPaths: publicLinks(store, (await getServices()).map(service => `/services/${service.slug}`)), services: await getServices(), blocks: page.placements.filter((p) => p.enabled).map((p) => store.blocks[p.ref].published) };
+  return { page, scopeSources: publishedScopeSources(store), locationLabel: await localityLabel(page.localityId), family: store.templates[page.template]?.published.referenceId || page.template, contentStamp: contentStamp(record, store), articles: articleCards(store), publicPaths: publicLinks(store, (await getServices()).map(service => `/services/${service.slug}`)), services: await getServices(), blocks: page.placements.filter((p) => p.enabled).map((p) => store.blocks[p.ref].published) };
 }

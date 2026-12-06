@@ -1,6 +1,7 @@
 import { getStaff } from "@/lib/admin/auth";
 import { readCompositions } from "@/lib/blocks/store";
 import { readImage, validImageId } from "@/lib/media/store";
+import {publishedImageVisible}from "@/lib/media/visibility";
 
 export async function GET(_request: Request, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -10,7 +11,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ id:
     const staff = await getStaff();
     if (!staff) {
       const store = await readCompositions();
-      const visible = store.siteSettings?.published.logo === `/api/media/${id}` || Object.values(store.pages).some(page => page.publishedRevision > 0 && page.published.placements.some(placement => placement.enabled && store.blocks[placement.ref]?.publishedRevision > 0 && store.blocks[placement.ref].published.media?.src === `/api/media/${id}`));
+      const visible = publishedImageVisible(store,`/api/media/${id}`);
       if (!visible) return new Response(null, { status: 404, headers });
     }
     const bytes = await readImage(id);

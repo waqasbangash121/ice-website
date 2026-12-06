@@ -1,3 +1,7 @@
+import {validateQuoteExperience,type QuoteExperienceFields}from "./quote-experience";
+import {validateOrganisationFields,type OrganisationFields}from "./organisation";
+import {validateEvidenceFields,type EvidenceFields}from "./evidence";
+import {validatePolicyFields,type PolicyFields}from "./policy";
 import { validateListing, type ListingContent } from "./listing";
 import { validateFinder, type FinderContent } from "@/lib/geography/model";
 import type { SiteSettings } from "@/lib/site-settings/schema";
@@ -6,11 +10,13 @@ import contracts from "@/config/block-contracts.json";
 import type { PublicationStatus } from "@/types/content";
 import { validateArticle, validateEditorialFields, type ArticleMetadata, type EditorialFields } from "./editorial";
 import { itemBlockTypes, linkBlockTypes, validateStructuredFields, type StructuredFields } from "./structured";
-export const supportedBlocks = ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08", "B10", "B15", "B16", "B17", "B20", "B21", "B22", "B23", "B24", "B25", "B26", "B27", "B36", "B38", "B40"] as const;
+import { validateScopeFields, type ScopeFields } from "./scope";
+import { validateRichFields, type RichFields } from "./rich-content";
+export const supportedBlocks = ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08", "B10", "B15", "B16", "B17", "B19", "B20", "B21", "B22", "B23", "B24", "B25", "B26", "B27", "B36", "B38", "B40"] as const;
 export type SupportedBlock = typeof supportedBlocks[number];
 export type BlockType = `G0${1 | 2 | 3 | 4}` | `B${"01" | "02" | "03" | "04" | "05" | "06" | "07" | "08" | "09" | "10" | "11" | "12" | "13" | "14" | "15" | "16" | "17" | "18" | "19" | "20" | "21" | "22" | "23" | "24" | "25" | "26" | "27" | "28" | "29" | "30" | "31" | "32" | "33" | "34" | "35" | "36" | "37" | "38" | "39" | "40"}`;
 export const isBlockType = (type: unknown): type is BlockType => typeof type === "string" && contracts.blocks.some(block => block.id === type);
-export interface BlockContent extends EditorialFields, StructuredFields, PresentationFields {
+export interface BlockContent extends EditorialFields, StructuredFields, PresentationFields, ScopeFields, RichFields, PolicyFields, EvidenceFields, OrganisationFields, QuoteExperienceFields {
   id: string;
   finder?: FinderContent;
   listing?: ListingContent;
@@ -53,6 +59,8 @@ export interface Revision<T> {
 }
 export interface CompositionStore {
   schemaVersion: 2;
+  handoffImports?: Record<string, import("./handoff-import").ImportReceipt>;
+  handoffRollbacks?: Record<string, { digest: string; at: string }>;
   siteSettings?: Revision<SiteSettings>;
   blocks: Record<string, Revision<BlockContent>>;
   pages: Record<string, Revision<PageComposition>>;
@@ -97,7 +105,7 @@ export function validateTemplate(input: unknown, previous: ManagedTemplate): Man
 }
 export function templatePublicationIssues(template: ManagedTemplate): string[] {
   const issues: string[] = [];
-  if (template.referenceId && !["A03", "A06", "A09", "A10", "A11", "A12"].includes(template.referenceId)) issues.push(`${template.referenceId}: its dedicated page-family renderer is not connected to the composer yet.`);
+  if (template.referenceId && !["A03", "A06", "A08", "A09", "A10", "A11", "A12"].includes(template.referenceId)) issues.push(`${template.referenceId}: its dedicated page-family renderer is not connected to the composer yet.`);
   const missing = [...new Set(template.placements.filter((slot) => slot.rule === "R" && !supportsBlock(slot.block)).map((slot) => slot.block))];
   if (missing.length) issues.push(`Required blocks need renderers: ${missing.join(", ")}.`);
   return issues;
@@ -106,7 +114,7 @@ export class CompositionInputError extends Error {}
 function fail(message: string): never { throw new CompositionInputError(message); }
 function text(value: unknown, label: string, max: number, required = true): string {
   if (typeof value !== "string" || value.length > max || (required && !value.trim())) fail(`${label}: ${required ? "enter text, " : ""}maximum ${max} characters.`);
-  return value.trim();
+  return value;
 }
 export function validateBlock(input: unknown, previous: BlockContent, publicLinks = knownLinks, allowIncomplete = false): BlockContent {
   if (!input || typeof input !== "object") fail("Invalid block content.");
@@ -114,13 +122,13 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   if (!isBlockType(value.type) || value.id !== previous.id || value.type !== previous.type) fail("Block identity and type cannot change.");
   const title = text(value.title, "Heading", 150);
   const eyebrow = text(value.eyebrow, "Eyebrow", 100, false);
-  const body = text(value.body, "Description", 2500, !allowIncomplete && !["B10", "B15", "B16", "B21", "B23", "B24", "B25", "B26"].includes(previous.type));
+  const body = text(value.body, "Description", 2500, !allowIncomplete && !value.policy && !value.reassurance && !["B10", "B15", "B16", "B19", "B21", "B23", "B24", "B25", "B26"].includes(previous.type));
   if (!Array.isArray(value.items) || value.items.length > 30) fail("Use at most 30 items.");
   const items = value.items.map((item) => {
     if (!item || typeof item !== "object") fail("Invalid item.");
     return { title: text(item.title, "Item title", 200), text: text(item.text, "Item description", 1500) };
   });
-  if (["B06", "B07", "B10", "B15"].includes(previous.type) && !allowIncomplete && !items.length) fail("This block requires at least one item.");
+  if (["B06", "B07", "B10", "B15"].includes(previous.type) && !allowIncomplete && !items.length && !(previous.type === "B06" && value.scope)) fail("This block requires at least one item.");
   if (!itemBlockTypes.includes(previous.type) && items.length) fail("This block type does not support content items.");
   if (!Array.isArray(value.links) || value.links.length > 12) fail("Use at most 12 related links.");
   const links = value.links.map((link) => {
@@ -137,7 +145,7 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   if (previous.type === "B08" && /[$£€]|\bAUD\s*\d/i.test(JSON.stringify({ title, body, items }))) fail("Prices remain disabled. Describe assessment factors without quoting a rate.");
   if (value.listing !== undefined && !["B25","B26"].includes(previous.type)) fail("Listing fields belong in B25/B26.");
   if (value.finder !== undefined && previous.type !== "B04") fail("Location search fields belong in B04.");
-  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value), ...validatePresentation(value, publicLinks), ...(value.listing !== undefined ? { listing: validateListing(value.listing) } : {}), ...(value.finder !== undefined ? { finder: validateFinder(value.finder) } : {}) }; }
+  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value), ...validateScopeFields(previous.type, value, publicLinks, allowIncomplete), ...validateRichFields(previous.type, value, publicLinks, allowIncomplete), ...validatePolicyFields(previous.type,value,publicLinks,allowIncomplete), ...validateEvidenceFields(previous.type,value,allowIncomplete), ...validateOrganisationFields(previous.type,value,publicLinks,allowIncomplete), ...validateQuoteExperience(previous.type,value), ...validatePresentation(value, publicLinks), ...(value.listing !== undefined ? { listing: validateListing(value.listing) } : {}), ...(value.finder !== undefined ? { finder: validateFinder(value.finder) } : {}) }; }
   catch (error) { fail(error instanceof Error ? error.message : "Invalid editorial fields."); }
 }
 export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false, allowIncomplete = false, publicPaths = knownLinks): PageComposition {

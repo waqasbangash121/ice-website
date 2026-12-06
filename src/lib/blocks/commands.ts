@@ -1,21 +1,35 @@
+import {invalidateOrganisationReview}from "./organisation";
+import {evidenceCollectionIssues,evidenceSourceConflicts,evidenceContextIssue,invalidateChangedEvidence}from "./evidence";
+import {policyDependency,policyReferenceIssue}from "./policy";
+import {richPageIssues,richLinkDependencies} from "./rich-publication";
+import { canonicalPath } from "../canonical-url";
 import { sydney } from "@/data/locations";
 import { editorialPublicationIssues, validateArticle } from "./editorial";
+import { publishedScopeSources, resolveChecklist, scopeDependency } from "./scope";
 import { CompositionInputError, isBlockType, knownLinks, slotsFor, templatePublicationIssues, supportsBlock, templateContracts, validateBlock, validatePage, validatePublicPath, validateTemplate, type BlockContent, type CompositionStore, type ManagedTemplate, type PageComposition, type Revision } from "./schema";
 export type RecordKind = "blocks" | "pages" | "templates";
 export function publicLinks(store: CompositionStore, additionalPaths: string[] = []) {
-  return [...new Set([...knownLinks, "/guides", "/blog", ...additionalPaths, ...Object.values(store.pages).filter((record) => record.publishedRevision > 0).map((record) => record.published.path)])];
+  const paths = [...new Set([...knownLinks, "/guides", "/blog", ...additionalPaths, ...Object.values(store.pages).filter((record) => record.publishedRevision > 0).map((record) => record.published.path)])];
+  return [...new Set([...paths, ...paths.map(path => canonicalPath(path)).filter((path): path is string => !!path)])];
 }
 export function pageDependencies(page: PageComposition, store: CompositionStore) {
-  return JSON.stringify({ template: store.templates[page.template]?.publishedRevision || 0, blocks: page.placements.filter((p) => p.enabled).map((p) => [p.slot || p.type, p.ref, store.blocks[p.ref]?.publishedRevision]) });
+  const rich=richLinkDependencies(page,store);
+  return JSON.stringify({ ...(rich.length?{rich}:{}), template: store.templates[page.template]?.publishedRevision || 0, blocks: page.placements.filter((p) => p.enabled).map((p) => { const block=store.blocks[p.ref]?.published,scope=block?scopeDependency(block,store):null; return [p.slot || p.type, p.ref, store.blocks[p.ref]?.publishedRevision,...(scope?[scope]:[]),...(block?.reassurance?[policyDependency(block,store)]:[])]; }) });
 }
 function checkDependencies(page: PageComposition, store: CompositionStore) {
+  const collectionIssues=evidenceCollectionIssues(page.placements.filter(p=>p.enabled).map(p=>store.blocks[p.ref]?.published).filter((b):b is BlockContent=>!!b));if(collectionIssues.length)throw new CompositionInputError(collectionIssues.join(" "));
   if (Object.hasOwn(store.templates, page.template) && !store.templates[page.template].publishedRevision) throw new CompositionInputError("Publish the custom template first.");
   for (const placement of page.placements.filter((p) => p.enabled)) {
     if (!store.blocks[placement.ref]?.publishedRevision) throw new CompositionInputError(`Review, approve and publish the shared record ${placement.ref} first. Existing review-build content is not business approval.`);
+    const block=store.blocks[placement.ref].published;
+    const evidenceIssue=evidenceContextIssue(block.type,block.evidence,page);if(evidenceIssue)throw new CompositionInputError(evidenceIssue);
+    const policyIssue=policyReferenceIssue(block,store);if(policyIssue)throw new CompositionInputError(policyIssue);
+    if(block.type === "B19" && !resolveChecklist(block,publishedScopeSources(store),page.serviceId)) throw new CompositionInputError("Checklist scope revision or service context changed. Review the correct published scope first.");
+    if(block.scope && block.scope.serviceId !== page.serviceId) throw new CompositionInputError("Shared scope must match this page's service context.");
   }
 }
 export function usageOf(id: string, store: CompositionStore) {
-  return Object.values(store.pages).filter((page) => [page.draft, page.published].some((variant) => variant.placements.some((p) => p.enabled && p.ref === id)));
+  return Object.values(store.pages).filter((page) => (["draft","published"] as const).some(snapshot => page[snapshot].placements.some(p=>p.enabled && (p.ref===id || store.blocks[p.ref]?.[snapshot].checklist?.scopeId===id || store.blocks[p.ref]?.[snapshot].reassurance?.policyId===id))));
 }
 function required(value: unknown, label: string, max = 1000): string {
   if (typeof value !== "string" || !value.trim() || value.length > max) throw new CompositionInputError(`Enter ${label} (maximum ${max} characters).`);
@@ -31,7 +45,7 @@ function inputFrom(form: FormData): Record<string, unknown> {
 function revision<T>(draft: T, actor: string): Revision<T> {
   return { draft, published: structuredClone(draft), publishedRevision: 0, status: "draft", version: 0, owner: actor, source: "", history: [] };
 }
-export function applyCompositionCommand(store: CompositionStore, kind: RecordKind, id: string, form: FormData, actor: string, services: { draft: { id: string } }[], additionalPaths: string[] = []) {
+export function applyCompositionCommand(store: CompositionStore, kind: RecordKind, id: string, form: FormData, actor: string, services: { draft: { id: string }; published?: { id: string } }[], additionalPaths: string[] = []) {
     let creatingPage = false;
     if (id === "new") {
       const nextId = form.get("newId");
@@ -42,6 +56,8 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
         if (typeof copyFrom === "string" && Object.hasOwn(store.blocks, copyFrom)) {
           const original = store.blocks[copyFrom];
           const draft = { ...structuredClone(original.draft), id: nextId };
+          invalidateChangedEvidence(undefined,draft.evidence);
+          invalidateOrganisationReview(undefined,draft);
           store.blocks[nextId] = revision(draft, actor);
           form.set("content", JSON.stringify(draft));
           form.set("owner", actor);
@@ -51,7 +67,10 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
           const input = inputFrom(form);
           if (input.id !== nextId || !isBlockType(input.type)) throw new CompositionInputError("Choose a registered block type.");
           const draft = validateBlock(input, input as unknown as BlockContent, publicLinks(store, additionalPaths), true);
+          invalidateChangedEvidence(undefined,draft.evidence);
+          invalidateOrganisationReview(undefined,draft);
           store.blocks[nextId] = revision(draft, actor);
+          form.set("content",JSON.stringify(draft));
         }
       } else if (kind === "templates") {
         const input = inputFrom(form);
@@ -62,15 +81,15 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
         const input = inputFrom(form);
         const template = required(input.template, "a template", 80);
         if ((/^guides-index.*-layout$|^blog-index-layout$/.test(template) || ["homepage-layout", "services-directory-layout"].includes(template) || /^locations-(directory|nsw|sydney)-layout$/.test(template))) throw new CompositionInputError("This existing-page layout is reserved. Edit its page from Pages.");
-        if (!["A03", "A06", "A09", "A10", "A11", "A12"].includes(template) && (!Object.hasOwn(store.templates, template) || !store.templates[template].publishedRevision)) throw new CompositionInputError("Choose a published custom template or an implemented page family.");
+        if (!["A03", "A06", "A08", "A09", "A10", "A11", "A12"].includes(template) && (!Object.hasOwn(store.templates, template) || !store.templates[template].publishedRevision)) throw new CompositionInputError("Choose a published custom template or an implemented page family.");
         const publicPath = validatePublicPath(input.path);
-        if (Object.values(store.pages).some((page) => page.draft.path === publicPath || page.published.path === publicPath)) throw new CompositionInputError("This public URL is already reserved by another page.");
+        if (Object.values(store.pages).some((page) => canonicalPath(page.draft.path) === canonicalPath(publicPath) || canonicalPath(page.published.path) === canonicalPath(publicPath))) throw new CompositionInputError("This public URL is already reserved by another page.");
         const serviceId = typeof input.serviceId === "string" ? input.serviceId : "";
         const localityId = typeof input.localityId === "string" ? input.localityId : "";
         if (serviceId && !services.some((service) => service.draft.id === serviceId)) throw new CompositionInputError("Choose an existing service.");
         if (localityId && localityId !== sydney.id) throw new CompositionInputError("Choose an existing locality.");
         const family = store.templates[template]?.published.referenceId || template;
-        if (["A03", "A06"].includes(family) && !serviceId) throw new CompositionInputError(`${family} needs a service context.`);
+        if (["A03", "A06", "A08"].includes(family) && !serviceId) throw new CompositionInputError(`${family} needs a service context.`);
         if (["A10", "A12"].includes(family) && (!serviceId || localityId)) throw new CompositionInputError("Editorial articles need a service and no locality in this release.");
         if (family === "A06" && !localityId) throw new CompositionInputError("A06 needs a locality context.");
         if (family === "A03" && localityId) throw new CompositionInputError("A03 is a national service family. Choose A06 for a local service page.");
@@ -88,7 +107,15 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
     const record: Revision<BlockContent | PageComposition | ManagedTemplate> = store[kind][id];
     if (!/^\d+$/.test(String(form.get("version"))) || Number(form.get("version")) !== record.version) throw new CompositionInputError("This record changed in another tab. Reload before editing.");
     const validate = (input: unknown, publishedTemplate = false, allowIncomplete = false) => {
-      if (kind === "blocks") return validateBlock(input, store.blocks[id].draft, publicLinks(store, additionalPaths), allowIncomplete);
+      if (kind === "blocks") {
+        const valid=validateBlock(input, store.blocks[id].draft, publicLinks(store, additionalPaths), allowIncomplete);
+        if(allowIncomplete){invalidateChangedEvidence(store.blocks[id].draft.evidence,valid.evidence);invalidateOrganisationReview(store.blocks[id].draft,valid);}
+        for(const entry of valid.evidence?.entries||[]){if(entry.serviceId&&!services.some(s=>s.draft.id===entry.serviceId))throw new CompositionInputError('Choose an existing service for evidence.');if(entry.localityId&&entry.localityId!==sydney.id)throw new CompositionInputError('Choose an existing evidenced locality; do not infer location from copy.');}
+        if(valid.scope?.serviceId && !services.some(s=>s.draft.id===valid.scope!.serviceId)) throw new CompositionInputError("Choose an existing scope service.");
+        const published=store.blocks[id].published.scope;
+        if(store.blocks[id].publishedRevision && published && valid.scope?.serviceId !== published.serviceId) throw new CompositionInputError("A published scope's service identity cannot change; create a new variant.");
+        return valid;
+      }
       if (kind === "pages") return validatePage(input, store.pages[id].draft, store.blocks, store.templates, publishedTemplate, allowIncomplete, publicLinks(store, additionalPaths));
       const template = validateTemplate(input, store.templates[id].draft);
       const inUse = Object.values(store.pages).some((page) => page.draft.template === id || page.published.template === id);
@@ -114,10 +141,44 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
         if (issues.length) throw new CompositionInputError(issues.join(" ") + " Save the layout as a draft while these capabilities are implemented.");
       }
       if (kind === "blocks" && (action === "approve" || action === "publish")) {
+        const block=store.blocks[id].draft;
+        if(block.evidence&&evidenceSourceConflicts(block,Object.entries(store.blocks).filter(([other,r])=>other!==id&&r.publishedRevision>0).map(([,r])=>r.published)))throw new CompositionInputError("Evidence source conflicts with an already published record; reconcile the original source before publication.");
+        if(block.reassurance){const issue=policyReferenceIssue(block,store);if(issue)throw new CompositionInputError(issue);const deps=JSON.stringify(policyDependency(block,store));if(action==='approve')record.approvedDependencies=deps;if(action==='publish'&&record.approvedDependencies!==deps)throw new CompositionInputError('Policy changed after approval; save and review again.');}
+        if(block.reassurance&&action==='publish'&&store.blocks[id].publishedRevision>0){
+          const previous=store.blocks[id].published.reassurance;
+          if(previous&&(previous.policyId!==block.reassurance.policyId||previous.policyRevision!==block.reassurance.policyRevision||previous.policyHref!==block.reassurance.policyHref)&&Object.values(store.pages).some(p=>p.publishedRevision>0&&p.published.placements.some(s=>s.enabled&&s.ref===id)))throw new CompositionInputError('Published pages use this policy reference. Create a new reassurance variant and reapprove the pages.');
+        }
+        if(block.policy&&action==='publish'&&Object.values(store.blocks).some(r=>r.publishedRevision>0&&r.published.reassurance?.policyId===id))throw new CompositionInputError('Published reassurance pins this policy. Create a policy variant and reapprove dependents.');
+
+        if(block.scope && !services.some(s=>s.published?.id===block.scope!.serviceId)) throw new CompositionInputError("Publish the scope's service before approving this shared scope.");
+        if(block.checklist) {
+          const serviceId=store.blocks[block.checklist.scopeId]?.published.scope?.serviceId || "";
+          if(!serviceId || !resolveChecklist(block,publishedScopeSources(store),serviceId)) throw new CompositionInputError("Publish the exact referenced B06 scope revision first.");
+          const dependencies=JSON.stringify(scopeDependency(block,store));
+          if(action === "approve") record.approvedDependencies=dependencies;
+          if(action === "publish" && record.approvedDependencies!==dependencies) throw new CompositionInputError("Scope changed after checklist approval; save and review again.");
+          const previous=store.blocks[id].published.checklist;
+          if(action === "publish" && store.blocks[id].publishedRevision>0 && previous && (previous.scopeId!==block.checklist.scopeId || previous.scopeRevision!==block.checklist.scopeRevision) && Object.values(store.pages).some(p=>p.publishedRevision>0 && p.published.placements.some(slot=>slot.enabled&&slot.ref===id))) throw new CompositionInputError("Published pages use this checklist scope. Create a new B19 variant and reapprove those pages for a scope change.");
+        }
+        if(block.scope && action === "publish") {
+          if(Object.values(store.blocks).some(r=>r.publishedRevision>0 && r.published.type === "B19" && r.published.checklist?.scopeId===id)) throw new CompositionInputError("A published checklist pins this scope. Create a new B06 scope variant and reapprove its checklist/pages.");
+          if(Object.entries(store.blocks).some(([other,r])=>other!==id && r.publishedRevision>0 && r.published.scope?.serviceId===block.scope!.serviceId && r.published.scope.version===block.scope!.version)) throw new CompositionInputError("Use a unique published scope version for this service.");
+        }
+        // Validate all affected rich compositions, including incoming fragment links.
+        const candidate=structuredClone(store);candidate.blocks[id].published=structuredClone(block);
+        for(const r of Object.values(candidate.pages).filter(r=>r.publishedRevision>0)){
+          const bs=r.published.placements.filter(p=>p.enabled).map(p=>candidate.blocks[p.ref].published);
+          const problems=richPageIssues(r.published,bs,candidate,publicLinks(candidate));
+          if(problems.length)throw new CompositionInputError(`Shared edit invalidates ${r.published.path}: ${problems.join(' ')}`);
+        }
         if (!supportsBlock(store.blocks[id].draft.type)) throw new CompositionInputError("This block has an editable draft, but its renderer is not connected to the page composer. Publication remains unavailable.");
         for (const pageRecord of Object.values(store.pages).filter(page => page.publishedRevision > 0 && page.published.placements.some(p => p.enabled && p.ref === id))) {
           const page = pageRecord.published;
+          const collectionIssues=evidenceCollectionIssues(page.placements.filter(p=>p.enabled).map(p=>p.ref===id?block:store.blocks[p.ref].published));if(collectionIssues.length)throw new CompositionInputError(collectionIssues.join(" "));
           const family = store.templates[page.template]?.published.referenceId || page.template;
+          const evidenceIssue=evidenceContextIssue(block.type,block.evidence,page);if(evidenceIssue)throw new CompositionInputError(evidenceIssue);
+          if(block.checklist && !resolveChecklist(block,publishedScopeSources(store),page.serviceId)) throw new CompositionInputError("This shared checklist would change a published page's service context.");
+          if(block.scope && block.scope.serviceId!==page.serviceId) throw new CompositionInputError("This shared scope would change a published page's service context.");
           const issues = editorialPublicationIssues(page, page.placements.filter(p => p.enabled).map(p => p.ref === id ? store.blocks[id].draft : store.blocks[p.ref].published), family);
           if (issues.length) throw new CompositionInputError(`This shared edit would invalidate ${page.path}: ${issues.join(" ")}`);
         }
@@ -127,8 +188,18 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
         if (action === "approve" || action === "publish") checkDependencies(page, store);
         if (action === "approve" || action === "publish") {
           const family = store.templates[page.template]?.published.referenceId || page.template;
-          const issues = editorialPublicationIssues(page, page.placements.filter(p => p.enabled).map(p => store.blocks[p.ref].published), family);
+          const publishedBlocks=page.placements.filter(p=>p.enabled).map(p=>store.blocks[p.ref].published);
+          const issues = [...editorialPublicationIssues(page,publishedBlocks,family),...richPageIssues(page,publishedBlocks,store,publicLinks(store))];
           if (issues.length) throw new CompositionInputError(issues.join(" "));
+          const candidate=structuredClone(store);candidate.pages[id].published=structuredClone(page);candidate.pages[id].publishedRevision=record.version+1;
+          for(const r of Object.values(candidate.blocks).filter(r=>r.publishedRevision>0&&r.published.reassurance)){
+            const issue=policyReferenceIssue(r.published,candidate);if(issue)throw new CompositionInputError('Page edit would orphan a published policy reference.');
+          }
+          for(const incoming of Object.values(candidate.pages).filter(r=>r.publishedRevision>0)){
+            const bs=incoming.published.placements.filter(p=>p.enabled).map(p=>candidate.blocks[p.ref].published);
+            const problems=richPageIssues(incoming.published,bs,candidate,publicLinks(candidate));
+            if(problems.length)throw new CompositionInputError(`Page edit invalidates ${incoming.published.path}: ${problems.join(' ')}`);
+          }
         }
         if (action === "approve") record.approvedDependencies = pageDependencies(page, store);
         if (action === "publish" && record.approvedDependencies !== pageDependencies(page, store)) throw new CompositionInputError("A shared block or template changed after approval. Save this page and request review again.");

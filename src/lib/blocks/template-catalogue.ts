@@ -11,7 +11,7 @@ export function referenceDraft(id: string): ManagedTemplate | undefined {
   return { id: "", name: `${templates[id as keyof typeof templates].name} layout`, description: details.job, referenceId: id, placements: specification.placements.map((slot, i) => ({ id: `${slot.block.toLowerCase()}-${i + 1}`, block: slot.block, rule: slot.rule, contract: slot.contract })) };
 }
 export function referenceCapability(id: string) {
-  if (["A03", "A06", "A09", "A10", "A11", "A12"].includes(id)) return "Page builder connected";
+  if (["A03", "A06", "A08", "A09", "A10", "A11", "A12"].includes(id)) return "Page builder connected";
   if (["A01", "A02", "A04", "A05", "A17", "A20"].includes(id)) return "Website implementation · composer pending";
   return "Specification · implementation pending";
 }

@@ -1,5 +1,639 @@
 # Implementation roadmap
 
+## Current checkpoint - Main-branch checkpoint prepared, 6 December 2026
+
+User explicitly requested committing/pushing the current working tree to repository
+main. All 86 unit/component tests, TypeScript, full ESLint and whitespace checks pass.
+Private .data/ and .env.local remain ignored and excluded; source/docs credential-pattern
+scan found no matching credentials. Upstream main was fetched and matched local HEAD
+before the new commit. No active CMS/geography import or launch approval is implied.
+
+Latest quote production build did NOT pass. Its pending process exited with a Turbopack
+node pooled-process spawn ENOENT error in CSS compilation. Retrying with the explicit
+Node bin directory in PATH reproduced the failure. This remains a build/environment
+limitation to investigate; do not report the latest build as passed or merely pending.
+Earlier successful builds predate the quote changes. Quote tests/typecheck/lint pass.
+
+Exact next task: resolve/reproduce the Turbopack build failure, then connect B33-B35 CMS
+composition/published copy to the existing quote route and staff preview, complete field/
+source parity and isolated quote edit/retry/save-resume checks. H02 remains open; CRM
+submission/delivery disabled, success copy gated, all holds/bindings/drafts preserved.
+
+
+## Historical checkpoint - Quote copy contracts and draft recovery actions, 6 December 2026
+
+Session-end handoff saved in docs/SESSION-HANDOFF.md; reusable new-chat prompt in docs/RESUME-PROMPT.md. Latest quote build remains unverified at compilation; inspect it before retrying.
+
+Added B33 form-copy, B34 summary-copy and B35 recovery/success-copy fields through
+existing BlockContent validators/editors and Page Studio serialization. QuoteForm accepts
+these copy groups while retaining its existing single draft/CAS/save/step state. Added
+summary edit action (returns/focuses existing service field) and draft-save retry using
+latest entries. Form/summary labels and helper copy are configurable. Success copy is
+stored but never displayed without backend lead acceptance; submit remains disabled.
+No duplicate quote store, contact persistence, CRM delivery or booking claim introduced.
+
+Three quote experience contract/editor/render tests pass; TypeScript and targeted lint
+pass; production build is still compiling (execution session 26602), not accepted yet. Actual CMS block selection/composition and full supplied
+field parity (including frequency/details helpers), source mappings, unsaved preview and
+HTTP/browser recovery checks remain OPEN. Exact next task: connect B33-B35 composition/
+published-copy selection to the existing quote route and preview without duplicating the
+form/summary state, then verify edit/retry/save-resume flows. Preserve H05 estimator/
+pricing gates and real consent/acceptance requirements. H02 OPEN; no active source
+import/publication or geography changes. Existing drafts/bindings/holds preserved.
+
+
+## Historical checkpoint - B31/B32 HTTP/browser roundtrips verified, 6 December 2026
+
+Completed disposable production HTTP workflow checks for exact brand paragraphs,
+standards/inline links and partner criteria/enquiry-email subjects. Stale CAS and a
+third partner criterion are rejected; separate review save works but premature
+publication remains rejected. Public/auth draft isolation and CRM-disabled checks pass.
+Browser verification confirms private previews, exact standard whitespace/newlines and
+criterion whitespace after save/reload, cleared reviewer after content change, canonical
+inline href and preserved mailto subject. No third criterion control or content appears.
+
+Receipts: docs/h02-organisation/http-verification.json and editor-browser.json.
+TypeScript, targeted lint and diff checks pass. Existing full 83-test/build acceptance
+remains the regression baseline. No active CMS/geography writes or source import;
+all temporary fixture data removed, original capture unchanged. Publication capabilities
+stay disabled pending broader H02/source acceptance; supplied brand claims are not
+independently verified by synthetic editor tests. Partner third-slot hold remains.
+
+Exact next implementation: B33-B35 quote-entry/summary/recovery variants using existing
+quote draft state and disabled CRM delivery, then B39 true-404 recovery and remaining
+media variants. H02 OPEN; preserve existing drafts/snapshots, 20 bindings, 72 original
+holds and 18 proof holds. Completed verification subtask ticked in handoff plan.
+
+
+## Historical checkpoint - Brand/partner source links and review guards verified, 6 December 2026
+
+Resumed with user approval. verify-organisation-source.mts passed exact supplied
+brand paragraph and inline anchor/href receipts for pages 037/051/052; no CMS import.
+Twelve organisation/rich tests pass; full suite passes 83 tests. TypeScript and targeted
+lint pass; production build and whitespace checks run. Previous automatic approval
+timeout no longer blocks verification. Receipt: docs/h02-organisation/source-verification.json.
+
+B31/B32 inline spans render in place in the dedicated paragraph/standard/partner
+fields; unchanged raw copy is retained. Authoritative create/copy/content/link changes
+clear prior source reviewer/date. Subsequent separate review save remains possible.
+Completed implementation subtask is ticked in the handoff plan. Publication still disabled;
+source claims and the third partner criterion hold were not approved or changed.
+Exact next task: isolated B31/B32 workflow/HTTP/browser roundtrips, then remaining quote/
+404/media variants. H02 stays open. Preserve all drafts, snapshots, source originals,
+20 bindings, 72 original holds and 18 proof holds. No active CMS/geography apply.
+
+
+## Historical checkpoint - Brand/partner links and server review guards implemented; verification pending, 6 December 2026
+
+Added exact inline spans for brand paragraphs/standard titles/explanations and partner
+proposition/criteria/next steps. Shared rich-link editor exposes the new fields;
+OrganisationBlock renders links in place without rewriting copy. Authoritative
+commands clear brand/partner reviewer/date on create/copy/content/source/link changes;
+subsequent separate review metadata save remains possible. Removed duplicate evidence
+invalidation call in the copy branch. No publication capability enabled.
+
+Earlier core changes passed TypeScript and 10 organisation/rich tests. Added two new
+link/command regressions and verify-organisation-source.mts for exact paragraph/link
+receipts on pages 037/051/052. The final new checks were NOT run: automatic permission
+review timed out twice while starting WSL execution. Do not tick this new verification
+subtask or claim the new source receipts passed. Exact next step: run that script,
+organisation/rich tests, TypeScript/lint, then isolated workflow/HTTP/browser checks.
+H02 remains open. Preserve all drafts, bindings, original/derived holds and source copy;
+no active CMS/geography import, public publication or delivery activation.
+
+
+## Historical checkpoint - B31/B32 contracts/editors/private rendering, 6 December 2026
+
+Implemented brand paragraphs/standards with source-review metadata and partner
+proposition/two criteria/enquiry/next steps fields. Exact text is retained without
+trimming. B32 rejects more than two criteria, preserving the third source slot hold.
+Safe enquiry links use eligible public paths or email with a subject only; recipient/
+header injection is rejected. Internal source/reviewer fields are not rendered publicly.
+Both studios retain structured fields and expose editing; Block Studio connects the
+existing renderer for private brand/partner previews. Publication capability disabled.
+
+Three organisation model/editor/render/link tests, TypeScript and targeted lint pass;
+production build run. No source claims were verified or imported. Existing supplied
+history, referral figures, insurance and service promises remain subject to source
+review; no fabricated approval, terms, regions or partner earnings were added.
+Exact next task: inline sentence-link/source projection support for B31/B32, authoritative
+review invalidation and isolated workflow/HTTP/browser roundtrips. Then quote/404 and
+remaining media variants. H02 OPEN; preserve holds, bindings, drafts and snapshots.
+No active CMS/geography apply, publication, delivery activation or launch.
+
+
+## Historical checkpoint - Evidence collection guards verified; brand/partner next, 6 December 2026
+
+Added page/shared-edit collection checks against displaying the same source record
+more than once, plus approval/publication conflict checks for changed original copy,
+rating/date/job or source URL under an already-published source identity. Reusing
+unchanged proof across separate pages remains possible with matching context; B30
+may cite the source for provenance but renders only collection/moderation explanations,
+not duplicate testimonial copy. Twelve evidence tests and full 78-test suite pass.
+TypeScript, full ESLint and production build checks run. Active data untouched.
+
+Evidence contract implementation now covers fields/editors, holds/context visibility,
+media provenance/access, authoritative review invalidation, exact source import guards,
+collection deduplication and isolated HTTP/browser checks. This is implementation
+verification, not approval of supplied jobs, reviews, credentials or media. Publication
+capabilities remain disabled and all original/derived source proof holds remain.
+Do not manufacture external evidence to remove these gates.
+
+Exact next implementation: B31/B32 brand/partner variants using exact supplied fields,
+only the two approved partner criteria, and safe links/actions. Then remaining quote/
+404/media variants and broader H02 acceptance. H02 remains OPEN; no active imports,
+publication, launch or delivery activation. Preserve 20 bindings, 72 original holds,
+18 proof holds and all existing drafts/snapshots/source text.
+
+
+## Historical checkpoint - Authoritative evidence review/source guards verified, 6 December 2026
+
+Moved evidence review invalidation into authoritative CMS commands. Creating or
+copying proof, changing its source/copy/permission/context/media/rating/hold or changing
+collection/moderation clears reviewer/date even if an API client resubmits old metadata.
+Unchanged evidence can record a subsequent separate human-review save. Fixed create
+normalisation so the original request cannot restore review fields during its save step.
+No client-only safety assumption remains for this invalidation rule.
+
+Source import tests preserve exact unreviewed proof text, reject altered copy, reject
+held source blocks and leave the original store untouched during dry-run. Ten evidence
+tests pass; existing import regressions also pass (21 related tests before adding the
+final source projection case). TypeScript, targeted lint and whitespace checks pass.
+No real source proof was imported/approved; all publication capabilities remain disabled.
+
+Exact next task: remaining evidence collection/cross-record deduplication and publication
+acceptance, then B31/B32 brand/partner variants and quote/404/media gaps. Do not wait
+on absent external proof or invent reviewer/consent evidence; preserve source holds.
+H02 remains open. Active CMS/geography unchanged; preserve all drafts/snapshots,
+20 bindings, 72 original holds and 18 proof holds.
+
+
+## Historical checkpoint - Evidence/media HTTP and browser verification passed, 6 December 2026
+
+Completed disposable production HTTP checks: exact evidence/media API roundtrip,
+stale CAS rejection, exact permitted image bytes, denial of held entry/wrong service/
+held image/stock/disabled placement media, staff private-image access, unauthenticated
+editor exclusion, original capture unchanged and CRM disabled. Browser save/reload
+preserved exact source spaces/newlines and captions; edits cleared the previous review.
+
+Browser exposed the missing Block Studio evidence preview connection. Connected a
+staff-only private preview showing proof hold/review state, exact copy, images and
+captions. Rebuilt and browser-verified the fix: image loads and unsaved caption edits
+appear immediately with Awaiting review. Public compositions still use the separate
+strictly filtered renderer; private preview is only reached through authenticated
+Block Studio. Improved image editor labels. TypeScript, targeted lint and build pass.
+Receipts: docs/h02-evidence/http-verification.json and editor-browser.json.
+
+Exact next task: finish authoritative evidence workflow/source projection acceptance
+and remaining evidence collection/context rules before enabling any publication,
+then remaining B31/B32 brand/partner and quote/404/media variants. H02 stays OPEN.
+All evidence publication capabilities remain disabled; no supplied proof approved or
+imported. All temporary fixtures removed; active CMS, source copy, 20 bindings,
+72 original holds, 18 proof holds and existing drafts/snapshots preserved.
+
+
+## Historical checkpoint - Evidence media permissions and access guards, 6 December 2026
+
+Added up to eight managed WebP references per evidence entry with original filename,
+source receipt, separate permission reference, alt/caption, measured dimensions,
+job/stock/illustrative classification and explicit hold. Private editors retain these
+fields; changes clear previous review. Public proof requires permitted actual-job
+images; stock/illustrative/held or unsupported assets cannot qualify as job proof.
+Shared evidence rendering uses measured image dimensions without exposing receipts.
+
+The existing /api/media route now uses a shared publication-aware visibility selector:
+proof bytes require an enabled published block on a published page with permitted,
+reviewed, matching evidence context. Legacy proof block.media cannot bypass these
+checks. Existing settings/logo/non-proof image access is preserved. No storage table,
+bucket or second authority introduced; no active media upload or CMS import occurred.
+
+Eight evidence tests, TypeScript, targeted lint and production build pass. Full isolated
+route/privacy regression passes: 35 public contexts, 240 missing targets, 215 anchors,
+11 quote contexts and 14 media checks. Fresh eight-GET backend check matches main 9.
+Receipts in docs/h02-evidence/ preserve earlier milestones' receipts. New proof-media
+HTTP/browser editor roundtrips remain open; these tests do not approve supplied proof.
+Exact next task: evidence/media workflow and isolated HTTP/browser checks, including
+save/reload, hold/context image access and source/CAS dependency behavior. H02 OPEN;
+evidence publication types stay disabled. Preserve all holds, bindings and drafts.
+
+
+## Historical checkpoint - Evidence visibility/context matching verified, 6 December 2026
+
+Implemented reviewed/permitted evidence selection with exact service/locality context.
+Locality proof is excluded from other localities and national contexts; service-specific
+pages cannot borrow generic or different-service reviews. Held/unreviewed evidence is
+excluded before public composition so empty proof headings/descriptions/links disappear.
+The shared renderer exposes source wording/date/explicit rating/public source only;
+internal job, consent, source receipt and reviewer references remain private. B30 shows
+collection/moderation wording only with eligible records. Page/shared-edit command
+checks reject invalid evidence context. All four publication capabilities remain disabled.
+
+Six evidence tests plus thirteen scope/policy regressions pass (19 total). TypeScript
+and targeted lint pass; production build run. This is code/fixture verification, not
+approval of any supplied proof. Exact next task: media provenance/consent dependencies
+and safe evidence media rendering, then workflow/HTTP/browser verification. H02 OPEN.
+Preserve original holds, bindings, drafts, source text and all existing working changes.
+No active CMS/geography apply, publication, delivery activation or launch.
+
+
+## Historical checkpoint - Evidence provenance model and private editors, 6 December 2026
+
+Implemented versioned evidence collections for B11/B13/B14/B30 through the existing
+BlockContent validator and both studios' shared editor controls. Entries retain exact
+source copy, source record/URL, service/locality context, evidence/review dates, consent,
+job reference and human reviewer. New entries start held. Source/context/rating changes
+clear client-side previous review; authoritative command workflow still requires fresh
+record review. Ratings are optional and only allowed on B13; unrated text stays unrated.
+B30 records real collection/moderation. Duplicate source references, invalid dates/URLs,
+unsupported ratings and missing job/permission/review evidence are rejected. Held proof
+can save privately but cannot pass strict review validation. Service/locality IDs are
+validated against existing supported identities; no inferred region/postcode membership.
+
+Three evidence tests, TypeScript and targeted ESLint pass. Page inspector serialization
+preserves evidence fields. Public publication support remains disabled for these types;
+no source proof imported or verified by this change. Exact next task: evidence visibility/
+service-locality matching and media permission/dependency rendering, then command/HTTP/
+browser roundtrips. H02 remains OPEN. Keep 72 original/18 proof holds and 20 bindings;
+all existing drafts and source text remain unchanged. No active CMS/geography apply.
+
+
+## Historical checkpoint - Policy dependency guard milestone, 6 December 2026
+
+Completed indirect policy usage counting and a publication guard that requires a
+new B18 variant/page reapproval when an already-used reassurance changes policy ID,
+pinned revision or full-policy destination. Regression test reproduces reference
+replacement and confirms rejection. Seventeen policy/scope tests pass; TypeScript,
+targeted lint and whitespace checks pass. Prior isolated policy HTTP/browser and
+source-receipt checks remain valid; active CMS is untouched.
+
+Policy source readiness: supplied 058/059 owner text identifies Instant Cleaning
+Experts, ABN 16 670 793 718; the supplied owner fields do not evidence effective or
+review dates. Supplier approval note is provenance, not a substitute for these dates
+or a new-site reviewer record. Page-060 accessibility statement/owner/date remain held.
+Keep policy publication disabled until real metadata and full acceptance are satisfied.
+Do not loop on missing external evidence or fabricate it. Exact next implementation:
+B11/B13/B14/B30 evidence/provenance/visibility contracts and media dependencies, while
+keeping unavailable jobs, permissions, reviews and accessibility claims hidden.
+H02 remains open. Preserve 20 bindings, 72 original holds, 18 proof holds and all drafts.
+
+
+## Historical checkpoint - Private policy previews verified, 6 December 2026
+
+Completed browser recheck of the connected B18/B37 private Block Studio previews.
+Policy metadata/clauses and all reassurance qualifications render; unsaved paragraph
+and exclusions edits appear immediately. Prior exact save/reload and HTTP checks
+remain passed. Disposable fixture only; no active data changed. Receipt updated in
+docs/h02-policy/editor-browser.json. Added six checked implementation subtasks to
+H02 in HANDOFF-PLAN.md so Handoff progress visibly records completed work. Broader
+acceptance tasks remain unchecked; 48 open top-level acceptance tasks still remain.
+
+Exact next task: source metadata/publication dependency acceptance for policy variants,
+then evidence/provenance/media variants. Missing genuine policy dates/reviewer evidence
+must stay unfilled; accessibility content held. B18/B37 publication stays disabled;
+H02 is open. Preserve all existing drafts/snapshots, bindings and holds. No additional
+task-reporting UI was created; the existing progress page reads the updated plan.
+
+
+## Historical checkpoint - Policy browser roundtrips passed; private preview connected, 6 December 2026
+
+B37 paragraph and B18 exclusions were edited, saved and reloaded through Block Studio
+on a disposable production fixture. Exact spaces/newlines survived both roundtrips.
+The browser exposed a missing integration: the studio still displayed Functional
+preview pending despite existing policy renderer code. Connected PolicyBlock to the
+private B18/B37 preview branch without changing publication capability. TypeScript,
+targeted ESLint and production build checks run. Preview change browser recheck remains
+open; do not confuse successful save/reload with verification of that later fix.
+
+Receipt: docs/h02-policy/editor-browser.json. Isolated HTTP checks pass and fixtures
+were removed; original capture unchanged. No active CMS/source/geography write.
+H02 stays open. Exact next step: browser-check the newly connected private policy
+preview, finish source metadata/publication dependency acceptance, then evidence/media
+variants. No new task-reporting UI. Preserve all bindings, holds, drafts and snapshots.
+
+
+## Historical checkpoint - Policy HTTP roundtrips verified, 6 December 2026
+
+User direction: complete implementation tasks; do not add task-reporting UI for
+routine work. No further progress/dashboard UI is planned.
+
+Completed isolated production HTTP checks for B18/B37 authenticated editor loading,
+exact structured saves, stale CAS/no overwrite, private draft exclusion, unauthenticated
+access exclusion, blocked premature policy approval, missing published reassurance
+dependency rejection and disabled CRM. Disposable fixture cleanup and original private
+snapshot hash checks pass. Receipt: docs/h02-policy/http-verification.json.
+No active CMS or geography writes; publication remains disabled pending remaining
+acceptance. Exact next step: interactive policy editor browser save/reload verification,
+then finish source review/metadata and publication dependency acceptance before moving
+to evidence/media variants. H02 remains open. Preserve all holds, bindings and drafts.
+
+
+## Historical checkpoint - Visible handoff progress and policy CAS checks, 6 December 2026
+
+Delivered authenticated /admin/progress and Handoff progress sidebar link. Counts
+come from the actual HANDOFF-PLAN.md phase checkboxes: 48 open top-level tasks in
+8 phases H02-H09; H00/H01 complete. Partly implemented tasks remain open. The page
+shows each phase/task and links to the visible policy workspace. Missing plan files
+show an unavailable state. Verified in the running admin and left open for the user.
+This is task accounting, not a completion percentage or estimate of equally sized work.
+
+Added policy stale-save CAS/no-overwrite and full-policy-page membership/revision
+checks. Ten policy tests pass; TypeScript/full lint pass. Production build run.
+No phase acceptance was advanced: editable B18/B37 HTTP/browser roundtrips and the
+remaining policy workflow acceptance remain open. Exact next step: finish those
+isolated roundtrips, then deliver visible evidence/media and remaining block variants.
+Preserve source text, drafts, snapshots, 20 bindings, 72 original/18 proof holds.
+No active CMS/geography import, public publication, delivery activation or launch.
+
+
+## Historical checkpoint - Visible admin policy workspace, 6 December 2026
+
+Delivered /admin/policies with a Policies sidebar entry. Staff can switch between
+verified original privacy/terms documents, read formatted legal sections, navigate
+21 privacy/11 terms contents anchors, inspect source verification and see publication
+requirements plus the accessibility hold. Browser verification on the actual running
+localhost:3000 admin passed for both documents and Pricing anchor; desktop and narrow
+viewport showed no horizontal overflow (observed narrow width 434px). Left open for
+the user. No CMS import or draft overwrite: this is authenticated read-only source
+review, separate from the existing authoritative CMS commands/store.
+
+The server-only loader validates source receipts and recorded legal-text hashes;
+missing/mismatched local source evidence yields an unavailable state, never invented
+copy. TypeScript and targeted lint pass; production build verification run. Source
+availability depends on private .data/handoff-imports/evidence.json and verified
+receipt files; hosted source availability/acceptance remains open. No source bytes
+are put in a public static asset. No publication/apply/delivery/launch activation.
+
+H02 remains OPEN. Exact next task: finish policy workflow/CAS and isolated HTTP/browser
+roundtrips for editable B18/B37 records, then remaining required evidence/media/brand/
+partner/quote/404 variants. Continue delivering visible admin/front-end milestones.
+Preserve all drafts, source copy, 20 bindings, 72 original holds and 18 proof holds.
+
+
+## Historical checkpoint - H02 lossless legal source projections verified, 6 December 2026
+
+B37 now supports a source-backed document variant with exact original text and
+stand-off heading ranges. Privacy/terms heading mappings retain original numbering,
+paragraph breaks, whitespace and characters; generated contents use those same
+ranges. The renderer preserves raw legal text and heading hierarchy without rewriting
+clauses or duplicating the legacy paragraph variant. Imported source text is read-only
+in the inspector; changed legal copy requires a separately reviewed source revision.
+The legal-source-v1 projection accepts only the two original legal-page-text receipts,
+re-derives its ranges and rejects payload changes. No actual source import occurred.
+
+Both supplied documents pass exact reconstruction, receipt projection and tamper
+rejection in docs/h02-policy/source-verification.json. Eight policy tests pass;
+TypeScript, full ESLint and production build checks run. Holds/bindings unchanged.
+B18/B37 publication stays disabled and H02 remains OPEN. Exact next step: full
+policy dependency/CAS command matrix and isolated HTTP/browser editor roundtrips,
+then assess source-review/date requirements before enabling publication capability.
+No invented dates/reviewer/accessibility claims. No active CMS/geography writes,
+publication, launch or delivery activation. Preserve existing drafts and snapshots.
+
+
+## Historical checkpoint - H02 legal receipts and policy dependency guards, 6 December 2026
+
+Added exact page-text receipts for preserved 058_policy-text.md and 059_policy-text.md.
+The generator reads START-HERE first, checks the original ZIP hash, excludes the
+supplier note using its explicit separator and retains the legal text bytes unchanged.
+Evidence now contains 7,470 fields; 72 original holds, 18 proof holds and 20 bindings
+remain unchanged. Page-060 accessibility content remains held. The page-table
+Policy text fields are instructions, not the legal copy; do not import those as clauses.
+
+Rollback now rejects new outside reassurance pins to imported policy records and
+recognises policyHref dependencies. Page publication rejects detaching a document
+that published reassurance still references. Policy draft command roundtrip and
+premature-approval guard tests pass; indirect rollback regression passes. Seven
+policy model/render/command tests plus existing import regressions pass; TypeScript,
+full ESLint and diff whitespace checks pass. No active CMS or geography writes.
+
+H02 and B18/B37 publication remain OPEN/disabled. Exact next step: map the two
+receipt-backed legal documents to lossless source clauses (including original list/
+paragraph structure and characters), test exact source projections/CAS and full
+policy dependency workflow, then isolated HTTP/browser roundtrips. Do not infer
+missing dates, accessibility approval, reviewer identity or source permission.
+Existing drafts/snapshots, holds and bindings are preserved; launch needs approval.
+
+
+## Historical checkpoint - H02 policy editor/renderer implemented, 6 December 2026
+
+B18/B37 private editor controls and renderer are connected through the shared
+editorial components used by both studios and previews. B37 metadata and ordered
+clauses retain exact paragraphs; B18 exposes all qualifications and pinned policy
+references. B20 generates policy contents from actual clause headings/order/anchors.
+Policy clause IDs enter fragment validation. Structured policy bodies can omit a
+redundant legacy description. Publication capability remains disabled.
+
+Five policy model/editor/render tests pass. TypeScript and full ESLint were run;
+production build was run. These are local implementation checks, not source or
+business acceptance. Exact next step: source clause/projection mapping, complete
+command dependency/CAS/rollback tests, isolated HTTP and interactive browser editor
+roundtrips, then enable publication only after required checks pass. H02 stays open.
+No active CMS/geography apply, source rewrite, publication, delivery or launch.
+All bindings, holds, snapshots and existing working changes remain preserved.
+
+
+## Historical checkpoint - H02 policy model started, 6 December 2026
+
+B18/B37 typed policy contracts and command dependency guards are implemented.
+B37 preserves exact clause text, unique policy anchors, owner, evidenced effective/
+review dates, reviewer, version and contact route. B18 requires eligibility, scope,
+time window, exclusions, reporting steps and an exact published full-policy revision.
+Page approval stamps include indirect policy dependencies; pinned policy replacement
+requires a variant. Page Studio serialization preserves both structured fields.
+
+Verified: two policy model tests, TypeScript and targeted ESLint pass. Fresh guarded
+backend reads still match main revision 9. B18/B37 remain unsupported for publication;
+editor controls, renderer/generated contents, source projection mappings, full command
+workflow tests and HTTP/browser checks remain OPEN. Exact next step: implement those
+editor/renderer paths and clause-derived contents without enabling incomplete policy
+publication. H02 remains open; no active CMS/geography import or launch.
+
+Rich Page Studio save/reload checks are complete; docs/h02-rich/browser-verification.json
+records exact Markdown and sentence ranges/query destinations retained on disposable
+fixtures. All source holds, 20 bindings and existing uncommitted work remain preserved.
+
+
+## Historical checkpoint - H02 rich editor roundtrips verified; policy contracts next, 6 December 2026
+
+H02 remains in progress; H01 remains accepted locally. The rich-content model,
+renderer, both studios' fields and page-inspector serialization are implemented.
+Original Markdown is retained verbatim; data-only rendering supports emphasis,
+nested lists, tables and authored heading anchors. Exact sentence spans preserve
+underlying copy. Versioned source transforms cover Markdown, explicit scope status
+labels and receipt-backed sentence links. Publication checks fragments/dependencies;
+rollback detects incoming Markdown links. No active content or geography apply.
+
+Verified before interruption: 56 tests, TypeScript, full ESLint, production build,
+isolated HTTP saves/private preview/public snapshot separation, responsive public
+browser checks at 390/743/1440px, and full route/privacy regression. All 200 supplied
+blog bodies pass exact validator/source-projection checks: 4,806 links, 126 tables,
+2,170 local contents links; eight authored apostrophe anchors retain aliases.
+One actual supplied sentence-link projection also passes. Main revision 9 remains
+unchanged by eight GET-only freshness reads. See H02-RICH-CONTENT.md and h02-rich/.
+
+Block Studio and Page Studio rich editor checks now pass on disposable fixtures.
+Page Studio saved raw Markdown byte-for-byte, retained sentence quote/ranges and
+query destinations after reload, and rendered the saved copy in its embedded preview.
+H02 remains open. Exact next task: implement B18/B37 policy/reassurance contracts,
+approved clause references and generated policy contents, preserving all source holds.
+Then remaining evidence/brand/partner/quote/404/media variants and native print QA.
+
+Preserve all existing drafts/snapshots, source bytes, 20 tracker bindings, 72 original
+holds and 18 proof holds. Staging remains non-indexable; CRM delivery disabled.
+Launch requires explicit approval. Future active applies require fresh scoped backup.
+
+
+## Historical checkpoint - H02 shared scope milestone, 6 December 2026
+
+H02 is in progress. Capability reconciliation is complete and B06/B19/A08 now have
+a locally verified shared scope/checklist implementation; H02 acceptance remains open.
+See H02-SHARED-SCOPE.md and docs/h02-scope/ receipts. H01 remains accepted locally.
+
+B06 stores grouped tasks, explicit statuses, conditions, service/version/effective
+date alongside backward-compatible legacy items. B19 pins an approved B06 revision,
+shares its screen/print data and supports personal ticks/reset. Both studios and
+unsaved previews preserve the structured fields. A08 requires service context.
+Indirect scope revisions enter approvals/usage counts; cross-service/private scopes,
+unpublished services and in-place changes to pinned public scopes are rejected.
+Changed published scope requires variants and page reapproval, not silent replacement.
+
+Verified: 42 related tests, TypeScript, full ESLint, production build, isolated HTTP
+workflow/draft-public checks, desktop/mobile browser interaction and H01 route/quote/
+privacy regression. Captured baseline is 101 records covering 44 types; composer
+support is now 24/40, not full contract acceptance. Native print-dialog/paper output,
+real-source scope variants/provenance and source projection extensions remain open.
+
+Main revision 9/services/geography remain unchanged by fresh GET-only checks. No active
+CMS/database/geography/media apply, source import, publication, deployment or delivery
+activation. Existing work, original source/capture hashes, 20 bindings and all 72
+holds remain intact. Staging stays non-indexable; CRM remains disabled; launch needs
+explicit approval. Future active applies still require a fresh scope/revision backup.
+
+Exact next step: H02 lossless rich body/inline links/list/table hierarchy and source
+projection support for structured metadata/status decisions, before private pilot
+copy import. Then finish the required policy/evidence/brand/partner/quote/404 and
+media variants. Keep H02 and original Phase 3/4 acceptance open until their checks pass.
+
+
+## Historical checkpoint - H01 complete; H02 next, 6 December 2026
+
+H01.6 passed and H01 foundation acceptance is complete within its local scope.
+See H01-ACCEPTANCE.md and HANDOFF-ROUTE-VALIDATION.md. H02 CMS contracts, templates
+and media support is next, not started. Original product Phase 3/4, hosted and all
+later handoff acceptance gates remain open. No active source content/geography apply.
+
+H01.6 production HTTP checks pass: 35 public contexts (33 existing plus two synthetic),
+240 missing supplied targets returning 404, 50 redirect checks, 215 unique-target
+anchor checks, 11 quote-context save/resume/edit/CAS round trips and 14 media checks.
+Canonical aliases are one hop; query/print/fragment semantics, stable service/guide/
+locality IDs, private collection/dependency exclusion and non-indexable metadata hold.
+All fixtures use disposable local copies and are removed. No source copy was changed.
+
+Fixed a reproduced privacy defect: an unpublished settings placeholder could expose
+its logo bytes and replace public shell settings. The public layout and media route
+now share a publication-aware settings selector, falling back to existing public
+defaults when publishedRevision is zero. Published snapshots remain available during
+private edits and authenticated staff previews still work. No active settings changed.
+
+Verification: 29 related tests, TypeScript, full ESLint and production build pass.
+Before/after baseline checks each use eight GET-only reads and match main revision 9,
+services and geography to the captured state. The original private snapshot/source
+hashes remain unchanged, as do 20 tracker bindings and all 72 original holds. H01.4/
+H01.5 receipts retain exact source-field/CAS/replay and isolated scoped rollback proof.
+All 15,350 coverage IDs remain proposals; 297 held rows have no assigned locality IDs.
+No region identity/membership was inferred from city URLs or postcodes.
+
+No hosted/browser/visual/mobile QA, active CMS/geography import, publication, deployment,
+commit/push or delivery activation. Historical redirects remain H08. Preserved print
+queries do not mean B19 print controls are implemented. Staging remains non-indexable,
+CRM remains disabled and launch needs explicit approval. Every later active apply
+requires a fresh backup bound to its actual scope/revision.
+
+Exact next step: H02 first checkbox - reconcile BLOCK-COVERAGE.md and H00 field mapping
+with current executable editor/renderer/validator/storage support, then implement
+shared versioned B06/B19 scope/print and the required lossless copy/link/media contracts.
+Keep proof/legal/pricing/review holds intact; do not begin source-copy publication.
+
+
+## Historical checkpoint - H01.4 and H01.5 accepted, 6 December 2026
+
+H01.4 validated imports and H01.5 fresh-backup/isolated-rollback checks are complete
+within their foundation scopes. See HANDOFF-IMPORTS.md and
+handoff-imports/acceptance.json: eight database acceptance groups pass and both
+isolated workspaces were removed. Main remains revision 9; existing services,
+geography, drafts and public snapshots are unchanged. H01 remains open for H01.6.
+
+The importer uses authoritative CMS commands/source documents, canonical-aware
+bindings/reservations, exact field/source receipts, deterministic dry-run diffs,
+service/workspace dependency CAS, private cycles, lossless validation and replay
+fencing. Evidence verifies 7,118 exact source projections (4,918 page fields,
+2,000 blog metadata fields and 200 complete blog bodies), all 72 original holds,
+18 derived proof holds and 20 existing bindings. Unsupported source contracts and
+held blocks fail closed until their H02 field/visibility contracts are implemented.
+No source copy was shortened or published and no locality/region records were made.
+
+H01.5 saves a fresh coherent 0600 private source/dependency backup with verified
+record/slot/placement/history projections. Isolated rollback restores existing and
+new receipt-owned records through the source authority, retains unrelated later
+drafts, rejects stale revisions, edited owned records, mismatched backups and
+changed incoming dependencies, and records a tombstone preventing silent reapply.
+A deferred projection FK failure rolls back source and projections together.
+Concurrent imports commit once; private cycles remain unpublished and anonymous
+reads return no private records. The backup hashes/counts, not CMS copy, are tracked.
+Every future active apply still requires a fresh backup for its actual scope/revision;
+this session's backup is not an ongoing waiver. Active apply remains unavailable
+through the isolated import entry point, pending later content/activation gates.
+
+Verification: 25 local import/content tests, TypeScript, full ESLint and production
+build pass; final isolated database acceptance passes all eight groups, including
+receipt-bound backup integrity and new-record scoped rollback.
+No new browser/hosted acceptance is claimed. No active CMS/geography apply,
+publication, delivery activation, deployment, commit or push. Staging stays
+non-indexable, CRM stays disabled and launch still requires explicit approval.
+
+Exact next step: H01.6 integration regression for canonical/alias paths, anchors,
+queries/print states, quote attribution/resume, private media/dependency exclusion,
+canonical collisions and guide/service/region contexts. Keep H01 open until those
+required checks pass; H02 begins only after the foundation gate is accepted.
+
+
+## Historical H01.4 implementation checkpoint — 6 December 2026
+
+H01.4 is in progress; command-core implementation is locally verified, not full
+import acceptance. Refreshed Supabase main revision 9 with eight GET-only requests:
+workspace, services and geography match the captured baseline. No active import.
+
+Added src/lib/blocks/handoff-import.ts: schema-1 envelopes, stable payload digests,
+explicit kind/ID/version bindings, source-byte SHA256/ranges, pure dry-run diffs,
+conservative workspace/service dependency fingerprints, canonical draft/published/
+service reservations, explicit service composition intent, command-based validation,
+lossy-field refusal, atomic isolated simulation, workspace receipts and replay checks
+that refuse later edits. Receipt state is optional metadata on the existing workspace,
+not a second content store. Canonical published links and page-create reservations
+also use the existing alias adapter. Normal publication gates remain unchanged.
+
+Verified: five focused import tests, 13 existing content tests, TypeScript, focused
+ESLint and production build. The final focused run includes deterministic content
+diffs, late-batch failure atomicity and canonical reservation collision checks.
+No browser/hosted acceptance, storage-adapter import integration, scoped backup,
+rollback/source-projection acceptance or real source-content import is claimed.
+
+Required remaining H01.4 work: connect a guarded dry-run/isolated storage adapter
+with fresh service/workspace CAS at commit; bind actual source field projections
+and holds to the receipt contract; test same-batch private link cycles and publication
+exclusion through that adapter, service fallback creation intent and full typed context
+conflicts. The current command core accepts caller-supplied source-byte maps; source
+hash/range validation and lossless CMS validation do not yet prove every payload field
+is projected from its declared source span. Do not mark H01.4 complete until these
+checks pass. No active CMS/geography apply before H01.5 scoped fresh backup and
+isolated rollback/source-projection verification. All 20 bindings and 72 holds remain;
+15,350 coverage identities are proposals and 297 held rows remain unassigned.
+Staging stays non-indexable; CRM delivery stays disabled; launch needs explicit approval.
+
+Exact next step: complete the H01.4 adapter/source-projection contract and its isolated
+integration checks, then H01.5. Preserve existing drafts, snapshots, IDs and source bytes.
+
+
 ## Current resume checkpoint — H01.3 complete; H01.4 next, 5 December 2026
 
 Session-end stop requested by the user on 5 December 2026; continue in a new chat.

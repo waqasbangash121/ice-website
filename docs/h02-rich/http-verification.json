@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-06T11:19:21.892Z",
+  "checks": [
+    "Rich hierarchy/table/links and authored anchors",
+    "both editors load",
+    "raw Markdown API roundtrip exact",
+    "sentence link API roundtrip exact",
+    "published snapshot retained during draft edit",
+    "private preview isolated",
+    "unauthenticated preview excluded",
+    "CRM disabled",
+    "original capture unchanged"
+  ],
+  "activeApply": false,
+  "storage": "Disposable local captured-state copies",
+  "hostedAcceptance": false
+}

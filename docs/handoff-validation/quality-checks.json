@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "phase": "H01.6",
+  "phaseAccepted": true,
+  "h01Accepted": true,
+  "nextPhase": "H02",
+  "localTests": 29,
+  "productionBuild": "passed",
+  "typecheck": "passed",
+  "fullLint": "passed",
+  "httpChecks": {
+    "canonicalChecks": 35,
+    "missingChecks": 240,
+    "redirectChecks": 50,
+    "anchorChecks": 215,
+    "quoteChecks": 11,
+    "mediaChecks": 14,
+    "requests": 450
+  },
+  "beforeAfterGetReads": 16,
+  "mainRevision": 9,
+  "originalSourcesUnchanged": true,
+  "originalPrivateSnapshotUnchanged": true,
+  "trackerRows": 261,
+  "preservedBindings": 20,
+  "preservedOriginalHolds": 72,
+  "derivedProofHolds": 18,
+  "temporaryFixturesRemoved": true,
+  "activeApply": false,
+  "geographyApply": false,
+  "hostedAcceptance": false,
+  "codeSha256": {
+    "scripts/check-route-baseline.mts": "8553667c6dac6bd1b623df14a1c3eecdcaf82593d9c0a216d41a2b80f264bc5b",
+    "tests/handoff-route-fixtures.ts": "f6f2614b7b3fc603d97476c8c3f6ee0e65c05499e78007f50a5e843a31cba364",
+    "tests/handoff-routes.mts": "3e50968514cd1000a21ba71425ae67e2be0b0d2a4e00845b8bfe753d919906d2",
+    "src/lib/site-settings/schema.ts": "4b68d4f818fdf03da92d90b3e15555ba4c97a294fb822314ca619d7f33890a12",
+    "src/app/(public)/layout.tsx": "8ef6365c6fb339882ec0a4501a35fcdfd2ccd13bf74be549d6f7b547bce90c4f",
+    "src/app/api/media/[id]/route.ts": "b8458b1f0a57f2e5b2814342d70b5ea19127369e461d7b3012fc6f3bad0c2f66"
+  }
+}

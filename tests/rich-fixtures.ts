@@ -1,0 +1,12 @@
+import {slotsFor,type BlockContent,type CompositionStore,type PageComposition}from'../src/lib/blocks/schema';
+export function installRichFixture(store:CompositionStore){
+ const blockId='qa-rich-body',summaryId='qa-rich-answer',pageId='qa-rich-page',path='/blog/qa-rich';
+ const blocks:BlockContent[]=slotsFor('A12').filter(s=>s.rule==='R').map(s=>({id:s.block==='B21'?blockId:s.block==='B02'?summaryId:'qa-rich-'+s.block.toLowerCase(),type:s.block as BlockContent['type'],title:'Synthetic rich '+s.block,eyebrow:'',body:'Synthetic fixture copy',items:[],links:[]}));
+ const body=blocks.find(b=>b.type==='B21')!;body.title='Synthetic rich body';body.body='';body.richBody={schema:1,headingOffset:1,markdown:"# Source hierarchy\n\n[Owner's guide](#owner-s-guide)\n\n## Owner's guide\n\nExact **bold** and *emphasis*.\n\n1. First\n   - Nested child\n2. Second\n\n| Task | Status |\n| --- | --- |\n| Bench | Included |\n\n[Services](/services/)\n"};
+ const summary=blocks.find(b=>b.type==='B02')!;summary.body='Exact Services sentence.';summary.inlineLinks=[{field:'/body',start:6,end:14,quote:'Services',href:'/services/'}];
+ blocks.find(b=>b.type==='B23')!.authorReview={author:'Synthetic QA author',authorRole:'Test fixture',reviewer:'Synthetic QA reviewer',reviewerRole:'Test fixture',reviewedOn:'2026-12-06'};
+ blocks.find(b=>b.type==='B24')!.sources=[{id:'synthetic',title:'Synthetic QA source',publisher:'QA fixture',url:'https://example.org/',retrievedOn:'2026-12-06',applicability:'Synthetic test only',claims:['Synthetic fixture'],reviewed:true}];
+ for(const b of blocks)store.blocks[b.id]={draft:structuredClone(b),published:structuredClone(b),version:4,publishedRevision:4,status:'published',owner:'Synthetic QA',source:'Synthetic fixture only',history:[]};
+ const page:PageComposition={id:pageId,path,template:'A12',serviceId:'end-of-lease-cleaning',title:'Synthetic rich page',description:'Synthetic rich verification',intent:'Synthetic fixture only',article:{kind:'blog',focusKeyword:'Synthetic rich',publishedOn:'2026-12-06',updatedOn:'2026-12-06'},placements:slotsFor('A12').map(s=>({slot:s.id,type:s.block,enabled:s.rule==='R',ref:blocks.find(b=>b.type===s.block)?.id||''}))};
+ store.pages[pageId]={draft:structuredClone(page),published:structuredClone(page),version:4,publishedRevision:4,status:'published',owner:'Synthetic QA',source:'Synthetic fixture only',history:[]};return{blockId,summaryId,pageId,path};
+}

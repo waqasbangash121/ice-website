@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-06T11:59:13.648Z",
+  "checks": [
+    "authenticated evidence editor",
+    "exact evidence/media API save roundtrip",
+    "stale CAS rejected",
+    "published permitted image bytes exact",
+    "held/wrong-service/held-image/stock/disabled media denied",
+    "staff private media permitted",
+    "unauthenticated evidence excluded",
+    "CRM disabled",
+    "original capture unchanged"
+  ],
+  "activeApply": false,
+  "storage": "Disposable local captured-state copies",
+  "hostedAcceptance": false
+}

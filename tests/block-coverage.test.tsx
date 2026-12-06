@@ -26,7 +26,7 @@ test("all 44 types gain private editable records without changing existing data;
   }
 });
 test("pending and shell records can save but cannot be approved or published", () => {
-  for (const type of ["B09", "B19", "B37", "G01"] as const) {
+  for (const type of ["B09", "B37", "G01"] as const) {
     const store = seedCompositions(); const content = fixture(type);
     const form = new FormData(); form.set("action", "create"); form.set("newId", content.id); form.set("content", JSON.stringify(content)); form.set("owner", "QA"); form.set("source", "Synthetic source");
     applyCompositionCommand(store, "blocks", "new", form, "QA", []);

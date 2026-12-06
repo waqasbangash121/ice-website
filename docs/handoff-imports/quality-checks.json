@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "localTests": 25,
+  "databaseAcceptanceGroups": 8,
+  "typecheck": "passed",
+  "fullLint": "passed",
+  "productionBuild": "passed",
+  "trackerRows": 261,
+  "preservedBindings": 20,
+  "preservedOriginalHolds": 72,
+  "sourceOriginalHashesUnchanged": true,
+  "privateSnapshotHashUnchanged": true,
+  "backupFileMode": "0600",
+  "activeMainRevision": 9,
+  "activeApply": false,
+  "nextTask": "H01.6",
+  "codeSha256": {
+    "src/lib/blocks/schema.ts": "319c4eff0501748d527d2402b77ddd80994d98896d4abbda3a1f1b08e60e1ab9",
+    "src/lib/blocks/commands.ts": "1d35d2927931c231175092a086dd91b708c7b9277e88bbcf099a4ca34ca4d164",
+    "src/lib/blocks/handoff-import.ts": "cc1bd7448cf4bf2d3f140262ad2997f9e846e8f8cdc93ca0fc38bd176f7fd1f2",
+    "src/lib/blocks/handoff-evidence.ts": "41796e1447883fe537b207f7dd7ea2995bcc562b06e345116b3d065fddfb8d50",
+    "src/lib/blocks/handoff-storage.ts": "fe689519393f5f10d5a1e9faec367ca091835d0a0bfd3412d54da9781c0ae8ea",
+    "scripts/build-handoff-import-evidence.py": "d216936a45997494ba493eacc25f893940af7ef644fb25b17d53d143cb4143ae",
+    "scripts/handoff-evidence.mts": "5de9a069c9c65b2ace602453294fb2b29f999df62e741356d446c4ef8552d7f7",
+    "scripts/handoff-import.mts": "27ea5b6186e905db56e1eb1c9f8ed0d938ca5722e726eae30038353875b0b2fe",
+    "tests/handoff-import.test.ts": "092196418ba48f4fb5003574abdf9586f22919fecd972550f0283b4c05107bec",
+    "tests/handoff-integration.test.ts": "654f8517fd8450985fa46b836116d1d30f2266e8bd3b83eadbb056a0954eb5f9",
+    "tests/handoff-fixtures.ts": "68c31077e81dbe927f8ba24a3d07dc6f75baad177540662e1dc31729e70bc5da",
+    "tests/handoff-storage.mts": "99be0b4bf7908482f8bfa4b84a57e7fcbc16e1299fe7b18063a3d90a8b8fe541"
+  }
+}

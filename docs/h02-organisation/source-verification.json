@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "itemId": "page-037",
+      "sourceSha256": "f74defe5e5db147609e0284e159af907016904fcd6c8bf7b0e8541c3524a429c",
+      "exactCopy": true,
+      "exactInlineSourceReceipts": true
+    },
+    {
+      "itemId": "page-051",
+      "sourceSha256": "d6d151ad1abd71dd06ffbb6399b167f4c5eca62952af6603c464cb48146fbca6",
+      "exactCopy": true,
+      "exactInlineSourceReceipts": true
+    },
+    {
+      "itemId": "page-052",
+      "sourceSha256": "6a96d24a346f7b54f1ccdfb020ebcff4e5d11d72f639ae99531170cc96a82779",
+      "exactCopy": true,
+      "exactInlineSourceReceipts": true
+    }
+  ],
+  "partnerThirdCriterionHeld": true,
+  "activeApply": false
+}

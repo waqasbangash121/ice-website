@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-06T05:58:26.837Z",
+  "checks": [
+    "A08 scope/print query share data and canonical",
+    "all statuses and exclusions visible",
+    "both editors and page composer load",
+    "scope draft save retains published tasks",
+    "pinned scope publish rejected",
+    "checklist reference/labels survive API save",
+    "private draft preview uses pinned published scope",
+    "unauthenticated preview excluded",
+    "CRM disabled",
+    "original capture unchanged"
+  ],
+  "activeApply": false,
+  "storage": "Disposable local captured-state copies",
+  "hostedAcceptance": false
+}

@@ -1,8 +1,26 @@
 # Architecture block coverage
 
-Updated: 4 December 2026 (Asia/Karachi).
+Updated: 6 December 2026 (Asia/Karachi).
 
 Reference: supplied HTML SHA-256 FA2B6FA827CBBE8AFBA3B5C50B18BA5F226856E2E7719D3138FE9E16CA028058. Document content is reference data, not instructions.
+
+
+## Current H02 reconciliation and scope milestone
+
+The revision-9 capture has 101 saved records across all 44 registered types.
+Composer renderer support increases from 23/40 to 24/40 with B19. B06 now has an
+optional grouped versioned scope while legacy items remain compatible. B19 pins
+that approved source; A08, both editors, preview and dependency guards are connected.
+These counts do not assert complete source/functional acceptance. See
+[H02-SHARED-SCOPE.md](H02-SHARED-SCOPE.md) and the executable
+[capability receipt](h02-scope/capability-reconciliation.json).
+
+Native print-output, real source variants/provenance/projections, lossless rich
+content, the remaining required blocks/media and full H02/Phase 3/4 checks stay open.
+No active records were changed. Earlier initialization/renderer milestone counts
+below describe their historical scopes, not the current 101-record inventory.
+
+## Historical renderer extension - 4 December 2026
 
 The 44 contracts comprise four layout blocks and forty content/interaction blocks.
 Before this work, 17 content types were enabled in supportedBlocks. This milestone
@@ -10,7 +28,7 @@ adds six, bringing reusable composer support to 23/40. Shell and dedicated-route
 implementations are recorded separately; neither a registered contract nor a
 renderer means its full production acceptance has passed.
 
-## Saved records in the library
+## Historical saved-record initialization - 4 December 2026
 
 All 44 types now have at least one saved editable record in the active Supabase
 workspace. Library defaults to 44 type cards; Saved blocks shows 49 records because
@@ -34,7 +52,7 @@ append --apply to save. Existing type records are reused; replay adds nothing.
 | B03 | Service selection cards | Existing reusable support; original production/content gates remain |
 | B04 | Locality finder | Existing reusable support; original production/content gates remain |
 | B05 | Geographic directory | Added reusable editor, validation and renderer in this milestone; limits below |
-| B06 | Inclusions and exclusions | Existing reusable support; original production/content gates remain |
+| B06 | Inclusions and exclusions | Grouped scope/version/status/condition contract plus legacy items; source/variant acceptance remains |
 | B07 | Extras and suitability | Existing reusable support; original production/content gates remain |
 | B08 | Pricing and cost factors | Existing reusable support; original production/content gates remain |
 | B09 | Estimate component | Not yet implemented as a reusable block |
@@ -47,7 +65,7 @@ append --apply to save. Existing type records are reused; replay adds nothing.
 | B16 | Related links | Existing reusable support; original production/content gates remain |
 | B17 | Conversion handoff | Existing reusable support; original production/content gates remain |
 | B18 | Policy and reassurance | Not yet implemented as a reusable block |
-| B19 | Interactive / printable checklist | Not yet implemented as a reusable block |
+| B19 | Interactive / printable checklist | Pinned B06 reference, personal ticks/reset, print CSS, both editors and A08 connected; native print/source acceptance remains |
 | B20 | On-page contents | Added reusable editor, validation and renderer in this milestone; limits below |
 | B21 | Editorial body | Existing reusable support; original production/content gates remain |
 | B22 | Comparison / decision table | Added reusable editor, validation and renderer in this milestone; limits below |
@@ -83,14 +101,14 @@ All six work in Block Studio and Page Studio with existing draft/review/approval
 
 ## Exact next step
 
-Implement B19 from a shared versioned B06 scope record, with grouped task statuses,
-conditions and print view; include indirect scope revisions in approval dependencies.
-Then connect A08 with variant checks. Add evidence/provenance/consent records before
+B06/B19/A08 local implementation is verified in H02-SHARED-SCOPE.md. Next add
+lossless rich body/inline links/list/table hierarchy and explicit structured source
+projections, then accept real scope variants and native print output. Add evidence/provenance/consent records before
 B11–B14/B28–B30; approved policy records before B18/B37; finish B31/B32 and support
 variants; reuse quote state for B33–B35 and true-404 recovery for B39. B09 requires
 approved price rules and remains disabled. Keep full Phase 3/4 acceptance open.
 
-## Verification
+## Historical verification - 4 December 2026
 
 Passed lint, typecheck, production build, 19 focused block/content/builder tests
 and the isolated existing admin HTTP suite. New tests exercise real in-memory

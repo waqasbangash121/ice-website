@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "itemId": "page-058",
+      "sourceSha256": "33743d1f4155886e2d07ad288fc7ebf45eb5ea3b2cf264fcd4c094e665176cee",
+      "textSha256": "95fd92f2f607d549d1771f8ac8201caa3e7eab89b170470854f1cf550a995347",
+      "characters": 9389,
+      "headings": 21,
+      "exactReconstruction": true,
+      "exactProjection": true,
+      "tamperRejected": true
+    },
+    {
+      "itemId": "page-059",
+      "sourceSha256": "740a205f53facfd223fe997823536dcba0636bf99300ad6c185776d56c4e536c",
+      "textSha256": "8ca8df80d89ec791b1790209d5bf9ff43dda4e434113005a442f249c41abfbbf",
+      "characters": 5490,
+      "headings": 11,
+      "exactReconstruction": true,
+      "exactProjection": true,
+      "tamperRejected": true
+    }
+  ],
+  "fields": 7470,
+  "originalHolds": 72,
+  "derivedHolds": 18,
+  "bindings": 20,
+  "activeApply": false,
+  "accessibilityHeld": true
+}

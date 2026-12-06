@@ -1,4 +1,4 @@
-/** Bounded, data-only editorial contracts. No HTML, Markdown or executable content. */
+/** Bounded, data-only editorial contracts. Plain sections remain data-only; the separate rich-body contract parses Markdown without HTML. */
 export interface EditorialSection { id: string; heading: string; paragraphs: string[]; list?: { ordered: boolean; items: string[] }; links?: { label: string; href: string }[] }
 export interface AuthorReview { author: string; authorRole: string; reviewer: string; reviewerRole: string; reviewedOn: string }
 export interface EditorialSource { id: string; title: string; publisher: string; url: string; retrievedOn: string; applicability: string; claims: string[]; reviewed: boolean }
@@ -11,7 +11,7 @@ const object = (value: unknown): Record<string, unknown> => {
 };
 function text(value: unknown, max: number, required = true): string {
   if (typeof value !== "string" || value.length > max || (required && !value.trim()) || /<\/?[a-z][^>]*>/i.test(value)) throw new Error(`Editorial text must be plain text, at most ${max} characters.`);
-  return value.trim();
+  return value;
 }
 function strings(value: unknown, maxItems: number, maxLength: number): string[] {
   if (!Array.isArray(value) || value.length > maxItems) throw new Error("Too many editorial items.");
@@ -61,7 +61,7 @@ export function validateArticle(value: unknown): ArticleMetadata {
   const input = object(value); if (input.kind !== "guide" && input.kind !== "blog") throw new Error("Choose guide or blog.");
   return { kind: input.kind, focusKeyword: text(input.focusKeyword, 120), publishedOn: date(input.publishedOn), updatedOn: date(input.updatedOn) };
 }
-export function editorialPublicationIssues(page: { template: string; article?: ArticleMetadata }, blocks: ({ type: string; body: string } & EditorialFields)[], family = page.template): string[] {
+export function editorialPublicationIssues(page: { template: string; article?: ArticleMetadata }, blocks: ({ type: string; body: string; richBody?: {markdown:string} } & EditorialFields)[], family = page.template): string[] {
   if (!["A10", "A12"].includes(family)) return [];
   const issues: string[] = []; const today = new Date().toISOString().slice(0, 10);
   if (!page.article || page.article.kind !== (family === "A10" ? "guide" : "blog")) issues.push("Article metadata must match its page family.");
@@ -70,6 +70,6 @@ export function editorialPublicationIssues(page: { template: string; article?: A
   if (!review?.author || !review.authorRole || !review.reviewer || !review.reviewerRole || !review.reviewedOn || review.reviewedOn > today || (page.article?.updatedOn && review.reviewedOn < page.article.updatedOn)) issues.push("A real author and reviewer must review the current article and record their experience/date.");
   const sources = blocks.find(b => b.type === "B24")?.sources;
   if (!sources?.length || sources.some(s => !s.reviewed || !s.retrievedOn || s.retrievedOn > today || !s.claims.length || (review?.reviewedOn && s.retrievedOn > review.reviewedOn))) issues.push("Verify every source, its retrieval date, applicability and supported claims before publication.");
-  if (!blocks.some(b => b.type === "B21" && (b.body.trim() || b.sections?.length))) issues.push("The article needs an editorial body.");
+  if (!blocks.some(b => b.type === "B21" && (b.body.trim() || b.sections?.length || b.richBody?.markdown.trim()))) issues.push("The article needs an editorial body.");
   return issues;
 }

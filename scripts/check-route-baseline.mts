@@ -31,8 +31,13 @@ async function main(){
  const geography:Record<string,unknown>={};for(const [table,selection]of Object.entries(cols))geography[table]=await all(table,selection,table==="ice_locality_postcodes"?["locality_id","postcode"]:table==="ice_locality_regions"?["locality_id","region_id"]:["id"]);
  const hashes={workspace:sha(workspace[0]),services:sha(services),geography:sha(geography)};
  const matches=canonical(hashes)===canonical(capture.canonical_before_hashes);
- await mkdir("docs/handoff-routes",{recursive:true});
- await writeFile("docs/handoff-routes/baseline-freshness.json",JSON.stringify({schema:1,checked_at:new Date().toISOString(),capture:"docs/handoff-inventory/capture.json",workspace_revision:workspace[0].revision,source_hashes:hashes,matches_capture:matches,requests,methods:["GET"],scope:"Workspace/main, identity-matched services and six allowlisted geography/business tables; no auth/lead/quote reads or database writes"},null,2)+"\n");
+ const scope=process.argv.includes("--h02-scope");
+ const rich=process.argv.includes("--h02-rich");
+ const validation=process.argv.includes("--h02-evidence")||rich||scope||process.argv.includes("--handoff-validation");
+ const directory=process.argv.includes("--h02-evidence")?"docs/h02-evidence":rich?"docs/h02-rich":scope?"docs/h02-scope":validation?"docs/handoff-validation":"docs/handoff-routes";
+ const receipt=validation?(process.argv.includes("--after")?"freshness-after.json":"freshness.json"):"baseline-freshness.json";
+ await mkdir(directory,{recursive:true});
+ await writeFile(`${directory}/${receipt}`,JSON.stringify({schema:1,checked_at:new Date().toISOString(),capture:"docs/handoff-inventory/capture.json",workspace_revision:workspace[0].revision,source_hashes:hashes,matches_capture:matches,requests,methods:["GET"],scope:"Workspace/main, identity-matched services and six allowlisted geography/business tables; no auth/lead/quote reads or database writes"},null,2)+"\n");
  assert.ok(matches,"Source changed since capture; refresh H00.3 before mapping.");console.log(`Capture freshness verified: main revision ${workspace[0].revision}, ${requests} GET-only requests; workspace/services/geography unchanged.`);
 }
 main().catch(e=>{console.error(e instanceof Error&&!/https?:|eyJ|sb_secret|postgres:/.test(e.message)?e.message:"Freshness check failed; private details suppressed.");process.exitCode=1;});

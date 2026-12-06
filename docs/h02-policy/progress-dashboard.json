@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "path": "/admin/progress",
+  "openTasks": 48,
+  "openPhases": 8,
+  "byPhase": {
+    "H02": 5,
+    "H03": 4,
+    "H04": 6,
+    "H05": 7,
+    "H06": 7,
+    "H07": 4,
+    "H08": 8,
+    "H09": 7
+  },
+  "browserVerified": true,
+  "policyTests": 10,
+  "cmsWrites": false
+}

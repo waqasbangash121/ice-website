@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "storage": "Disposable local captured-state copies",
+  "checks": [
+    "exact brand standard spaces/newlines saved and reloaded",
+    "brand review cleared on change",
+    "inline href canonical",
+    "exact partner criterion whitespace saved and reloaded",
+    "only two criterion controls",
+    "enquiry mailto subject preserved",
+    "private previews render both blocks"
+  ],
+  "activeApply": false,
+  "publicationEnabled": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-06T12:39:19.768Z",
+  "checks": [
+    "authenticated B31/B32 editors",
+    "exact brand copy and inline link API roundtrip",
+    "exact partner/email-subject roundtrip",
+    "third partner criterion rejected",
+    "stale CAS rejected",
+    "review metadata separate save accepted",
+    "premature publication rejected",
+    "draft/public/auth isolation",
+    "CRM disabled",
+    "original capture unchanged"
+  ],
+  "activeApply": false,
+  "storage": "Disposable local captured-state copies",
+  "hostedAcceptance": false
+}

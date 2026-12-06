@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "storage": "disposable local captured-state copies",
+  "checks": [
+    "exact copy spaces/newlines save reload",
+    "image caption save reload",
+    "previous review cleared after changes",
+    "staff private proof image loads",
+    "unsaved caption updates private preview",
+    "Awaiting review after edit"
+  ],
+  "privatePreviewFixBrowserVerified": true,
+  "activeApply": false,
+  "publicationEnabled": false
+}

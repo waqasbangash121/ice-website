@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "environment": "Disposable local synthetic workspace only",
+  "desktopViewport": [
+    1280,
+    900
+  ],
+  "mobileViewport": [
+    390,
+    844
+  ],
+  "mobileClientWidth": 375,
+  "mobileScrollWidth": 375,
+  "checks": [
+    "personal checkbox selection and clear ticks confirmed",
+    "group anchors and all four text status labels visible",
+    "desktop and mobile screenshots inspected; no horizontal overflow",
+    "Block Studio unsaved label preview and draft save confirmed",
+    "Page Studio scope selector and unsaved iframe preview confirmed",
+    "Page Studio save retains pinned scope; public tasks/label unchanged",
+    "empty B19 description remains empty during final unsaved preview",
+    "no browser console errors observed",
+    "temporary tabs closed and viewport reset"
+  ],
+  "nativePrintDialogOrPaperOutputVerified": false,
+  "activeApply": false,
+  "hostedAcceptance": false
+}

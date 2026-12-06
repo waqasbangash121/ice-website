@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-06T11:43:34.694Z",
+  "checks": [
+    "B18/B37 authenticated editors load",
+    "exact structured save roundtrips",
+    "stale CAS rejected without overwrite",
+    "private draft public exclusion",
+    "unauthenticated editor exclusion",
+    "policy approval remains gated",
+    "unpublished reassurance dependency rejected",
+    "CRM disabled",
+    "original capture unchanged"
+  ],
+  "activeApply": false,
+  "storage": "Disposable local captured-state copies",
+  "hostedAcceptance": false
+}

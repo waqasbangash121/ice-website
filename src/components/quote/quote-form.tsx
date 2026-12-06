@@ -1,5 +1,6 @@
 "use client";
 
+import {defaultQuoteForm,defaultQuoteSummary,defaultQuoteRecovery,type QuoteExperienceFields}from "@/lib/blocks/quote-experience";
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "@/components/ui/public-link";
 import type { Service } from "@/types/content";
@@ -10,9 +11,10 @@ import {
 } from "@/lib/quote/schema";
 
 type SaveStatus = "loading" | "saving" | "saved" | "error";
-type Props = { services: Service[]; serviceId?: string; location?: string; sourcePath: string };
+type Props = { services: Service[]; serviceId?: string; location?: string; sourcePath: string; copy?:QuoteExperienceFields };
 
-export function QuoteForm({ services, serviceId, location, sourcePath }: Props) {
+export function QuoteForm({ services, serviceId, location, sourcePath, copy={} }: Props) {
+  const formCopy=copy.quoteForm||defaultQuoteForm,summaryCopy=copy.quoteSummary||defaultQuoteSummary,recoveryCopy=copy.quoteRecovery||defaultQuoteRecovery;
   const entryKey = serviceId || location ? [sourcePath, serviceId || "", location || ""].join("|") : "";
   const [details, setDetails] = useState<QuoteDetails>({ ...emptyDetails, extras: [] });
   const [loaded, setLoaded] = useState(false);
@@ -144,14 +146,14 @@ export function QuoteForm({ services, serviceId, location, sourcePath }: Props) 
       <div className="notice" role="note"><strong>Quote Preview — No Enquiries Are Sent</strong><p>You can prepare and review your cleaning details. Online submission is currently disabled. For a quote, call <a href={site.phoneHref}>{site.phone}</a>.</p></div>
       <ol className="quote-progress" aria-label="Quote progress"><li aria-current={step === 1 ? "step" : undefined}>1. Your Clean</li><li aria-current={step === 2 ? "step" : undefined}>2. Review and Contact</li></ol>
       <p className="save-status" role="status" aria-live="polite">{status === "loading" ? "Loading your draft…" : status === "saving" ? "Saving cleaning details…" : status === "error" ? "Draft needs attention." : expiresAt ? "Cleaning details saved for up to 24 hours in this browser." : "Your new quote draft is ready."}</p>
-      {message && <div ref={errorBox} className="error-summary" role="alert" tabIndex={-1}><strong>{message}</strong>{Object.entries(errors).some(([, value]) => value) && <ul>{Object.entries(errors).filter(([, value]) => value).map(([key, text]) => <li key={key}><a href={"#" + key}>{text}</a></li>)}</ul>}</div>}
+      {message && <div ref={errorBox} className="error-summary" role="alert" tabIndex={-1}><h2>{recoveryCopy.errorHeading}</h2><strong>{message}</strong><p>{recoveryCopy.errorText}</p><button type="button" className="button button-secondary" disabled={busy} onClick={()=>{if(!loaded){window.location.reload();return;}setBusy(true);void persist(latest.current).catch(()=>{}).finally(()=>setBusy(false));}}>{recoveryCopy.retryLabel}</button>{Object.entries(errors).some(([, value]) => value) && <ul>{Object.entries(errors).filter(([, value]) => value).map(([key, text]) => <li key={key}><a href={"#" + key}>{text}</a></li>)}</ul>}</div>}
       {step === 1 ? <form onSubmit={continueQuote} className="quote-form">
         <fieldset disabled={!loaded || busy}>
           <legend className="sr-only">Your cleaning requirements</legend>
-          <h2>Your Cleaning Requirements</h2>
+          <h2>{formCopy.step1Heading}</h2>{formCopy.step1Introduction&&<p>{formCopy.step1Introduction}</p>}
           <div className="form-grid">
-            <label className="field full" htmlFor="serviceId">Cleaning Service <span>(required)</span><select id="serviceId" value={details.serviceId} onChange={(e) => change("serviceId", e.target.value)} {...errorProps("serviceId")}><option value="">Choose a service</option>{services.map((service) => <option key={service.id} value={service.id}>{service.name}</option>)}</select>{fieldError("serviceId")}</label>
-            <label className="field full" htmlFor="location">Suburb or Postcode <span>(required)</span><input id="location" maxLength={120} autoComplete="address-level2" value={details.location} onChange={(e) => change("location", e.target.value)} placeholder="For example, Sydney NSW 2000" {...errorProps("location")} />{fieldError("location")}<small>Enter any Australian locality. Coverage and appointment availability are confirmed separately.</small></label>
+            <label className="field full" htmlFor="serviceId">Cleaning Service <span>(required)</span><select id="serviceId" value={details.serviceId} onChange={(e) => change("serviceId", e.target.value)} {...errorProps("serviceId")}><option value="">Choose a service</option>{services.map((service) => <option key={service.id} value={service.id}>{service.name}</option>)}</select>{fieldError("serviceId")}{formCopy.serviceHelp&&<small>{formCopy.serviceHelp}</small>}</label>
+            <label className="field full" htmlFor="location">Suburb or Postcode <span>(required)</span><input id="location" maxLength={120} autoComplete="address-level2" value={details.location} onChange={(e) => change("location", e.target.value)} placeholder="For example, Sydney NSW 2000" {...errorProps("location")} />{fieldError("location")}<small>{formCopy.locationHelp}</small></label>
             <label className="field" htmlFor="property">Property Type <span>(required)</span><select id="property" value={details.property} onChange={(e) => change("property", e.target.value)} {...errorProps("property")}><option value="">Choose a property type</option><option value="house">House</option><option value="apartment">Apartment</option><option value="townhouse">Townhouse</option><option value="studio">Studio</option><option value="commercial">Commercial premises</option><option value="other">Other</option></select>{fieldError("property")}</label>
             <label className="field" htmlFor="preferredDate">Preferred Date <span>(optional)</span><input id="preferredDate" type="date" value={details.preferredDate} onChange={(e) => change("preferredDate", e.target.value)} {...errorProps("preferredDate")} />{fieldError("preferredDate")}<small>Date format follows your browser. This is a preference, not a reserved appointment.</small></label>
           </div>
@@ -163,21 +165,21 @@ export function QuoteForm({ services, serviceId, location, sourcePath }: Props) 
           </div><fieldset className="extras"><legend>Additional Requirements <span>(optional)</span></legend><p>Request assessment of these items. Selecting an item does not include it in an agreed price.</p>{extraOptions.map((extra) => <label className="check-field" key={extra.value}><input type="checkbox" checked={details.extras.includes(extra.value)} onChange={(e) => change("extras", e.target.checked ? [...details.extras, extra.value] : details.extras.filter((item) => item !== extra.value))} />{extra.label}</label>)}{fieldError("extras")}</fieldset>
           {details.extras.includes("other") && <label className="field" htmlFor="otherDescription">Other Requirements <span>(required when Other is selected)</span><textarea id="otherDescription" rows={3} maxLength={500} value={details.otherDescription} onChange={(e) => change("otherDescription", e.target.value)} {...errorProps("otherDescription")} />{fieldError("otherDescription")}</label>}</fieldset>}
           <label className="field" htmlFor="requirements">Anything Else We Should Know? <span>(optional)</span><textarea id="requirements" rows={4} maxLength={500} value={details.requirements} onChange={(e) => change("requirements", e.target.value)} {...errorProps("requirements")} />{fieldError("requirements")}<small>Maximum 500 characters. Please leave out names, contact details and sensitive information.</small></label>
-          <div className="actions"><button className="button button-primary" type="submit">{busy ? "Saving…" : "Save and Continue"}</button></div>
+          <div className="actions"><button className="button button-primary" type="submit">{busy ? "Saving…" : formCopy.continueLabel}</button></div>
         </fieldset>
-      </form> : <section className="quote-form" aria-labelledby="review-heading"><h2 id="review-heading" tabIndex={-1} ref={stepHeading}>Review and Contact Details</h2><p>Your cleaning details are saved. These proposed contact fields are for review only and are not saved or transmitted.</p>
+      </form> : <section className="quote-form" aria-labelledby="review-heading"><h2 id="review-heading" tabIndex={-1} ref={stepHeading}>{formCopy.step2Heading}</h2><p>{formCopy.step2Introduction}</p>
         <form onSubmit={(e) => e.preventDefault()}><div className="form-grid">
           <label className="field" htmlFor="firstName">First Name<input id="firstName" autoComplete="given-name" maxLength={80} value={contact.firstName} onChange={(e) => setContact({ ...contact, firstName: e.target.value })} /></label>
           <label className="field" htmlFor="lastName">Last Name<input id="lastName" autoComplete="family-name" maxLength={80} value={contact.lastName} onChange={(e) => setContact({ ...contact, lastName: e.target.value })} /></label>
-          <label className="field" htmlFor="email">Email<input id="email" type="email" autoComplete="email" maxLength={254} value={contact.email} onChange={(e) => setContact({ ...contact, email: e.target.value })} /></label>
-          <label className="field" htmlFor="phone">Contact Number<input id="phone" type="tel" autoComplete="tel" maxLength={30} value={contact.phone} onChange={(e) => setContact({ ...contact, phone: e.target.value })} /></label>
+          <label className="field" htmlFor="email">Email<input id="email" type="email" autoComplete="email" maxLength={254} value={contact.email} onChange={(e) => setContact({ ...contact, email: e.target.value })} /><small>{formCopy.emailHelp}</small></label>
+          <label className="field" htmlFor="phone">Contact Number<input id="phone" type="tel" autoComplete="tel" maxLength={30} value={contact.phone} onChange={(e) => setContact({ ...contact, phone: e.target.value })} /><small>{formCopy.phoneHelp}</small></label>
           <label className="field full" htmlFor="business">Business Name <span>(optional)</span><input id="business" autoComplete="organization" maxLength={160} value={contact.business} onChange={(e) => setContact({ ...contact, business: e.target.value })} /></label>
         </div><label className="check-field"><input type="checkbox" checked={contact.consent} onChange={(e) => setContact({ ...contact, consent: e.target.checked })} />I would like the team to contact me about this cleaning enquiry.</label><p className="field-hint">Proposed consent wording — no contact request is sent in this preview.</p>
-        <div className="actions"><button type="button" className="button button-secondary" onClick={() => { setStep(1); setErrors({}); }}>Edit Cleaning Details</button><button className="button button-primary" type="submit" disabled aria-describedby="submission-status">Send My Quote Request</button></div><p id="submission-status" className="notice">Submission is disabled. No enquiry has been sent and no booking has been made.</p></form>
+        <div className="actions"><button type="button" className="button button-secondary" onClick={() => { setStep(1); setErrors({}); }}>{summaryCopy.editLabel}</button><button className="button button-primary" type="submit" disabled aria-describedby="submission-status">{formCopy.submitLabel}</button></div><p id="submission-status" className="notice">Submission is disabled. No enquiry has been sent and no booking has been made.</p></form>
       </section>}
       <div className="draft-controls"><button type="button" className="text-button" onClick={resetDraft} disabled={busy || !loaded}>Clear Draft and Start Again</button><span>Contact fields clear on refresh. Cleaning drafts expire after 24 hours.</span></div>
     </div>
-    <aside className="quote-summary" aria-labelledby="summary-heading"><p className="eyebrow">Your Quote Draft</p><h2 id="summary-heading">The Details So Far</h2><dl>
+    <aside className="quote-summary" aria-labelledby="summary-heading"><p className="eyebrow">Your Quote Draft</p><h2 id="summary-heading">{summaryCopy.heading}</h2><button type="button" className="text-button" disabled={!loaded||busy} onClick={()=>{setStep(1);setErrors({});window.requestAnimationFrame(()=>document.getElementById("serviceId")?.focus());}}>{summaryCopy.editLabel}</button><dl>
       <div><dt>Service</dt><dd>{selected?.name || "Not selected"}</dd></div><div><dt>Location</dt><dd>{details.location || "Not entered"}</dd></div><div><dt>Property</dt><dd>{details.property ? details.property.replaceAll("-", " ") : "Not selected"}</dd></div>
       {isEndOfLease && details.bedrooms && <div><dt>Bedrooms / bathrooms</dt><dd>{details.bedrooms} / {details.bathrooms || "Not selected"}</dd></div>}
       {isEndOfLease && details.furnished && <div><dt>Furnishing</dt><dd>{details.furnished.replaceAll("-", " ")}</dd></div>}
@@ -186,6 +188,6 @@ export function QuoteForm({ services, serviceId, location, sourcePath }: Props) 
       {details.preferredDate && <div><dt>Preferred date</dt><dd>{details.preferredDate.split("-").reverse().join("/")}</dd></div>}
       {details.extras.length > 0 && <div><dt>Additional assessment</dt><dd>{details.extras.map((value) => extraOptions.find((extra) => extra.value === value)?.label).join(", ")}</dd></div>}
       {details.requirements && <div><dt>Your notes</dt><dd>{details.requirements}</dd></div>}
-    </dl><p className="coverage-note">No price has been calculated. Final scope, price and availability must be confirmed before booking.</p><a href={site.phoneHref}>Call {site.phone}</a><Link href="/services">Explore Services</Link></aside>
+    </dl><p className="coverage-note">{summaryCopy.helper}</p><a href={site.phoneHref}>Call {site.phone}</a><Link href="/services">Explore Services</Link></aside>
   </div>;
 }

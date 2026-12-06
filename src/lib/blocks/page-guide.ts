@@ -1,7 +1,7 @@
 import type { PageComposition, TemplateSlot } from "./schema";
 import type { BuilderBlock } from "./builder-model";
 export interface GuideIssue { key: string; label: string; slot?: string; blockId?: string }
-const sectionNames: Record<string, string> = { B01:"Introduction", B02:"Key facts", B03:"Service catalogue", B04:"Location finder", B06:"Service scope", B07:"Extras", B08:"Pricing guidance", B10:"Process", B15:"FAQs", B16:"Related links", B17:"Quote handoff", B21:"Text", B40:"Local context" };
+const sectionNames: Record<string, string> = { B01:"Introduction", B02:"Key facts", B03:"Service catalogue", B04:"Location finder", B06:"Service scope", B07:"Extras", B08:"Pricing guidance", B10:"Process", B15:"FAQs", B16:"Related links", B17:"Quote handoff", B19:"Printable checklist", B21:"Text", B40:"Local context" };
 export function pageGuideIssues(page: PageComposition, slots: TemplateSlot[], blocks: Record<string, BuilderBlock>, dirty: boolean, owner: string, source: string): GuideIssue[] {
   const issues: GuideIssue[] = [];
   if (dirty) issues.push({ key: "unsaved", label: "Save your latest page and block changes." });

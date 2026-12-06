@@ -1,8 +1,10 @@
+import {policyContents}from "@/lib/blocks/policy";
 import Link from "@/components/ui/public-link";
 import type { BlockContent } from "@/lib/blocks/schema";
 import { blockSectionId } from "@/lib/blocks/structured";
 export function StructuredBlock({ block, blocks, publicPaths = [], path = "" }: { block: BlockContent; blocks: BlockContent[]; publicPaths?: string[]; path?: string }) {
   if (block.type === "B27") { const current = block.links.findIndex(link => link.href === path); return <nav aria-label={block.title} className="content-pagination">{current > 0 && <Link rel="prev" href={block.links[current - 1].href}>Previous</Link>}<ol>{block.links.map((link, index) => <li key={link.href}><Link href={link.href} aria-current={link.href === path ? "page" : undefined} aria-label={link.label}>{index + 1}</Link></li>)}</ol>{current >= 0 && current < block.links.length - 1 && <Link rel="next" href={block.links[current + 1].href}>Next</Link>}</nav>; }
+  if(block.type==='B20'&&blocks.some(b=>b.policy&&policyContents(b.policy).length))return <nav aria-label={block.title}><ol>{blocks.flatMap(b=>b.policy?policyContents(b.policy):[]).map(c=><li key={c.id}><a href={`#${c.id}`}>{c.heading}</a></li>)}</ol></nav>;
   if (block.type === "B20") return <nav aria-label={block.title}><ol className="block-links">{blocks.map((section, index) => !["B01", "B20", "B17"].includes(section.type) && <li key={`${section.id}-${index}`}><a href={`#${blockSectionId(blocks, index)}`}>{section.title}</a></li>)}</ol></nav>;
   if (block.type === "B22" && block.comparison) return <div className="comparison-scroll" role="region" aria-label={block.title} tabIndex={0}><table className="comparison-table"><caption>{block.title}</caption><thead><tr><th scope="col">Criterion</th>{block.comparison.columns.map((column, i) => <th scope="col" key={i}>{column}</th>)}</tr></thead><tbody>{block.comparison.rows.map((row, i) => <tr key={i}><th scope="row">{row.label}</th>{row.cells.map((cell, n) => <td key={n}>{cell}</td>)}</tr>)}</tbody></table></div>;
   if (["B05", "B38"].includes(block.type)) {

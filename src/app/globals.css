@@ -232,3 +232,42 @@ button { font: inherit; cursor: pointer; }
 .content-pagination ol { list-style: none; padding: 0; }
 .content-pagination a { display: inline-flex; min-width: 2.75rem; min-height: 2.75rem; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: .5rem; padding: .5rem .75rem; }
 .content-pagination a[aria-current=page] { background: var(--navy); color: white; }
+
+.scope-checklist { margin-block: 1.5rem; }
+.scope-version { font-size: .9rem; color: var(--ink); }
+.scope-actions { display:flex; gap:1rem; flex-wrap:wrap; align-items:center; margin-block:1rem; }
+.scope-jump ul { display:flex; flex-wrap:wrap; gap:.75rem 1.5rem; padding-left:1.25rem; }
+.scope-conditions { border-left:4px solid var(--navy); background:var(--pale-blue); padding:1rem; margin-block:1.25rem; white-space:pre-line; }
+.scope-group { scroll-margin-top:8rem; margin-block:2rem; }
+.scope-group > ul { padding:0; list-style:none; }
+.scope-task { border-bottom:1px solid var(--line); padding:1rem 0; break-inside:avoid; }
+.scope-task > div { display:flex; align-items:flex-start; gap:.75rem; }
+.scope-task input { width:1.25rem; height:1.25rem; flex:none; margin-top:.25rem; accent-color:var(--navy); }
+.scope-task label,.scope-task p { white-space:pre-line; overflow-wrap:anywhere; }
+.scope-task label { display:block; cursor:pointer; }
+.scope-task-copy { min-width:0; }
+.scope-task-copy > p { margin:0; }
+.scope-statuses { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.6rem; }
+.scope-status { border:1px solid currentColor; border-radius:.25rem; padding:.15rem .5rem; font-size:.85rem; font-weight:700; }
+.scope-status-extra,.scope-status-assessed { background:#fff8e8; }
+.scope-status-not-included { background:#f3f3f3; }
+.scope-condition { margin-top:.6rem!important; }
+@media print {
+  .scope-actions,.scope-jump,body:has(.scope-checklist) header,body:has(.scope-checklist) footer,body:has(.scope-checklist) .mobile-actions { display:none!important; }
+  .scope-checklist,.scope-conditions,.scope-status { color:#000!important; background:#fff!important; }
+  .scope-group { break-before:auto; }
+  .scope-group h3 { break-after:avoid; }
+  .scope-task,.scope-conditions { break-inside:avoid; }
+  .scope-status { border:1px solid #000!important; }
+  .scope-task input { appearance:auto; }
+}
+
+.rich-document { overflow-wrap: anywhere; }
+.rich-document li > p { margin-block: .35rem; }
+.rich-document ol, .rich-document ul { padding-inline-start: 1.7rem; }
+.rich-table-scroll { max-width: 100%; overflow-x: auto; margin-block: 1.5rem; }
+.rich-table-scroll table { border-collapse: collapse; min-width: 100%; }
+.rich-table-scroll th, .rich-table-scroll td { border: 1px solid currentColor; padding: .6rem; text-align: start; vertical-align: top; }
+.rich-document pre { overflow-x: auto; }
+
+.policy-copy { white-space: pre-wrap; overflow-wrap: anywhere; }

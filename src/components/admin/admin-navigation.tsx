@@ -6,6 +6,8 @@ import { BuilderIcon, type BuilderIconName } from "./builder-icon";
 const links: { href: string; label: string; icon: BuilderIconName }[] = [
   { href: "/admin", label: "Overview", icon: "grid" }, { href: "/admin/pages", label: "Pages", icon: "layers" },
   { href: "/admin/blocks", label: "Block library", icon: "list" }, { href: "/admin/templates", label: "Templates", icon: "text" },
+  { href: "/admin/progress", label: "Handoff progress", icon: "check" },
+  { href: "/admin/policies", label: "Policies", icon: "text" },
   { href: "/admin/services", label: "Services", icon: "location" }, { href: "/admin/settings", label: "Settings", icon: "settings" },
   { href: "/admin/automation", label: "Automation", icon: "refresh" }, { href: "/admin/analytics", label: "Analytics", icon: "grid" },
 ];

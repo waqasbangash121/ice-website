@@ -76,3 +76,39 @@
 @media (max-width: 1000px) { .admin-block-grid { grid-template-columns: 1fr; } }
 @media (max-width: 1000px) { .admin-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .admin-editor-grid { grid-template-columns: 1fr; } }
 @media (max-width: 700px) { .admin-shell { grid-template-columns: 1fr; } .admin-sidebar { position: static; height: auto; padding: 1rem; } .admin-sidebar nav { display: flex; flex-wrap: wrap; margin-top: 1rem; } .admin-nav-label { display: none; } .admin-profile { display: flex; align-items: center; flex-wrap: wrap; padding-top: 1rem; font-size: .875rem; } .admin-profile small { flex: 1; } .admin-main { padding: 1.5rem 1rem; } .admin-service-row { display: block; } .admin-service-row > a { margin-top: 1rem; } .admin-settings { grid-template-columns: 1fr; gap: .5rem; } .admin-settings dd { margin-bottom: 1rem; } }
+
+/* Private policy source-review workspace. */
+.policy-review { --policy-line: #dce5e3; --policy-ink: #183d40; }
+.policy-review-summary { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:24px 0; }
+.policy-review-summary section { background:#fff; border:1px solid var(--policy-line); border-radius:16px; padding:22px; display:grid; gap:12px; }
+.policy-review-summary span { color:#59716f; font-size:13px; }
+.policy-review-summary strong { font-size:28px; color:var(--policy-ink); }
+.policy-review-tabs { display:flex; gap:12px; margin:24px 0; }
+.policy-review-tabs button { display:flex; flex-direction:column; gap:6px; align-items:flex-start; border:1px solid var(--policy-line); background:white; border-radius:12px; padding:16px 24px; font:inherit; cursor:pointer; }
+.policy-review-tabs button[aria-pressed=true] { background:#143e43; color:white; border-color:#143e43; }
+.policy-review-tabs button span { font-size:12px; opacity:.75; }
+.policy-review-layout { display:grid; grid-template-columns:260px minmax(0,1fr); gap:24px; align-items:start; }
+.policy-review-contents { position:sticky; top:24px; max-height:calc(100vh - 48px); overflow:auto; padding:20px; background:#edf4f1; border-radius:16px; }
+.policy-review-contents h2 { font-size:16px; margin:0 0 16px; }
+.policy-review-contents ol { list-style:none; padding:0; margin:0; display:grid; gap:12px; }
+.policy-review-contents a { color:#315754; font-size:13px; line-height:1.5; text-decoration:none; }
+.policy-review-contents a:hover { text-decoration:underline; }
+.policy-review-hold { border-top:1px solid #ccdcd6; margin-top:24px; padding-top:20px; font-size:13px; line-height:1.7; }
+.policy-review-document { background:white; border:1px solid var(--policy-line); border-radius:18px; padding:40px; min-width:0; box-shadow:0 10px 30px #163a3805; }
+.policy-review-document header { padding-bottom:24px; border-bottom:1px solid var(--policy-line); margin-bottom:28px; }
+.policy-review-document header h2 { font-size:32px; margin:16px 0 10px; color:var(--policy-ink); }
+.policy-review-document header p,.policy-review-document footer { color:#617572; font-size:13px; }
+.policy-review-badge { display:inline-block; background:#e7f2ed; color:#326452; padding:6px 10px; border-radius:20px; font-size:11px; font-weight:700; letter-spacing:.04em; }
+.policy-review-clause { scroll-margin-top:24px; }
+.policy-review-clause h3 { font-size:21px; color:var(--policy-ink); margin:28px 0 0; }
+.policy-review-clause h4 { font-size:18px; margin:24px 0 0; }
+.policy-review-clause h5 { font-size:16px; margin:20px 0 0; }
+.policy-review-copy { white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.85; font-size:15px; color:#364b4b; }
+.policy-review-document footer { border-top:1px solid var(--policy-line); margin-top:28px; padding-top:20px; line-height:1.7; }
+.policy-review-document code { overflow-wrap:anywhere; }
+.policy-review-accessibility { display:flex; justify-content:space-between; align-items:center; gap:20px; background:#fff9eb; border:1px solid #eadfbe; border-radius:16px; margin-top:24px; padding:24px; }
+.policy-review-accessibility h2 { font-size:20px; }.policy-review-accessibility p { max-width:650px; line-height:1.7; }.policy-review-accessibility>strong { font-size:13px; color:#84622e; }
+@media(max-width:1000px) { .policy-review-layout { grid-template-columns:1fr; }.policy-review-contents { position:static; max-height:260px; }.policy-review-document { padding:24px; } }
+@media(max-width:600px) { .policy-review-summary { grid-template-columns:1fr; gap:8px; }.policy-review-summary section { display:flex; align-items:center; justify-content:space-between; padding:16px; }.policy-review-summary strong { font-size:22px; }.policy-review-tabs button { padding:14px; flex:1; }.policy-review-document { padding:20px; }.policy-review-document header h2 { font-size:26px; }.policy-review-accessibility { flex-direction:column; align-items:flex-start; } }
+
+.handoff-phase-list { display:grid;gap:18px;margin-block:24px; }.handoff-phase-list header { display:flex;gap:14px;align-items:center;flex-wrap:wrap; }.handoff-phase-list header h2 { flex:1;font-size:20px;min-width:200px; }.handoff-phase-list header>strong { font-size:13px;color:#45685f; }.handoff-phase-list ul { list-style:none;padding:0;display:grid;gap:14px;line-height:1.65; }.handoff-phase-list li>span { color:#527b63;margin-right:8px; }

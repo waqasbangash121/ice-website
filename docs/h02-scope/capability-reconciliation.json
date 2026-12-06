@@ -1,0 +1,596 @@
+{
+  "schema": 1,
+  "mainRevision": 9,
+  "registeredTypes": 44,
+  "savedRecords": 101,
+  "savedTypes": 44,
+  "composerBefore": 23,
+  "composerCurrent": 24,
+  "contentContracts": 40,
+  "sourceFields": 4918,
+  "sourceHolds": 72,
+  "publicationsUnchanged": true,
+  "phaseAcceptance": "H02 remains open",
+  "rows": [
+    {
+      "id": "G01",
+      "contract": "Header and navigation",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 0,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "G02",
+      "contract": "Footer and business identity",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 0,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "G03",
+      "contract": "Mobile action area",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 0,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "G04",
+      "contract": "Breadcrumbs",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 0,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B01",
+      "contract": "Intent-led introduction",
+      "savedRecords": 21,
+      "publishedRecords": 21,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 305,
+      "sourceHolds": 4,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B02",
+      "contract": "Direct answer / key facts",
+      "savedRecords": 1,
+      "publishedRecords": 1,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 368,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B03",
+      "contract": "Service selection cards",
+      "savedRecords": 3,
+      "publishedRecords": 3,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 202,
+      "sourceHolds": 3,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B04",
+      "contract": "Locality finder",
+      "savedRecords": 2,
+      "publishedRecords": 2,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 195,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B05",
+      "contract": "Geographic directory",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 68,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B06",
+      "contract": "Inclusions and exclusions",
+      "savedRecords": 1,
+      "publishedRecords": 1,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 409,
+      "sourceHolds": 0,
+      "implementation": {
+        "editor": "src/components/admin/scope-fields.tsx (both studios)",
+        "validator": "src/lib/blocks/scope.ts + schema.ts",
+        "renderer": "scope-block.tsx / scope-checklist.tsx; legacy items retained",
+        "dependency": "service identity and published checklist pins; no in-place revision overwrite",
+        "acceptance": "grouped scope milestone; actual source population/variants remain open"
+      }
+    },
+    {
+      "id": "B07",
+      "contract": "Extras and suitability",
+      "savedRecords": 1,
+      "publishedRecords": 1,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 180,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B08",
+      "contract": "Pricing and cost factors",
+      "savedRecords": 1,
+      "publishedRecords": 1,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 341,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B09",
+      "contract": "Estimate component",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 167,
+      "sourceHolds": 17,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B10",
+      "contract": "Process and next steps",
+      "savedRecords": 2,
+      "publishedRecords": 2,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 309,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B11",
+      "contract": "Case study cards",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 140,
+      "sourceHolds": 14,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B12",
+      "contract": "Evidence gallery",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 0,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B13",
+      "contract": "Review display",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 177,
+      "sourceHolds": 3,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B14",
+      "contract": "Credentials and accountability",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 3,
+      "sourceHolds": 3,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B15",
+      "contract": "Decision FAQs",
+      "savedRecords": 1,
+      "publishedRecords": 1,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 518,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B16",
+      "contract": "Related links",
+      "savedRecords": 16,
+      "publishedRecords": 16,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 404,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B17",
+      "contract": "Conversion handoff",
+      "savedRecords": 3,
+      "publishedRecords": 3,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 216,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B18",
+      "contract": "Policy and reassurance",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 116,
+      "sourceHolds": 14,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B19",
+      "contract": "Interactive / printable checklist",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": true,
+      "sourceFields": 74,
+      "sourceHolds": 0,
+      "implementation": {
+        "editor": "src/components/admin/scope-fields.tsx approved-source selector",
+        "validator": "scope.ts + authoritative commands.ts",
+        "renderer": "scope-checklist.tsx interactive ticks and print CSS",
+        "dependency": "exact published B06 revision + service context; block/page approval stamps",
+        "acceptance": "local grouped checklist milestone; source pilot/hosted acceptance remain open"
+      }
+    },
+    {
+      "id": "B20",
+      "contract": "On-page contents",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 39,
+      "sourceHolds": 2,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B21",
+      "contract": "Editorial body",
+      "savedRecords": 3,
+      "publishedRecords": 3,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 46,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B22",
+      "contract": "Comparison / decision table",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 138,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B23",
+      "contract": "Author and review details",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 12,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B24",
+      "contract": "Sources and methodology",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 30,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B25",
+      "contract": "Filters and search",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 24,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B26",
+      "contract": "Content results",
+      "savedRecords": 15,
+      "publishedRecords": 14,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 37,
+      "sourceHolds": 9,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B27",
+      "contract": "Pagination",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 1,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B28",
+      "contract": "Job facts",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 0,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B29",
+      "contract": "Case narrative",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 0,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B30",
+      "contract": "Review provenance",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 2,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B31",
+      "contract": "Brand story and standards",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 27,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B32",
+      "contract": "Partner proposition",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 5,
+      "sourceHolds": 1,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B33",
+      "contract": "Progressive enquiry form",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 12,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B34",
+      "contract": "Editable request summary",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 3,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B35",
+      "contract": "Submission and recovery states",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 5,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B36",
+      "contract": "Support pathways",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 68,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B37",
+      "contract": "Policy document",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 9,
+      "sourceHolds": 2,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B38",
+      "contract": "HTML sitemap groups",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 13,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    },
+    {
+      "id": "B39",
+      "contract": "Not-found recovery",
+      "savedRecords": 1,
+      "publishedRecords": 0,
+      "composerBefore": false,
+      "composerCurrent": false,
+      "sourceFields": 0,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "shell/dedicated route or private registered record; composer pending"
+      }
+    },
+    {
+      "id": "B40",
+      "contract": "Relevant local / service context",
+      "savedRecords": 1,
+      "publishedRecords": 1,
+      "composerBefore": true,
+      "composerCurrent": true,
+      "sourceFields": 133,
+      "sourceHolds": 0,
+      "implementation": {
+        "acceptance": "existing partial composer"
+      }
+    }
+  ]
+}

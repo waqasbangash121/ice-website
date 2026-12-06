@@ -1,0 +1,11 @@
+import Image from "next/image";
+import type{BlockContent}from'@/lib/blocks/schema';
+import{visibleEvidence,type EvidenceContext}from'@/lib/blocks/evidence';
+export function EvidenceBlock({block,context}:{block:BlockContent;context:EvidenceContext}){
+ const entries=visibleEvidence(block.type,block.evidence,context);if(!entries.length)return null;
+ if(block.type==='B30')return <div className="review-provenance"><h3>How reviews are collected</h3><p className="policy-copy">{block.evidence!.collectionMethod}</p><h3>Moderation</h3><p className="policy-copy">{block.evidence!.moderation}</p></div>;
+ return <div className="evidence-records">{entries.map(entry=><article key={entry.id}><h3>{entry.title}</h3><p className="policy-copy">{entry.text}</p>{entry.media?.map(m=><figure key={m.src}><Image unoptimized src={m.src} alt={m.alt} width={m.width} height={m.height} sizes="(max-width: 700px) 100vw, 50vw" style={{maxWidth:"100%",height:"auto"}}/>{m.caption&&<figcaption>{m.caption}</figcaption>}</figure>)}<p><time dateTime={entry.observedOn}>{entry.observedOn}</time>{entry.rating&&<> · {entry.rating.value} / {entry.rating.scale}</>}</p>{entry.sourceUrl&&<a href={entry.sourceUrl} rel="noopener noreferrer">Original source</a>}</article>)}</div>;
+}
+
+/** Staff-only studio rendering; never used by public compositions. */
+export function PrivateEvidencePreview({block}:{block:BlockContent}){return <section className="admin-card"><h2>{block.title}</h2><p>Private evidence preview · publication checks remain open.</p>{block.evidence?.entries.map(entry=><article key={entry.id}><h3>{entry.title||'Untitled evidence'}</h3><p>{entry.held?'On hold':!entry.reviewedBy||!entry.reviewedOn?'Awaiting review':'Review recorded; publication checks still apply'}</p><p className="policy-copy">{entry.text}</p>{entry.media?.map((m,i)=><figure key={i}><p>{m.kind==='job'?'Actual-job source':m.kind==='stock'?'Stock image · not job proof':'Illustrative image · not job proof'}{m.held?' · On hold':''}</p>{m.src&&<Image unoptimized src={m.src} alt={m.alt} width={m.width} height={m.height} style={{maxWidth:'100%',height:'auto'}}/>}{m.caption&&<figcaption>{m.caption}</figcaption>}</figure>)}</article>)}</section>;}

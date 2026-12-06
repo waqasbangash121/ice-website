@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "date": "2026-12-06",
+  "storage": "disposable local fixture",
+  "widths": [
+    390,
+    743,
+    1440
+  ],
+  "checks": [
+    "authored contents click resolves original fragment",
+    "alias anchor and heading share position",
+    "nested lists and emphasis visible",
+    "table header/body semantic structure visible",
+    "no document horizontal overflow",
+    "temporary viewport reset and tab closed",
+    "Page Studio exact Markdown save/reload comparison passed",
+    "sentence destination/query and exact quote/range retained after save/reload",
+    "saved rich copy rendered in embedded preview"
+  ],
+  "activeApply": false,
+  "editorBrowserAcceptance": true,
+  "notes": "Disposable local fixture only. No active publication."
+}

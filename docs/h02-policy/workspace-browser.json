@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "path": "/admin/policies",
+  "actualLocalAdmin": true,
+  "checks": [
+    "authenticated source documents visible",
+    "sidebar Policies link",
+    "privacy/terms switch",
+    "Pricing contents anchor resolves",
+    "desktop and narrow viewport no horizontal overflow",
+    "viewport reset; user tab left open"
+  ],
+  "narrowObservedWidth": 434,
+  "cmsWrites": false,
+  "hostedAcceptance": false
+}

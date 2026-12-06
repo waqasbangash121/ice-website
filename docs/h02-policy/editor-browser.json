@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "storage": "disposable local production fixture",
+  "checks": [
+    "B37 exact paragraph whitespace/newline save reload passed",
+    "B18 exact exclusions whitespace save reload passed",
+    "B37 private preview renders policy metadata and clauses",
+    "B37 unsaved paragraph visible immediately",
+    "B18 private preview renders all qualification labels",
+    "B18 unsaved exclusions visible immediately"
+  ],
+  "observedDefect": "Block Studio policy live preview used unsupported fallback",
+  "fix": "Private PolicyBlock preview connected without enabling publication",
+  "fixBrowserRecheck": true,
+  "activeApply": false
+}

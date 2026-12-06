@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-06T11:54:30.979Z",
+  "canonicalChecks": 35,
+  "missingChecks": 240,
+  "redirectChecks": 50,
+  "anchorChecks": 215,
+  "quoteChecks": 11,
+  "mediaChecks": 14,
+  "requests": 450,
+  "groups": [
+    "33-current-routes-and-two-synthetic-contexts-canonical-metadata-noindex",
+    "all-four-aliases-single-hop-no-loop-repeated-empty-print-queries-HEAD-host-origin-fragments",
+    "240-missing-source-routes-private-imported-cycles-and-guide-blog-discovery-excluded",
+    "rendered-local-and-cross-page-fragments-and-repeated-B06-generated-contents-resolve-uniquely",
+    "canonical-collision-fails-closed-and-private-dependency-approval-rejected",
+    "11-legacy-canonical-guide-contexts-quote-save-resume-edit-CAS-stable-locality-and-entry-keys",
+    "private-page-block-disabled-draft-logo-unreferenced-media-exclusion-published-media-and-authenticated-preview"
+  ],
+  "mainRevision": 9,
+  "storage": "Disposable local captured-state copies only",
+  "fixturePermissions": "0700 directories / 0600 files",
+  "activeApply": false,
+  "geographyApply": false,
+  "hostedAcceptance": false,
+  "originalPrivateSnapshotUnchanged": true
+}

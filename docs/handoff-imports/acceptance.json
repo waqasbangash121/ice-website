@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-06T04:53:49.533Z",
+  "mainRevision": 9,
+  "evidenceHash": "6539ce55b8732de7a37a907d4a1e25d2d325993f9a937712886ac81ccea35087",
+  "sourceFields": 7118,
+  "originalHolds": 72,
+  "derivedHolds": 18,
+  "existingBindings": 20,
+  "backup": {
+    "path": ".data/backups/handoff/1796532755374-77953497-844d-4650-ad01-e0f36cd9666e.json",
+    "sha256": "df630cd19954ab12cda3ff6207f616a9c05764b48af9dbc13b230a8ba63efea6",
+    "projectionCounts": {
+      "blocks": 101,
+      "templates": 20,
+      "pages": 21,
+      "placements": 168,
+      "templateSlots": 136,
+      "history": 55
+    }
+  },
+  "checks": [
+    "fresh-main-source-dependency-backup-file-hash-and-all-projections",
+    "deterministic-real-source-dry-run-no-write-active-target-refused-cas",
+    "real-source-field-import-exact-private-public-snapshot-preserved-noop-replay",
+    "scoped-cas-rollback-exact-owned-records-unrelated-edit-retained-replay-fenced",
+    "deferred-projection-failure-rolls-back-source-and-all-projections",
+    "concurrent-adapter-private-cycles-single-commit-publication-and-anonymous-exclusion",
+    "new-records-scoped-rollback-source-projection-equality-and-replay-tombstone",
+    "main-revision-9-services-geography-drafts-and-snapshots-unchanged"
+  ],
+  "activeApply": false,
+  "geographyApply": false,
+  "isolatedWorkspacesRemoved": 2
+}
