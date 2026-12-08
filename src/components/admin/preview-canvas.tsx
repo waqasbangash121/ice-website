@@ -8,7 +8,7 @@ import type { Service } from "@/types/content";
 import { useEffect, useState } from "react";
 import { SiteShell } from "@/components/layout/site-shell";
 import { ComposedServicePage } from "@/components/content/block-renderer";
-import { knownLinks, supportsBlock, validateBlock, type BlockContent, type PageComposition } from "@/lib/blocks/schema";
+import { knownLinks, supportsDraftBlock, validateBlock, type BlockContent, type PageComposition } from "@/lib/blocks/schema";
 import { slotKey, type BuilderBlock, type BuilderCommand } from "@/lib/blocks/builder-model";
 
 export function PreviewCanvas({ scopeSources = {}, initialPage, blocks, embedded, destinations = knownLinks, records = [], services = [], articles = [], family, siteSettings, locationLabel }: { scopeSources?: ScopeSources; locationLabel?: string; siteSettings?: SiteSettings; articles?: ArticleCard[]; family?: string; services?: Service[]; initialPage: PageComposition; blocks: BlockContent[]; embedded: boolean; destinations?: string[]; records?: BuilderBlock[] }) {
@@ -27,7 +27,7 @@ export function PreviewCanvas({ scopeSources = {}, initialPage, blocks, embedded
         const slotId = placement?.slot || placement?.type;
         if (!placement || typeof placement.type !== "string" || typeof placement.ref !== "string" || typeof placement.enabled !== "boolean" || seen.has(slotId)) return false;
         seen.add(slotId);
-        return initialPage.placements.some((slot) => (slot.slot || slot.type) === slotId && slot.type === placement.type) && (!placement.enabled || (supportsBlock(placement.type) && blocks.some((block) => block.id === placement.ref && block.type === placement.type)));
+        return initialPage.placements.some((slot) => (slot.slot || slot.type) === slotId && slot.type === placement.type) && (!placement.enabled || (supportsDraftBlock(placement.type) && blocks.some((block) => block.id === placement.ref && block.type === placement.type)));
       });
       let article = initialPage.article;
       try { if (candidate.article) article = validateArticle(candidate.article); } catch { /* Keep last valid metadata while a field is incomplete. */ }
@@ -38,7 +38,7 @@ export function PreviewCanvas({ scopeSources = {}, initialPage, blocks, embedded
           const candidate = event.data.blocks.find((block: BlockContent) => block?.id === original.id && block?.type === original.type);
           if (!candidate) return original;
           try {
-            return validateBlock({ ...candidate, title: candidate.title || "Untitled section", body: candidate.body || (["B10", "B15", "B16", "B19"].includes(original.type) ? "" : "Add your content…"), items: Array.isArray(candidate.items) ? candidate.items.map((item: { title: string; text: string }) => ({ title: item?.title || "New item", text: item?.text || "Add details…" })) : [] }, original, [...destinations, ...original.links.map((link) => link.href)]);
+            return validateBlock({ ...candidate, title: candidate.title || "Untitled section" }, original, [...destinations, ...original.links.map((link) => link.href)], true);
           } catch { return original; }
         }));
       }

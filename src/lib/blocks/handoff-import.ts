@@ -11,14 +11,16 @@ export interface ImportOperation {
   content: Record<string, unknown>; source: SourceReceipt;
   compositionServiceId?: string;
   itemId: string;
-  projections: { pointer: string; fieldId: string; transform?: {kind:"legal-source-v1"} | {kind:"markdown-v1";headingOffset:0|1|2} | {kind:"scope-status-v1"} | {kind:"inline-link-v1";field:string;start:number;anchorFieldId:string;hrefFieldId:string} }[];
+  scopeSourceBlock?: "B19";
+  projections: { pointer: string; fieldId: string; transform?: {kind:"legal-source-v1"} | {kind:"markdown-v1";headingOffset:0|1|2} | {kind:"scope-status-v1"} | {kind:"source-href-v1";index:number} | {kind:"source-inline-v1";field:string;start:number;end:number;hrefFieldId:string;index:number} | {kind:"inline-link-v1";field:string;start:number;anchorFieldId:string;hrefFieldId:string} }[];
 }
 export interface HandoffImport {
   schema: 1; key: string; sourceVersion: string; baseline: string;
   evidenceHash: string;
   operations: ImportOperation[];
+  futureTargets?: {itemId:string;path:string}[];
 }
-export interface ImportReceipt { digest: string; sourceVersion: string; baseline: string; evidenceHash: string; projections: ImportOperation["projections"][]; sources: SourceReceipt[]; outputs: { kind: RecordKind; id: string; hash: string; beforeHash: string | null }[] }
+export interface ImportReceipt { digest: string; sourceVersion: string; baseline: string; evidenceHash: string; futureTargets?:{itemId:string;path:string}[]; projections: ImportOperation["projections"][]; sources: SourceReceipt[]; outputs: { kind: RecordKind; id: string; hash: string; beforeHash: string | null }[] }
 export type ImportServices = { draft: { id: string; slug?: string }; published?: { id: string; slug?: string } }[];
 type Services = ImportServices;
 function stable(value: unknown): unknown {
@@ -58,8 +60,15 @@ export function planHandoffImport(store: CompositionStore, batch: HandoffImport,
   const digest = importHash(batch);
   if (store.handoffRollbacks?.[batch.key]) fail("This import was rolled back; use a newly reviewed import identity.");
   if (evidence.schema !== 1 || batch.evidenceHash !== importHash(evidence) || new Set(evidence.fields.map(f => f.id)).size !== evidence.fields.length || new Set(evidence.holds.map(h => h.id)).size !== evidence.holds.length) fail("Source policy changed or contains duplicate identities.");
+  if(batch.futureTargets!==undefined){if(!Array.isArray(batch.futureTargets)||batch.futureTargets.length>300)fail('Bound private future targets to source inventory.');const seen=new Set<string>();for(const target of batch.futureTargets){const key=target&&canonicalPath(target.path);if(!key||key!==canonicalPath(evidence.routes[target.itemId]||'')||seen.has(key))fail('Future target must identify its unique original source route.');seen.add(key!);}}
   for (const op of batch.operations) {
     if (!["pages", "blocks", "templates"].includes(op.kind) || !op.source || !Array.isArray(op.projections)) fail("Invalid import operation.");
+    if(op.kind==='blocks'&&op.content.scope&&/^page-\d{3}$/.test(op.itemId)){
+      const scope=op.content.scope as {serviceId?:unknown};const route=canonicalPath(evidence.routes[op.itemId]||'')?.replace(/\/checklist\/$/,'/');
+      const service=services.find(s=>s.draft.id===scope.serviceId);const slug=service?.published?.slug||service?.draft.slug||service?.draft.id;
+      const canonicalService=slug?canonicalPath('/services/'+slug):null;
+      if(!route||!canonicalService||!route.endsWith('/'+canonicalService.split('/').filter(Boolean).at(-1)+'/'))fail('Source scope must match the existing service identity of its source route.');
+    }
     const source = op.source, bytes = sources.get(source.path);
     if (!bytes || !/^[a-f0-9]{64}$/.test(source.sha256) || createHash("sha256").update(bytes).digest("hex") !== source.sha256 || !Number.isInteger(source.start) || !Number.isInteger(source.end) || source.start < 0 || source.end <= source.start || source.end > bytes.length) fail("Exact source receipt mismatch.");
   }
@@ -99,7 +108,7 @@ export function planHandoffImport(store: CompositionStore, batch: HandoffImport,
     form.set("content", JSON.stringify(commandContent));
     // Source text remains untouched. Only typed destinations explicitly supplied by the batch
     // are admitted privately; workflow calls never receive these extra private destinations.
-    const plannedPaths = batch.operations.filter(o => o.kind === "pages").map(o => String(o.content.path));
+    const plannedPaths = [...batch.operations.filter(o => o.kind === "pages").map(o => String(o.content.path)),...(batch.futureTargets||[]).map(t=>t.path)];
     const servicePaths = services.filter(s => s.published).map(s => `/services/${s.published!.slug || s.published!.id}`);
     const allowed = [...publicLinks(next, servicePaths), ...plannedPaths];
     const canonicalLinks = allowed.map(p => canonicalPath(p)).filter((p): p is string => !!p);
@@ -116,7 +125,7 @@ export function planHandoffImport(store: CompositionStore, batch: HandoffImport,
     for (const [field, value] of Object.entries(commandContent)) if (importHash((output.draft as unknown as Record<string, unknown>)[field]) !== importHash(value)) fail(`Lossy import field: ${field}.`);
     diff.push({ kind: op.kind, id: op.id, before: beforeHash, after: diffHash(output) });
   }
-  const receipt: ImportReceipt = { digest, sourceVersion: batch.sourceVersion, baseline: batch.baseline, evidenceHash: batch.evidenceHash, projections: batch.operations.map(o => o.projections), sources: batch.operations.map(o => o.source), outputs: diff.map(o => ({ kind: o.kind, id: o.id, hash: importHash(next[o.kind][o.id]), beforeHash: store[o.kind][o.id] ? importHash(store[o.kind][o.id]) : null })) };
+  const receipt: ImportReceipt = { digest, sourceVersion: batch.sourceVersion, baseline: batch.baseline, evidenceHash: batch.evidenceHash,...(batch.futureTargets?{futureTargets:structuredClone(batch.futureTargets)}:{}), projections: batch.operations.map(o => o.projections), sources: batch.operations.map(o => o.source), outputs: diff.map(o => ({ kind: o.kind, id: o.id, hash: importHash(next[o.kind][o.id]), beforeHash: store[o.kind][o.id] ? importHash(store[o.kind][o.id]) : null })) };
   next.handoffImports = { ...next.handoffImports, [batch.key]: receipt };
   return { replayed: false, digest, diff, next };
 }

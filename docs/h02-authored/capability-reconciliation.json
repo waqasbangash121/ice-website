@@ -1,0 +1,321 @@
+{
+  "schema": 1,
+  "capturedMainRevision": 9,
+  "freshBackendAcceptance": false,
+  "capturedRecords": 101,
+  "registeredTypes": 44,
+  "publicComposer": 24,
+  "privateAuthoring": 36,
+  "rows": [
+    {
+      "id": "G01",
+      "publicComposer": false,
+      "privateAuthoring": false,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "G02",
+      "publicComposer": false,
+      "privateAuthoring": false,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "G03",
+      "publicComposer": false,
+      "privateAuthoring": false,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "G04",
+      "publicComposer": false,
+      "privateAuthoring": false,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B01",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 21,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B02",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B03",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 3,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B04",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 2,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B05",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B06",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B07",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B08",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B09",
+      "publicComposer": false,
+      "privateAuthoring": false,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B10",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 2,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B11",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B12",
+      "publicComposer": false,
+      "privateAuthoring": false,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B13",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B14",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B15",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B16",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 16,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B17",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 3,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B18",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B19",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B20",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B21",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 3,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B22",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B23",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B24",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B25",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B26",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 15,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B27",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B28",
+      "publicComposer": false,
+      "privateAuthoring": false,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B29",
+      "publicComposer": false,
+      "privateAuthoring": false,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B30",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B31",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B32",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B33",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B34",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B35",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B36",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B37",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B38",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B39",
+      "publicComposer": false,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    },
+    {
+      "id": "B40",
+      "publicComposer": true,
+      "privateAuthoring": true,
+      "capturedRecords": 1,
+      "acceptance": "Source/browser/publication gates remain separate"
+    }
+  ],
+  "activeApply": false,
+  "H02Accepted": false
+}

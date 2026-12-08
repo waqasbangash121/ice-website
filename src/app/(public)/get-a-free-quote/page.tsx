@@ -1,4 +1,7 @@
 import { publicQuoteSourcePaths } from "@/lib/quote/source-paths";
+import { ComposedServicePage } from "@/components/content/block-renderer";
+import { getPublishedPageByPath } from "@/lib/blocks/public";
+import { quoteCompositionCopy } from "@/lib/blocks/quote-composition";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
@@ -13,11 +16,18 @@ export const metadata: Metadata = {
 };
 async function QuoteJourney({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const params = await searchParams; const services = await getServices();
+  const composition = await getPublishedPageByPath("/get-a-free-quote");
+  const selectedCopy = composition ? quoteCompositionCopy(composition.page, composition.blocks) : {};
+  // Submission states are retained privately while delivery is disabled. Exclude
+  // them from client props too, rather than only hiding their visible rendering.
+  const copy = { quoteForm: selectedCopy.quoteForm, quoteSummary: selectedCopy.quoteSummary };
   const serviceId = typeof params.service === "string" && services.some((item) => item.id === params.service) ? params.service : undefined;
   const location = params.area === sydneyLabel ? sydneyLabel : undefined;
   const sourcePath = typeof params.from === "string" && (await publicQuoteSourcePaths()).has(params.from) ? params.from : "/get-a-free-quote";
-  return <QuoteForm services={services} key={`${serviceId}-${location}-${sourcePath}`} serviceId={serviceId} location={location} sourcePath={sourcePath} />;
+  const journey = <QuoteForm copy={copy} services={services} key={`${serviceId}-${location}-${sourcePath}`} serviceId={serviceId} location={location} sourcePath={sourcePath} />;
+  if (composition && composition.blocks.some(block => block.type === "B33")) return <ComposedServicePage {...composition} quoteJourney={journey}/>;
+  return <><Container><Breadcrumbs items={[{ label: "Get a Free Quote" }]} /><PageIntro eyebrow="Your Space. Your Requirements." title="Let’s Plan Your Clean"><p>Choose your service, describe your property and review the details. Your final scope and quote are confirmed with the team.</p></PageIntro></Container><Section className="tinted">{journey}</Section></>;
 }
 export default function QuotePage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  return <><Container><Breadcrumbs items={[{ label: "Get a Free Quote" }]} /><PageIntro eyebrow="Your Space. Your Requirements." title="Let’s Plan Your Clean"><p>Choose your service, describe your property and review the details. Your final scope and quote are confirmed with the team.</p></PageIntro></Container><Section className="tinted"><Suspense fallback={<p role="status">Loading your quote journey…</p>}><QuoteJourney searchParams={searchParams} /></Suspense><noscript><p>This quote preview needs JavaScript. Please call <a href="tel:1800934009">1800 934 009</a> to discuss your clean.</p></noscript></Section></>;
+  return <><Suspense fallback={<p role="status">Loading your quote journey…</p>}><QuoteJourney searchParams={searchParams} /></Suspense><noscript><p>This quote preview needs JavaScript. Please call <a href="tel:1800934009">1800 934 009</a> to discuss your clean.</p></noscript></>;
 }

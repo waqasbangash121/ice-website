@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "reviewDate": "2026-12-08",
+  "scope": "Documentation/receipt reconciliation only; no new application test execution",
+  "newCompletedTasks": [
+    "H02 evidence/credential visibility contract",
+    "H02 exact fields/link/contents contract support",
+    "H07 all 200 blog sources parsed",
+    "H08 local true-404/published-only search"
+  ],
+  "phases": [
+    {
+      "id": "H00",
+      "done": 5,
+      "open": 0
+    },
+    {
+      "id": "H01",
+      "done": 6,
+      "open": 0
+    },
+    {
+      "id": "H02",
+      "done": 30,
+      "open": 5
+    },
+    {
+      "id": "H03",
+      "done": 0,
+      "open": 4
+    },
+    {
+      "id": "H04",
+      "done": 0,
+      "open": 6
+    },
+    {
+      "id": "H05",
+      "done": 0,
+      "open": 7
+    },
+    {
+      "id": "H06",
+      "done": 0,
+      "open": 7
+    },
+    {
+      "id": "H07",
+      "done": 1,
+      "open": 3
+    },
+    {
+      "id": "H08",
+      "done": 1,
+      "open": 7
+    },
+    {
+      "id": "H09",
+      "done": 0,
+      "open": 7
+    }
+  ],
+  "H02Accepted": false,
+  "latestBuildAccepted": false,
+  "activeApply": false
+}

@@ -28,7 +28,7 @@ export function validRichHref(href:string,paths:string[]){
 }
 export function richHref(href:string){const target=internalRichTarget(href);try{validRichHref(href,target?.path?[target.path]:[]);}catch{return "#";}if(target?.path&&href.startsWith('https:')){const u=new URL(href);return canonicalOrigin+publicHref(u.pathname+u.search+u.hash);}return publicHref(href);}
 export function richTextValue(input:unknown,field:string):string{
- if(!/^\/(body|brandStory\/(paragraphs\/\d+|standards\/\d+\/(title|text))|partner\/(proposition|criteria\/\d+|nextSteps)|items\/\d+\/(title|text)|sections\/\d+\/(heading|paragraphs\/\d+|list\/items\/\d+))$/.test(field))throw new Error('Choose a supported text field for sentence links.');
+ if(!/^\/(body|authored\/groups\/\d+\/(title|introduction|items\/\d+\/(title|text|helper))|brandStory\/(paragraphs\/\d+|standards\/\d+\/(title|text))|partner\/(proposition|criteria\/\d+|nextSteps)|items\/\d+\/(title|text)|sections\/\d+\/(heading|paragraphs\/\d+|list\/items\/\d+))$/.test(field))throw new Error('Choose a supported text field for sentence links.');
  let value:unknown=input;for(const key of field.slice(1).split('/'))value=value&&typeof value==='object'&&Object.hasOwn(value,key)?(value as Record<string,unknown>)[key]:undefined;
  if(typeof value!=='string')throw new Error('Sentence link field must contain text.');return value;
 }
@@ -53,7 +53,7 @@ export function validateRichFields(type:string,input:Record<string,unknown>,path
  }
  return result;
 }
-export function richDestinations(block:RichFields):string[]{const links=(block.inlineLinks||[]).map(l=>l.href);if(block.richBody?.markdown)walkMarkdown(parseMarkdown(block.richBody.markdown),n=>{if(n.type==='link'||n.type==='definition')links.push(n.url);});return links;}
+export function richDestinations(block:RichFields & {authored?:{groups:{items:{links:{href:string}[]}[]}[]}}):string[]{const links=[...(block.inlineLinks||[]).map(l=>l.href),...(block.authored?.groups||[]).flatMap(g=>g.items.flatMap(i=>i.links.map(l=>l.href)))];if(block.richBody?.markdown)walkMarkdown(parseMarkdown(block.richBody.markdown),n=>{if(n.type==='link'||n.type==='definition')links.push(n.url);});return links;}
 
 /** Preserve authored contents fragments only when their label uniquely names a heading. */
 export function markdownHeadingAliases(tree:Root){const headings=markdownHeadings(tree),used=new Set(headings.values()),result=new Map<string,string[]>();walkMarkdown(tree,n=>{if(n.type!=='link'||!n.url.startsWith('#'))return;const fragment=decodeURIComponent(n.url.slice(1));if(used.has(fragment))return;const matches=[...headings].filter(([heading])=>markdownText(heading)===markdownText(n));if(matches.length!==1||!/^[_\p{L}\p{N}-]+$/u.test(fragment))return;const id=matches[0][1];result.set(id,[...(result.get(id)||[]),fragment]);used.add(fragment);});return result;}

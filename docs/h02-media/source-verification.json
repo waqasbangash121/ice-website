@@ -1,0 +1,3985 @@
+{
+  "schema": 1,
+  "sourceSha256": "8319a12eb2782a53fb87e7934a8d2747f34244d1f58b4b03a0db5c58d191fe75",
+  "rows": 143,
+  "uniqueWebp": 43,
+  "checks": [
+    {
+      "rowId": "image-087",
+      "itemId": "page-037",
+      "original": {
+        "Page number": "037",
+        "Page": "Instant Cleaning Experts Australia",
+        "URL path": "/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-team-studio-kitchenette.webp",
+        "Web-optimised file": "end-of-lease-cleaning-team-studio-kitchenette.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-222254697-ios-jr4gx0-scaled.webp",
+        "Alt text": "Two cleaners cleaning cupboards and a kitchenette in an empty studio",
+        "Title": "End of Lease Cleaning Team at Work",
+        "Notes": "Hero also used on Instant Cleaning Experts Blog. Replace with a distinct photo when you have one."
+      },
+      "measured": {
+        "sha256": "85c48a76549266eda4ba1117b687471a9fa0898406389061c2267cc633da8818",
+        "width": 1920,
+        "height": 1440,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-088",
+      "itemId": "page-037",
+      "original": {
+        "Page number": "037",
+        "Page": "Instant Cleaning Experts Australia",
+        "URL path": "/",
+        "Slot": "section: before and after",
+        "New file name": "apartment-kitchen-cleaning-before-and-after.jpg",
+        "Web-optimised file": "apartment-kitchen-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.49.52-PM.jpeg",
+        "Alt text": "Before and after: cluttered, dirty apartment kitchen cleared and cleaned",
+        "Title": "Apartment Kitchen Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "313cc2e0b5985aa500dc258913abd34e272d84eab901ad803ee232ebe85dedc8",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-089",
+      "itemId": "page-037",
+      "original": {
+        "Page number": "037",
+        "Page": "Instant Cleaning Experts Australia",
+        "URL path": "/",
+        "Slot": "section: how it works",
+        "New file name": "end-of-lease-cleaning-quote-on-phone.webp",
+        "Web-optimised file": "end-of-lease-cleaning-quote-on-phone.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/step-1.webp",
+        "Alt text": "Person filling in the Instant Cleaning Experts end of lease quote form on a phone",
+        "Title": "Get an End of Lease Quote",
+        "Notes": "Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "4458f1dd12bfa8f5f6b69a3268945aced722f146409d6ca006a851c39a54783d",
+        "width": 1448,
+        "height": 1086,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-090",
+      "itemId": "page-037",
+      "original": {
+        "Page number": "037",
+        "Page": "Instant Cleaning Experts Australia",
+        "URL path": "/",
+        "Slot": "section: reviews",
+        "New file name": "customer-review-end-of-lease-cleaning-haymarket-nsw.jpg",
+        "Web-optimised file": "customer-review-end-of-lease-cleaning-haymarket-nsw.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/10/Customer-Review-4.jpeg",
+        "Alt text": "Five-star review from Jaein L. for an end of lease clean in Haymarket, NSW",
+        "Title": "Customer Review: End of Lease Clean, Haymarket",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "9d1732d1326912ec09ede0c7a6c3873c5f7306b43a651cf7934216209497fafc",
+        "width": 1284,
+        "height": 700,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-091",
+      "itemId": "page-037",
+      "original": {
+        "Page number": "037",
+        "Page": "Instant Cleaning Experts Australia",
+        "URL path": "/",
+        "Slot": "section: reviews",
+        "New file name": "customer-review-bond-cleaning-auburn-nsw.jpg",
+        "Web-optimised file": "customer-review-bond-cleaning-auburn-nsw.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/10/Customer-review-2.jpeg",
+        "Alt text": "Five-star review from Joseph for a four-bedroom bond clean in Auburn, NSW",
+        "Title": "Customer Review: Bond Clean, Auburn",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "ec79ed4d11fbfb07de21b9337558ad2149a6c29baf6fd157813eda6afdfaa047",
+        "width": 1284,
+        "height": 699,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-001",
+      "itemId": "page-001",
+      "original": {
+        "Page number": "001",
+        "Page": "End-of-Lease Cleaning",
+        "URL path": "/services/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "apartment-living-area-after-end-of-lease-clean.jpg",
+        "Web-optimised file": "apartment-living-area-after-end-of-lease-clean.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/11/20260821_011105277_iOS-scaled-e1793185974652.jpg",
+        "Alt text": "Empty sunlit apartment living area with a tiled floor after an end of lease clean",
+        "Title": "Apartment After End of Lease Clean",
+        "Notes": "Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "8bbffcd8f3dc987bd35079f89b701ddb59dd87254ddcaaf0648c5dfd59278721",
+        "width": 1340,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-002",
+      "itemId": "page-001",
+      "original": {
+        "Page number": "001",
+        "Page": "End-of-Lease Cleaning",
+        "URL path": "/services/end-of-lease-cleaning/",
+        "Slot": "section: what we clean (kitchen)",
+        "New file name": "cleaner-vacuuming-kitchen-cupboards-backpack-vacuum.webp",
+        "Web-optimised file": "cleaner-vacuuming-kitchen-cupboards-backpack-vacuum.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-222241381-ios-yadadc-scaled.webp",
+        "Alt text": "Cleaner using a backpack vacuum on kitchen cupboards next to a fridge",
+        "Title": "Cleaning Kitchen Cupboards",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "b92eb64395807c347a59806cc9875622bcf33f6467ba4cc45495ad43c64337d2",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-003",
+      "itemId": "page-001",
+      "original": {
+        "Page number": "001",
+        "Page": "End-of-Lease Cleaning",
+        "URL path": "/services/end-of-lease-cleaning/",
+        "Slot": "section: before and after",
+        "New file name": "end-of-lease-cleaning-living-area-before-and-after.jpg",
+        "Web-optimised file": "end-of-lease-cleaning-living-area-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.50.45-PM.jpeg",
+        "Alt text": "Before and after: rubbish removed from an apartment living area and the floor cleaned",
+        "Title": "Living Area Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "417ed4ca385f599740d1b4b2962d5a365f2311c5e272a56b2079f5fe8fe6c5a0",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-004",
+      "itemId": "page-001",
+      "original": {
+        "Page number": "001",
+        "Page": "End-of-Lease Cleaning",
+        "URL path": "/services/end-of-lease-cleaning/",
+        "Slot": "section: carpet add-on",
+        "New file name": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Web-optimised file": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260809-020841178-ios-0eyq12-scaled.webp",
+        "Alt text": "Carpet cleaning wand on dark bedroom carpet under plantation shutters during an end of lease clean",
+        "Title": "Carpet Steam Clean at Move Out",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "6d3a44fc22652b8199faeae6a2f5b5c160be395cbd1378353fae5cecc45dbc42",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-005",
+      "itemId": "page-001",
+      "original": {
+        "Page number": "001",
+        "Page": "End-of-Lease Cleaning",
+        "URL path": "/services/end-of-lease-cleaning/",
+        "Slot": "section: reviews",
+        "New file name": "customer-review-bond-cleaning-auburn-nsw.jpg",
+        "Web-optimised file": "customer-review-bond-cleaning-auburn-nsw.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/10/Customer-review-2.jpeg",
+        "Alt text": "Five-star review from Joseph for a four-bedroom bond clean in Auburn, NSW",
+        "Title": "Customer Review: Bond Clean, Auburn",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "ec79ed4d11fbfb07de21b9337558ad2149a6c29baf6fd157813eda6afdfaa047",
+        "width": 1284,
+        "height": 699,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-006",
+      "itemId": "page-002",
+      "original": {
+        "Page number": "002",
+        "Page": "House Cleaning",
+        "URL path": "/services/house-cleaning/",
+        "Slot": "hero",
+        "New file name": "living-room-after-house-cleaning.jpg",
+        "Web-optimised file": "living-room-after-house-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.56-AM.jpeg",
+        "Alt text": "Tidy living room with two couches, a coffee table and TV after a house clean",
+        "Title": "Living Room After House Cleaning",
+        "Notes": "Hero also used on End-of-Lease Cleaning for a Furnished Rental. Replace with a distinct photo when you have one."
+      },
+      "measured": {
+        "sha256": "209356e9302908e540eb6eb5caec68cd58fbb15f19ea2f40334d142f87abc723",
+        "width": 1328,
+        "height": 1184,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-007",
+      "itemId": "page-002",
+      "original": {
+        "Page number": "002",
+        "Page": "House Cleaning",
+        "URL path": "/services/house-cleaning/",
+        "Slot": "section: bedrooms",
+        "New file name": "bedroom-after-cleaning-polished-timber-floor.jpg",
+        "Web-optimised file": "bedroom-after-cleaning-polished-timber-floor.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.57-AM.jpeg",
+        "Alt text": "Made bed and polished timber floor in a clean bedroom",
+        "Title": "Bedroom After Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "2dd066dd1895ed33485b44158ca29b61a3f02af98e21d42f5b901e119e06a048",
+        "width": 512,
+        "height": 456,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-008",
+      "itemId": "page-002",
+      "original": {
+        "Page number": "002",
+        "Page": "House Cleaning",
+        "URL path": "/services/house-cleaning/",
+        "Slot": "section: kitchens",
+        "New file name": "cleaner-wiping-ceramic-cooktop.webp",
+        "Web-optimised file": "cleaner-wiping-ceramic-cooktop.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/step-02.webp",
+        "Alt text": "Cleaner in blue gloves wiping a black ceramic cooktop",
+        "Title": "Cooktop Cleaning",
+        "Notes": "Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "ec6d544129ccc1199cf7fc382b354bc5050c135e1aae1f58f38b786e5d84a271",
+        "width": 1448,
+        "height": 1086,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-009",
+      "itemId": "page-002",
+      "original": {
+        "Page number": "002",
+        "Page": "House Cleaning",
+        "URL path": "/services/house-cleaning/",
+        "Slot": "section: bathrooms",
+        "New file name": "bathroom-after-cleaning-freestanding-bath.jpg",
+        "Web-optimised file": "bathroom-after-cleaning-freestanding-bath.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.56-AM-1.jpeg",
+        "Alt text": "Clean bathroom with a freestanding bath, double vanity and black marble-look tiles",
+        "Title": "Bathroom After Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "e492e34680f7eaa1f313a9d1d1369ce49ea96c7fe5889a40a3b01021d43161b9",
+        "width": 512,
+        "height": 456,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-010",
+      "itemId": "page-003",
+      "original": {
+        "Page number": "003",
+        "Page": "Carpet Cleaning",
+        "URL path": "/services/carpet-cleaning/",
+        "Slot": "hero",
+        "New file name": "carpet-steam-cleaning-clean-stripes.png",
+        "Web-optimised file": "carpet-steam-cleaning-clean-stripes.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/2.png",
+        "Alt text": "Carpet cleaning wand leaving clean stripes across a dirty light grey carpet",
+        "Title": "Carpet Steam Cleaning in Progress",
+        "Notes": "Hero also used on Carpet Cleaning in Sydney. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "9ea4e46378d03c4d394819efa897f20169e94efb1dab034a028775e7d7140756",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-011",
+      "itemId": "page-003",
+      "original": {
+        "Page number": "003",
+        "Page": "Carpet Cleaning",
+        "URL path": "/services/carpet-cleaning/",
+        "Slot": "section: end of lease carpet clean",
+        "New file name": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Web-optimised file": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260809-020841178-ios-0eyq12-scaled.webp",
+        "Alt text": "Carpet cleaning wand on dark bedroom carpet under plantation shutters during an end of lease clean",
+        "Title": "Carpet Steam Clean at Move Out",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "6d3a44fc22652b8199faeae6a2f5b5c160be395cbd1378353fae5cecc45dbc42",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-012",
+      "itemId": "page-003",
+      "original": {
+        "Page number": "003",
+        "Page": "Carpet Cleaning",
+        "URL path": "/services/carpet-cleaning/",
+        "Slot": "section: extraction method",
+        "New file name": "carpet-steam-cleaning-wand-extraction.jpg",
+        "Web-optimised file": "carpet-steam-cleaning-wand-extraction.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2023/10/IMG-20231030-WA0030-2.jpg",
+        "Alt text": "Carpet cleaning wand pulling dirt out of grey carpet with a portable extraction machine behind it",
+        "Title": "Carpet Steam Cleaning Extraction",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "ef5c15c5f192e2337208f63283623891ab23275d23fc2300b73a09b8c0330a28",
+        "width": 400,
+        "height": 300,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-013",
+      "itemId": "page-004",
+      "original": {
+        "Page number": "004",
+        "Page": "Upholstery Cleaning",
+        "URL path": "/services/upholstery-cleaning/",
+        "Slot": "hero",
+        "New file name": "upholstery-cleaning-fabric-couch-before-and-after.png",
+        "Web-optimised file": "upholstery-cleaning-fabric-couch-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/zxrdftcbgh.png",
+        "Alt text": "Upholstery cleaning tool lifting dirt off a beige fabric couch, with clean and dirty sections side by side",
+        "Title": "Fabric Couch Upholstery Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "2505c1aa63cc3f2d78e5dd790d3aa0068b430a60b0cb0b5b5d19a1b62d405ba5",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-014",
+      "itemId": "page-005",
+      "original": {
+        "Page number": "005",
+        "Page": "Window Cleaning",
+        "URL path": "/services/window-cleaning/",
+        "Slot": "hero",
+        "New file name": "window-cleaning-streak-free-sliding-window.png",
+        "Web-optimised file": "window-cleaning-streak-free-sliding-window.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/acv.png",
+        "Alt text": "Streak-free sliding window in an apartment looking out over a garden and palm trees",
+        "Title": "Streak-Free Window Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "5225e4d1631f05aacafd84ed250ef87f905457a7df16818a2c2841571c549f52",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-015",
+      "itemId": "page-006",
+      "original": {
+        "Page number": "006",
+        "Page": "End-of-Construction Cleaning",
+        "URL path": "/services/end-of-construction-cleaning/",
+        "Slot": "hero",
+        "New file name": "builders-cleaning-commercial-bathroom-before-and-after.png",
+        "Web-optimised file": "builders-cleaning-commercial-bathroom-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/eoc-richardmurden.png",
+        "Alt text": "Before and after builders clean of a commercial bathroom: tools, cables and debris removed, stainless toilets and tiles cleaned",
+        "Title": "Builders Clean Before and After",
+        "Notes": "Hero also used on Builders Cleaning Checklist. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "523288850965a33d577b6b902f6a0b799912b522f93d7b364e153d44b053c871",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-016",
+      "itemId": "page-006",
+      "original": {
+        "Page number": "006",
+        "Page": "End-of-Construction Cleaning",
+        "URL path": "/services/end-of-construction-cleaning/",
+        "Slot": "section: final clean detail",
+        "New file name": "open-plan-kitchen-tiled-floor-after-cleaning.jpg",
+        "Web-optimised file": "open-plan-kitchen-tiled-floor-after-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/11/20260813_011009751_iOS-scaled-1.jpg",
+        "Alt text": "Empty open-plan kitchen with a marble island and shiny tiled floor after cleaning",
+        "Title": "Open-Plan Kitchen After Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "b6bcea6799690339905890edcea65683dcd8dd04c663abb5f0d865a364505a55",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-017",
+      "itemId": "page-007",
+      "original": {
+        "Page number": "007",
+        "Page": "Tile and Grout Cleaning",
+        "URL path": "/services/tile-and-grout-cleaning/",
+        "Slot": "hero",
+        "New file name": "tile-and-grout-cleaning-before-and-after.png",
+        "Web-optimised file": "tile-and-grout-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/qwertyjnbvcxsdf.png",
+        "Alt text": "Before and after tile and grout cleaning on beige floor tiles, with a wet floor sign",
+        "Title": "Tile and Grout Cleaning Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "f97fbd7498c00fe6c00d501257abb6fa1b5d49812b7950a37ee1df67ab709d36",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-018",
+      "itemId": "page-007",
+      "original": {
+        "Page number": "007",
+        "Page": "Tile and Grout Cleaning",
+        "URL path": "/services/tile-and-grout-cleaning/",
+        "Slot": "section: wall tiles",
+        "New file name": "cleaner-scrubbing-bathroom-wall-tiles.jpg",
+        "Web-optimised file": "cleaner-scrubbing-bathroom-wall-tiles.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-08-at-12.17.57-AM.jpeg",
+        "Alt text": "Instant Cleaning Experts cleaner scrubbing white bathroom wall tiles with an extension pole",
+        "Title": "Cleaner Scrubbing Wall Tiles",
+        "Notes": "Use this edited copy, which shows 1800 934 009."
+      },
+      "measured": {
+        "sha256": "7eb880fd49cd60bc251b77bc20c48a22d7c584dda9f40b7897b676979730cea4",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-019",
+      "itemId": "page-007",
+      "original": {
+        "Page number": "007",
+        "Page": "Tile and Grout Cleaning",
+        "URL path": "/services/tile-and-grout-cleaning/",
+        "Slot": "section: bathroom result",
+        "New file name": "bathroom-cleaning-toilet-and-grey-tiles.webp",
+        "Web-optimised file": "bathroom-cleaning-toilet-and-grey-tiles.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-234556659-ios-kdp9qu-scaled.webp",
+        "Alt text": "Clean toilet and grey wall tiles in a compact bathroom",
+        "Title": "Bathroom Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "6fc499e3d5b85c9b5077405a27a85cbf83fc4c14f8501f312d2323adcea4c965",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-020",
+      "itemId": "page-008",
+      "original": {
+        "Page number": "008",
+        "Page": "Hardwood Floor Cleaning",
+        "URL path": "/services/hardwood-floor-cleaning/",
+        "Slot": "hero",
+        "New file name": "hardwood-floor-cleaning-polished-timber-hallway.png",
+        "Web-optimised file": "hardwood-floor-cleaning-polished-timber-hallway.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/xcr56vtby7nu.png",
+        "Alt text": "Glossy polished timber floorboards in a hallway after hardwood floor cleaning",
+        "Title": "Hardwood Floor Cleaning",
+        "Notes": "Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "4a2043ff88a27355429b2e1253ee63c2176da0deecaeb554b44f9dc1e472afe3",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-021",
+      "itemId": "page-008",
+      "original": {
+        "Page number": "008",
+        "Page": "Hardwood Floor Cleaning",
+        "URL path": "/services/hardwood-floor-cleaning/",
+        "Slot": "section: bedroom floors",
+        "New file name": "bedroom-after-cleaning-polished-timber-floor.jpg",
+        "Web-optimised file": "bedroom-after-cleaning-polished-timber-floor.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.57-AM.jpeg",
+        "Alt text": "Made bed and polished timber floor in a clean bedroom",
+        "Title": "Bedroom After Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "2dd066dd1895ed33485b44158ca29b61a3f02af98e21d42f5b901e119e06a048",
+        "width": 512,
+        "height": 456,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-022",
+      "itemId": "page-008",
+      "original": {
+        "Page number": "008",
+        "Page": "Hardwood Floor Cleaning",
+        "URL path": "/services/hardwood-floor-cleaning/",
+        "Slot": "section: living areas",
+        "New file name": "timber-floor-living-room-after-cleaning.jpg",
+        "Web-optimised file": "timber-floor-living-room-after-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.54.56-PM.jpeg",
+        "Alt text": "Empty living room with a shiny timber-look floor after cleaning",
+        "Title": "Timber Floor After Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "cc5a531ee6a04641c250784572550f8fe1f4b89aa364baa16037375a6f4c2c3f",
+        "width": 360,
+        "height": 450,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-023",
+      "itemId": "page-009",
+      "original": {
+        "Page number": "009",
+        "Page": "Commercial Floor Care",
+        "URL path": "/services/commercial-floor-cleaning/",
+        "Slot": "hero",
+        "New file name": "floor-cleaning-surfaces-carpet-tile-stone-timber-concrete.png",
+        "Web-optimised file": "floor-cleaning-surfaces-carpet-tile-stone-timber-concrete.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2023/10/17.png",
+        "Alt text": "Floor surfaces Instant Cleaning Experts cleans: carpet, stone, tile and grout, wood, epoxy, concrete and vinyl, around a floor scrubber",
+        "Title": "Floor Surfaces We Clean",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "2a6ff3ecaaa1f78eeb92732063047e241fe58e794f0f1ca9e29c7f01d2c0dac2",
+        "width": 491,
+        "height": 492,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-024",
+      "itemId": "page-010",
+      "original": {
+        "Page number": "010",
+        "Page": "Pressure Washing",
+        "URL path": "/services/pressure-washing/",
+        "Slot": "hero",
+        "New file name": "pressure-washing-brick-pavers.png",
+        "Web-optimised file": "pressure-washing-brick-pavers.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/pw_checklist.png",
+        "Alt text": "Pressure washer wand cleaning dirt off red and cream brick pavers",
+        "Title": "Pressure Washing Brick Pavers",
+        "Notes": "Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "a362c9105d081f333e3f33c3abb123f9455ba20a7875305c3fe1d9b6f5dca5b0",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-025",
+      "itemId": "page-011",
+      "original": {
+        "Page number": "011",
+        "Page": "Disinfection and Sanitisation",
+        "URL path": "/services/disinfection-and-sanitisation/",
+        "Slot": "hero",
+        "New file name": "disinfection-technicians-in-protective-suits.png",
+        "Web-optimised file": "disinfection-technicians-in-protective-suits.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/v-b.png",
+        "Alt text": "Two technicians in white protective suits and masks spraying disinfectant inside a home",
+        "Title": "Disinfection and Sanitisation Service",
+        "Notes": "Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "f8519475249898f32ccbed40ce23430e8e05e9877739495c8f359f37c745cf4a",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-026",
+      "itemId": "page-012",
+      "original": {
+        "Page number": "012",
+        "Page": "Pet Urine and Odour Treatment",
+        "URL path": "/services/pet-urine-removal/",
+        "Slot": "hero",
+        "New file name": "carpet-steam-cleaning-wand-extraction.jpg",
+        "Web-optimised file": "carpet-steam-cleaning-wand-extraction.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2023/10/IMG-20231030-WA0030-2.jpg",
+        "Alt text": "Carpet cleaning wand pulling dirt out of grey carpet with a portable extraction machine behind it",
+        "Title": "Carpet Steam Cleaning Extraction",
+        "Notes": "Hero also used on Carpet Cleaning in Gold Coast. Replace with a distinct photo when you have one. Low resolution for a hero. Use as a small image or replace."
+      },
+      "measured": {
+        "sha256": "ef5c15c5f192e2337208f63283623891ab23275d23fc2300b73a09b8c0330a28",
+        "width": 400,
+        "height": 300,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-027",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "hero",
+        "New file name": "cleaner-scrubbing-bathroom-wall-tiles.jpg",
+        "Web-optimised file": "cleaner-scrubbing-bathroom-wall-tiles.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-08-at-12.17.57-AM.jpeg",
+        "Alt text": "Instant Cleaning Experts cleaner scrubbing white bathroom wall tiles with an extension pole",
+        "Title": "Cleaner Scrubbing Wall Tiles",
+        "Notes": "Hero also used on About Instant Cleaning Experts. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre). Use this edited copy, which shows 1800 934 009."
+      },
+      "measured": {
+        "sha256": "7eb880fd49cd60bc251b77bc20c48a22d7c584dda9f40b7897b676979730cea4",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-028",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: end of lease",
+        "New file name": "apartment-living-area-after-end-of-lease-clean.jpg",
+        "Web-optimised file": "apartment-living-area-after-end-of-lease-clean.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/11/20260821_011105277_iOS-scaled-e1793185974652.jpg",
+        "Alt text": "Empty sunlit apartment living area with a tiled floor after an end of lease clean",
+        "Title": "Apartment After End of Lease Clean",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "8bbffcd8f3dc987bd35079f89b701ddb59dd87254ddcaaf0648c5dfd59278721",
+        "width": 1340,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-029",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: house cleaning",
+        "New file name": "living-room-after-house-cleaning.jpg",
+        "Web-optimised file": "living-room-after-house-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.56-AM.jpeg",
+        "Alt text": "Tidy living room with two couches, a coffee table and TV after a house clean",
+        "Title": "Living Room After House Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "209356e9302908e540eb6eb5caec68cd58fbb15f19ea2f40334d142f87abc723",
+        "width": 1328,
+        "height": 1184,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-030",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: carpet",
+        "New file name": "carpet-steam-cleaning-clean-stripes.png",
+        "Web-optimised file": "carpet-steam-cleaning-clean-stripes.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/2.png",
+        "Alt text": "Carpet cleaning wand leaving clean stripes across a dirty light grey carpet",
+        "Title": "Carpet Steam Cleaning in Progress",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "9ea4e46378d03c4d394819efa897f20169e94efb1dab034a028775e7d7140756",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-031",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: upholstery",
+        "New file name": "upholstery-cleaning-fabric-couch-before-and-after.png",
+        "Web-optimised file": "upholstery-cleaning-fabric-couch-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/zxrdftcbgh.png",
+        "Alt text": "Upholstery cleaning tool lifting dirt off a beige fabric couch, with clean and dirty sections side by side",
+        "Title": "Fabric Couch Upholstery Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "2505c1aa63cc3f2d78e5dd790d3aa0068b430a60b0cb0b5b5d19a1b62d405ba5",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-032",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: windows",
+        "New file name": "window-cleaning-streak-free-sliding-window.png",
+        "Web-optimised file": "window-cleaning-streak-free-sliding-window.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/acv.png",
+        "Alt text": "Streak-free sliding window in an apartment looking out over a garden and palm trees",
+        "Title": "Streak-Free Window Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "5225e4d1631f05aacafd84ed250ef87f905457a7df16818a2c2841571c549f52",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-033",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: end of construction",
+        "New file name": "builders-cleaning-commercial-bathroom-before-and-after.png",
+        "Web-optimised file": "builders-cleaning-commercial-bathroom-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/eoc-richardmurden.png",
+        "Alt text": "Before and after builders clean of a commercial bathroom: tools, cables and debris removed, stainless toilets and tiles cleaned",
+        "Title": "Builders Clean Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "523288850965a33d577b6b902f6a0b799912b522f93d7b364e153d44b053c871",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-034",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: tile and grout",
+        "New file name": "tile-and-grout-cleaning-before-and-after.png",
+        "Web-optimised file": "tile-and-grout-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/qwertyjnbvcxsdf.png",
+        "Alt text": "Before and after tile and grout cleaning on beige floor tiles, with a wet floor sign",
+        "Title": "Tile and Grout Cleaning Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "f97fbd7498c00fe6c00d501257abb6fa1b5d49812b7950a37ee1df67ab709d36",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-035",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: hardwood floors",
+        "New file name": "hardwood-floor-cleaning-polished-timber-hallway.png",
+        "Web-optimised file": "hardwood-floor-cleaning-polished-timber-hallway.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/xcr56vtby7nu.png",
+        "Alt text": "Glossy polished timber floorboards in a hallway after hardwood floor cleaning",
+        "Title": "Hardwood Floor Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "4a2043ff88a27355429b2e1253ee63c2176da0deecaeb554b44f9dc1e472afe3",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-036",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: commercial floors",
+        "New file name": "floor-cleaning-surfaces-carpet-tile-stone-timber-concrete.png",
+        "Web-optimised file": "floor-cleaning-surfaces-carpet-tile-stone-timber-concrete.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2023/10/17.png",
+        "Alt text": "Floor surfaces Instant Cleaning Experts cleans: carpet, stone, tile and grout, wood, epoxy, concrete and vinyl, around a floor scrubber",
+        "Title": "Floor Surfaces We Clean",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "2a6ff3ecaaa1f78eeb92732063047e241fe58e794f0f1ca9e29c7f01d2c0dac2",
+        "width": 491,
+        "height": 492,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-037",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: pressure washing",
+        "New file name": "pressure-washing-brick-pavers.png",
+        "Web-optimised file": "pressure-washing-brick-pavers.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/pw_checklist.png",
+        "Alt text": "Pressure washer wand cleaning dirt off red and cream brick pavers",
+        "Title": "Pressure Washing Brick Pavers",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "a362c9105d081f333e3f33c3abb123f9455ba20a7875305c3fe1d9b6f5dca5b0",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-038",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: disinfection",
+        "New file name": "disinfection-technicians-in-protective-suits.png",
+        "Web-optimised file": "disinfection-technicians-in-protective-suits.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/v-b.png",
+        "Alt text": "Two technicians in white protective suits and masks spraying disinfectant inside a home",
+        "Title": "Disinfection and Sanitisation Service",
+        "Notes": "Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "f8519475249898f32ccbed40ce23430e8e05e9877739495c8f359f37c745cf4a",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-039",
+      "itemId": "page-013",
+      "original": {
+        "Page number": "013",
+        "Page": "Our Cleaning Services",
+        "URL path": "/services/",
+        "Slot": "service card: pet urine",
+        "New file name": "carpet-steam-cleaning-wand-extraction.jpg",
+        "Web-optimised file": "carpet-steam-cleaning-wand-extraction.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2023/10/IMG-20231030-WA0030-2.jpg",
+        "Alt text": "Carpet cleaning wand pulling dirt out of grey carpet with a portable extraction machine behind it",
+        "Title": "Carpet Steam Cleaning Extraction",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "ef5c15c5f192e2337208f63283623891ab23275d23fc2300b73a09b8c0330a28",
+        "width": 400,
+        "height": 300,
+        "format": "webp"
+      },
+      "placement": "card",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-040",
+      "itemId": "page-014",
+      "original": {
+        "Page number": "014",
+        "Page": "Cleaning Prices and Estimates",
+        "URL path": "/pricing/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-quote-on-phone.webp",
+        "Web-optimised file": "end-of-lease-cleaning-quote-on-phone.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/step-1.webp",
+        "Alt text": "Person filling in the Instant Cleaning Experts end of lease quote form on a phone",
+        "Title": "Get an End of Lease Quote",
+        "Notes": "Hero also used on Get a Free Cleaning Quote. Replace with a distinct photo when you have one. Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "4458f1dd12bfa8f5f6b69a3268945aced722f146409d6ca006a851c39a54783d",
+        "width": 1448,
+        "height": 1086,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-041",
+      "itemId": "page-014",
+      "original": {
+        "Page number": "014",
+        "Page": "Cleaning Prices and Estimates",
+        "URL path": "/pricing/",
+        "Slot": "section: what affects price",
+        "New file name": "kitchenette-benchtop-and-sink-after-cleaning.webp",
+        "Web-optimised file": "kitchenette-benchtop-and-sink-after-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-234616352-ios-9rpkmx-scaled.webp",
+        "Alt text": "Marble-look benchtop, stainless sink and white cupboards after cleaning",
+        "Title": "Kitchen Benchtop and Sink Cleaned",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "4c9b3f668eccd7f28ca6d679e9a01748e5da6d4d65f83d0e8dbb01e78cea42e6",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-042",
+      "itemId": "page-015",
+      "original": {
+        "Page number": "015",
+        "Page": "End-of-Lease Cleaning Prices",
+        "URL path": "/services/end-of-lease-cleaning/prices/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-empty-bedroom.webp",
+        "Web-optimised file": "end-of-lease-cleaning-empty-bedroom.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260809-013918193-ios-e56xk2-scaled.webp",
+        "Alt text": "Empty bedroom with clean walls, skirting boards and dark carpet after a vacate clean",
+        "Title": "End of Lease Clean: Empty Bedroom",
+        "Notes": "Hero also used on End-of-Lease Cleaning Guides. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "762ce976450b17d21431ea93f25661b4424b239ef07e8b3312f0ae5c49cbd078",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-043",
+      "itemId": "page-015",
+      "original": {
+        "Page number": "015",
+        "Page": "End-of-Lease Cleaning Prices",
+        "URL path": "/services/end-of-lease-cleaning/prices/",
+        "Slot": "section: kitchen and oven detail",
+        "New file name": "rangehood-filter-degreasing-before-and-after.png",
+        "Web-optimised file": "rangehood-filter-degreasing-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/home.png",
+        "Alt text": "Before and after: greasy rangehood mesh filters degreased back to clean metal",
+        "Title": "Rangehood Filter Degreasing",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "e1aadcd40cd35d8521bb527b8cd98fc541d1f6d819078dcb75f823e75c064507",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-044",
+      "itemId": "page-015",
+      "original": {
+        "Page number": "015",
+        "Page": "End-of-Lease Cleaning Prices",
+        "URL path": "/services/end-of-lease-cleaning/prices/",
+        "Slot": "section: carpet add-on",
+        "New file name": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Web-optimised file": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260809-020841178-ios-0eyq12-scaled.webp",
+        "Alt text": "Carpet cleaning wand on dark bedroom carpet under plantation shutters during an end of lease clean",
+        "Title": "Carpet Steam Clean at Move Out",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "6d3a44fc22652b8199faeae6a2f5b5c160be395cbd1378353fae5cecc45dbc42",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-045",
+      "itemId": "page-016",
+      "original": {
+        "Page number": "016",
+        "Page": "House Cleaning Prices",
+        "URL path": "/services/house-cleaning/prices/",
+        "Slot": "hero",
+        "New file name": "kitchen-after-cleaning-timber-cupboards.jpg",
+        "Web-optimised file": "kitchen-after-cleaning-timber-cupboards.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.57-AM-1.jpeg",
+        "Alt text": "Clean U-shaped kitchen with timber cupboards and a tiled floor",
+        "Title": "Kitchen After Cleaning",
+        "Notes": "Low resolution for a hero. Use as a small image or replace."
+      },
+      "measured": {
+        "sha256": "81695ef11da43b1a0b7de96c70ce9fc5a254b7d8071f82605fbbf748da40c0f5",
+        "width": 512,
+        "height": 330,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-046",
+      "itemId": "page-016",
+      "original": {
+        "Page number": "016",
+        "Page": "House Cleaning Prices",
+        "URL path": "/services/house-cleaning/prices/",
+        "Slot": "section: kitchen detail",
+        "New file name": "kitchen-sink-cleaning-before-and-after.png",
+        "Web-optimised file": "kitchen-sink-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/2-4.png",
+        "Alt text": "Before and after: stained stainless steel kitchen sink and drainer cleaned to a shine",
+        "Title": "Kitchen Sink Cleaning Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "b641618af77e8450a9295d94277d42aca3147f0063a8664584253a4cf055aa82",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-047",
+      "itemId": "page-017",
+      "original": {
+        "Page number": "017",
+        "Page": "Carpet Cleaning Prices",
+        "URL path": "/services/carpet-cleaning/prices/",
+        "Slot": "hero",
+        "New file name": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Web-optimised file": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260809-020841178-ios-0eyq12-scaled.webp",
+        "Alt text": "Carpet cleaning wand on dark bedroom carpet under plantation shutters during an end of lease clean",
+        "Title": "Carpet Steam Clean at Move Out",
+        "Notes": "Hero also used on Carpet Cleaning in Brisbane, Moving Truck, Cleaner or Carpet Cleaner First?. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "6d3a44fc22652b8199faeae6a2f5b5c160be395cbd1378353fae5cecc45dbc42",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-048",
+      "itemId": "page-017",
+      "original": {
+        "Page number": "017",
+        "Page": "Carpet Cleaning Prices",
+        "URL path": "/services/carpet-cleaning/prices/",
+        "Slot": "section: method",
+        "New file name": "carpet-steam-cleaning-clean-stripes.png",
+        "Web-optimised file": "carpet-steam-cleaning-clean-stripes.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/2.png",
+        "Alt text": "Carpet cleaning wand leaving clean stripes across a dirty light grey carpet",
+        "Title": "Carpet Steam Cleaning in Progress",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "9ea4e46378d03c4d394819efa897f20169e94efb1dab034a028775e7d7140756",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-049",
+      "itemId": "page-018",
+      "original": {
+        "Page number": "018",
+        "Page": "End-of-Lease Cleaning in Sydney",
+        "URL path": "/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-living-area-before-and-after.jpg",
+        "Web-optimised file": "end-of-lease-cleaning-living-area-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.50.45-PM.jpeg",
+        "Alt text": "Before and after: rubbish removed from an apartment living area and the floor cleaned",
+        "Title": "Living Area Before and After",
+        "Notes": "Hero also used on Preparing for End-of-Lease Cleaning. Replace with a distinct photo when you have one. Not a Sydney photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "417ed4ca385f599740d1b4b2962d5a365f2311c5e272a56b2079f5fe8fe6c5a0",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-050",
+      "itemId": "page-018",
+      "original": {
+        "Page number": "018",
+        "Page": "End-of-Lease Cleaning in Sydney",
+        "URL path": "/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+        "Slot": "section: Sydney reviews",
+        "New file name": "customer-review-end-of-lease-cleaning-haymarket-nsw.jpg",
+        "Web-optimised file": "customer-review-end-of-lease-cleaning-haymarket-nsw.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/10/Customer-Review-4.jpeg",
+        "Alt text": "Five-star review from Jaein L. for an end of lease clean in Haymarket, NSW",
+        "Title": "Customer Review: End of Lease Clean, Haymarket",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "9d1732d1326912ec09ede0c7a6c3873c5f7306b43a651cf7934216209497fafc",
+        "width": 1284,
+        "height": 700,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-051",
+      "itemId": "page-018",
+      "original": {
+        "Page number": "018",
+        "Page": "End-of-Lease Cleaning in Sydney",
+        "URL path": "/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+        "Slot": "section: Sydney reviews",
+        "New file name": "customer-review-bond-cleaning-auburn-nsw.jpg",
+        "Web-optimised file": "customer-review-bond-cleaning-auburn-nsw.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/10/Customer-review-2.jpeg",
+        "Alt text": "Five-star review from Joseph for a four-bedroom bond clean in Auburn, NSW",
+        "Title": "Customer Review: Bond Clean, Auburn",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "ec79ed4d11fbfb07de21b9337558ad2149a6c29baf6fd157813eda6afdfaa047",
+        "width": 1284,
+        "height": 699,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-052",
+      "itemId": "page-018",
+      "original": {
+        "Page number": "018",
+        "Page": "End-of-Lease Cleaning in Sydney",
+        "URL path": "/locations/nsw/regions/sydney/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+        "Web-optimised file": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-222243510-ios-cpz4yc-scaled.webp",
+        "Alt text": "Cleaner on a step ladder wiping the inside of a built-in wardrobe",
+        "Title": "Cleaning Inside Wardrobes",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "33e973ab3e0e1617409d9428e5e1ba328b0e639080affe2ef5c1d05a77623637",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-053",
+      "itemId": "page-019",
+      "original": {
+        "Page number": "019",
+        "Page": "Carpet Cleaning in Sydney",
+        "URL path": "/locations/nsw/regions/sydney/carpet-cleaning/",
+        "Slot": "hero",
+        "New file name": "carpet-steam-cleaning-clean-stripes.png",
+        "Web-optimised file": "carpet-steam-cleaning-clean-stripes.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/2.png",
+        "Alt text": "Carpet cleaning wand leaving clean stripes across a dirty light grey carpet",
+        "Title": "Carpet Steam Cleaning in Progress",
+        "Notes": "Hero also used on Carpet Cleaning. Replace with a distinct photo when you have one. Not a Sydney photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "9ea4e46378d03c4d394819efa897f20169e94efb1dab034a028775e7d7140756",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-054",
+      "itemId": "page-019",
+      "original": {
+        "Page number": "019",
+        "Page": "Carpet Cleaning in Sydney",
+        "URL path": "/locations/nsw/regions/sydney/carpet-cleaning/",
+        "Slot": "section: Sydney reviews",
+        "New file name": "customer-review-bond-cleaning-auburn-nsw.jpg",
+        "Web-optimised file": "customer-review-bond-cleaning-auburn-nsw.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/10/Customer-review-2.jpeg",
+        "Alt text": "Five-star review from Joseph for a four-bedroom bond clean in Auburn, NSW",
+        "Title": "Customer Review: Bond Clean, Auburn",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "ec79ed4d11fbfb07de21b9337558ad2149a6c29baf6fd157813eda6afdfaa047",
+        "width": 1284,
+        "height": 699,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-055",
+      "itemId": "page-020",
+      "original": {
+        "Page number": "020",
+        "Page": "Cleaning Services in Sydney",
+        "URL path": "/locations/nsw/regions/sydney/",
+        "Slot": "hero",
+        "New file name": "open-plan-kitchen-tiled-floor-after-cleaning.jpg",
+        "Web-optimised file": "open-plan-kitchen-tiled-floor-after-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/11/20260813_011009751_iOS-scaled-1.jpg",
+        "Alt text": "Empty open-plan kitchen with a marble island and shiny tiled floor after cleaning",
+        "Title": "Open-Plan Kitchen After Cleaning",
+        "Notes": "Not a Sydney photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "b6bcea6799690339905890edcea65683dcd8dd04c663abb5f0d865a364505a55",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-056",
+      "itemId": "page-020",
+      "original": {
+        "Page number": "020",
+        "Page": "Cleaning Services in Sydney",
+        "URL path": "/locations/nsw/regions/sydney/",
+        "Slot": "section: Sydney reviews",
+        "New file name": "customer-review-end-of-lease-cleaning-haymarket-nsw.jpg",
+        "Web-optimised file": "customer-review-end-of-lease-cleaning-haymarket-nsw.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/10/Customer-Review-4.jpeg",
+        "Alt text": "Five-star review from Jaein L. for an end of lease clean in Haymarket, NSW",
+        "Title": "Customer Review: End of Lease Clean, Haymarket",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "9d1732d1326912ec09ede0c7a6c3873c5f7306b43a651cf7934216209497fafc",
+        "width": 1284,
+        "height": 700,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-057",
+      "itemId": "page-021",
+      "original": {
+        "Page number": "021",
+        "Page": "Bond Cleaning in Brisbane",
+        "URL path": "/locations/qld/regions/brisbane/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-tiled-room-built-in-wardrobe.webp",
+        "Web-optimised file": "end-of-lease-cleaning-tiled-room-built-in-wardrobe.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-221231747-ios-1wmbof-scaled.webp",
+        "Alt text": "Empty tiled room with an open built-in wardrobe after cleaning",
+        "Title": "End of Lease Clean: Wardrobe and Floor",
+        "Notes": "Not a Brisbane photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "4e9ee7ddf553461ec9a2e52ea24acdcef6aec501353f8939de8b2490c09958d8",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-058",
+      "itemId": "page-021",
+      "original": {
+        "Page number": "021",
+        "Page": "Bond Cleaning in Brisbane",
+        "URL path": "/locations/qld/regions/brisbane/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "cleaner-vacuuming-kitchen-cupboards-backpack-vacuum.webp",
+        "Web-optimised file": "cleaner-vacuuming-kitchen-cupboards-backpack-vacuum.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-222241381-ios-yadadc-scaled.webp",
+        "Alt text": "Cleaner using a backpack vacuum on kitchen cupboards next to a fridge",
+        "Title": "Cleaning Kitchen Cupboards",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "b92eb64395807c347a59806cc9875622bcf33f6467ba4cc45495ad43c64337d2",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-059",
+      "itemId": "page-022",
+      "original": {
+        "Page number": "022",
+        "Page": "Carpet Cleaning in Brisbane",
+        "URL path": "/locations/qld/regions/brisbane/carpet-cleaning/",
+        "Slot": "hero",
+        "New file name": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Web-optimised file": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260809-020841178-ios-0eyq12-scaled.webp",
+        "Alt text": "Carpet cleaning wand on dark bedroom carpet under plantation shutters during an end of lease clean",
+        "Title": "Carpet Steam Clean at Move Out",
+        "Notes": "Hero also used on Carpet Cleaning Prices, Moving Truck, Cleaner or Carpet Cleaner First?. Replace with a distinct photo when you have one. Not a Brisbane photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "6d3a44fc22652b8199faeae6a2f5b5c160be395cbd1378353fae5cecc45dbc42",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-060",
+      "itemId": "page-023",
+      "original": {
+        "Page number": "023",
+        "Page": "Cleaning Services in Brisbane",
+        "URL path": "/locations/qld/regions/brisbane/",
+        "Slot": "hero",
+        "New file name": "living-room-after-house-cleaning-white-sofa.jpg",
+        "Web-optimised file": "living-room-after-house-cleaning-white-sofa.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-11.44.53-PM.jpeg",
+        "Alt text": "Bright living room with a white sofa, rug and timber floors",
+        "Title": "Living Room After Cleaning",
+        "Notes": "Not a Brisbane photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "71260997dc850b56ec324eca10006fd79d60040c4c2d2af668764a7de79c831d",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-061",
+      "itemId": "page-023",
+      "original": {
+        "Page number": "023",
+        "Page": "Cleaning Services in Brisbane",
+        "URL path": "/locations/qld/regions/brisbane/",
+        "Slot": "section: services",
+        "New file name": "living-room-after-house-cleaning.jpg",
+        "Web-optimised file": "living-room-after-house-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.56-AM.jpeg",
+        "Alt text": "Tidy living room with two couches, a coffee table and TV after a house clean",
+        "Title": "Living Room After House Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "209356e9302908e540eb6eb5caec68cd58fbb15f19ea2f40334d142f87abc723",
+        "width": 1328,
+        "height": 1184,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-062",
+      "itemId": "page-024",
+      "original": {
+        "Page number": "024",
+        "Page": "Bond Cleaning in Gold Coast",
+        "URL path": "/locations/qld/regions/gold-coast/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-tiled-bedroom-in-progress.webp",
+        "Web-optimised file": "end-of-lease-cleaning-tiled-bedroom-in-progress.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-221235900-ios-2x6ybm-scaled.webp",
+        "Alt text": "Tiled bedroom mid-clean with a mop, sponge and step ladder on the floor",
+        "Title": "End of Lease Clean in Progress",
+        "Notes": "Not a Gold Coast photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "d840625956aad01c47948a66a621047bcb43a4d1a631067134bc0be24f6f374f",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-063",
+      "itemId": "page-024",
+      "original": {
+        "Page number": "024",
+        "Page": "Bond Cleaning in Gold Coast",
+        "URL path": "/locations/qld/regions/gold-coast/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "kitchenette-benchtop-and-sink-after-cleaning.webp",
+        "Web-optimised file": "kitchenette-benchtop-and-sink-after-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-234616352-ios-9rpkmx-scaled.webp",
+        "Alt text": "Marble-look benchtop, stainless sink and white cupboards after cleaning",
+        "Title": "Kitchen Benchtop and Sink Cleaned",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "4c9b3f668eccd7f28ca6d679e9a01748e5da6d4d65f83d0e8dbb01e78cea42e6",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-064",
+      "itemId": "page-025",
+      "original": {
+        "Page number": "025",
+        "Page": "Carpet Cleaning in Gold Coast",
+        "URL path": "/locations/qld/regions/gold-coast/carpet-cleaning/",
+        "Slot": "hero",
+        "New file name": "carpet-steam-cleaning-wand-extraction.jpg",
+        "Web-optimised file": "carpet-steam-cleaning-wand-extraction.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2023/10/IMG-20231030-WA0030-2.jpg",
+        "Alt text": "Carpet cleaning wand pulling dirt out of grey carpet with a portable extraction machine behind it",
+        "Title": "Carpet Steam Cleaning Extraction",
+        "Notes": "Hero also used on Pet Urine and Odour Treatment. Replace with a distinct photo when you have one. Not a Gold Coast photo. Keep the city out of the alt text until you have a local photo. Low resolution for a hero. Use as a small image or replace."
+      },
+      "measured": {
+        "sha256": "ef5c15c5f192e2337208f63283623891ab23275d23fc2300b73a09b8c0330a28",
+        "width": 400,
+        "height": 300,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-065",
+      "itemId": "page-026",
+      "original": {
+        "Page number": "026",
+        "Page": "Cleaning Services in Gold Coast",
+        "URL path": "/locations/qld/regions/gold-coast/",
+        "Slot": "hero",
+        "New file name": "dining-area-after-house-cleaning.jpg",
+        "Web-optimised file": "dining-area-after-house-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-11.44.55-PM.jpeg",
+        "Alt text": "Dining area with a round timber table and a balcony door",
+        "Title": "Dining Area After Cleaning",
+        "Notes": "Not a Gold Coast photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "199e02c22667e3069f9d3997900d72ffbc58d230f31ce9532a9fe45defccdddf",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-066",
+      "itemId": "page-026",
+      "original": {
+        "Page number": "026",
+        "Page": "Cleaning Services in Gold Coast",
+        "URL path": "/locations/qld/regions/gold-coast/",
+        "Slot": "section: services",
+        "New file name": "bedroom-after-cleaning-polished-timber-floor.jpg",
+        "Web-optimised file": "bedroom-after-cleaning-polished-timber-floor.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.57-AM.jpeg",
+        "Alt text": "Made bed and polished timber floor in a clean bedroom",
+        "Title": "Bedroom After Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "2dd066dd1895ed33485b44158ca29b61a3f02af98e21d42f5b901e119e06a048",
+        "width": 512,
+        "height": 456,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-067",
+      "itemId": "page-027",
+      "original": {
+        "Page number": "027",
+        "Page": "End-of-Lease Cleaning in Melbourne",
+        "URL path": "/locations/vic/regions/melbourne/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "apartment-kitchen-gas-cooktop-after-cleaning.jpg",
+        "Web-optimised file": "apartment-kitchen-gas-cooktop-after-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/11/20260821_011107011_iOS-scaled-1.jpg",
+        "Alt text": "Clean apartment kitchen with gas cooktop, oven, glass splashback and rangehood",
+        "Title": "Apartment Kitchen After Cleaning",
+        "Notes": "Not a Melbourne photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "382faefa8d4b7f2292c894bff4f8b53d91cf67b64ddc1e6e60d25dacb67aaecc",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-068",
+      "itemId": "page-027",
+      "original": {
+        "Page number": "027",
+        "Page": "End-of-Lease Cleaning in Melbourne",
+        "URL path": "/locations/vic/regions/melbourne/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+        "Web-optimised file": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-222243510-ios-cpz4yc-scaled.webp",
+        "Alt text": "Cleaner on a step ladder wiping the inside of a built-in wardrobe",
+        "Title": "Cleaning Inside Wardrobes",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "33e973ab3e0e1617409d9428e5e1ba328b0e639080affe2ef5c1d05a77623637",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-069",
+      "itemId": "page-028",
+      "original": {
+        "Page number": "028",
+        "Page": "Vacate Cleaning in Perth",
+        "URL path": "/locations/wa/regions/perth/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+        "Web-optimised file": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-222243510-ios-cpz4yc-scaled.webp",
+        "Alt text": "Cleaner on a step ladder wiping the inside of a built-in wardrobe",
+        "Title": "Cleaning Inside Wardrobes",
+        "Notes": "Not a Perth photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "33e973ab3e0e1617409d9428e5e1ba328b0e639080affe2ef5c1d05a77623637",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-070",
+      "itemId": "page-028",
+      "original": {
+        "Page number": "028",
+        "Page": "Vacate Cleaning in Perth",
+        "URL path": "/locations/wa/regions/perth/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "kitchen-sink-grime-removal-before-and-after.jpg",
+        "Web-optimised file": "kitchen-sink-grime-removal-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.51.31-PM.jpeg",
+        "Alt text": "Before and after: grimy stainless kitchen sink and benchtop cleaned",
+        "Title": "Kitchen Sink Grime Removal",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "8b99ab86743d202048a06c34209658468ac3fdfac30c95240357c1643ee762e7",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-071",
+      "itemId": "page-029",
+      "original": {
+        "Page number": "029",
+        "Page": "End-of-Lease Cleaning in Adelaide",
+        "URL path": "/locations/sa/regions/adelaide/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-bedroom-door-and-carpet.webp",
+        "Web-optimised file": "end-of-lease-cleaning-bedroom-door-and-carpet.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260808-223534065-ios-6q2jcj-scaled.webp",
+        "Alt text": "White panelled bedroom door and dark carpet after an end of lease clean",
+        "Title": "End of Lease Clean: Bedroom Door",
+        "Notes": "Not a Adelaide photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "fbba382f322d0d26f8c034f951be09421415e17d0011f1499cbc1613e75f28dd",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-072",
+      "itemId": "page-029",
+      "original": {
+        "Page number": "029",
+        "Page": "End-of-Lease Cleaning in Adelaide",
+        "URL path": "/locations/sa/regions/adelaide/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "apartment-kitchen-cleaning-before-and-after.jpg",
+        "Web-optimised file": "apartment-kitchen-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.49.52-PM.jpeg",
+        "Alt text": "Before and after: cluttered, dirty apartment kitchen cleared and cleaned",
+        "Title": "Apartment Kitchen Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "313cc2e0b5985aa500dc258913abd34e272d84eab901ad803ee232ebe85dedc8",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-073",
+      "itemId": "page-030",
+      "original": {
+        "Page number": "030",
+        "Page": "End-of-Lease Cleaning in Canberra",
+        "URL path": "/locations/act/regions/canberra/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "bathroom-cleaning-toilet-and-grey-tiles.webp",
+        "Web-optimised file": "bathroom-cleaning-toilet-and-grey-tiles.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-234556659-ios-kdp9qu-scaled.webp",
+        "Alt text": "Clean toilet and grey wall tiles in a compact bathroom",
+        "Title": "Bathroom Cleaning",
+        "Notes": "Not a Canberra photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "6fc499e3d5b85c9b5077405a27a85cbf83fc4c14f8501f312d2323adcea4c965",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-074",
+      "itemId": "page-030",
+      "original": {
+        "Page number": "030",
+        "Page": "End-of-Lease Cleaning in Canberra",
+        "URL path": "/locations/act/regions/canberra/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "kitchenette-benchtop-and-sink-after-cleaning.webp",
+        "Web-optimised file": "kitchenette-benchtop-and-sink-after-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-234616352-ios-9rpkmx-scaled.webp",
+        "Alt text": "Marble-look benchtop, stainless sink and white cupboards after cleaning",
+        "Title": "Kitchen Benchtop and Sink Cleaned",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "4c9b3f668eccd7f28ca6d679e9a01748e5da6d4d65f83d0e8dbb01e78cea42e6",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-075",
+      "itemId": "page-031",
+      "original": {
+        "Page number": "031",
+        "Page": "End-of-Lease Cleaning in Geelong",
+        "URL path": "/locations/vic/regions/geelong/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-studio-living-area.webp",
+        "Web-optimised file": "end-of-lease-cleaning-studio-living-area.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-234604805-ios-4nffvt-scaled.webp",
+        "Alt text": "Bright empty studio with a tiled floor and built-in cupboards, cleaner working at the door",
+        "Title": "End of Lease Clean: Studio Living Area",
+        "Notes": "Not a Geelong photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "18e673c16f5c2e614359dc9af367dd6f6424e875224a924a4ffc6cb15ad47340",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-076",
+      "itemId": "page-031",
+      "original": {
+        "Page number": "031",
+        "Page": "End-of-Lease Cleaning in Geelong",
+        "URL path": "/locations/vic/regions/geelong/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "kitchen-sink-cleaning-before-and-after.png",
+        "Web-optimised file": "kitchen-sink-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/2-4.png",
+        "Alt text": "Before and after: stained stainless steel kitchen sink and drainer cleaned to a shine",
+        "Title": "Kitchen Sink Cleaning Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "b641618af77e8450a9295d94277d42aca3147f0063a8664584253a4cf055aa82",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-077",
+      "itemId": "page-032",
+      "original": {
+        "Page number": "032",
+        "Page": "End-of-Lease Cleaning in Newcastle",
+        "URL path": "/locations/nsw/regions/newcastle/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "kitchen-sink-grime-removal-before-and-after.jpg",
+        "Web-optimised file": "kitchen-sink-grime-removal-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.51.31-PM.jpeg",
+        "Alt text": "Before and after: grimy stainless kitchen sink and benchtop cleaned",
+        "Title": "Kitchen Sink Grime Removal",
+        "Notes": "Not a Newcastle photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "8b99ab86743d202048a06c34209658468ac3fdfac30c95240357c1643ee762e7",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-078",
+      "itemId": "page-032",
+      "original": {
+        "Page number": "032",
+        "Page": "End-of-Lease Cleaning in Newcastle",
+        "URL path": "/locations/nsw/regions/newcastle/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "end-of-lease-cleaning-tiled-room-built-in-wardrobe.webp",
+        "Web-optimised file": "end-of-lease-cleaning-tiled-room-built-in-wardrobe.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-221231747-ios-1wmbof-scaled.webp",
+        "Alt text": "Empty tiled room with an open built-in wardrobe after cleaning",
+        "Title": "End of Lease Clean: Wardrobe and Floor",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "4e9ee7ddf553461ec9a2e52ea24acdcef6aec501353f8939de8b2490c09958d8",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-079",
+      "itemId": "page-033",
+      "original": {
+        "Page number": "033",
+        "Page": "End-of-Lease Cleaning in Hobart",
+        "URL path": "/locations/tas/regions/hobart/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "cleaner-vacuuming-kitchen-cupboards-backpack-vacuum.webp",
+        "Web-optimised file": "cleaner-vacuuming-kitchen-cupboards-backpack-vacuum.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-222241381-ios-yadadc-scaled.webp",
+        "Alt text": "Cleaner using a backpack vacuum on kitchen cupboards next to a fridge",
+        "Title": "Cleaning Kitchen Cupboards",
+        "Notes": "Not a Hobart photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "b92eb64395807c347a59806cc9875622bcf33f6467ba4cc45495ad43c64337d2",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-080",
+      "itemId": "page-033",
+      "original": {
+        "Page number": "033",
+        "Page": "End-of-Lease Cleaning in Hobart",
+        "URL path": "/locations/tas/regions/hobart/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "end-of-lease-cleaning-empty-bedroom.webp",
+        "Web-optimised file": "end-of-lease-cleaning-empty-bedroom.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260809-013918193-ios-e56xk2-scaled.webp",
+        "Alt text": "Empty bedroom with clean walls, skirting boards and dark carpet after a vacate clean",
+        "Title": "End of Lease Clean: Empty Bedroom",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "762ce976450b17d21431ea93f25661b4424b239ef07e8b3312f0ae5c49cbd078",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-081",
+      "itemId": "page-034",
+      "original": {
+        "Page number": "034",
+        "Page": "End-of-Lease Cleaning in Wollongong",
+        "URL path": "/locations/nsw/regions/wollongong/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "kitchen-sink-cleaning-before-and-after.png",
+        "Web-optimised file": "kitchen-sink-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/2-4.png",
+        "Alt text": "Before and after: stained stainless steel kitchen sink and drainer cleaned to a shine",
+        "Title": "Kitchen Sink Cleaning Before and After",
+        "Notes": "Not a Wollongong photo. Keep the city out of the alt text until you have a local photo."
+      },
+      "measured": {
+        "sha256": "b641618af77e8450a9295d94277d42aca3147f0063a8664584253a4cf055aa82",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-082",
+      "itemId": "page-034",
+      "original": {
+        "Page number": "034",
+        "Page": "End-of-Lease Cleaning in Wollongong",
+        "URL path": "/locations/nsw/regions/wollongong/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "end-of-lease-cleaning-studio-living-area.webp",
+        "Web-optimised file": "end-of-lease-cleaning-studio-living-area.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-234604805-ios-4nffvt-scaled.webp",
+        "Alt text": "Bright empty studio with a tiled floor and built-in cupboards, cleaner working at the door",
+        "Title": "End of Lease Clean: Studio Living Area",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "18e673c16f5c2e614359dc9af367dd6f6424e875224a924a4ffc6cb15ad47340",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-083",
+      "itemId": "page-035",
+      "original": {
+        "Page number": "035",
+        "Page": "Bond Cleaning in Sunshine Coast",
+        "URL path": "/locations/qld/regions/sunshine-coast/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "apartment-kitchen-cleaning-before-and-after.jpg",
+        "Web-optimised file": "apartment-kitchen-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.49.52-PM.jpeg",
+        "Alt text": "Before and after: cluttered, dirty apartment kitchen cleared and cleaned",
+        "Title": "Apartment Kitchen Before and After",
+        "Notes": "Hero also used on Cleaning Case Studies. Replace with a distinct photo when you have one. Not a Sunshine Coast photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "313cc2e0b5985aa500dc258913abd34e272d84eab901ad803ee232ebe85dedc8",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-084",
+      "itemId": "page-035",
+      "original": {
+        "Page number": "035",
+        "Page": "Bond Cleaning in Sunshine Coast",
+        "URL path": "/locations/qld/regions/sunshine-coast/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "end-of-lease-cleaning-tiled-bedroom-in-progress.webp",
+        "Web-optimised file": "end-of-lease-cleaning-tiled-bedroom-in-progress.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-221235900-ios-2x6ybm-scaled.webp",
+        "Alt text": "Tiled bedroom mid-clean with a mop, sponge and step ladder on the floor",
+        "Title": "End of Lease Clean in Progress",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "d840625956aad01c47948a66a621047bcb43a4d1a631067134bc0be24f6f374f",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-085",
+      "itemId": "page-036",
+      "original": {
+        "Page number": "036",
+        "Page": "Bond Cleaning in Darwin",
+        "URL path": "/locations/nt/regions/darwin/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "rangehood-filter-degreasing-before-and-after.png",
+        "Web-optimised file": "rangehood-filter-degreasing-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/home.png",
+        "Alt text": "Before and after: greasy rangehood mesh filters degreased back to clean metal",
+        "Title": "Rangehood Filter Degreasing",
+        "Notes": "Not a Darwin photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "e1aadcd40cd35d8521bb527b8cd98fc541d1f6d819078dcb75f823e75c064507",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-086",
+      "itemId": "page-036",
+      "original": {
+        "Page number": "036",
+        "Page": "Bond Cleaning in Darwin",
+        "URL path": "/locations/nt/regions/darwin/end-of-lease-cleaning/",
+        "Slot": "section: what we clean",
+        "New file name": "end-of-lease-cleaning-bedroom-door-and-carpet.webp",
+        "Web-optimised file": "end-of-lease-cleaning-bedroom-door-and-carpet.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260808-223534065-ios-6q2jcj-scaled.webp",
+        "Alt text": "White panelled bedroom door and dark carpet after an end of lease clean",
+        "Title": "End of Lease Clean: Bedroom Door",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "fbba382f322d0d26f8c034f951be09421415e17d0011f1499cbc1613e75f28dd",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-092",
+      "itemId": "page-038",
+      "original": {
+        "Page number": "038",
+        "Page": "Cleaning Service Locations",
+        "URL path": "/locations/",
+        "Slot": "hero",
+        "New file name": "instant-cleaning-experts-branded-van.png",
+        "Web-optimised file": "instant-cleaning-experts-branded-van.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2023/10/cover-2-1.png",
+        "Alt text": "Yellow Instant Cleaning Experts branded van parked outside a warehouse",
+        "Title": "Instant Cleaning Experts Van",
+        "Notes": "Hero also used on Contact Instant Cleaning Experts. Replace with a distinct photo when you have one. Use this edited copy, which shows 1800 934 009."
+      },
+      "measured": {
+        "sha256": "a97d22a745ea08e01ed1c52ce005fb68c1b6aca4d6272c6b4cca68e131885646",
+        "width": 739,
+        "height": 415,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-093",
+      "itemId": "page-039",
+      "original": {
+        "Page number": "039",
+        "Page": "End-of-Lease Cleaning Checklist",
+        "URL path": "/services/end-of-lease-cleaning/checklist/",
+        "Slot": "hero",
+        "New file name": "kitchenette-benchtop-and-sink-after-cleaning.webp",
+        "Web-optimised file": "kitchenette-benchtop-and-sink-after-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-234616352-ios-9rpkmx-scaled.webp",
+        "Alt text": "Marble-look benchtop, stainless sink and white cupboards after cleaning",
+        "Title": "Kitchen Benchtop and Sink Cleaned",
+        "Notes": "Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "4c9b3f668eccd7f28ca6d679e9a01748e5da6d4d65f83d0e8dbb01e78cea42e6",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-094",
+      "itemId": "page-039",
+      "original": {
+        "Page number": "039",
+        "Page": "End-of-Lease Cleaning Checklist",
+        "URL path": "/services/end-of-lease-cleaning/checklist/",
+        "Slot": "checklist: kitchen and oven",
+        "New file name": "rangehood-filter-degreasing-before-and-after.png",
+        "Web-optimised file": "rangehood-filter-degreasing-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/home.png",
+        "Alt text": "Before and after: greasy rangehood mesh filters degreased back to clean metal",
+        "Title": "Rangehood Filter Degreasing",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "e1aadcd40cd35d8521bb527b8cd98fc541d1f6d819078dcb75f823e75c064507",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "checklist",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-095",
+      "itemId": "page-039",
+      "original": {
+        "Page number": "039",
+        "Page": "End-of-Lease Cleaning Checklist",
+        "URL path": "/services/end-of-lease-cleaning/checklist/",
+        "Slot": "checklist: sinks",
+        "New file name": "kitchen-sink-cleaning-before-and-after.png",
+        "Web-optimised file": "kitchen-sink-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/2-4.png",
+        "Alt text": "Before and after: stained stainless steel kitchen sink and drainer cleaned to a shine",
+        "Title": "Kitchen Sink Cleaning Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "b641618af77e8450a9295d94277d42aca3147f0063a8664584253a4cf055aa82",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "checklist",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-096",
+      "itemId": "page-039",
+      "original": {
+        "Page number": "039",
+        "Page": "End-of-Lease Cleaning Checklist",
+        "URL path": "/services/end-of-lease-cleaning/checklist/",
+        "Slot": "checklist: bedrooms and wardrobes",
+        "New file name": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+        "Web-optimised file": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-222243510-ios-cpz4yc-scaled.webp",
+        "Alt text": "Cleaner on a step ladder wiping the inside of a built-in wardrobe",
+        "Title": "Cleaning Inside Wardrobes",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "33e973ab3e0e1617409d9428e5e1ba328b0e639080affe2ef5c1d05a77623637",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "checklist",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-097",
+      "itemId": "page-039",
+      "original": {
+        "Page number": "039",
+        "Page": "End-of-Lease Cleaning Checklist",
+        "URL path": "/services/end-of-lease-cleaning/checklist/",
+        "Slot": "checklist: bathrooms",
+        "New file name": "bathroom-cleaning-toilet-and-grey-tiles.webp",
+        "Web-optimised file": "bathroom-cleaning-toilet-and-grey-tiles.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-234556659-ios-kdp9qu-scaled.webp",
+        "Alt text": "Clean toilet and grey wall tiles in a compact bathroom",
+        "Title": "Bathroom Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "6fc499e3d5b85c9b5077405a27a85cbf83fc4c14f8501f312d2323adcea4c965",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "checklist",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-098",
+      "itemId": "page-039",
+      "original": {
+        "Page number": "039",
+        "Page": "End-of-Lease Cleaning Checklist",
+        "URL path": "/services/end-of-lease-cleaning/checklist/",
+        "Slot": "checklist: carpets",
+        "New file name": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Web-optimised file": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260809-020841178-ios-0eyq12-scaled.webp",
+        "Alt text": "Carpet cleaning wand on dark bedroom carpet under plantation shutters during an end of lease clean",
+        "Title": "Carpet Steam Clean at Move Out",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "6d3a44fc22652b8199faeae6a2f5b5c160be395cbd1378353fae5cecc45dbc42",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "checklist",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-099",
+      "itemId": "page-040",
+      "original": {
+        "Page number": "040",
+        "Page": "House Cleaning Checklist",
+        "URL path": "/services/house-cleaning/checklist/",
+        "Slot": "hero",
+        "New file name": "bedroom-after-cleaning-polished-timber-floor.jpg",
+        "Web-optimised file": "bedroom-after-cleaning-polished-timber-floor.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.57-AM.jpeg",
+        "Alt text": "Made bed and polished timber floor in a clean bedroom",
+        "Title": "Bedroom After Cleaning",
+        "Notes": "Low resolution for a hero. Use as a small image or replace."
+      },
+      "measured": {
+        "sha256": "2dd066dd1895ed33485b44158ca29b61a3f02af98e21d42f5b901e119e06a048",
+        "width": 512,
+        "height": 456,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-100",
+      "itemId": "page-040",
+      "original": {
+        "Page number": "040",
+        "Page": "House Cleaning Checklist",
+        "URL path": "/services/house-cleaning/checklist/",
+        "Slot": "checklist: kitchen",
+        "New file name": "cleaner-wiping-ceramic-cooktop.webp",
+        "Web-optimised file": "cleaner-wiping-ceramic-cooktop.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/step-02.webp",
+        "Alt text": "Cleaner in blue gloves wiping a black ceramic cooktop",
+        "Title": "Cooktop Cleaning",
+        "Notes": "Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "ec6d544129ccc1199cf7fc382b354bc5050c135e1aae1f58f38b786e5d84a271",
+        "width": 1448,
+        "height": 1086,
+        "format": "webp"
+      },
+      "placement": "checklist",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-101",
+      "itemId": "page-040",
+      "original": {
+        "Page number": "040",
+        "Page": "House Cleaning Checklist",
+        "URL path": "/services/house-cleaning/checklist/",
+        "Slot": "checklist: bathroom",
+        "New file name": "bathroom-cleaning-toilet-and-grey-tiles.webp",
+        "Web-optimised file": "bathroom-cleaning-toilet-and-grey-tiles.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-234556659-ios-kdp9qu-scaled.webp",
+        "Alt text": "Clean toilet and grey wall tiles in a compact bathroom",
+        "Title": "Bathroom Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "6fc499e3d5b85c9b5077405a27a85cbf83fc4c14f8501f312d2323adcea4c965",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "checklist",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-102",
+      "itemId": "page-040",
+      "original": {
+        "Page number": "040",
+        "Page": "House Cleaning Checklist",
+        "URL path": "/services/house-cleaning/checklist/",
+        "Slot": "checklist: living areas",
+        "New file name": "living-room-after-house-cleaning.jpg",
+        "Web-optimised file": "living-room-after-house-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.56-AM.jpeg",
+        "Alt text": "Tidy living room with two couches, a coffee table and TV after a house clean",
+        "Title": "Living Room After House Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "209356e9302908e540eb6eb5caec68cd58fbb15f19ea2f40334d142f87abc723",
+        "width": 1328,
+        "height": 1184,
+        "format": "webp"
+      },
+      "placement": "checklist",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-103",
+      "itemId": "page-041",
+      "original": {
+        "Page number": "041",
+        "Page": "Builders Cleaning Checklist",
+        "URL path": "/services/end-of-construction-cleaning/checklist/",
+        "Slot": "hero",
+        "New file name": "builders-cleaning-commercial-bathroom-before-and-after.png",
+        "Web-optimised file": "builders-cleaning-commercial-bathroom-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/eoc-richardmurden.png",
+        "Alt text": "Before and after builders clean of a commercial bathroom: tools, cables and debris removed, stainless toilets and tiles cleaned",
+        "Title": "Builders Clean Before and After",
+        "Notes": "Hero also used on End-of-Construction Cleaning. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "523288850965a33d577b6b902f6a0b799912b522f93d7b364e153d44b053c871",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-104",
+      "itemId": "page-041",
+      "original": {
+        "Page number": "041",
+        "Page": "Builders Cleaning Checklist",
+        "URL path": "/services/end-of-construction-cleaning/checklist/",
+        "Slot": "checklist: final clean",
+        "New file name": "open-plan-kitchen-tiled-floor-after-cleaning.jpg",
+        "Web-optimised file": "open-plan-kitchen-tiled-floor-after-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/11/20260813_011009751_iOS-scaled-1.jpg",
+        "Alt text": "Empty open-plan kitchen with a marble island and shiny tiled floor after cleaning",
+        "Title": "Open-Plan Kitchen After Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "b6bcea6799690339905890edcea65683dcd8dd04c663abb5f0d865a364505a55",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "checklist",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-105",
+      "itemId": "page-042",
+      "original": {
+        "Page number": "042",
+        "Page": "Cleaning Guides",
+        "URL path": "/guides/",
+        "Slot": "hero",
+        "New file name": "cleaner-wiping-ceramic-cooktop.webp",
+        "Web-optimised file": "cleaner-wiping-ceramic-cooktop.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/step-02.webp",
+        "Alt text": "Cleaner in blue gloves wiping a black ceramic cooktop",
+        "Title": "Cooktop Cleaning",
+        "Notes": "Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "ec6d544129ccc1199cf7fc382b354bc5050c135e1aae1f58f38b786e5d84a271",
+        "width": 1448,
+        "height": 1086,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-106",
+      "itemId": "page-042",
+      "original": {
+        "Page number": "042",
+        "Page": "Cleaning Guides",
+        "URL path": "/guides/",
+        "Slot": "section: featured guide",
+        "New file name": "property-manager-final-inspection-clean-apartment.webp",
+        "Web-optimised file": "property-manager-final-inspection-clean-apartment.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/step-3.webp",
+        "Alt text": "Property manager with a clipboard inspecting a clean apartment kitchen and living area",
+        "Title": "Final Inspection After Cleaning",
+        "Notes": "Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "d613536924cc6760fbee92db82acdeb349a490f0bd24b33181cb4000f110ad7f",
+        "width": 1448,
+        "height": 1086,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-107",
+      "itemId": "page-043",
+      "original": {
+        "Page number": "043",
+        "Page": "End-of-Lease Cleaning Guides",
+        "URL path": "/guides/end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-empty-bedroom.webp",
+        "Web-optimised file": "end-of-lease-cleaning-empty-bedroom.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260809-013918193-ios-e56xk2-scaled.webp",
+        "Alt text": "Empty bedroom with clean walls, skirting boards and dark carpet after a vacate clean",
+        "Title": "End of Lease Clean: Empty Bedroom",
+        "Notes": "Hero also used on End-of-Lease Cleaning Prices. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "762ce976450b17d21431ea93f25661b4424b239ef07e8b3312f0ae5c49cbd078",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-108",
+      "itemId": "page-043",
+      "original": {
+        "Page number": "043",
+        "Page": "End-of-Lease Cleaning Guides",
+        "URL path": "/guides/end-of-lease-cleaning/",
+        "Slot": "section: featured guide",
+        "New file name": "end-of-lease-cleaning-living-area-before-and-after.jpg",
+        "Web-optimised file": "end-of-lease-cleaning-living-area-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.50.45-PM.jpeg",
+        "Alt text": "Before and after: rubbish removed from an apartment living area and the floor cleaned",
+        "Title": "Living Area Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "417ed4ca385f599740d1b4b2962d5a365f2311c5e272a56b2079f5fe8fe6c5a0",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-109",
+      "itemId": "page-044",
+      "original": {
+        "Page number": "044",
+        "Page": "Preparing for End-of-Lease Cleaning",
+        "URL path": "/guides/end-of-lease-cleaning/preparation/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-living-area-before-and-after.jpg",
+        "Web-optimised file": "end-of-lease-cleaning-living-area-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.50.45-PM.jpeg",
+        "Alt text": "Before and after: rubbish removed from an apartment living area and the floor cleaned",
+        "Title": "Living Area Before and After",
+        "Notes": "Hero also used on End-of-Lease Cleaning in Sydney. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "417ed4ca385f599740d1b4b2962d5a365f2311c5e272a56b2079f5fe8fe6c5a0",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-110",
+      "itemId": "page-044",
+      "original": {
+        "Page number": "044",
+        "Page": "Preparing for End-of-Lease Cleaning",
+        "URL path": "/guides/end-of-lease-cleaning/preparation/",
+        "Slot": "section: clear out first",
+        "New file name": "apartment-kitchen-cleaning-before-and-after.jpg",
+        "Web-optimised file": "apartment-kitchen-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.49.52-PM.jpeg",
+        "Alt text": "Before and after: cluttered, dirty apartment kitchen cleared and cleaned",
+        "Title": "Apartment Kitchen Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "313cc2e0b5985aa500dc258913abd34e272d84eab901ad803ee232ebe85dedc8",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-111",
+      "itemId": "page-045",
+      "original": {
+        "Page number": "045",
+        "Page": "After the End-of-Lease Clean",
+        "URL path": "/guides/end-of-lease-cleaning/aftercare/",
+        "Slot": "hero",
+        "New file name": "property-manager-final-inspection-clean-apartment.webp",
+        "Web-optimised file": "property-manager-final-inspection-clean-apartment.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/step-3.webp",
+        "Alt text": "Property manager with a clipboard inspecting a clean apartment kitchen and living area",
+        "Title": "Final Inspection After Cleaning",
+        "Notes": "Hero also used on Partner with Instant Cleaning Experts, End-of-Lease Rectification Process. Replace with a distinct photo when you have one. Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "d613536924cc6760fbee92db82acdeb349a490f0bd24b33181cb4000f110ad7f",
+        "width": 1448,
+        "height": 1086,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-112",
+      "itemId": "page-045",
+      "original": {
+        "Page number": "045",
+        "Page": "After the End-of-Lease Clean",
+        "URL path": "/guides/end-of-lease-cleaning/aftercare/",
+        "Slot": "section: re-clean if needed",
+        "New file name": "end-of-lease-cleaning-tiled-bedroom-in-progress.webp",
+        "Web-optimised file": "end-of-lease-cleaning-tiled-bedroom-in-progress.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-221235900-ios-2x6ybm-scaled.webp",
+        "Alt text": "Tiled bedroom mid-clean with a mop, sponge and step ladder on the floor",
+        "Title": "End of Lease Clean in Progress",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "d840625956aad01c47948a66a621047bcb43a4d1a631067134bc0be24f6f374f",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-113",
+      "itemId": "page-046",
+      "original": {
+        "Page number": "046",
+        "Page": "Instant Cleaning Experts Blog",
+        "URL path": "/blog/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-team-studio-kitchenette.webp",
+        "Web-optimised file": "end-of-lease-cleaning-team-studio-kitchenette.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-222254697-ios-jr4gx0-scaled.webp",
+        "Alt text": "Two cleaners cleaning cupboards and a kitchenette in an empty studio",
+        "Title": "End of Lease Cleaning Team at Work",
+        "Notes": "Hero also used on Instant Cleaning Experts Australia. Replace with a distinct photo when you have one."
+      },
+      "measured": {
+        "sha256": "85c48a76549266eda4ba1117b687471a9fa0898406389061c2267cc633da8818",
+        "width": 1920,
+        "height": 1440,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-114",
+      "itemId": "page-047",
+      "original": {
+        "Page number": "047",
+        "Page": "Moving Truck, Cleaner or Carpet Cleaner First?",
+        "URL path": "/blog/when-to-book-end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Web-optimised file": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260809-020841178-ios-0eyq12-scaled.webp",
+        "Alt text": "Carpet cleaning wand on dark bedroom carpet under plantation shutters during an end of lease clean",
+        "Title": "Carpet Steam Clean at Move Out",
+        "Notes": "Hero also used on Carpet Cleaning Prices, Carpet Cleaning in Brisbane. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "6d3a44fc22652b8199faeae6a2f5b5c160be395cbd1378353fae5cecc45dbc42",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-115",
+      "itemId": "page-047",
+      "original": {
+        "Page number": "047",
+        "Page": "Moving Truck, Cleaner or Carpet Cleaner First?",
+        "URL path": "/blog/when-to-book-end-of-lease-cleaning/",
+        "Slot": "section: empty rooms first",
+        "New file name": "end-of-lease-cleaning-tiled-room-built-in-wardrobe.webp",
+        "Web-optimised file": "end-of-lease-cleaning-tiled-room-built-in-wardrobe.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-221231747-ios-1wmbof-scaled.webp",
+        "Alt text": "Empty tiled room with an open built-in wardrobe after cleaning",
+        "Title": "End of Lease Clean: Wardrobe and Floor",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "4e9ee7ddf553461ec9a2e52ea24acdcef6aec501353f8939de8b2490c09958d8",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-116",
+      "itemId": "page-048",
+      "original": {
+        "Page number": "048",
+        "Page": "End-of-Lease Cleaning for a Furnished Rental",
+        "URL path": "/blog/furnished-rental-end-of-lease-cleaning/",
+        "Slot": "hero",
+        "New file name": "living-room-after-house-cleaning.jpg",
+        "Web-optimised file": "living-room-after-house-cleaning.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.56-AM.jpeg",
+        "Alt text": "Tidy living room with two couches, a coffee table and TV after a house clean",
+        "Title": "Living Room After House Cleaning",
+        "Notes": "Hero also used on House Cleaning. Replace with a distinct photo when you have one."
+      },
+      "measured": {
+        "sha256": "209356e9302908e540eb6eb5caec68cd58fbb15f19ea2f40334d142f87abc723",
+        "width": 1328,
+        "height": 1184,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-117",
+      "itemId": "page-048",
+      "original": {
+        "Page number": "048",
+        "Page": "End-of-Lease Cleaning for a Furnished Rental",
+        "URL path": "/blog/furnished-rental-end-of-lease-cleaning/",
+        "Slot": "section: furnished bedroom",
+        "New file name": "bedroom-after-cleaning-polished-timber-floor.jpg",
+        "Web-optimised file": "bedroom-after-cleaning-polished-timber-floor.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-11.14.57-AM.jpeg",
+        "Alt text": "Made bed and polished timber floor in a clean bedroom",
+        "Title": "Bedroom After Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "2dd066dd1895ed33485b44158ca29b61a3f02af98e21d42f5b901e119e06a048",
+        "width": 512,
+        "height": 456,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-118",
+      "itemId": "page-049",
+      "original": {
+        "Page number": "049",
+        "Page": "Cleaning Case Studies",
+        "URL path": "/case-studies/",
+        "Slot": "hero",
+        "New file name": "apartment-kitchen-cleaning-before-and-after.jpg",
+        "Web-optimised file": "apartment-kitchen-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.49.52-PM.jpeg",
+        "Alt text": "Before and after: cluttered, dirty apartment kitchen cleared and cleaned",
+        "Title": "Apartment Kitchen Before and After",
+        "Notes": "Hero also used on Bond Cleaning in Sunshine Coast. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      },
+      "measured": {
+        "sha256": "313cc2e0b5985aa500dc258913abd34e272d84eab901ad803ee232ebe85dedc8",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-119",
+      "itemId": "page-049",
+      "original": {
+        "Page number": "049",
+        "Page": "Cleaning Case Studies",
+        "URL path": "/case-studies/",
+        "Slot": "case study",
+        "New file name": "end-of-lease-cleaning-living-area-before-and-after.jpg",
+        "Web-optimised file": "end-of-lease-cleaning-living-area-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.50.45-PM.jpeg",
+        "Alt text": "Before and after: rubbish removed from an apartment living area and the floor cleaned",
+        "Title": "Living Area Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "417ed4ca385f599740d1b4b2962d5a365f2311c5e272a56b2079f5fe8fe6c5a0",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-120",
+      "itemId": "page-049",
+      "original": {
+        "Page number": "049",
+        "Page": "Cleaning Case Studies",
+        "URL path": "/case-studies/",
+        "Slot": "case study",
+        "New file name": "kitchen-sink-grime-removal-before-and-after.jpg",
+        "Web-optimised file": "kitchen-sink-grime-removal-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-10.51.31-PM.jpeg",
+        "Alt text": "Before and after: grimy stainless kitchen sink and benchtop cleaned",
+        "Title": "Kitchen Sink Grime Removal",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "8b99ab86743d202048a06c34209658468ac3fdfac30c95240357c1643ee762e7",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-121",
+      "itemId": "page-049",
+      "original": {
+        "Page number": "049",
+        "Page": "Cleaning Case Studies",
+        "URL path": "/case-studies/",
+        "Slot": "case study",
+        "New file name": "builders-cleaning-commercial-bathroom-before-and-after.png",
+        "Web-optimised file": "builders-cleaning-commercial-bathroom-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/eoc-richardmurden.png",
+        "Alt text": "Before and after builders clean of a commercial bathroom: tools, cables and debris removed, stainless toilets and tiles cleaned",
+        "Title": "Builders Clean Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "523288850965a33d577b6b902f6a0b799912b522f93d7b364e153d44b053c871",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-122",
+      "itemId": "page-049",
+      "original": {
+        "Page number": "049",
+        "Page": "Cleaning Case Studies",
+        "URL path": "/case-studies/",
+        "Slot": "case study",
+        "New file name": "rangehood-filter-degreasing-before-and-after.png",
+        "Web-optimised file": "rangehood-filter-degreasing-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/home.png",
+        "Alt text": "Before and after: greasy rangehood mesh filters degreased back to clean metal",
+        "Title": "Rangehood Filter Degreasing",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "e1aadcd40cd35d8521bb527b8cd98fc541d1f6d819078dcb75f823e75c064507",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-123",
+      "itemId": "page-049",
+      "original": {
+        "Page number": "049",
+        "Page": "Cleaning Case Studies",
+        "URL path": "/case-studies/",
+        "Slot": "case study",
+        "New file name": "tile-and-grout-cleaning-before-and-after.png",
+        "Web-optimised file": "tile-and-grout-cleaning-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/qwertyjnbvcxsdf.png",
+        "Alt text": "Before and after tile and grout cleaning on beige floor tiles, with a wet floor sign",
+        "Title": "Tile and Grout Cleaning Before and After",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "f97fbd7498c00fe6c00d501257abb6fa1b5d49812b7950a37ee1df67ab709d36",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-124",
+      "itemId": "page-049",
+      "original": {
+        "Page number": "049",
+        "Page": "Cleaning Case Studies",
+        "URL path": "/case-studies/",
+        "Slot": "case study",
+        "New file name": "upholstery-cleaning-fabric-couch-before-and-after.png",
+        "Web-optimised file": "upholstery-cleaning-fabric-couch-before-and-after.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/08/zxrdftcbgh.png",
+        "Alt text": "Upholstery cleaning tool lifting dirt off a beige fabric couch, with clean and dirty sections side by side",
+        "Title": "Fabric Couch Upholstery Cleaning",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "2505c1aa63cc3f2d78e5dd790d3aa0068b430a60b0cb0b5b5d19a1b62d405ba5",
+        "width": 1080,
+        "height": 1080,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-125",
+      "itemId": "page-050",
+      "original": {
+        "Page number": "050",
+        "Page": "Customer Reviews",
+        "URL path": "/reviews/",
+        "Slot": "section: reviews",
+        "New file name": "customer-review-end-of-lease-cleaning-haymarket-nsw.jpg",
+        "Web-optimised file": "customer-review-end-of-lease-cleaning-haymarket-nsw.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/10/Customer-Review-4.jpeg",
+        "Alt text": "Five-star review from Jaein L. for an end of lease clean in Haymarket, NSW",
+        "Title": "Customer Review: End of Lease Clean, Haymarket",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "9d1732d1326912ec09ede0c7a6c3873c5f7306b43a651cf7934216209497fafc",
+        "width": 1284,
+        "height": 700,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-126",
+      "itemId": "page-050",
+      "original": {
+        "Page number": "050",
+        "Page": "Customer Reviews",
+        "URL path": "/reviews/",
+        "Slot": "section: reviews",
+        "New file name": "customer-review-bond-cleaning-auburn-nsw.jpg",
+        "Web-optimised file": "customer-review-bond-cleaning-auburn-nsw.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/10/Customer-review-2.jpeg",
+        "Alt text": "Five-star review from Joseph for a four-bedroom bond clean in Auburn, NSW",
+        "Title": "Customer Review: Bond Clean, Auburn",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "ec79ed4d11fbfb07de21b9337558ad2149a6c29baf6fd157813eda6afdfaa047",
+        "width": 1284,
+        "height": 699,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-127",
+      "itemId": "page-051",
+      "original": {
+        "Page number": "051",
+        "Page": "About Instant Cleaning Experts",
+        "URL path": "/about/",
+        "Slot": "hero",
+        "New file name": "cleaner-scrubbing-bathroom-wall-tiles.jpg",
+        "Web-optimised file": "cleaner-scrubbing-bathroom-wall-tiles.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-08-at-12.17.57-AM.jpeg",
+        "Alt text": "Instant Cleaning Experts cleaner scrubbing white bathroom wall tiles with an extension pole",
+        "Title": "Cleaner Scrubbing Wall Tiles",
+        "Notes": "Hero also used on Our Cleaning Services. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre). Use this edited copy, which shows 1800 934 009."
+      },
+      "measured": {
+        "sha256": "7eb880fd49cd60bc251b77bc20c48a22d7c584dda9f40b7897b676979730cea4",
+        "width": 1080,
+        "height": 1350,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-128",
+      "itemId": "page-051",
+      "original": {
+        "Page number": "051",
+        "Page": "About Instant Cleaning Experts",
+        "URL path": "/about/",
+        "Slot": "section: our van",
+        "New file name": "instant-cleaning-experts-branded-van.png",
+        "Web-optimised file": "instant-cleaning-experts-branded-van.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2023/10/cover-2-1.png",
+        "Alt text": "Yellow Instant Cleaning Experts branded van parked outside a warehouse",
+        "Title": "Instant Cleaning Experts Van",
+        "Notes": "Use this edited copy, which shows 1800 934 009."
+      },
+      "measured": {
+        "sha256": "a97d22a745ea08e01ed1c52ce005fb68c1b6aca4d6272c6b4cca68e131885646",
+        "width": 739,
+        "height": 415,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-129",
+      "itemId": "page-051",
+      "original": {
+        "Page number": "051",
+        "Page": "About Instant Cleaning Experts",
+        "URL path": "/about/",
+        "Slot": "section: our team at work",
+        "New file name": "end-of-lease-cleaning-team-studio-kitchenette.webp",
+        "Web-optimised file": "end-of-lease-cleaning-team-studio-kitchenette.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-222254697-ios-jr4gx0-scaled.webp",
+        "Alt text": "Two cleaners cleaning cupboards and a kitchenette in an empty studio",
+        "Title": "End of Lease Cleaning Team at Work",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "85c48a76549266eda4ba1117b687471a9fa0898406389061c2267cc633da8818",
+        "width": 1920,
+        "height": 1440,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-130",
+      "itemId": "page-052",
+      "original": {
+        "Page number": "052",
+        "Page": "Partner with Instant Cleaning Experts",
+        "URL path": "/about/partner-with-us/",
+        "Slot": "hero",
+        "New file name": "property-manager-final-inspection-clean-apartment.webp",
+        "Web-optimised file": "property-manager-final-inspection-clean-apartment.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/step-3.webp",
+        "Alt text": "Property manager with a clipboard inspecting a clean apartment kitchen and living area",
+        "Title": "Final Inspection After Cleaning",
+        "Notes": "Hero also used on After the End-of-Lease Clean, End-of-Lease Rectification Process. Replace with a distinct photo when you have one. Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "d613536924cc6760fbee92db82acdeb349a490f0bd24b33181cb4000f110ad7f",
+        "width": 1448,
+        "height": 1086,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-131",
+      "itemId": "page-052",
+      "original": {
+        "Page number": "052",
+        "Page": "Partner with Instant Cleaning Experts",
+        "URL path": "/about/partner-with-us/",
+        "Slot": "section: our team at work",
+        "New file name": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+        "Web-optimised file": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-222243510-ios-cpz4yc-scaled.webp",
+        "Alt text": "Cleaner on a step ladder wiping the inside of a built-in wardrobe",
+        "Title": "Cleaning Inside Wardrobes",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "33e973ab3e0e1617409d9428e5e1ba328b0e639080affe2ef5c1d05a77623637",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-132",
+      "itemId": "page-053",
+      "original": {
+        "Page number": "053",
+        "Page": "Get a Free Cleaning Quote",
+        "URL path": "/get-a-free-quote/",
+        "Slot": "hero",
+        "New file name": "end-of-lease-cleaning-quote-on-phone.webp",
+        "Web-optimised file": "end-of-lease-cleaning-quote-on-phone.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/step-1.webp",
+        "Alt text": "Person filling in the Instant Cleaning Experts end of lease quote form on a phone",
+        "Title": "Get an End of Lease Quote",
+        "Notes": "Hero also used on Cleaning Prices and Estimates. Replace with a distinct photo when you have one. Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "4458f1dd12bfa8f5f6b69a3268945aced722f146409d6ca006a851c39a54783d",
+        "width": 1448,
+        "height": 1086,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-133",
+      "itemId": "page-053",
+      "original": {
+        "Page number": "053",
+        "Page": "Get a Free Cleaning Quote",
+        "URL path": "/get-a-free-quote/",
+        "Slot": "section: reviews",
+        "New file name": "customer-review-end-of-lease-cleaning-haymarket-nsw.jpg",
+        "Web-optimised file": "customer-review-end-of-lease-cleaning-haymarket-nsw.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/10/Customer-Review-4.jpeg",
+        "Alt text": "Five-star review from Jaein L. for an end of lease clean in Haymarket, NSW",
+        "Title": "Customer Review: End of Lease Clean, Haymarket",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "9d1732d1326912ec09ede0c7a6c3873c5f7306b43a651cf7934216209497fafc",
+        "width": 1284,
+        "height": 700,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-134",
+      "itemId": "page-053",
+      "original": {
+        "Page number": "053",
+        "Page": "Get a Free Cleaning Quote",
+        "URL path": "/get-a-free-quote/",
+        "Slot": "section: reviews",
+        "New file name": "customer-review-bond-cleaning-auburn-nsw.jpg",
+        "Web-optimised file": "customer-review-bond-cleaning-auburn-nsw.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2025/10/Customer-review-2.jpeg",
+        "Alt text": "Five-star review from Joseph for a four-bedroom bond clean in Auburn, NSW",
+        "Title": "Customer Review: Bond Clean, Auburn",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "ec79ed4d11fbfb07de21b9337558ad2149a6c29baf6fd157813eda6afdfaa047",
+        "width": 1284,
+        "height": 699,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-135",
+      "itemId": "page-054",
+      "original": {
+        "Page number": "054",
+        "Page": "Contact Instant Cleaning Experts",
+        "URL path": "/contact/",
+        "Slot": "hero",
+        "New file name": "instant-cleaning-experts-branded-van.png",
+        "Web-optimised file": "instant-cleaning-experts-branded-van.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2023/10/cover-2-1.png",
+        "Alt text": "Yellow Instant Cleaning Experts branded van parked outside a warehouse",
+        "Title": "Instant Cleaning Experts Van",
+        "Notes": "Hero also used on Cleaning Service Locations. Replace with a distinct photo when you have one. Use this edited copy, which shows 1800 934 009."
+      },
+      "measured": {
+        "sha256": "a97d22a745ea08e01ed1c52ce005fb68c1b6aca4d6272c6b4cca68e131885646",
+        "width": 739,
+        "height": 415,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-136",
+      "itemId": "page-055",
+      "original": {
+        "Page number": "055",
+        "Page": "Cleaning FAQs",
+        "URL path": "/faq/",
+        "Slot": "none needed",
+        "New file name": "",
+        "Web-optimised file": "",
+        "Original URL": "",
+        "Alt text": "",
+        "Title": "",
+        "Notes": "Logo only. No content image needed."
+      },
+      "measured": null,
+      "placement": null,
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-137",
+      "itemId": "page-056",
+      "original": {
+        "Page number": "056",
+        "Page": "End-of-Lease Rectification Process",
+        "URL path": "/services/end-of-lease-cleaning/rectification/",
+        "Slot": "hero",
+        "New file name": "property-manager-final-inspection-clean-apartment.webp",
+        "Web-optimised file": "property-manager-final-inspection-clean-apartment.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/step-3.webp",
+        "Alt text": "Property manager with a clipboard inspecting a clean apartment kitchen and living area",
+        "Title": "Final Inspection After Cleaning",
+        "Notes": "Hero also used on After the End-of-Lease Clean, Partner with Instant Cleaning Experts. Replace with a distinct photo when you have one. Not a real job photo; do not present as proof."
+      },
+      "measured": {
+        "sha256": "d613536924cc6760fbee92db82acdeb349a490f0bd24b33181cb4000f110ad7f",
+        "width": 1448,
+        "height": 1086,
+        "format": "webp"
+      },
+      "placement": "hero",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-138",
+      "itemId": "page-056",
+      "original": {
+        "Page number": "056",
+        "Page": "End-of-Lease Rectification Process",
+        "URL path": "/services/end-of-lease-cleaning/rectification/",
+        "Slot": "section: the re-clean",
+        "New file name": "end-of-lease-cleaning-tiled-bedroom-in-progress.webp",
+        "Web-optimised file": "end-of-lease-cleaning-tiled-bedroom-in-progress.webp",
+        "Original URL": "https://www.instantcleaningexperts.com.au/wp-content/uploads/2026/08/20260810-221235900-ios-2x6ybm-scaled.webp",
+        "Alt text": "Tiled bedroom mid-clean with a mop, sponge and step ladder on the floor",
+        "Title": "End of Lease Clean in Progress",
+        "Notes": ""
+      },
+      "measured": {
+        "sha256": "d840625956aad01c47948a66a621047bcb43a4d1a631067134bc0be24f6f374f",
+        "width": 1440,
+        "height": 1920,
+        "format": "webp"
+      },
+      "placement": "section",
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-139",
+      "itemId": "page-057",
+      "original": {
+        "Page number": "057",
+        "Page": "Report a Cleaning Problem",
+        "URL path": "/report-a-problem/",
+        "Slot": "none needed",
+        "New file name": "",
+        "Web-optimised file": "",
+        "Original URL": "",
+        "Alt text": "",
+        "Title": "",
+        "Notes": "Logo only. No content image needed."
+      },
+      "measured": null,
+      "placement": null,
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-140",
+      "itemId": "page-058",
+      "original": {
+        "Page number": "058",
+        "Page": "Privacy Policy",
+        "URL path": "/privacy-policy/",
+        "Slot": "none needed",
+        "New file name": "",
+        "Web-optimised file": "",
+        "Original URL": "",
+        "Alt text": "",
+        "Title": "",
+        "Notes": "Logo only. No content image needed."
+      },
+      "measured": null,
+      "placement": null,
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-141",
+      "itemId": "page-059",
+      "original": {
+        "Page number": "059",
+        "Page": "Terms and Conditions",
+        "URL path": "/terms-and-conditions/",
+        "Slot": "none needed",
+        "New file name": "",
+        "Web-optimised file": "",
+        "Original URL": "",
+        "Alt text": "",
+        "Title": "",
+        "Notes": "Logo only. No content image needed."
+      },
+      "measured": null,
+      "placement": null,
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-142",
+      "itemId": "page-060",
+      "original": {
+        "Page number": "060",
+        "Page": "Accessibility Statement",
+        "URL path": "/accessibility/",
+        "Slot": "none needed",
+        "New file name": "",
+        "Web-optimised file": "",
+        "Original URL": "",
+        "Alt text": "",
+        "Title": "",
+        "Notes": "Logo only. No content image needed."
+      },
+      "measured": null,
+      "placement": null,
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    },
+    {
+      "rowId": "image-143",
+      "itemId": "page-061",
+      "original": {
+        "Page number": "061",
+        "Page": "Website Sitemap",
+        "URL path": "/sitemap/",
+        "Slot": "none needed",
+        "New file name": "",
+        "Web-optimised file": "",
+        "Original URL": "",
+        "Alt text": "",
+        "Title": "",
+        "Notes": "Logo only. No content image needed."
+      },
+      "measured": null,
+      "placement": null,
+      "defaultHeld": true,
+      "classification": "requires-source-review",
+      "cropVerified": false,
+      "activeUpload": false,
+      "proofAuthority": "existing evidence/context/permission gates"
+    }
+  ],
+  "activeImport": false,
+  "activeUpload": false,
+  "browserCropAcceptance": false
+}

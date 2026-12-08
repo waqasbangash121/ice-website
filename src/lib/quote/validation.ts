@@ -20,6 +20,10 @@ export function validateDetails(input: unknown, complete = false, catalogue: rea
       details[key] = value[key].trim().replace(/[\u0000-\u001f\u007f]/g, " ");
     }
   }
+  if (value.frequency !== undefined) {
+    if (typeof value.frequency !== "string" || !["", "one-off", "weekly", "fortnightly", "monthly"].includes(value.frequency)) errors.frequency = "Choose a listed cleaning frequency.";
+    else details.frequency = details.serviceId === "end-of-lease-cleaning" ? "one-off" : value.frequency;
+  }
   if (!Array.isArray(value.extras) || value.extras.length > extraOptions.length ||
       value.extras.some((item) => !extraOptions.some((option) => option.value === item))) {
     errors.extras = "Choose from the listed additional requirements.";

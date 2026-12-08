@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "browser": "151.0.7922.34",
+  "widths": [
+    1440,
+    390
+  ],
+  "oneForm": true,
+  "summaryEditRetainsSelections": true,
+  "injectedDraftFailureRetry": true,
+  "refreshResumeExact": true,
+  "privatePreviewNoDraftRequests": true,
+  "submissionDisabled": true,
+  "leadRequests": 0,
+  "activeApply": false
+}

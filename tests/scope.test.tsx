@@ -4,11 +4,28 @@ import {renderToStaticMarkup}from 'react-dom/server';
 import {seedCompositions}from '../src/lib/blocks/seeds';
 import {validateBlock}from '../src/lib/blocks/schema';
 import {pageDependencies,usageOf,applyCompositionCommand}from '../src/lib/blocks/commands';
-import {publishedScopeSources,resolveChecklist}from '../src/lib/blocks/scope';
+import {publishedScopeSources,previewScopeSources,resolveChecklist,scopeStatusesFromText}from '../src/lib/blocks/scope';
 import {ScopeChecklist}from '../src/components/content/scope-checklist';
 import {ScopeFieldsEditor}from '../src/components/admin/scope-fields';
 import {ComposedServicePage}from '../src/components/content/block-renderer';
 import {baseBlock,scopeFixture,scopeCommand,publishScopeRecord,installScopeFixture}from './scope-fixtures';
+import {ScopeBlock} from '../src/components/content/scope-block';
+
+test('staff can print-preview an unapproved source checklist without exposing or approving its scope',()=>{
+ const store=seedCompositions();const block={...baseBlock('private-source-scope','B06'),items:[],scope:{...scopeFixture(),effectiveOn:''}};scopeCommand(store,'blocks',block.id,'create',block);const checklist={...baseBlock('private-source-checklist','B19'),checklist:{scopeId:block.id,scopeRevision:0,printLabel:'Print this source checklist',resetLabel:'',selectionNote:''}};scopeCommand(store,'blocks',checklist.id,'create',checklist);
+ assert.equal(publishedScopeSources(store)[block.id],undefined);const sources=previewScopeSources(store);assert.equal(sources[block.id].publishedRevision,0);const html=renderToStaticMarkup(<ScopeBlock block={checklist} sources={sources} serviceId={block.scope.serviceId} preview/>);assert.ok(html.includes('Print this source checklist'));assert.ok(html.includes('Clear ticks'));assert.ok(html.includes('not approved for publication'));assert.ok(!html.includes('<time'));
+ assert.throws(()=>scopeCommand(store,'blocks',checklist.id,'review'),/approved scope revision/);
+});
+
+test('unlabelled source scopes retain exact tasks without invented inclusion badges or checklist reuse',()=>{
+ const scope={...scopeFixture(),statusMode:'unlabelled' as const};for(const g of scope.groups)for(const t of g.tasks)t.statuses=[];
+ const block={...baseBlock('source-unlabelled','B06'),items:[],scope};assert.deepEqual(validateBlock(block,block).scope,scope);const html=renderToStaticMarkup(<ScopeChecklist scope={scope}/>);assert.ok(html.includes(scope.groups[0].tasks[0].text));assert.ok(!html.includes('scope-status-included'));
+ const checklist={...baseBlock('source-checklist','B19'),checklist:{scopeId:block.id,scopeRevision:1,printLabel:'Print',resetLabel:'Clear',selectionNote:'Personal notes'}};assert.equal(resolveChecklist(checklist,{[block.id]:{content:block,publishedRevision:1}},scope.serviceId),null);
+});
+test('source statuses preserve every-visit, rotation and request distinctions without guessing',()=>{
+ assert.deepEqual(scopeStatusesFromText('Every visit: exact task. On rotation: exact second task. Extra: paid task.'),['every-visit','on-rotation','extra']);assert.deepEqual(scopeStatusesFromText('On request: exact optional task.'),['on-request']);assert.deepEqual(scopeStatusesFromText('Plain source task without a label.'),[]);
+ const scope=scopeFixture();scope.groups[0].tasks[0].statuses=['every-visit','on-rotation'];const block={...baseBlock('source-statuses','B06'),items:[],scope};validateBlock(block,block);const html=renderToStaticMarkup(<ScopeChecklist scope={scope}/>);assert.ok(html.includes('Every visit'));assert.ok(html.includes('On rotation'));
+});
 
 test('structured scope validates stable IDs/statuses/dates without trimming exact task copy; legacy B06 stays unchanged',()=>{
  const legacy=seedCompositions().blocks['lease-scope'].draft;assert.deepEqual(validateBlock(legacy,legacy),legacy);

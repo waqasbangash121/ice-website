@@ -9,7 +9,7 @@ import path from "node:path";
 import { seedCompositions } from "./seeds";
 import { listManagedServices, publicServices } from "@/lib/admin/content-store";
 import { CompositionInputError, type CompositionStore } from "./schema";
-import { applyCompositionCommand, publicLinks as publicLinkInventory, type RecordKind } from "./commands";
+import { applyCompositionCommand, privateLinks as privateLinkInventory, type RecordKind } from "./commands";
 export { publicLinks, pageDependencies, usageOf } from "./commands";
 export type { RecordKind } from "./commands";
 const directory = (dataRoot?: string) => path.join(dataRoot || process.env.ADMIN_DATA_DIR || path.join(process.cwd(), ".data", "admin"), "composition");
@@ -60,4 +60,4 @@ export async function mutateComposition(kind: RecordKind, id: string, form: Form
   const [services, published] = await Promise.all([listManagedServices(), publicServices()]);
   return updateCompositions(store => applyCompositionCommand(store, kind, id, form, actor, services, published.map(s => `/services/${s.slug}`)));
 }
-export async function studioPublicLinks(store: CompositionStore) { return publicLinkInventory(store, (await publicServices()).map(service => `/services/${service.slug}`)); }
+export async function studioPublicLinks(store: CompositionStore) { return privateLinkInventory(store, (await publicServices()).map(service => `/services/${service.slug}`)); }

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "environment": "disposable local development server, copied sources; no active CMS apply",
+  "quoteComponentTests": 7,
+  "quoteHttpTests": 3,
+  "exactSourceFields": 20,
+  "typeScript": "passed",
+  "targetedLint": "passed",
+  "whitespace": "passed",
+  "httpChecks": [
+    "save/resume",
+    "draft isolation",
+    "stale CAS rejection",
+    "latest-entry retry and frequency persistence",
+    "service-change cleanup",
+    "expiry",
+    "CRM submission disabled"
+  ],
+  "productionBuild": "passed after preserving production Turbopack cache; subsequent warm builds and final B39 build pass",
+  "browser": "verified: see editor-browser.json; zero preview draft requests verified by instrumented production server",
+  "originalCaptureHashUnchanged": true,
+  "publicationEnabled": false,
+  "previousProductionBuildFailure": "failed in current checkout: Turbopack CSS Node worker spawn ENOENT; clean-output disposable build cancelled at compilation after WSL command timeouts",
+  "fullUnitComponentSuite": 95,
+  "cmsHttpChecks": "passed: see http-verification.json"
+}

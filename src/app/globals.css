@@ -242,7 +242,7 @@ button { font: inherit; cursor: pointer; }
 .scope-group > ul { padding:0; list-style:none; }
 .scope-task { border-bottom:1px solid var(--line); padding:1rem 0; break-inside:avoid; }
 .scope-task > div { display:flex; align-items:flex-start; gap:.75rem; }
-.scope-task input { width:1.25rem; height:1.25rem; flex:none; margin-top:.25rem; accent-color:var(--navy); }
+.scope-task input[type="checkbox"] { width:1.25rem; min-width:1.25rem; max-width:1.25rem; height:1.25rem; flex:0 0 1.25rem; margin-top:.25rem; accent-color:var(--navy); }
 .scope-task label,.scope-task p { white-space:pre-line; overflow-wrap:anywhere; }
 .scope-task label { display:block; cursor:pointer; }
 .scope-task-copy { min-width:0; }
@@ -254,6 +254,10 @@ button { font: inherit; cursor: pointer; }
 .scope-condition { margin-top:.6rem!important; }
 @media print {
   .scope-actions,.scope-jump,body:has(.scope-checklist) header,body:has(.scope-checklist) footer,body:has(.scope-checklist) .mobile-actions { display:none!important; }
+  body:has(.scope-checklist) .admin-preview-banner,body:has(.scope-checklist) .utility-bar,body:has(.scope-checklist) .breadcrumbs,body:has(.scope-checklist) .skip-link { display:none!important; }
+  body:has(.scope-checklist) .section { padding-block:1rem; }
+  .scope-checklist { margin-bottom:0; }
+  .scope-group { margin-block:1rem; }
   .scope-checklist,.scope-conditions,.scope-status { color:#000!important; background:#fff!important; }
   .scope-group { break-before:auto; }
   .scope-group h3 { break-after:avoid; }
@@ -271,3 +275,11 @@ button { font: inherit; cursor: pointer; }
 .rich-document pre { overflow-x: auto; }
 
 .policy-copy { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.mapped-media { margin: 1.5rem 0; max-width: 100%; overflow-wrap: anywhere; }
+.mapped-media img { display: block; max-width: 100%; border-radius: .5rem; }
+.mapped-media figcaption { margin-top: .65rem; }
+.authored-group { margin-block: 1.5rem; min-width: 0; overflow-wrap: anywhere; }
+@media print { .mapped-media { break-inside: avoid; } .mapped-media img { max-height: 18cm; object-fit: contain!important; } }
+
+@media print { .mapped-media-frame { aspect-ratio: auto!important; } .mapped-media-frame img { height: auto!important; } }

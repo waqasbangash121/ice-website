@@ -1,0 +1,521 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "id": "source-page-037-b31-special",
+      "fields": [
+        "page-037:B31:Heading",
+        "page-037:B31:Brand story paragraph",
+        "page-037:B31:Standard 1 label",
+        "page-037:B31:Standard 1 explanation",
+        "page-037:B31:Standard 2 label",
+        "page-037:B31:Standard 2 explanation",
+        "page-037:B31:Standard 3 label",
+        "page-037:B31:Standard 3 explanation"
+      ]
+    },
+    {
+      "id": "source-page-051-b31-special",
+      "fields": [
+        "page-051:B31:Heading",
+        "page-051:B31:Brand story paragraph 1",
+        "page-051:B31:Brand story paragraph 2",
+        "page-051:B31:Standard 1 label",
+        "page-051:B31:Standard 1 explanation",
+        "page-051:B31:Standard 2 label",
+        "page-051:B31:Standard 2 explanation",
+        "page-051:B31:Standard 3 label",
+        "page-051:B31:Standard 3 explanation",
+        "page-051:B31:Standard 4 label",
+        "page-051:B31:Standard 4 explanation"
+      ]
+    },
+    {
+      "id": "source-page-052-b31-special",
+      "fields": [
+        "page-052:B31:Heading",
+        "page-052:B31:Brand story paragraph 1",
+        "page-052:B31:Standard 1 label",
+        "page-052:B31:Standard 1 explanation",
+        "page-052:B31:Standard 2 label",
+        "page-052:B31:Standard 2 explanation",
+        "page-052:B31:Standard 3 label",
+        "page-052:B31:Standard 3 explanation"
+      ]
+    },
+    {
+      "id": "source-page-052-b32-special",
+      "fields": [
+        "page-052:B32:Heading",
+        "page-052:B32:Partner proposition",
+        "page-052:B32:Criteria item 1",
+        "page-052:B32:Criteria item 2"
+      ]
+    },
+    {
+      "id": "source-page-058-b37-special",
+      "fields": [
+        "page-058:B37:legal-page-text"
+      ]
+    },
+    {
+      "id": "source-page-059-b37-special",
+      "fields": [
+        "page-059:B37:legal-page-text"
+      ]
+    },
+    {
+      "id": "source-page-039-b20-special",
+      "fields": [
+        "page-039:B20:Heading",
+        "page-039:B20:Contents link 1 label",
+        "page-039:B20:Contents link 2 label",
+        "page-039:B20:Contents link 3 label",
+        "page-039:B20:Contents link 4 label",
+        "page-039:B20:Contents link 5 label",
+        "page-039:B20:Contents link 6 label"
+      ]
+    },
+    {
+      "id": "source-page-040-b20-special",
+      "fields": [
+        "page-040:B20:Heading",
+        "page-040:B20:Contents link 1 label",
+        "page-040:B20:Contents link 2 label",
+        "page-040:B20:Contents link 3 label",
+        "page-040:B20:Contents link 4 label",
+        "page-040:B20:Contents link 5 label",
+        "page-040:B20:Contents link 6 label"
+      ]
+    },
+    {
+      "id": "source-page-041-b20-special",
+      "fields": [
+        "page-041:B20:Heading",
+        "page-041:B20:Contents link 1 label",
+        "page-041:B20:Contents link 2 label",
+        "page-041:B20:Contents link 3 label",
+        "page-041:B20:Contents link 4 label",
+        "page-041:B20:Contents link 5 label",
+        "page-041:B20:Contents link 6 label"
+      ]
+    },
+    {
+      "id": "source-page-053-b33-special",
+      "fields": [
+        "page-053:B33:Step 1 heading",
+        "page-053:B33:Step 1 introduction",
+        "page-053:B33:Field helper: service type",
+        "page-053:B33:Field helper: suburb or postcode",
+        "page-053:B33:Field helper: frequency",
+        "page-053:B33:Field helper: details",
+        "page-053:B33:Step 1 action label",
+        "page-053:B33:Step 2 heading",
+        "page-053:B33:Step 2 introduction",
+        "page-053:B33:Field helper: contact number",
+        "page-053:B33:Field helper: email address",
+        "page-053:B33:Step 2 action label"
+      ]
+    },
+    {
+      "id": "source-page-053-b34-special",
+      "fields": [
+        "page-053:B34:Heading",
+        "page-053:B34:Edit action label",
+        "page-053:B34:Summary helper"
+      ]
+    },
+    {
+      "id": "source-page-053-b35-special",
+      "fields": [
+        "page-053:B35:Success state heading",
+        "page-053:B35:Success explanation",
+        "page-053:B35:Error state heading",
+        "page-053:B35:Error explanation",
+        "page-053:B35:Retry label"
+      ]
+    },
+    {
+      "id": "source-page-058-b20-special",
+      "fields": []
+    },
+    {
+      "id": "source-page-059-b20-special",
+      "fields": []
+    },
+    {
+      "id": "source-page-001-b13-special",
+      "fields": [
+        "page-001:B13:Heading",
+        "page-001:B13:Review introduction",
+        "page-001:B13:Review 1 quotation",
+        "page-001:B13:Review 2 quotation",
+        "page-001:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-002-b13-special",
+      "fields": [
+        "page-002:B13:Heading",
+        "page-002:B13:Review introduction",
+        "page-002:B13:Review 1 quotation",
+        "page-002:B13:Review 2 quotation",
+        "page-002:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-003-b13-special",
+      "fields": [
+        "page-003:B13:Heading",
+        "page-003:B13:Review introduction",
+        "page-003:B13:Review 1 quotation",
+        "page-003:B13:Review 2 quotation",
+        "page-003:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-004-b13-special",
+      "fields": [
+        "page-004:B13:Heading",
+        "page-004:B13:Review introduction",
+        "page-004:B13:Review 1 quotation",
+        "page-004:B13:Review 2 quotation",
+        "page-004:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-005-b13-special",
+      "fields": [
+        "page-005:B13:Heading",
+        "page-005:B13:Review introduction",
+        "page-005:B13:Review 1 quotation",
+        "page-005:B13:Review 2 quotation",
+        "page-005:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-006-b13-special",
+      "fields": [
+        "page-006:B13:Heading",
+        "page-006:B13:Review introduction",
+        "page-006:B13:Review 1 quotation",
+        "page-006:B13:Review 2 quotation",
+        "page-006:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-007-b13-special",
+      "fields": [
+        "page-007:B13:Heading",
+        "page-007:B13:Review introduction",
+        "page-007:B13:Review 1 quotation",
+        "page-007:B13:Review 2 quotation",
+        "page-007:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-008-b13-special",
+      "fields": [
+        "page-008:B13:Heading",
+        "page-008:B13:Review introduction",
+        "page-008:B13:Review 1 quotation",
+        "page-008:B13:Review 2 quotation",
+        "page-008:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-009-b13-special",
+      "fields": [
+        "page-009:B13:Heading",
+        "page-009:B13:Review introduction",
+        "page-009:B13:Review 1 quotation",
+        "page-009:B13:Review 2 quotation",
+        "page-009:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-010-b13-special",
+      "fields": [
+        "page-010:B13:Heading",
+        "page-010:B13:Review introduction",
+        "page-010:B13:Review 1 quotation",
+        "page-010:B13:Review 2 quotation",
+        "page-010:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-011-b13-special",
+      "fields": [
+        "page-011:B13:Heading",
+        "page-011:B13:Review introduction",
+        "page-011:B13:Review 1 quotation",
+        "page-011:B13:Review 2 quotation",
+        "page-011:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-012-b13-special",
+      "fields": [
+        "page-012:B13:Heading",
+        "page-012:B13:Review introduction",
+        "page-012:B13:Review 1 quotation",
+        "page-012:B13:Review 2 quotation",
+        "page-012:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-018-b13-special",
+      "fields": [
+        "page-018:B13:Heading",
+        "page-018:B13:Review introduction",
+        "page-018:B13:Review 1 quotation",
+        "page-018:B13:Review 2 quotation",
+        "page-018:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-019-b13-special",
+      "fields": [
+        "page-019:B13:Heading",
+        "page-019:B13:Review introduction",
+        "page-019:B13:Review 1 quotation",
+        "page-019:B13:Review 2 quotation",
+        "page-019:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-020-b13-special",
+      "fields": [
+        "page-020:B13:Heading",
+        "page-020:B13:Review introduction",
+        "page-020:B13:Review 1 quotation"
+      ]
+    },
+    {
+      "id": "source-page-021-b13-special",
+      "fields": [
+        "page-021:B13:Heading",
+        "page-021:B13:Review introduction",
+        "page-021:B13:Review 1 quotation",
+        "page-021:B13:Review 2 quotation",
+        "page-021:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-022-b13-special",
+      "fields": [
+        "page-022:B13:Heading",
+        "page-022:B13:Review introduction",
+        "page-022:B13:Review 1 quotation",
+        "page-022:B13:Review 2 quotation",
+        "page-022:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-024-b13-special",
+      "fields": [
+        "page-024:B13:Heading",
+        "page-024:B13:Review introduction",
+        "page-024:B13:Review 1 quotation",
+        "page-024:B13:Review 2 quotation",
+        "page-024:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-025-b13-special",
+      "fields": [
+        "page-025:B13:Heading",
+        "page-025:B13:Review introduction",
+        "page-025:B13:Review 1 quotation",
+        "page-025:B13:Review 2 quotation",
+        "page-025:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-027-b13-special",
+      "fields": [
+        "page-027:B13:Heading",
+        "page-027:B13:Review introduction",
+        "page-027:B13:Review 1 quotation",
+        "page-027:B13:Review 2 quotation",
+        "page-027:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-028-b13-special",
+      "fields": [
+        "page-028:B13:Heading",
+        "page-028:B13:Review introduction",
+        "page-028:B13:Review 1 quotation",
+        "page-028:B13:Review 2 quotation",
+        "page-028:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-029-b13-special",
+      "fields": [
+        "page-029:B13:Heading",
+        "page-029:B13:Review introduction",
+        "page-029:B13:Review 1 quotation",
+        "page-029:B13:Review 2 quotation",
+        "page-029:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-030-b13-special",
+      "fields": [
+        "page-030:B13:Heading",
+        "page-030:B13:Review introduction",
+        "page-030:B13:Review 1 quotation",
+        "page-030:B13:Review 2 quotation",
+        "page-030:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-031-b13-special",
+      "fields": [
+        "page-031:B13:Heading",
+        "page-031:B13:Review introduction",
+        "page-031:B13:Review 1 quotation",
+        "page-031:B13:Review 2 quotation",
+        "page-031:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-032-b13-special",
+      "fields": [
+        "page-032:B13:Heading",
+        "page-032:B13:Review introduction",
+        "page-032:B13:Review 1 quotation",
+        "page-032:B13:Review 2 quotation",
+        "page-032:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-033-b13-special",
+      "fields": [
+        "page-033:B13:Heading",
+        "page-033:B13:Review introduction",
+        "page-033:B13:Review 1 quotation",
+        "page-033:B13:Review 2 quotation",
+        "page-033:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-034-b13-special",
+      "fields": [
+        "page-034:B13:Heading",
+        "page-034:B13:Review introduction",
+        "page-034:B13:Review 1 quotation",
+        "page-034:B13:Review 2 quotation",
+        "page-034:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-035-b13-special",
+      "fields": [
+        "page-035:B13:Heading",
+        "page-035:B13:Review introduction",
+        "page-035:B13:Review 1 quotation",
+        "page-035:B13:Review 2 quotation",
+        "page-035:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-036-b13-special",
+      "fields": [
+        "page-036:B13:Heading",
+        "page-036:B13:Review introduction",
+        "page-036:B13:Review 1 quotation",
+        "page-036:B13:Review 2 quotation",
+        "page-036:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-037-b13-special",
+      "fields": [
+        "page-037:B13:Heading",
+        "page-037:B13:Review introduction",
+        "page-037:B13:Review 1 quotation",
+        "page-037:B13:Review 2 quotation",
+        "page-037:B13:Review 3 quotation"
+      ]
+    },
+    {
+      "id": "source-page-053-b13-special",
+      "fields": [
+        "page-053:B13:Heading",
+        "page-053:B13:Review introduction",
+        "page-053:B13:Review 1 quotation",
+        "page-053:B13:Review 2 quotation"
+      ]
+    },
+    {
+      "id": "source-page-050-b30-special",
+      "fields": [
+        "page-050:B30:Heading",
+        "page-050:B30:Provenance summary"
+      ]
+    },
+    {
+      "id": "source-page-044-b21-special",
+      "fields": [
+        "page-044:B21:Subheading 1",
+        "page-044:B21:Paragraph 1",
+        "page-044:B21:Subheading 2",
+        "page-044:B21:Paragraph 2",
+        "page-044:B21:Subheading 3",
+        "page-044:B21:Paragraph 3",
+        "page-044:B21:Subheading 4",
+        "page-044:B21:List item 1",
+        "page-044:B21:List item 2",
+        "page-044:B21:List item 3",
+        "page-044:B21:List item 4",
+        "page-044:B21:List item 5",
+        "page-044:B21:Paragraph 4"
+      ]
+    },
+    {
+      "id": "source-page-044-b20-special",
+      "fields": [
+        "page-044:B20:Heading",
+        "page-044:B20:Contents link 1 label",
+        "page-044:B20:Contents link 2 label",
+        "page-044:B20:Contents link 3 label",
+        "page-044:B20:Contents link 4 label"
+      ]
+    },
+    {
+      "id": "source-page-045-b21-special",
+      "fields": [
+        "page-045:B21:Subheading 1",
+        "page-045:B21:Paragraph 1",
+        "page-045:B21:Subheading 2",
+        "page-045:B21:Paragraph 2",
+        "page-045:B21:Subheading 3",
+        "page-045:B21:Paragraph 3",
+        "page-045:B21:Subheading 4",
+        "page-045:B21:List item 1",
+        "page-045:B21:List item 2",
+        "page-045:B21:List item 3",
+        "page-045:B21:List item 4",
+        "page-045:B21:List item 5",
+        "page-045:B21:Paragraph 4"
+      ]
+    },
+    {
+      "id": "source-page-045-b20-special",
+      "fields": [
+        "page-045:B20:Heading",
+        "page-045:B20:Contents link 1 label",
+        "page-045:B20:Contents link 2 label",
+        "page-045:B20:Contents link 3 label",
+        "page-045:B20:Contents link 4 label"
+      ]
+    }
+  ],
+  "originalByteSources": true,
+  "missingDatesRemainBlank": true,
+  "thirdPartnerCriterionHeld": true,
+  "activeApply": false
+}

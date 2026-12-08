@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "status": "not verified",
+  "reason": "Local browser access is unavailable in this chat; browser inventory returned no enabled surfaces",
+  "httpChecks": "passed separately; see http-verification.json",
+  "activeApply": false,
+  "latestAvailabilityCheck": "2026-12-08: local browser access unavailable; no enabled surfaces",
+  "analyticsScriptVerification": "production HTTP and VM only; not real-browser acceptance"
+}

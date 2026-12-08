@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "unitComponentTests": 103,
+  "newRecoveryAnalyticsTests": 8,
+  "typeScript": "passed",
+  "fullEslint": "passed",
+  "productionBuild": "passed",
+  "buildId": "BQMv8PjfRYRwNUAe-Zjvz",
+  "routePrivacyRegression": "passed; see route-regression.json",
+  "productionHttpAndVm": "passed; see analytics-http.json",
+  "realBrowser": "OPEN: unavailable in this chat",
+  "databaseSchemaChanged": false,
+  "hostedStorageWritten": false,
+  "productionAnalyticsActivated": false,
+  "originalCapturedWorkspaceHashUnchanged": true,
+  "trackerRows": 261,
+  "bindingsAndHoldFieldsUnchanged": true,
+  "activeImport": false,
+  "deployment": false
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "missingStatuses": 6,
+  "checks": [
+    "GET and HEAD true 404, no homepage redirect",
+    "dotted missing URLs recover",
+    "published B39 snapshot only",
+    "working GET search and canonical redirect",
+    "published article metadata and draft exclusion",
+    "query HTML escaping",
+    "noindex follow for 404 and search",
+    "existing static image access retained",
+    "private B39 editor/preview",
+    "exact private copy save and stale CAS rejection",
+    "premature approval rejected",
+    "CRM disabled",
+    "original capture unchanged"
+  ],
+  "analytics404Tracking": "separate guarded loopback verification: analytics-http.json; production collection not activated",
+  "activeApply": false,
+  "storage": "Disposable local captured-state copies"
+}

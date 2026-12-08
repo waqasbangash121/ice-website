@@ -76,6 +76,14 @@ test("quote session saves, resumes, isolates, validates and clears without sendi
     assert.equal(changedDraft.sourcePath, payload().sourcePath, "first attribution remains stable");
     assert.ok(!JSON.stringify(changedDraft).includes("synthetic@example.invalid"), "contact details are not persisted");
 
+    const edited = { ...changedDraft.details, frequency: "fortnightly", requirements: "Latest edited details" };
+    assert.equal((await post(payload(edited, 2), cookie)).status, 409, "a failed stale save preserves the latest entries for retry");
+    const retry = await post(payload(edited, changedDraft.version), cookie);
+    assert.equal(retry.status, 200);
+    assert.equal((await retry.json()).deliveryEnabled, false);
+    const afterRetry = (await (await fetch(endpoint, { headers: { Cookie: cookie } })).json()).draft;
+    assert.deepEqual(afterRetry.details, edited, "save retry and resume retain frequency and latest edited notes");
+
     const submit = await fetch(new URL("/api/quote-submit", origin), { method: "POST" });
     assert.equal(submit.status, 503);
     const blocked = await submit.json();

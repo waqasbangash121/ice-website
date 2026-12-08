@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "browser": "151.0.7922.34",
+  "results": [
+    {
+      "width": 1440,
+      "true404": true,
+      "keyboardSearch": true,
+      "publishedOnly": true,
+      "noOverflow": true
+    },
+    {
+      "width": 390,
+      "true404": true,
+      "keyboardSearch": true,
+      "publishedOnly": true,
+      "noOverflow": true
+    }
+  ],
+  "privateEditorExactSaveReload": true,
+  "unsavedSandboxPreview": true,
+  "mobileEditorPanels": true,
+  "javascriptErrors": 0,
+  "activeApply": false
+}

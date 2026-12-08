@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "checks": [
+    "exact grouped copy/helper/sentence-link save and reload",
+    "stale CAS rejected",
+    "public reviewed mapped image allowed",
+    "held/unreviewed/unpublished/disabled images denied",
+    "staff private images allowed",
+    "private provenance absent from public payload",
+    "existing upload returns measured dimensions",
+    "unreferenced upload stays private",
+    "changed-image review invalidated without changing published image",
+    "original capture unchanged"
+  ],
+  "browserAcceptance": false,
+  "activeApply": false,
+  "hostedAcceptance": false
+}

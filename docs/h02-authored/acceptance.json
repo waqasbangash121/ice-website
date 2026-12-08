@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "checkedDate": "2026-12-08",
+  "phase": "H02",
+  "acceptedLocally": true,
+  "checkedTasks": 35,
+  "openTasks": 0,
+  "receipts": [
+    {
+      "path": "docs/h02-authored/build-verification.json",
+      "sha256": "d0a30ade6ee6bd220f51401002cf4bb2cfedba43e6dac7d22836d819be5d052d"
+    },
+    {
+      "path": "docs/h02-authored/browser-verification.json",
+      "sha256": "f4544b1aadd195c61a1052f060caa31ae5153ff4b7692418259d89f8334d5358"
+    },
+    {
+      "path": "docs/h02-authored/special-browser-verification.json",
+      "sha256": "461acf3f00aa4cf7b03683e3002aac35918b7b39c454d1781282257705e7b5e8"
+    },
+    {
+      "path": "docs/h02-authored/generated-policy-browser.json",
+      "sha256": "1efb51e59b530644fffe888e07047aa8b75d09cd31e4fbc8b9431c1c81c8cee9"
+    },
+    {
+      "path": "docs/h02-authored/source-http.json",
+      "sha256": "8615c7ca9b58263717b30bee6a3ac4fb3bf5d2b8bae45f0bafd430c959e2b729"
+    },
+    {
+      "path": "docs/h02-authored/special-source-http.json",
+      "sha256": "f40ccbbde2eb2d066f864a0d51c8bbd7bb2b527ba7249d687dec3c791edf61de"
+    },
+    {
+      "path": "docs/h02-authored/special-source-verification.json",
+      "sha256": "d539775a334f150995abd6601e13f76308cd7ffa9c59dbbf3831dad839b8898f"
+    },
+    {
+      "path": "docs/h02-authored/page-variant-targets.json",
+      "sha256": "a473467ec9c94b863a39a35599ad04ac6c71c46298aa71092740f7ef1fa86f84"
+    },
+    {
+      "path": "docs/h02-media/browser-verification.json",
+      "sha256": "bc46dbcb10076cb2030e9b7a6f02b1e60bcd92520c9c3b27be486b7883ae599f"
+    },
+    {
+      "path": "docs/h02-media/selection-http.json",
+      "sha256": "f8f72e342be3b85d86807eb88cf2edda091cf3063f69497b562b81cac85ff323"
+    },
+    {
+      "path": "docs/h02-media/crop-inspection.json",
+      "sha256": "f68d164a4099aa48bd2633d58caa98c9f4164d170a39947bcae56d81b2138c32"
+    },
+    {
+      "path": "docs/h02-scope/print-verification.json",
+      "sha256": "01d59effaf1a6542a8161ef46d36bd57f192df06247236baa1c6b7986542f89c"
+    },
+    {
+      "path": "docs/h02-recovery/browser-verification.json",
+      "sha256": "a1f9d81e35051d91f78477b159a3cbc9c8616ccedd64e4659aa4966e154608be"
+    },
+    {
+      "path": "docs/h02-recovery/analytics-browser.json",
+      "sha256": "36fc119cf5a4ecae5e8d7924c702b884601b2c835e4b6b9f33febd2b56740e6d"
+    },
+    {
+      "path": "docs/h02-quote/browser-verification.json",
+      "sha256": "f36ba6d2b8d95aed249b5e3d8ef79ba27d436481ca63c5aab2174c5f5e362206"
+    }
+  ],
+  "originalBindings": 20,
+  "originalHolds": 72,
+  "derivedProofHolds": 18,
+  "capturedRevision": 9,
+  "freshBackendAcceptance": false,
+  "activeApply": false,
+  "publication": false,
+  "deployment": false,
+  "launch": false,
+  "CRMDeliveryEnabled": false,
+  "stagingIndexable": false
+}

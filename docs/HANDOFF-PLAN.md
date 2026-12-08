@@ -1,6 +1,256 @@
 # Website handoff implementation plan
 
-## Current checkpoint - Main-branch checkpoint prepared, 6 December 2026
+## Current checkpoint — H02 accepted locally, 8 December 2026
+
+H00/H01/H02 are accepted locally. H02 has 35 verified checked tasks and no open
+plan tasks. See `docs/H02-ACCEPTANCE.md` for acceptance scope and linked receipts.
+
+A real local Chromium 151 runtime provided the alternate browser path. Verified
+310 private source variants (260 authored/scope/checklist plus 50 specialist/generated
+variants), desktop/mobile exact editor save/reload and unsaved previews, 61 H02 source
+page groupings and actual contents targets. All 103 mapped-media blocks pass browser
+proportion/alt/layout checks at desktop and mobile sizes. All 43 original WebPs and
+143 mapping rows retain their source receipts and holds. Full page migration/staging
+is H03/H06 work; these disposable variants were not imported into the active CMS.
+
+B39 true-404/search/private-editor checks pass in Chromium desktop/mobile. Real
+browser analytics checks also pass consent, expired/missing choice, staff/bot,
+disabled collection and mobile touch search through an external-network-denied
+loopback RPC fixture. Quote save/summary edit/injected failure/retry/refresh-resume
+and private-preview state isolation pass with zero lead requests.
+
+All three source checklists print through Chromium's native A4 PDF renderer: 10 pages
+visually inspected; every task exactly once on one page, conditions/groups retained,
+no blank/clipped pages and no print/navigation controls. Screen checkbox sizing,
+print-only navigation/spacing, and missing introduction/provenance in private proof
+previews were corrected. No physical printer or operating-system print dialog is claimed.
+
+Final production build passes all 52 routes, compilation and TypeScript:
+`/tmp/ice-h02-browser-final-build.log`. All 119 unit/component tests, TypeScript,
+full ESLint and whitespace checks pass. No package, database schema or storage
+boundary changes; no unrelated server stopped. Preserve all uncommitted work.
+
+Next: H03's first unchecked task — assemble/reconcile the six linked private pilot
+pages 001, 015, 018, 020, 039 and 053 on disposable copies, preserving exact source
+fields, holds, source links and dependencies. Refresh the actual backend/revision
+and satisfy documented gates before any active apply. H04/H05 still own checker and
+pricing behavior; H02 acceptance does not activate those tools or authorize launch.
+
+No active CMS import/upload, publication, deployment or launch. Staging remains
+non-indexable; CRM delivery disabled. All 20 tracker bindings, 72 original holds,
+18 proof holds, original ZIP and private capture hash are preserved. Last verified
+captured main revision remains 9; this session did not claim fresh backend acceptance.
+
+### Repository checkpoint — 8 December 2026
+
+User authorized committing and pushing the current H02 code, tests and continuity
+records to `origin/main` (`waqasbangash121/ice-website`). The pre-checkpoint base is
+`28ffa99`; exact saved revisions are recorded in Git history. Remote was fetched
+with zero divergence before the save. Credential-pattern and whitespace checks pass;
+`.env.local`, private `.data` drafts/snapshots and browser/PDF artifacts remain ignored.
+H02 remains accepted locally (35/35); H03 is next. This repository checkpoint does
+not authorize active CMS imports, publication, delivery activation or launch.
+
+## Historical checkpoint — H02 build recovered and guarded source/media verified, 8 December 2026
+
+H00/H01 remain accepted locally; H02 remains OPEN. The current application production
+build PASSES: all 52 routes, compilation and TypeScript completed. Receipt:
+`docs/h02-authored/build-verification.json`; log `/tmp/ice-h02-acceptance-final-build.log`.
+WSL resource pressure cleared; no unrelated server was stopped and no cache reset was used.
+All 119 unit/component tests, TypeScript and full ESLint pass.
+
+Guarded original-byte imports now verify 226 authored variants / 2,083 exact fields,
+31 source scopes / 483 fields / 18 contents targets, plus three private checklist
+references. All 260 source drafts save/reload exactly through isolated authenticated
+APIs; replay, tamper, stale-save, private future-link and service identity guards pass.
+These are disposable source variants, not completed per-page staging assemblies.
+
+All 43 original WebPs and 143 mapping rows pass isolated upload/selection checks.
+137 image mappings stay held; six rows require no image. Six case-study image leads
+are staged privately without invented case records. Service cards select by canonical
+service URL, not image CSV order. All four source contact sheets were inspected;
+comparison panels/review screenshots retain full proportions, small assets cannot
+upscale, and explicit banner frames support crop controls. Final browser crop and
+native print-output acceptance remain open.
+
+The browser tool reports "Local browser access is unavailable for this chat", including
+an attempted isolated fixture tab. B39/mobile, every-variant browser/unsaved-preview
+acceptance and native checklist printing cannot be accepted here. H02 has 32 checked
+and 3 open plan tasks; counts are tasks, not a completion percentage. Exact next step:
+use an enabled browser against disposable source fixtures to finish B39 desktop/mobile,
+full required-variant rendering/editor/workflow/dependency checks and native print;
+reconcile remaining per-page source targets before accepting H02.
+
+No active CMS import/upload, publication, deployment or launch. Staging stays noindex,
+CRM delivery disabled; original source, 20 bindings, 72 original holds and 18 proof
+holds remain intact. Last verified captured main revision is 9, not a fresh backend check.
+
+## Historical checkpoint - 8 December 2026
+
+Checked existing source, model, HTTP and browser receipts; no new application tests
+were run for this documentation review. Marked four verified tasks complete: H02
+evidence/credential visibility, H02 exact-field/link/contents contract support, H07
+parsing of all 200 blog sources, and H08 local true-404/published-only search.
+H02 now has 30 checked tasks and 5 open tasks. Counts represent
+plan tasks, not a percentage of delivery or per-page staging readiness.
+
+H02 remains OPEN. The final current-checkout build has no accepted completion receipt;
+browser/mobile/crop/native-print and full per-page source acceptance remain open.
+Added the final build as an explicit unchecked task, corrected stale capability
+counts, and separated verified implementation work from remaining acceptance.
+No architecture or runtime changes, data imports, publication, deployment or launch.
+Next: resolve/verify the final build without stopping unrelated servers, then finish
+the outstanding H02 source-target and browser/crop/native-print checks.
+
+## Historical checkpoint - 8 December 2026
+
+Latest production build is NOT accepted: compiled and completed TypeScript, then
+stalled at static generation (13/52). Log: /tmp/ice-h02-fields-final-build.log.
+WSL load exceeded 160 with about 200 MB available memory; new WSL commands also
+stall. Earlier fields/media builds and their isolated HTTP checks passed before
+the final scope-label changes. All 114 tests and full ESLint pass for current code.
+
+The owned build was observed as PID 123978 (parent shell 123977). Termination was
+requested only for that owned build; the WSL kill command itself remains pending.
+Inspect process identity/status before further action or retry. Do not stop the
+existing development server PID 47782 or unrelated processes. Windows Git could
+not complete a repository diff check; repeat it once WSL commands respond.
+Browser remains unavailable; real browser/crops/native-print checks are not passed.
+H02 remains OPEN. No active source import, publication, deployment or launch.
+
+## Historical checkpoint — H02 fields/media and source variants verified locally, 8 December 2026
+
+H02 remains OPEN. Grouped fields/helper spans, authored contents and stable scope
+anchors, mapped media/review/access, article/proof filtering and full A17 single-form
+composition are implemented. Full suite: 114 tests pass. Source verification covers
+201 authored variants / 1,951 fields, 31 scope/checklist projections / 483 fields /
+18 real contents targets, and all 143 image rows / 43 measured WebPs. Ordinary scope
+copy remains unlabelled; checklist Every visit/On rotation/On request distinctions
+are retained. No dates, identities, jobs, permissions or active records were invented.
+
+See H02-FIELDS-MEDIA.md and source/HTTP receipts in h02-authored/, h02-media/ and
+h02-scope/. Real-browser/editor/mobile/B39/crops/native-print acceptance remains
+OPEN: no enabled browser surfaces are available. Full source-specific selection and
+guarded import-adapter acceptance must precede H06 apply. No active source import,
+publication, deployment or launch; preserve all drafts, bindings and holds.
+
+## Historical checkpoint — B39 consent-aware analytics verified locally, 8 December 2026
+
+H00/H01 remain accepted locally; H02 remains OPEN. Added optional 404 views through
+the existing content_view ingest/reporting contract, grouped under not-found and keyed
+by requested pathname. A purpose-bound, path/scope/environment/expiry-checked signed
+404 receipt is required before an unpublished path can be recorded. Existing ordinary
+page views remain compatible. No database migration, extra analytics store, privilege
+change, production collection activation or environment-file change was introduced.
+
+Recovery responses include the first-party script only for eligible consented GETs when
+collection is already enabled. The script rechecks the existing unexpired consent choice,
+reuses existing browser IDs and sends once per document. Staff/bot/unconsented/inactive
+requests are excluded; query strings, fragments, search terms, private/encoded paths and
+dotfiles are not collected. True HTTP 404 and JavaScript-free search remain intact.
+Existing analytics has a Not found (404) filter and requested-path/link-recovery guidance.
+
+Verification: all 103 unit/component tests, TypeScript, full ESLint, production build and
+existing route/privacy regression pass. Production HTTP plus executable JS/VM checks
+verify consent, signed receipts, invalid-event exclusion, normal-view compatibility,
+report filtering and disabled collection using a guarded loopback RPC stub. No hosted
+writes occurred. Receipt: docs/h02-recovery/analytics-http.json. Existing database
+rate limits/deduplication/90-day retention were reused unchanged; this session does not
+claim a fresh hosted/database acceptance. Original captured workspace hash is unchanged.
+
+B39 real-browser acceptance remains OPEN: this chat again reports local browser access
+unavailable and no enabled browser surfaces. VM execution is not browser acceptance.
+Exact next step: verify B39 recovery/search/editor/mobile/consent behavior in a real
+browser when access returns. While that is unavailable, continue remaining H02 section/
+card image-slot parity and supplied media/source mappings through the existing media
+store; preserve proof holds and avoid active uploads/imports. Full A17 supplied-layout/
+source and H05 estimator handoff acceptance also remain OPEN. Preserve all drafts,
+snapshots, stable IDs/aliases, 20 bindings, 72 original holds and 18 proof holds. Staging
+stays non-indexable and CRM disabled. No active import, publication, deployment or launch.
+
+## Historical checkpoint — Quote verified; B39 recovery/search implemented, 8 December 2026
+
+H00/H01 remain accepted locally; H02 remains OPEN. Production build now PASSES.
+The CSS worker ENOENT was replayed from the production Turbopack filesystem cache.
+Preserved the original cache at .next/cache/turbopack-before-quote-spawn-20261208;
+a fresh-cache build and subsequent warm builds pass. No package/configuration change
+or unrelated server shutdown was needed. The existing development server is preserved.
+
+Quote verification is complete for this implementation milestone: exact source copy,
+published/draft selection, private page saves, one shared quote state, unsaved studio
+previews, exact helper save/reload, summary edit, injected draft-save failure/retry,
+frequency and latest-note resume. Instrumented production fixtures confirm ZERO
+quote-draft requests from Block Studio and page previews. Fixed private page selection,
+retained the introduction alongside the form, allowed structured-copy review without
+inventing generic body text, and excluded inactive B35 states from public client props.
+Quote approval/publication and CRM delivery stay disabled. Full A17 supplied layout/
+source acceptance and H05 estimator/price handoff remain separate and OPEN.
+
+B39 now has exact editable recovery fields, private sandboxed preview, and a shared
+server recovery renderer. Proxy responses preserve true HTTP 404 (including dotted
+missing addresses and HEAD) before streaming. /search/ is a GET-based, JavaScript-free,
+published-page/service metadata search, with canonical aliases, ambiguous-owner
+exclusion, escaped queries, filtered published recommendations and noindex,follow.
+B39 uses an eligible published /404 system composition when one exists, otherwise
+source-verified code defaults. No system composition or source content was imported.
+B39 approval/publication remains gated; /404 itself still returns 404.
+
+Verification: all 95 unit/component tests, full ESLint, TypeScript and final production
+build pass. B39 checks verify all 18 source copy rows/six destinations, six missing-URL
+cases, search/privacy/escaping, exact save/CAS and blocked approval on disposable
+production fixtures. Existing route/privacy regression passes 35 public contexts,
+240 missing targets, 215 anchors, 11 quote contexts and 14 media checks. Receipts:
+docs/h02-quote/ and docs/h02-recovery/. Original capture hash remains unchanged.
+B39 browser verification is NOT accepted: local browser access became unavailable
+in this chat (inventory returned no enabled surfaces). Quote browser checks completed
+before that loss of access. Disposable servers/data are removed after verification.
+
+Exact next step: implement consent-aware 404-hit analytics through the existing
+analytics boundary (read storage/Postgres skills before those changes), then verify
+B39 search/editor/mobile behavior in a browser when access returns. Do not mistake
+HTTP checks for browser acceptance. Continue remaining H02 media/variant and full A17
+source/layout checks afterward. Preserve drafts/snapshots, exact sources, 20 bindings,
+72 original holds, 18 proof holds, stable IDs/aliases, noindex staging and disabled CRM.
+No active CMS/geography apply, publication, deployment or launch; owner launch approval
+is still required. Captured main revision 9 is unchanged; no fresh backend claim made.
+
+## Historical checkpoint — Quote composition connected, 8 December 2026
+
+H00/H01 remain accepted locally; H02 remains OPEN. The existing quote route now
+selects B33/B34/B35 copy only from enabled, matching published placements. Private
+Block/Page Studio previews reuse QuoteForm with unsaved copy; preview mode makes no
+quote-draft API or analytics calls. No second quote store/state or publication capability
+was added. Full composed A17 layout and browser/editor acceptance remain open.
+
+Added optional frequency/details helpers without invalidating older copy or drafts,
+and frequency persistence/summary with one-off end-of-lease normalization. All 20
+supplied quote fields pass exact original-source projection checks; source not imported.
+Supplied B35 submission-error/retry/success wording remains retained but inactive:
+draft-save errors use truthful draft-specific copy while CRM delivery is disabled.
+Supplied summary pricing remains subject to H05/source gates; no prices imported.
+
+Verification: six quote component/contract tests, three isolated HTTP journey tests
+(including stale-save retry retaining latest frequency/notes), TypeScript, targeted lint
+and whitespace pass. Receipts: docs/h02-quote/source-verification.json and verification.json.
+Original captured workspace hash unchanged. Temporary quote fixture/server removed;
+existing development server left untouched. No active CMS/geography apply or publication.
+
+Build NOT passed: old /tmp/ice-quote-copy-build.log absent at session start; current-checkout
+retry with explicit Linux Node 22 reproduced CSS worker spawn ENOENT. Log:
+/tmp/ice-quote-copy-build-20261208.log. A disposable fresh-output build remained at
+compilation and made new WSL commands time out; cancelled only that build. Browser
+CDP navigation/focus timed out during isolated quote compilation; browser checks are
+NOT accepted. Earlier build baselines do not verify these changes.
+
+Exact next step: resolve the Turbopack CSS Node worker spawn/compilation failure, then
+verify unsaved studio preview, published/draft copy isolation and browser summary-edit/
+save-resume/retry (including no draft API traffic from previews) on disposable data.
+Complete A17 composition/source acceptance before B39 true-404 recovery and remaining
+H02 variants. Preserve all existing drafts/snapshots, 20 bindings, 72 original holds,
+18 proof holds, stable IDs/aliases, noindex staging and disabled CRM. No deployment or
+launch; explicit owner approval remains required.
+
+## Historical checkpoint - Main-branch checkpoint prepared, 6 December 2026
 
 User explicitly requested committing/pushing the current working tree to repository
 main. All 86 unit/component tests, TypeScript, full ESLint and whitespace checks pass.
@@ -695,7 +945,7 @@ A saved block record or passing local build never implies complete implementatio
 |---|---|---|---|---|
 | H00 | Source baseline, full mapping and decision/hold dispositions | None | Complete — audit baseline only | H00-ACCEPTANCE.md: 8 passed checks; 18 decisions/14 conflicts/72 source holds/18 proof gates; later implementation/owner gates retained |
 | H01 | Canonical routes and safe migration/import foundation | H00 audit accepted | Complete — local foundation scope | H01-ACCEPTANCE.md; source/identity plans, eight import/rollback DB groups, current route/quote/media HTTP checks |
-| H02 | Required CMS blocks, templates and media support | H01 contracts | In progress — reconciliation and shared B06/B19/A08 milestone locally verified | Representative editor/save/preview/render/publication checks |
+| H02 | Required CMS blocks, templates and media support | H01 contracts | Complete locally — H02-ACCEPTANCE.md | Representative editor/save/preview/render/publication checks |
 | H03 | Complete end-of-lease pilot journey | Required H02 capabilities; H04/H05 for tool acceptance | Not started | Exact-copy/media/link comparison and reviewed mobile/desktop journey |
 | H04 | National suburb/postcode checker | H00 source; H01 identity/route mapping | Not started | Dataset reconciliation and Yes/Ask/no-match/ambiguous lookup/handoff checks |
 | H05 | Reference estimator and lossless quote handoff | H00 pricing capture; H01 contracts; H02 B09 | Not started | Verified pricing matrix, tailored cases, all selection round trips |
@@ -779,9 +1029,9 @@ content store or bypass existing approval/publication checks.
 
 ## H02 — CMS contracts, blocks and media
 
-Verified implementation subtasks (the broader acceptance tasks below remain open):
+Verified implementation milestones. Final local acceptance: H02-ACCEPTANCE.md; all H02 tasks below are complete.
 
-- [x] Implement versioned B06/B19/A08 shared scope and checklist code, editors and dependency guards; local screen/interaction checks pass. Native print/source acceptance remains separate.
+- [x] Implement versioned B06/B19/A08 shared scope and checklist code, editors and dependency guards; local screen/interaction checks pass. Native print/source checks subsequently pass; H02-ACCEPTANCE.md.
 - [x] Implement lossless B21 Markdown, exact inline sentence spans, lists/tables and source projections; source corpus and editor roundtrips verified.
 - [x] Implement B18/B37 private policy fields, source-backed legal text, ordered clauses and generated contents; original legal text reconstruction/projection checks pass.
 - [x] Verify policy exact save/reload, stale-save CAS, private/public exclusion and premature approval guards using isolated HTTP fixtures.
@@ -790,46 +1040,88 @@ Verified implementation subtasks (the broader acceptance tasks below remain open
 
 - [x] Verify policy stale-save CAS, indirect usage/dependency stamps and rejection of policy-reference replacement on published consumers; missing source dates/review metadata remain gated.
 
-- [x] Implement private B11/B13/B14/B30 evidence provenance/consent/review contracts and editor fields; three model/editor tests pass. Public visibility/media/workflow acceptance remains open.
+- [x] Implement private B11/B13/B14/B30 evidence provenance/consent/review contracts and editor fields; three model/editor tests pass. Public visibility/media/workflow guards pass on isolated fixtures; real source proof stays held.
 
-- [x] Implement and test evidence hold visibility, exact service/locality matching and exclusion of private provenance from rendered proof; media/workflow acceptance remains open.
+- [x] Implement and test evidence hold visibility, exact service/locality matching and exclusion of private provenance from rendered proof; Media/workflow checks subsequently pass on isolated fixtures.
 
-- [x] Implement evidence image provenance/permission metadata, safe managed-image rendering and publication-aware media access guards; eight evidence tests and existing route/media regression pass. New evidence HTTP/browser acceptance remains open.
+- [x] Implement evidence image provenance/permission metadata, safe managed-image rendering and publication-aware media access guards; eight evidence tests and existing route/media regression pass. Evidence HTTP/browser acceptance subsequently passes on disposable data.
 
-- [x] Verify evidence/media exact HTTP and browser save/reload, stale CAS, proof image access matrix and private live preview/image/caption integration on disposable production fixtures. Source/publication acceptance stays open.
+- [x] Verify evidence/media exact HTTP and browser save/reload, stale CAS, proof image access matrix and private live preview/image/caption integration on disposable production fixtures. Private source acceptance passes; actual proof publication stays held.
 
-- [x] Enforce evidence review invalidation in authoritative commands for create/copy/changed proof; verify exact unreviewed source imports, tamper rejection and original source-hold rejection. Publication/collection acceptance remains open.
+- [x] Enforce evidence review invalidation in authoritative commands for create/copy/changed proof; verify exact unreviewed source imports, tamper rejection and original source-hold rejection. Actual proof publication and source collection approval stay held.
 
 - [x] Add evidence per-page deduplication and published-source conflict guards; render B30 collection/moderation without duplicate testimonials. Full 78-test suite passes; supplied proof/publication approval remains gated.
 
-- [x] Implement B31/B32 exact brand/standards and two-criterion partner fields, editors/private rendering and safe enquiry destinations; three tests pass. Source/link/workflow acceptance remains open.
+- [x] Implement B31/B32 exact brand/standards and two-criterion partner fields, editors/private rendering and safe enquiry destinations; three tests pass. Source/link/workflow checks subsequently pass; source claim approval stays held.
 
-- [x] Verify B31/B32 inline-link fields and authoritative review invalidation; exact supplied brand paragraph/link receipts for pages 037/051/052 and full 83-test regression pass. HTTP/browser acceptance remains open.
+- [x] Verify B31/B32 inline-link fields and authoritative review invalidation; exact supplied brand paragraph/link receipts for pages 037/051/052 and full 83-test regression pass. HTTP/browser checks subsequently pass; H02-ACCEPTANCE.md.
 
 - [x] Verify B31/B32 private workflow/API/browser roundtrips, exact standard/criterion copy, review reset, inline/email destinations, stale CAS, third-criterion rejection and draft privacy on disposable fixtures.
 
-- [x] Add B33/B34/B35 editable copy contracts, preserve existing quote draft state, add summary edit and draft-save retry actions, and keep success/submission gated; three tests pass. Composition/source/browser acceptance remains open.
+- [x] Add B33/B34/B35 editable copy contracts, preserve existing quote draft state, add summary edit and draft-save retry actions, and keep success/submission gated; three tests pass. Composition/source/browser checks subsequently pass; CRM delivery stays disabled.
 
-Remaining acceptance tasks:
+- [x] Verify B33–B35 enabled-placement copy selection, backward-compatible frequency/helpers and 20 exact supplied source projections; six quote tests and isolated HTTP save/resume/CAS/retry checks pass. Subsequent browser, A17 composition and build acceptance pass; H02-ACCEPTANCE.md.
+
+- [x] Resolve cached Turbopack CSS-worker failure without deleting the original cache; verify final production build, TypeScript, full ESLint and all 95 unit/component tests.
+- [x] Verify quote published/private copy isolation, private page saves, exact studio save/reload, summary edit, injected failure/retry/resume and zero private-preview draft requests on disposable production fixtures; keep B35 client-payload and publication/delivery guards.
+- [x] Implement and verify B39 exact copy/editor contracts, private preview markup, true-404 recovery and published-only GET search with source receipts, XSS/draft/collision guards and isolated HTTP/CAS checks. Browser and loopback 404 analytics acceptance now pass; production collection stays inactive.
+- [x] Verify B39 recovery/search/private-editor behavior and mobile layout in a browser; docs/h02-recovery/browser-verification.json and analytics-browser.json pass.
+- [x] Implement consent-aware 404 views through existing analytics with signed purpose/path/scope/expiry receipts, no query/search capture, staff/bot/consent gates and existing report filters; eight new unit/VM tests and guarded loopback production HTTP checks pass. Production collection remains inactive; real-browser acceptance passes in a loopback-only fixture; analytics-browser.json.
+
+Verified field/media implementation and source checks:
+
+- [x] Implement bounded authored groups/cards/helpers, exact sentence spans, independent
+  contents labels and actual section/scope anchors, with compatible private editor saves.
+  Nine new field/media contract/render tests and isolated production HTTP/CAS checks pass.
+- [x] Implement mapped hero/section/card/checklist media through existing storage, measured
+  upload dimensions/original hash, source metadata retention, hold/access guards and
+  review invalidation; disposable HTTP checks pass. Browser crop acceptance now passes; h02-media/browser-verification.json.
+- [x] Verify 226 authored source variants / 2,083 exact fields, 31 scope/checklist source
+  projections / 483 fields / 18 contents targets, and 143 original image mapping rows /
+  43 measured WebPs; guarded source import/replay and 260 private source API round trips pass.
+  No active import or complete per-page staging claim.
+- [x] Preserve unlabelled B06 source tasks without invented inclusion badges, and explicit
+  B19 Every visit/On rotation/On request statuses; unlabelled scopes cannot back interactive
+  checklists. Two additional scope tests and the full 119-test suite pass.
+- [x] Connect the public A17 route to its full selected composition with one existing
+  QuoteForm; keep B35 inactive/client copy, private previews and CRM gates intact.
 
 - [x] Reconcile BLOCK-COVERAGE.md with current code; count executable capabilities,
   editable data and publication dependencies separately from saved type records.
-  H02-SHARED-SCOPE.md / h02-scope/capability-reconciliation.json: 44 saved types,
-  101 unchanged records, 24/40 composer renderers; source/functional gates separate.
-- [ ] Complete required variants for the 61-page set: shared scope/checklist B06/B19,
+  BLOCK-COVERAGE.md / h02-authored/capability-reconciliation.json: 44 saved types,
+  101 unchanged captured records, 24 public / 36 private capabilities. Latest counts
+  include executable replay; source/functional and full-page gates stay separate.
+
+Remaining acceptance and completed contract tasks:
+
+- [x] Complete required variants for the 61-page set: shared scope/checklist B06/B19,
   policy/reassurance B18/B37, review/evidence B11/B13/B14/B30 as applicable,
   brand/partner B31/B32, quote B33-B35 and not-found B39. H05 owns B09 behavior.
-  B06/B19/A08 local implementation verified in H02-SHARED-SCOPE.md. Real source
-  variants, structured projections and native print-output acceptance remain open.
-- [ ] Keep unavailable evidence/credentials private and hidden. Build the content
+  Local implementations and offline source projections are verified in H02-FIELDS-MEDIA.md.
+  H02 source target/variant acceptance and native print-output pass: H02-ACCEPTANCE.md.
+  Per-page migration/staging stays in H03/H06; all original proof/source holds remain.
+- [x] Keep unavailable evidence/credentials private and hidden. Build the content
   model/visibility rules without inventing jobs, permissions, locations or claims.
-- [ ] Support exact fields, rich sentence links, multi-destination lines, generated
+  Model, hold/context/media guards and private exclusion verified by evidence tests,
+  h02-evidence/http-verification.json and editor-browser.json. All source proof stays held.
+- [x] Support exact fields, rich sentence links, multi-destination lines, generated
   policy contents, block anchors and required template ordering without shortening copy.
-- [ ] Import/select mapped WebP assets via existing media/storage boundaries, preserving
+  Contract/local fixture scope verified by h02-rich/source-corpus.json, policy source
+  receipts, h02-authored/source-verification.json and h02-scope/source-verification.json.
+  This completes contract support, not the separate 61-page source/staging acceptance.
+- [x] Import/select mapped WebP assets via existing media/storage boundaries, preserving
   supplied names/source mapping, alt text, captions and stock/illustrative status.
   Support section/card images as well as hero images; inspect crop and proportions.
-- [ ] Verify editor round trips, unsaved preview, workflow, shared dependencies,
+  Verified all 43 originals/143 rows through disposable local APIs and source bitmap
+  crop sheets (h02-media/selection-http.json and crop-inspection.json). Six case leads
+  remain held/unassigned. In-browser crop/layout acceptance passes: h02-media/browser-verification.json.
+- [x] Verify editor round trips, unsaved preview, workflow, shared dependencies,
   media access, hidden blocks and mobile/desktop rendering for each required variant.
+  Verified 310 source variants, 61 H02 source groupings and 103 mapped-media blocks;
+  browser, guarded workflow/dependency and native PDF receipts: H02-ACCEPTANCE.md.
+- [x] Pass the final production build for the current checkout: 52/52 routes, compilation
+  and TypeScript pass; /tmp/ice-h02-browser-final-build.log and
+  h02-authored/build-verification.json. No unrelated process stopped.
 
 Acceptance: no required field is dropped or converted to an inert placeholder;
 specialist interactive blocks function, rather than merely displaying their text.
@@ -909,8 +1201,11 @@ Pending second-update material is an intentional hold, not fabricated completene
 
 ## H07 — Blog migration
 
-- [ ] Parse all 200 Markdown/frontmatter records, retaining original bodies, sources,
+- [x] Parse all 200 Markdown/frontmatter records, retaining original bodies, sources,
   headings, contents anchors, links, slugs, cluster and main-service relationships.
+  docs/handoff-audit/blogs.json retains full metadata/structure; h02-rich/source-corpus.json
+  verifies 200 exact source projections/validator round trips, 4,806 links and 2,170 anchors.
+  Parsing is complete; active blog import, publication and collection acceptance are not.
 - [ ] Use April Soriano, Operations Manager. Record real dates without fabricating
   editorial review or substituting the older automation pilot author defaults.
 - [ ] Import private batches of 25 with stable source receipts, dry-run, conflict
@@ -927,8 +1222,11 @@ and paid-provider activation are unnecessary for this migration.
 
 - [ ] Implement the 24 supplied one-hop permanent redirects plus audited staging
   route aliases; preserve applicable campaign parameters and avoid slash/host chains.
-- [ ] Add proper 404 with supplied copy and search across eligible pages/posts;
+- [x] Add proper 404 with supplied copy and search across eligible pages/posts;
   keep real 404 status, and noindex search results with no private content leakage.
+  h02-recovery/source-verification.json and http-verification.json verify exact copy,
+  GET/HEAD/dotted true 404, published-only search, escaping and noindex. Local implementation
+  complete; B39 browser acceptance, hosted verification and the latest build remain open.
 - [ ] Generate absolute canonicals and XML/HTML sitemaps from eligible published
   routes. Keep quote steps/drafts/confirmations, search, 404 and ads pages excluded.
 - [ ] Keep staging noindex/robots restrictions. Maintain a separately controlled

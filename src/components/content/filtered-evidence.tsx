@@ -1,0 +1,9 @@
+"use client";
+import {useState,type ReactNode} from 'react';
+import {matchesListingFilter,type ListingContent} from '@/lib/blocks/listing';
+export interface EvidenceResult {id:string;groupId:string;anchor:string;introduction:ReactNode;heading:string;title:string;description:string;serviceId:string;content:ReactNode}
+export function FilteredEvidence({copy,items}:{copy:ListingContent;items:EvidenceResult[]}){
+ const [query,setQuery]=useState('');const [selected,setSelected]=useState('');
+ const filtered=items.filter(item=>(!selected||!!copy.filters?.some(f=>f.id===selected&&matchesListingFilter(item,f)))&&`${item.title} ${item.description}`.toLocaleLowerCase('en-AU').includes(query.toLocaleLowerCase('en-AU')));
+ return <><form className="editorial-filters" onSubmit={e=>e.preventDefault()}><label className="field">{copy.searchLabel}<input type="search" maxLength={120} placeholder={copy.searchPlaceholder} value={query} onChange={e=>setQuery(e.target.value)}/></label>{!!copy.filters?.length&&<label className="field">{copy.serviceLabel}<select value={selected} onChange={e=>setSelected(e.target.value)}><option value="">{copy.allServices}</option>{copy.filters.map(f=><option key={f.id} value={f.id}>{f.label}</option>)}</select></label>}<button type="button" className="button button-secondary" onClick={()=>{setQuery('');setSelected('');}}>{copy.clearLabel}</button></form><p role="status">{filtered.length} {filtered.length===1?copy.singular:copy.plural}</p>{[...new Set(filtered.map(i=>i.groupId))].map(group=>{const entries=filtered.filter(i=>i.groupId===group);return <section key={group} id={entries[0].anchor}><h2>{entries[0].heading}</h2>{entries[0].introduction}{entries.map(item=><div key={item.id}>{item.content}</div>)}</section>;})}{!filtered.length&&<p>{copy.emptyText}</p>}</>;
+}

@@ -1,0 +1,1490 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "itemId": "page-001",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-001-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-001"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-001-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-001-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-002",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-002-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H002"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-002-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H003"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-003",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-003-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H005"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-003-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H006"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-004",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-004-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H008"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-004-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H009"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-005",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-005-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H011"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-005-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H012"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-006",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-006-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H014"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-006-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H015"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-007",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-007-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H017"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-007-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H018"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-008",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-008-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H020"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-008-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H021"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-009",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-009-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H023"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-009-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H024"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-010",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-010-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H026"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-010-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H027"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-011",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-011-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H029"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-011-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H030"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-012",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-012-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H032"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-012-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H033"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-013",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-014",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-015",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-016",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-017",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-018",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-018-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-018"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-018-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-018-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-019",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-019-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H041"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-019-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H042"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-020",
+      "dispositions": [
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-020"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-020-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-021",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-021-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-021"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-021-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-021-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-022",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-022-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H044"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-022-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H045"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-023",
+      "dispositions": [
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-023"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [],
+          "holds": [
+            "H046"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-024",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-024-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-024"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-024-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-024-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-025",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-025-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "H048"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-025-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [],
+          "holds": [
+            "H049"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-026",
+      "dispositions": [
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-026"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [],
+          "holds": [
+            "H050"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-027",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-027-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-027"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-027-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-027-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-028",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-028-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-028"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-028-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-028-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-029",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-029-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-029"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-029-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-029-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-030",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-030-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-030"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-030-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-030-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-031",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-031-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-031"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-031-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-031-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-032",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-032-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-032"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-032-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-032-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-033",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-033-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-033"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-033-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-033-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-034",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-034-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-034"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-034-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-034-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-035",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-035-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-035"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-035-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-035-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-036",
+      "dispositions": [
+        {
+          "type": "B06",
+          "refs": [
+            "source-page-036-b06-scope"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-036"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-036-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-036-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-037",
+      "dispositions": [
+        {
+          "type": "B31",
+          "refs": [
+            "source-page-037-b31-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B11",
+          "refs": [],
+          "holds": [
+            "D04:page-037"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-037-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-038",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-039",
+      "dispositions": [
+        {
+          "type": "B20",
+          "refs": [
+            "source-page-039-b20-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B19",
+          "refs": [
+            "source-page-039-checklist"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-039-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-040",
+      "dispositions": [
+        {
+          "type": "B20",
+          "refs": [
+            "source-page-040-b20-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B19",
+          "refs": [
+            "source-page-040-checklist"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-041",
+      "dispositions": [
+        {
+          "type": "B20",
+          "refs": [
+            "source-page-041-b20-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B19",
+          "refs": [
+            "source-page-041-checklist"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-042",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-043",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-044",
+      "dispositions": [
+        {
+          "type": "B20",
+          "refs": [
+            "source-page-044-b20-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-045",
+      "dispositions": [
+        {
+          "type": "B20",
+          "refs": [
+            "source-page-045-b20-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-046",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-047",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-048",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-049",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-050",
+      "dispositions": [
+        {
+          "type": "B30",
+          "refs": [
+            "source-page-050-b30-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B13",
+          "refs": [],
+          "holds": [
+            "H060"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-051",
+      "dispositions": [
+        {
+          "type": "B31",
+          "refs": [
+            "source-page-051-b31-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B14",
+          "refs": [],
+          "holds": [
+            "H061",
+            "H062",
+            "H063"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-052",
+      "dispositions": [
+        {
+          "type": "B31",
+          "refs": [
+            "source-page-052-b31-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B32",
+          "refs": [
+            "source-page-052-b32-special"
+          ],
+          "holds": [
+            "H064"
+          ],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-053",
+      "dispositions": [
+        {
+          "type": "B34",
+          "refs": [
+            "source-page-053-b34-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B33",
+          "refs": [
+            "source-page-053-b33-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-053-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B35",
+          "refs": [
+            "source-page-053-b35-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B13",
+          "refs": [
+            "source-page-053-b13-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-054",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-055",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-056",
+      "dispositions": [
+        {
+          "type": "B18",
+          "refs": [
+            "source-page-056-b18"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-057",
+      "dispositions": []
+    },
+    {
+      "itemId": "page-058",
+      "dispositions": [
+        {
+          "type": "B20",
+          "refs": [
+            "source-page-058-b20-special"
+          ],
+          "holds": [
+            "H066"
+          ],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B37",
+          "refs": [
+            "source-page-058-b37-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-059",
+      "dispositions": [
+        {
+          "type": "B20",
+          "refs": [
+            "source-page-059-b20-special"
+          ],
+          "holds": [
+            "H068"
+          ],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        },
+        {
+          "type": "B37",
+          "refs": [
+            "source-page-059-b37-special"
+          ],
+          "holds": [],
+          "disposition": "Exact private source variant or generated policy contents; publication remains gated"
+        }
+      ]
+    },
+    {
+      "itemId": "page-060",
+      "dispositions": [
+        {
+          "type": "B20",
+          "refs": [],
+          "holds": [],
+          "disposition": "Generated contents hidden with held empty policy"
+        },
+        {
+          "type": "B37",
+          "refs": [],
+          "holds": [
+            "H070",
+            "H071"
+          ],
+          "disposition": "Original source hold: omit block; exact original retained in ZIP"
+        }
+      ]
+    },
+    {
+      "itemId": "page-061",
+      "dispositions": []
+    }
+  ],
+  "sourcePages": 61,
+  "allH02TargetsDisposed": true,
+  "sourceHoldsUnchanged": true,
+  "fullPageMigration": false,
+  "activeApply": false
+}

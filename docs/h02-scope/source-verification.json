@@ -1,0 +1,2501 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "itemId": "page-001",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "0c4d26be35c80f934405ae83ea95679a3291bf68e2d67dd460cd80dd8ec26c7a",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-001:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-001:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-001:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-001:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-001:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-001:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-001:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-001:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-001:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-001:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-001:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-001:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-001:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-001:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-001:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-001:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-001:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-001:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-002",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "house-cleaning",
+      "sourceSha256": "145271e37f2ca8115127e6b93b52adb7b7410f038bff023565e73225d2a1ee48",
+      "exactFields": 14,
+      "mappings": [
+        {
+          "fieldId": "page-002:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-002:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-002:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-002:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-002:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-002:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-002:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-002:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-002:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-002:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-002:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-002:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-002:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-002:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 8,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-003",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "carpet-cleaning",
+      "sourceSha256": "38ee858b2cd93001f6a7cf7c0669d4990a9ac43a416195656e98adb62118b6b6",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-003:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-003:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-003:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-003:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-003:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-003:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-003:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-003:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-003:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-003:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-003:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-004",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "upholstery-cleaning",
+      "sourceSha256": "b7290a4e2dc5964fc999fdb4c2499c373e8fead18c7b187f7aa33c25579b350c",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-004:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-004:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-004:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-004:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-004:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-004:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-004:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-004:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-004:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-004:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-004:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-005",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "window-cleaning",
+      "sourceSha256": "dd32df3526d0cb258b9d01112a3566d6a9e0a05b12c6d357e91e6ee03ee2d95e",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-005:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-005:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-005:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-005:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-005:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-005:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-005:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-005:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-005:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-005:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-005:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-006",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-construction-cleaning",
+      "sourceSha256": "ad133d0ea551ad01b8dabb50f34074d74216b78b443621ed58a3fab571467e1c",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-006:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-006:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-006:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-006:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-006:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-006:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-006:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-006:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-006:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-006:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-006:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-007",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "tile-grout-cleaning",
+      "sourceSha256": "06b96969de0cc3d358ddf7c9b0589b19107b2a7894de24b022dfc679f0133b6e",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-007:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-007:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-007:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-007:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-007:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-007:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-007:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-007:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-007:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-007:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-007:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-008",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "hardwood-floor-cleaning",
+      "sourceSha256": "45d3154acd8799cef7bbd52d613edb526b072906cac2d8129ff63d36b6223d38",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-008:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-008:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-008:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-008:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-008:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-008:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-008:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-008:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-008:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-008:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-008:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-009",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "commercial-floor-cleaning",
+      "sourceSha256": "e881a3e115604ee9e5eafccf3a993a2c07765e0923e52d9219e6abf28b93ef53",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-009:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-009:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-009:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-009:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-009:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-009:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-009:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-009:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-009:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-009:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-009:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-010",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "pressure-washing",
+      "sourceSha256": "ddda0af36d583313470da0e0c3f67781c3b89a90984fb379e44906a63ff02e27",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-010:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-010:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-010:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-010:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-010:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-010:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-010:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-010:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-010:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-010:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-010:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-011",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "disinfection-sanitisation",
+      "sourceSha256": "9644d1be8ef89b84159caa873b534d7c9ab04bcca1ed7954f7c86637cdc78eb2",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-011:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-011:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-011:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-011:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-011:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-011:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-011:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-011:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-011:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-011:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-011:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-012",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "pet-urine-removal",
+      "sourceSha256": "042eb5b01e3ffa621e0e6ae305c4a9f41a547b3cd2ea79ac11044300c9f3dbf9",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-012:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-012:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-012:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-012:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-012:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-012:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-012:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-012:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-012:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-012:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-012:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-018",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "82ccfb4ac22320a5f16bcff6d3093728147e8fd9ef245577a66aaa6f097ddce3",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-018:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-018:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-018:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-018:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-018:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-018:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-018:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-018:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-018:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-018:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-018:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-018:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-018:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-018:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-018:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-018:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-018:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-018:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-019",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "carpet-cleaning",
+      "sourceSha256": "060ede96ac30e9249d91dea9e16de00769ece949f841daaca2110e6722ba6c56",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-019:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-019:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-019:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-019:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-019:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-019:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-019:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-019:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-019:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-019:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-019:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-021",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "f2b9283660f8cb3d534706f24cb93a1c2741cdfee82c232b9f4d0171b367074d",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-021:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-021:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-021:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-021:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-021:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-021:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-021:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-021:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-021:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-021:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-021:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-021:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-021:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-021:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-021:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-021:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-021:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-021:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-022",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "carpet-cleaning",
+      "sourceSha256": "f4f92548f5a88f1d8ce78de94317d1493e54236a16b7f9f655710374726568fb",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-022:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-022:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-022:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-022:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-022:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-022:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-022:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-022:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-022:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-022:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-022:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-024",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "8d2d25f4742ddc04196cb8cbe5c8bc97e81691f873bf1fb87caabb1862152067",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-024:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-024:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-024:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-024:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-024:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-024:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-024:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-024:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-024:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-024:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-024:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-024:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-024:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-024:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-024:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-024:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-024:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-024:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-025",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "carpet-cleaning",
+      "sourceSha256": "81e35b05a3486734f91177aeaf7b0295a8a55ec55dd51dcdebf5829fa1ae21de",
+      "exactFields": 11,
+      "mappings": [
+        {
+          "fieldId": "page-025:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-025:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-025:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-025:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-025:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-025:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-025:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-025:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-025:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-025:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-025:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 3,
+      "tasks": 6,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-027",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "6730abe7886e2abedfab7d9cfb03d84dcdadbf784026edc38c39dc308e48796e",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-027:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-027:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-027:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-027:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-027:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-027:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-027:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-027:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-027:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-027:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-027:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-027:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-027:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-027:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-027:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-027:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-027:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-027:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-028",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "5374a0a0ea3efb4158059201ad27b23407b5800b57c243c887536413dd5fe9be",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-028:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-028:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-028:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-028:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-028:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-028:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-028:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-028:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-028:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-028:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-028:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-028:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-028:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-028:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-028:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-028:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-028:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-028:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-029",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "5a3885916be3541f25b66d9726d520edac0f38ceb6e7ab1e7a3f3f1538ba7220",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-029:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-029:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-029:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-029:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-029:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-029:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-029:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-029:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-029:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-029:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-029:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-029:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-029:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-029:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-029:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-029:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-029:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-029:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-030",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "8a05ce09e2ba83242cc260a97e28ab25e6a897e67d126d4ecbc747bb3ec9f7a6",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-030:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-030:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-030:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-030:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-030:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-030:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-030:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-030:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-030:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-030:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-030:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-030:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-030:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-030:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-030:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-030:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-030:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-030:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-031",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "309e3cf0f39b6773030e4cf1300cf7a4d63f72c43bc223dc7a7f33deefa26d36",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-031:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-031:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-031:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-031:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-031:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-031:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-031:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-031:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-031:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-031:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-031:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-031:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-031:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-031:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-031:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-031:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-031:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-031:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-032",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "6c7ce3c56dc450b079f1f771baa2ffb29f8e0cfd0f895e6367a3ba3bfd210426",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-032:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-032:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-032:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-032:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-032:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-032:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-032:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-032:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-032:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-032:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-032:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-032:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-032:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-032:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-032:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-032:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-032:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-032:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-033",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "2ce3aa0e6914c1998db4496261c1bae6cc4cba2a605e2516afc0d1de43757d6b",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-033:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-033:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-033:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-033:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-033:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-033:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-033:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-033:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-033:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-033:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-033:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-033:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-033:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-033:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-033:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-033:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-033:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-033:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-034",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "a980c604e6dd6108c3508e8c6867c7aa496673b7baca03e86ff626535193724b",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-034:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-034:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-034:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-034:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-034:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-034:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-034:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-034:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-034:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-034:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-034:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-034:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-034:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-034:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-034:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-034:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-034:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-034:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-035",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "da4d6d9ab8b37117106b30e8b4f2a65f896442f65c0dfefd6ab3125019ecbf58",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-035:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-035:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-035:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-035:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-035:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-035:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-035:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-035:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-035:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-035:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-035:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-035:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-035:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-035:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-035:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-035:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-035:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-035:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-036",
+      "sourceContract": "B06",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "c760e8a6d0d874c239851e6fafc2441ba24189009b1ea1f2aa1c094fff16a6c7",
+      "exactFields": 18,
+      "mappings": [
+        {
+          "fieldId": "page-036:B06:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-036:B06:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-036:B06:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-036:B06:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-036:B06:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-036:B06:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-036:B06:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-036:B06:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-036:B06:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-036:B06:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-036:B06:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-036:B06:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-036:B06:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-036:B06:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-036:B06:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-036:B06:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-036:B06:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-036:B06:Scope note",
+          "pointer": "/conditions/0"
+        }
+      ],
+      "groups": 4,
+      "tasks": 12,
+      "statusMode": "unlabelled",
+      "contentsChecks": 0,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-039",
+      "sourceContract": "B19",
+      "storageContract": "B06",
+      "serviceId": "end-of-lease-cleaning",
+      "sourceSha256": "ec6a54bde2f03e6d16cd73323f96f009ed2ce78a7136a0fdae944b26c5a75087",
+      "exactFields": 27,
+      "mappings": [
+        {
+          "fieldId": "page-039:B19:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-039:B19:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-039:B19:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 1 item 4",
+          "pointer": "/groups/0/tasks/3/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-039:B19:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-039:B19:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 3 item 4",
+          "pointer": "/groups/2/tasks/3/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-039:B19:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 4 item 4",
+          "pointer": "/groups/3/tasks/3/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 5 label",
+          "pointer": "/groups/4/title"
+        },
+        {
+          "fieldId": "page-039:B19:Group 5 item 1",
+          "pointer": "/groups/4/tasks/0/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 5 item 2",
+          "pointer": "/groups/4/tasks/1/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 5 item 3",
+          "pointer": "/groups/4/tasks/2/text"
+        },
+        {
+          "fieldId": "page-039:B19:Group 5 item 4",
+          "pointer": "/groups/4/tasks/3/text"
+        },
+        {
+          "fieldId": "page-039:B19:Condition note",
+          "pointer": "/conditions/0"
+        },
+        {
+          "fieldId": "page-039:B19:Print label",
+          "pointer": "printLabel"
+        }
+      ],
+      "groups": 5,
+      "tasks": 19,
+      "statusMode": "explicit",
+      "contentsChecks": 6,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-040",
+      "sourceContract": "B19",
+      "storageContract": "B06",
+      "serviceId": "house-cleaning",
+      "sourceSha256": "cf0b395c82cb2ef709e7b311e4782c7c2585a1d6324ff673fbca1e065a66d32e",
+      "exactFields": 24,
+      "mappings": [
+        {
+          "fieldId": "page-040:B19:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-040:B19:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-040:B19:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 1 item 4",
+          "pointer": "/groups/0/tasks/3/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-040:B19:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-040:B19:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 3 item 4",
+          "pointer": "/groups/2/tasks/3/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-040:B19:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 5 label",
+          "pointer": "/groups/4/title"
+        },
+        {
+          "fieldId": "page-040:B19:Group 5 item 1",
+          "pointer": "/groups/4/tasks/0/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 5 item 2",
+          "pointer": "/groups/4/tasks/1/text"
+        },
+        {
+          "fieldId": "page-040:B19:Group 5 item 3",
+          "pointer": "/groups/4/tasks/2/text"
+        },
+        {
+          "fieldId": "page-040:B19:Condition note",
+          "pointer": "/conditions/0"
+        },
+        {
+          "fieldId": "page-040:B19:Print label",
+          "pointer": "printLabel"
+        }
+      ],
+      "groups": 5,
+      "tasks": 16,
+      "statusMode": "explicit",
+      "contentsChecks": 6,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    },
+    {
+      "itemId": "page-041",
+      "sourceContract": "B19",
+      "storageContract": "B06",
+      "serviceId": "end-of-construction-cleaning",
+      "sourceSha256": "f62fcc7fbaa6031fcb1a6df39b2a1a39086bb2b40176e0a7c97f2e66ce9159f2",
+      "exactFields": 23,
+      "mappings": [
+        {
+          "fieldId": "page-041:B19:Heading",
+          "pointer": "heading"
+        },
+        {
+          "fieldId": "page-041:B19:Group 1 label",
+          "pointer": "/groups/0/title"
+        },
+        {
+          "fieldId": "page-041:B19:Group 1 item 1",
+          "pointer": "/groups/0/tasks/0/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 1 item 2",
+          "pointer": "/groups/0/tasks/1/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 1 item 3",
+          "pointer": "/groups/0/tasks/2/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 2 label",
+          "pointer": "/groups/1/title"
+        },
+        {
+          "fieldId": "page-041:B19:Group 2 item 1",
+          "pointer": "/groups/1/tasks/0/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 2 item 2",
+          "pointer": "/groups/1/tasks/1/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 2 item 3",
+          "pointer": "/groups/1/tasks/2/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 3 label",
+          "pointer": "/groups/2/title"
+        },
+        {
+          "fieldId": "page-041:B19:Group 3 item 1",
+          "pointer": "/groups/2/tasks/0/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 3 item 2",
+          "pointer": "/groups/2/tasks/1/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 3 item 3",
+          "pointer": "/groups/2/tasks/2/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 4 label",
+          "pointer": "/groups/3/title"
+        },
+        {
+          "fieldId": "page-041:B19:Group 4 item 1",
+          "pointer": "/groups/3/tasks/0/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 4 item 2",
+          "pointer": "/groups/3/tasks/1/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 4 item 3",
+          "pointer": "/groups/3/tasks/2/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 5 label",
+          "pointer": "/groups/4/title"
+        },
+        {
+          "fieldId": "page-041:B19:Group 5 item 1",
+          "pointer": "/groups/4/tasks/0/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 5 item 2",
+          "pointer": "/groups/4/tasks/1/text"
+        },
+        {
+          "fieldId": "page-041:B19:Group 5 item 3",
+          "pointer": "/groups/4/tasks/2/text"
+        },
+        {
+          "fieldId": "page-041:B19:Condition note",
+          "pointer": "/conditions/0"
+        },
+        {
+          "fieldId": "page-041:B19:Print label",
+          "pointer": "printLabel"
+        }
+      ],
+      "groups": 5,
+      "tasks": 15,
+      "statusMode": "explicit",
+      "contentsChecks": 6,
+      "missingDatesRemainBlank": true,
+      "privateValidation": true,
+      "nativePrintAcceptance": false,
+      "activeApply": false
+    }
+  ],
+  "exactFields": 483,
+  "sourceImportAdapterAcceptance": true,
+  "privateOperations": 34,
+  "replayVerified": true,
+  "serviceMismatchRejected": true,
+  "activeApply": false
+}

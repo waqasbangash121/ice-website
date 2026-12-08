@@ -6,7 +6,7 @@ export function validateStructuredFields(type: string, input: Record<string, unk
   if (input.comparison === undefined) return {};
   if (type !== "B22") throw new Error("Comparison data belongs in B22.");
   const value = input.comparison as Comparison;
-  const text = (v: unknown, max: number) => { if (typeof v !== "string" || !v.trim() || v.length > max) throw new Error("Complete every comparison heading and cell with plain text."); return v.trim(); };
+  const text = (v: unknown, max: number) => { if (typeof v !== "string" || !v.trim() || v.length > max) throw new Error("Complete every comparison heading and cell with plain text."); return v; };
   if (!value || !Array.isArray(value.columns) || value.columns.length < 2 || value.columns.length > 5 || !Array.isArray(value.rows) || value.rows.length < 1 || value.rows.length > 30) throw new Error("Use 2–5 comparison columns and 1–30 criteria.");
   const columns = value.columns.map(v => text(v, 120));
   if (new Set(columns).size !== columns.length) throw new Error("Comparison column headings must be distinct.");

@@ -1,3 +1,4 @@
+import {invalidateMediaReview} from "./media-slots";
 import {invalidateOrganisationReview}from "./organisation";
 import {evidenceCollectionIssues,evidenceSourceConflicts,evidenceContextIssue,invalidateChangedEvidence}from "./evidence";
 import {policyDependency,policyReferenceIssue}from "./policy";
@@ -12,6 +13,8 @@ export function publicLinks(store: CompositionStore, additionalPaths: string[] =
   const paths = [...new Set([...knownLinks, "/guides", "/blog", ...additionalPaths, ...Object.values(store.pages).filter((record) => record.publishedRevision > 0).map((record) => record.published.path)])];
   return [...new Set([...paths, ...paths.map(path => canonicalPath(path)).filter((path): path is string => !!path)])];
 }
+/** Reviewed source declarations are usable only by private saves and staff previews. */
+export function privateLinks(store:CompositionStore,additionalPaths:string[]=[]){return publicLinks(store,[...additionalPaths,...Object.values(store.handoffImports||{}).flatMap(receipt=>(receipt.futureTargets||[]).map(target=>target.path))]);}
 export function pageDependencies(page: PageComposition, store: CompositionStore) {
   const rich=richLinkDependencies(page,store);
   return JSON.stringify({ ...(rich.length?{rich}:{}), template: store.templates[page.template]?.publishedRevision || 0, blocks: page.placements.filter((p) => p.enabled).map((p) => { const block=store.blocks[p.ref]?.published,scope=block?scopeDependency(block,store):null; return [p.slot || p.type, p.ref, store.blocks[p.ref]?.publishedRevision,...(scope?[scope]:[]),...(block?.reassurance?[policyDependency(block,store)]:[])]; }) });
@@ -57,7 +60,7 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
           const original = store.blocks[copyFrom];
           const draft = { ...structuredClone(original.draft), id: nextId };
           invalidateChangedEvidence(undefined,draft.evidence);
-          invalidateOrganisationReview(undefined,draft);
+          invalidateOrganisationReview(undefined,draft);invalidateMediaReview(undefined,draft.mediaSlots);
           store.blocks[nextId] = revision(draft, actor);
           form.set("content", JSON.stringify(draft));
           form.set("owner", actor);
@@ -66,9 +69,9 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
           if (copyFrom) throw new CompositionInputError("Choose an existing block to create a variant.");
           const input = inputFrom(form);
           if (input.id !== nextId || !isBlockType(input.type)) throw new CompositionInputError("Choose a registered block type.");
-          const draft = validateBlock(input, input as unknown as BlockContent, publicLinks(store, additionalPaths), true);
+          const draft = validateBlock(input, input as unknown as BlockContent, privateLinks(store, additionalPaths), true);
           invalidateChangedEvidence(undefined,draft.evidence);
-          invalidateOrganisationReview(undefined,draft);
+          invalidateOrganisationReview(undefined,draft);invalidateMediaReview(undefined,draft.mediaSlots);
           store.blocks[nextId] = revision(draft, actor);
           form.set("content",JSON.stringify(draft));
         }
@@ -108,15 +111,17 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
     if (!/^\d+$/.test(String(form.get("version"))) || Number(form.get("version")) !== record.version) throw new CompositionInputError("This record changed in another tab. Reload before editing.");
     const validate = (input: unknown, publishedTemplate = false, allowIncomplete = false) => {
       if (kind === "blocks") {
-        const valid=validateBlock(input, store.blocks[id].draft, publicLinks(store, additionalPaths), allowIncomplete);
-        if(allowIncomplete){invalidateChangedEvidence(store.blocks[id].draft.evidence,valid.evidence);invalidateOrganisationReview(store.blocks[id].draft,valid);}
+        const valid=validateBlock(input, store.blocks[id].draft, (allowIncomplete?privateLinks:publicLinks)(store, additionalPaths), allowIncomplete);
+        if(allowIncomplete){invalidateChangedEvidence(store.blocks[id].draft.evidence,valid.evidence);invalidateOrganisationReview(store.blocks[id].draft,valid);invalidateMediaReview(store.blocks[id].draft.mediaSlots,valid.mediaSlots);}
+        for(const group of valid.authored?.groups||[])for(const item of group.items)if(item.serviceId&&!services.some(s=>s.draft.id===item.serviceId))throw new CompositionInputError("Choose an existing service for authored cards.");
+        for(const filter of valid.listing?.filters||[])for(const serviceId of filter.serviceIds)if(!services.some(s=>s.draft.id===serviceId))throw new CompositionInputError("Choose existing service IDs for filters.");
         for(const entry of valid.evidence?.entries||[]){if(entry.serviceId&&!services.some(s=>s.draft.id===entry.serviceId))throw new CompositionInputError('Choose an existing service for evidence.');if(entry.localityId&&entry.localityId!==sydney.id)throw new CompositionInputError('Choose an existing evidenced locality; do not infer location from copy.');}
         if(valid.scope?.serviceId && !services.some(s=>s.draft.id===valid.scope!.serviceId)) throw new CompositionInputError("Choose an existing scope service.");
         const published=store.blocks[id].published.scope;
         if(store.blocks[id].publishedRevision && published && valid.scope?.serviceId !== published.serviceId) throw new CompositionInputError("A published scope's service identity cannot change; create a new variant.");
         return valid;
       }
-      if (kind === "pages") return validatePage(input, store.pages[id].draft, store.blocks, store.templates, publishedTemplate, allowIncomplete, publicLinks(store, additionalPaths));
+      if (kind === "pages") return validatePage(input, store.pages[id].draft, store.blocks, store.templates, publishedTemplate, allowIncomplete, (allowIncomplete?privateLinks:publicLinks)(store, additionalPaths));
       const template = validateTemplate(input, store.templates[id].draft);
       const inUse = Object.values(store.pages).some((page) => page.draft.template === id || page.published.template === id);
       if (inUse && JSON.stringify(template.placements) !== JSON.stringify(store.templates[id].published.placements)) throw new CompositionInputError("Pages use this template. Create a new template for structural changes; its name and description remain editable.");

@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "type": "B33",
+      "sourceSha256": "35972e63214eab7ea7d78582efea2a585c0b4b45f0b1bdf7c5c653c87935a64e",
+      "projections": [
+        {
+          "pointer": "/quoteForm/step1Heading",
+          "fieldId": "page-053:B33:Step 1 heading"
+        },
+        {
+          "pointer": "/quoteForm/step1Introduction",
+          "fieldId": "page-053:B33:Step 1 introduction"
+        },
+        {
+          "pointer": "/quoteForm/serviceHelp",
+          "fieldId": "page-053:B33:Field helper: service type"
+        },
+        {
+          "pointer": "/quoteForm/locationHelp",
+          "fieldId": "page-053:B33:Field helper: suburb or postcode"
+        },
+        {
+          "pointer": "/quoteForm/frequencyHelp",
+          "fieldId": "page-053:B33:Field helper: frequency"
+        },
+        {
+          "pointer": "/quoteForm/detailsHelp",
+          "fieldId": "page-053:B33:Field helper: details"
+        },
+        {
+          "pointer": "/quoteForm/continueLabel",
+          "fieldId": "page-053:B33:Step 1 action label"
+        },
+        {
+          "pointer": "/quoteForm/step2Heading",
+          "fieldId": "page-053:B33:Step 2 heading"
+        },
+        {
+          "pointer": "/quoteForm/step2Introduction",
+          "fieldId": "page-053:B33:Step 2 introduction"
+        },
+        {
+          "pointer": "/quoteForm/phoneHelp",
+          "fieldId": "page-053:B33:Field helper: contact number"
+        },
+        {
+          "pointer": "/quoteForm/emailHelp",
+          "fieldId": "page-053:B33:Field helper: email address"
+        },
+        {
+          "pointer": "/quoteForm/submitLabel",
+          "fieldId": "page-053:B33:Step 2 action label"
+        }
+      ],
+      "exactCopy": true
+    },
+    {
+      "type": "B34",
+      "sourceSha256": "35972e63214eab7ea7d78582efea2a585c0b4b45f0b1bdf7c5c653c87935a64e",
+      "projections": [
+        {
+          "pointer": "/quoteSummary/heading",
+          "fieldId": "page-053:B34:Heading"
+        },
+        {
+          "pointer": "/quoteSummary/editLabel",
+          "fieldId": "page-053:B34:Edit action label"
+        },
+        {
+          "pointer": "/quoteSummary/helper",
+          "fieldId": "page-053:B34:Summary helper"
+        }
+      ],
+      "exactCopy": true
+    },
+    {
+      "type": "B35",
+      "sourceSha256": "35972e63214eab7ea7d78582efea2a585c0b4b45f0b1bdf7c5c653c87935a64e",
+      "projections": [
+        {
+          "pointer": "/quoteRecovery/successHeading",
+          "fieldId": "page-053:B35:Success state heading"
+        },
+        {
+          "pointer": "/quoteRecovery/successText",
+          "fieldId": "page-053:B35:Success explanation"
+        },
+        {
+          "pointer": "/quoteRecovery/errorHeading",
+          "fieldId": "page-053:B35:Error state heading"
+        },
+        {
+          "pointer": "/quoteRecovery/errorText",
+          "fieldId": "page-053:B35:Error explanation"
+        },
+        {
+          "pointer": "/quoteRecovery/retryLabel",
+          "fieldId": "page-053:B35:Retry label"
+        }
+      ],
+      "exactCopy": true
+    }
+  ],
+  "activeApply": false,
+  "pricingStillGated": true,
+  "submissionAndSuccessStillGated": true
+}

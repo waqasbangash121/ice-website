@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "sourceDrafts": 260,
+  "exactSavedReloaded": 260,
+  "privateEditors": 14,
+  "staleCASRejected": true,
+  "unapprovedChecklistPreview": true,
+  "unchangedOriginalRecords": true,
+  "unchangedPublishedRevisions": true,
+  "anonymousDraftPrivacy": true,
+  "CRMDisabled": true,
+  "activeApply": false,
+  "browserAcceptance": false,
+  "storage": "Disposable local captured-state copies"
+}

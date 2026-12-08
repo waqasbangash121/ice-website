@@ -1,0 +1,846 @@
+{
+  "schema": 1,
+  "browser": "151.0.7922.34",
+  "mode": "Real headless Chromium; production server; disposable local source data",
+  "sourceVariants": [
+    {
+      "id": "source-page-037-b31-special",
+      "type": "B31",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-051-b31-special",
+      "type": "B31",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-052-b31-special",
+      "type": "B31",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-052-b32-special",
+      "type": "B32",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-058-b37-special",
+      "type": "B37",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-059-b37-special",
+      "type": "B37",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-039-b20-special",
+      "type": "B20",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-040-b20-special",
+      "type": "B20",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-041-b20-special",
+      "type": "B20",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-053-b33-special",
+      "type": "B33",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-053-b34-special",
+      "type": "B34",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-053-b35-special",
+      "type": "B35",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-001-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-002-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-003-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-004-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-005-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-006-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-007-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-008-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-009-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-010-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-011-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-012-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-018-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-019-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-020-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-021-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-022-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-024-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-025-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-027-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-028-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-029-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-030-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-031-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-032-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-033-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-034-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-035-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-036-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-037-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-053-b13-special",
+      "type": "B13",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-050-b30-special",
+      "type": "B30",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-044-b21-special",
+      "type": "B21",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-044-b20-special",
+      "type": "B20",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-045-b21-special",
+      "type": "B21",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-045-b20-special",
+      "type": "B20",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    }
+  ],
+  "pages": [
+    {
+      "id": "qa-h02-page-001",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-002",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-003",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-004",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-005",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-006",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-007",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-008",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-009",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-010",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-011",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-012",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-013",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-014",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-015",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-016",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-017",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-018",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-019",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-020",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-021",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-022",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-023",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-024",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-025",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-026",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-027",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-028",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-029",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-030",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-031",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-032",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-033",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-034",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-035",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-036",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-037",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-038",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-039",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-040",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-041",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-042",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-043",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-044",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-045",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-046",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-047",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-048",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-049",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-050",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-051",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-052",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-053",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-054",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-055",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-056",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-057",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-058",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-059",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-060",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-061",
+      "widths": [
+        1440,
+        390
+      ]
+    }
+  ],
+  "print": [
+    {
+      "id": "source-page-039-checklist",
+      "path": ".data/h02-browser/source-page-039-checklist.pdf",
+      "sha256": "85d1c58fe2cb331766fdb26404383b9d14dd93c0aa85640ee2f47de3456ae7dd",
+      "printButtonCalled": true,
+      "printControlsHidden": true
+    },
+    {
+      "id": "source-page-040-checklist",
+      "path": ".data/h02-browser/source-page-040-checklist.pdf",
+      "sha256": "2ed15ca753599656ba4825fe4dd66c76c999ddab7a722c1a31a30a64a8577b83",
+      "printButtonCalled": true,
+      "printControlsHidden": true
+    },
+    {
+      "id": "source-page-041-checklist",
+      "path": ".data/h02-browser/source-page-041-checklist.pdf",
+      "sha256": "07e623cf11acb6f24fc6bff2c4ca0619b80e29dee958b6d5811120761c05c408",
+      "printButtonCalled": true,
+      "printControlsHidden": true
+    }
+  ],
+  "activeApply": false,
+  "publication": false,
+  "javascriptErrors": 0
+}

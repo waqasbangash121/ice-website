@@ -2,7 +2,7 @@
 import { useRef, useState } from "react";
 import Image from "next/image";
 import type { BlockContent } from "@/lib/blocks/schema";
-export function ImageUpload({ media, change, saveLabel = "Save the block to keep this selection." }: { saveLabel?: string; media: BlockContent["media"]; change: (media: NonNullable<BlockContent["media"]>) => void }) {
+export function ImageUpload({ media, change, saveLabel = "Save the block to keep this selection." }: { saveLabel?: string; media: BlockContent["media"]; change: (media: NonNullable<BlockContent["media"]>, metadata?:{width:number;height:number;sourceName:string;sourceSha256:string}) => void }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const input = useRef<HTMLInputElement>(null);
@@ -15,7 +15,7 @@ export function ImageUpload({ media, change, saveLabel = "Save the block to keep
       const response = await fetch("/api/admin/media", { method: "POST", headers: { "content-type": file.type }, body: file });
       const result = await response.json();
       if (!response.ok) throw new Error(result.error || "Upload failed.");
-      change({ src: result.src, alt: media?.alt || "", caption: media?.caption || "", description: media?.description || "" });
+      change({ src: result.src, alt: media?.alt || "", caption: media?.caption || "", description: media?.description || "" }, {width:result.width||0,height:result.height||0,sourceName:file.name,sourceSha256:result.sourceSha256||""});
     } catch (reason) { setError(reason instanceof Error ? reason.message : "Upload failed. Try again."); }
     finally { setBusy(false); if (input.current) input.current.value = ""; }
   }

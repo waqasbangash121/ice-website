@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "checks": [
+    "published quote copy only",
+    "private preview retains introduction and one quote state",
+    "exact helper API save/reload",
+    "stale CAS rejection",
+    "private quote page save",
+    "premature approval rejected",
+    "public/draft and authentication isolation",
+    "CRM disabled",
+    "original capture unchanged"
+  ],
+  "activeApply": false,
+  "storage": "Disposable local captured-state copies"
+}

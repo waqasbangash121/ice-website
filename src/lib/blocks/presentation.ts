@@ -10,7 +10,7 @@ export function validatePresentation(input: Record<string, unknown>, publicLinks
   const result: PresentationFields = {};
   const text = (value: unknown, max: number, required = false) => {
     if (typeof value !== "string" || value.length > max || (required && !value.trim())) throw new Error("Complete the presentation fields within their text limits.");
-    return value.trim();
+    return value;
   };
   if (input.actions !== undefined) {
     if (!Array.isArray(input.actions) || input.actions.length > 4) throw new Error("Use at most four buttons.");

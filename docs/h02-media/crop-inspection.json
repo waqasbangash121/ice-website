@@ -1,0 +1,1020 @@
+{
+  "schema": 1,
+  "scope": "Source bitmap and comparison inspection only, not browser crop or proof permission acceptance",
+  "assets": 43,
+  "sourceRows": 143,
+  "checks": [
+    {
+      "index": 1,
+      "filename": "apartment-kitchen-cleaning-before-and-after.webp",
+      "sourceSha256": "313cc2e0b5985aa500dc258913abd34e272d84eab901ad803ee232ebe85dedc8",
+      "width": 1080,
+      "height": 1350,
+      "rowIds": [
+        "image-088",
+        "image-072",
+        "image-083",
+        "image-110",
+        "image-118"
+      ],
+      "notes": [
+        "Hero also used on Cleaning Case Studies. Replace with a distinct photo when you have one. Not a Sunshine Coast photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre).",
+        "Hero also used on Bond Cleaning in Sunshine Coast. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 2,
+      "filename": "apartment-kitchen-gas-cooktop-after-cleaning.webp",
+      "sourceSha256": "382faefa8d4b7f2292c894bff4f8b53d91cf67b64ddc1e6e60d25dacb67aaecc",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-067"
+      ],
+      "notes": [
+        "Not a Melbourne photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 3,
+      "filename": "apartment-living-area-after-end-of-lease-clean.webp",
+      "sourceSha256": "8bbffcd8f3dc987bd35079f89b701ddb59dd87254ddcaaf0648c5dfd59278721",
+      "width": 1340,
+      "height": 1920,
+      "rowIds": [
+        "image-001",
+        "image-028"
+      ],
+      "notes": [
+        "Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1340,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 4,
+      "filename": "bathroom-after-cleaning-freestanding-bath.webp",
+      "sourceSha256": "e492e34680f7eaa1f313a9d1d1369ce49ea96c7fe5889a40a3b01021d43161b9",
+      "width": 512,
+      "height": 456,
+      "rowIds": [
+        "image-009"
+      ],
+      "notes": [],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 512,
+      "proofPermissionApproved": false,
+      "resolutionHandling": "small image at measured width or replacement; do not enlarge to fill a hero"
+    },
+    {
+      "index": 5,
+      "filename": "bathroom-cleaning-toilet-and-grey-tiles.webp",
+      "sourceSha256": "6fc499e3d5b85c9b5077405a27a85cbf83fc4c14f8501f312d2323adcea4c965",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-019",
+        "image-073",
+        "image-097",
+        "image-101"
+      ],
+      "notes": [
+        "Not a Canberra photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 6,
+      "filename": "bedroom-after-cleaning-polished-timber-floor.webp",
+      "sourceSha256": "2dd066dd1895ed33485b44158ca29b61a3f02af98e21d42f5b901e119e06a048",
+      "width": 512,
+      "height": 456,
+      "rowIds": [
+        "image-007",
+        "image-021",
+        "image-066",
+        "image-099",
+        "image-117"
+      ],
+      "notes": [
+        "Low resolution for a hero. Use as a small image or replace."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 512,
+      "proofPermissionApproved": false,
+      "resolutionHandling": "small image at measured width or replacement; do not enlarge to fill a hero"
+    },
+    {
+      "index": 7,
+      "filename": "builders-cleaning-commercial-bathroom-before-and-after.webp",
+      "sourceSha256": "523288850965a33d577b6b902f6a0b799912b522f93d7b364e153d44b053c871",
+      "width": 1080,
+      "height": 1350,
+      "rowIds": [
+        "image-015",
+        "image-033",
+        "image-103",
+        "image-121"
+      ],
+      "notes": [
+        "Hero also used on Builders Cleaning Checklist. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre).",
+        "Hero also used on End-of-Construction Cleaning. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 8,
+      "filename": "carpet-steam-cleaning-bedroom-end-of-lease.webp",
+      "sourceSha256": "6d3a44fc22652b8199faeae6a2f5b5c160be395cbd1378353fae5cecc45dbc42",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-004",
+        "image-011",
+        "image-044",
+        "image-047",
+        "image-059",
+        "image-098",
+        "image-114"
+      ],
+      "notes": [
+        "Hero also used on Carpet Cleaning in Brisbane, Moving Truck, Cleaner or Carpet Cleaner First?. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre).",
+        "Hero also used on Carpet Cleaning Prices, Moving Truck, Cleaner or Carpet Cleaner First?. Replace with a distinct photo when you have one. Not a Brisbane photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre).",
+        "Hero also used on Carpet Cleaning Prices, Carpet Cleaning in Brisbane. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 9,
+      "filename": "carpet-steam-cleaning-clean-stripes.webp",
+      "sourceSha256": "9ea4e46378d03c4d394819efa897f20169e94efb1dab034a028775e7d7140756",
+      "width": 1080,
+      "height": 1350,
+      "rowIds": [
+        "image-010",
+        "image-030",
+        "image-048",
+        "image-053"
+      ],
+      "notes": [
+        "Hero also used on Carpet Cleaning in Sydney. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre).",
+        "Hero also used on Carpet Cleaning. Replace with a distinct photo when you have one. Not a Sydney photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 10,
+      "filename": "carpet-steam-cleaning-wand-extraction.webp",
+      "sourceSha256": "ef5c15c5f192e2337208f63283623891ab23275d23fc2300b73a09b8c0330a28",
+      "width": 400,
+      "height": 300,
+      "rowIds": [
+        "image-012",
+        "image-026",
+        "image-039",
+        "image-064"
+      ],
+      "notes": [
+        "Hero also used on Carpet Cleaning in Gold Coast. Replace with a distinct photo when you have one. Low resolution for a hero. Use as a small image or replace.",
+        "Hero also used on Pet Urine and Odour Treatment. Replace with a distinct photo when you have one. Not a Gold Coast photo. Keep the city out of the alt text until you have a local photo. Low resolution for a hero. Use as a small image or replace."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 400,
+      "proofPermissionApproved": false,
+      "resolutionHandling": "small image at measured width or replacement; do not enlarge to fill a hero"
+    },
+    {
+      "index": 11,
+      "filename": "cleaner-scrubbing-bathroom-wall-tiles.webp",
+      "sourceSha256": "7eb880fd49cd60bc251b77bc20c48a22d7c584dda9f40b7897b676979730cea4",
+      "width": 1080,
+      "height": 1350,
+      "rowIds": [
+        "image-018",
+        "image-027",
+        "image-127"
+      ],
+      "notes": [
+        "Use this edited copy, which shows 1800 934 009.",
+        "Hero also used on About Instant Cleaning Experts. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre). Use this edited copy, which shows 1800 934 009.",
+        "Hero also used on Our Cleaning Services. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre). Use this edited copy, which shows 1800 934 009."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 12,
+      "filename": "cleaner-vacuuming-kitchen-cupboards-backpack-vacuum.webp",
+      "sourceSha256": "b92eb64395807c347a59806cc9875622bcf33f6467ba4cc45495ad43c64337d2",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-002",
+        "image-058",
+        "image-079"
+      ],
+      "notes": [
+        "Not a Hobart photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-1.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 13,
+      "filename": "cleaner-wiping-ceramic-cooktop.webp",
+      "sourceSha256": "ec6d544129ccc1199cf7fc382b354bc5050c135e1aae1f58f38b786e5d84a271",
+      "width": 1448,
+      "height": 1086,
+      "rowIds": [
+        "image-008",
+        "image-100",
+        "image-105"
+      ],
+      "notes": [
+        "Not a real job photo; do not present as proof."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1448,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 14,
+      "filename": "cleaner-wiping-inside-wardrobe-on-step-ladder.webp",
+      "sourceSha256": "33e973ab3e0e1617409d9428e5e1ba328b0e639080affe2ef5c1d05a77623637",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-052",
+        "image-068",
+        "image-069",
+        "image-096",
+        "image-131"
+      ],
+      "notes": [
+        "Not a Perth photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 15,
+      "filename": "customer-review-bond-cleaning-auburn-nsw.webp",
+      "sourceSha256": "ec79ed4d11fbfb07de21b9337558ad2149a6c29baf6fd157813eda6afdfaa047",
+      "width": 1284,
+      "height": 699,
+      "rowIds": [
+        "image-091",
+        "image-005",
+        "image-051",
+        "image-054",
+        "image-126",
+        "image-134"
+      ],
+      "notes": [],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1284,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 16,
+      "filename": "customer-review-end-of-lease-cleaning-haymarket-nsw.webp",
+      "sourceSha256": "9d1732d1326912ec09ede0c7a6c3873c5f7306b43a651cf7934216209497fafc",
+      "width": 1284,
+      "height": 700,
+      "rowIds": [
+        "image-090",
+        "image-050",
+        "image-056",
+        "image-125",
+        "image-133"
+      ],
+      "notes": [],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1284,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 17,
+      "filename": "dining-area-after-house-cleaning.webp",
+      "sourceSha256": "199e02c22667e3069f9d3997900d72ffbc58d230f31ce9532a9fe45defccdddf",
+      "width": 1080,
+      "height": 1350,
+      "rowIds": [
+        "image-065"
+      ],
+      "notes": [
+        "Not a Gold Coast photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 18,
+      "filename": "disinfection-technicians-in-protective-suits.webp",
+      "sourceSha256": "f8519475249898f32ccbed40ce23430e8e05e9877739495c8f359f37c745cf4a",
+      "width": 1080,
+      "height": 1080,
+      "rowIds": [
+        "image-025",
+        "image-038"
+      ],
+      "notes": [
+        "Not a real job photo; do not present as proof."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 19,
+      "filename": "end-of-lease-cleaning-bedroom-door-and-carpet.webp",
+      "sourceSha256": "fbba382f322d0d26f8c034f951be09421415e17d0011f1499cbc1613e75f28dd",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-071",
+        "image-086"
+      ],
+      "notes": [
+        "Not a Adelaide photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 20,
+      "filename": "end-of-lease-cleaning-empty-bedroom.webp",
+      "sourceSha256": "762ce976450b17d21431ea93f25661b4424b239ef07e8b3312f0ae5c49cbd078",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-042",
+        "image-080",
+        "image-107"
+      ],
+      "notes": [
+        "Hero also used on End-of-Lease Cleaning Guides. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre).",
+        "Hero also used on End-of-Lease Cleaning Prices. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 21,
+      "filename": "end-of-lease-cleaning-living-area-before-and-after.webp",
+      "sourceSha256": "417ed4ca385f599740d1b4b2962d5a365f2311c5e272a56b2079f5fe8fe6c5a0",
+      "width": 1080,
+      "height": 1350,
+      "rowIds": [
+        "image-003",
+        "image-049",
+        "image-108",
+        "image-109",
+        "image-119"
+      ],
+      "notes": [
+        "Hero also used on Preparing for End-of-Lease Cleaning. Replace with a distinct photo when you have one. Not a Sydney photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre).",
+        "Hero also used on End-of-Lease Cleaning in Sydney. Replace with a distinct photo when you have one. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 22,
+      "filename": "end-of-lease-cleaning-quote-on-phone.webp",
+      "sourceSha256": "4458f1dd12bfa8f5f6b69a3268945aced722f146409d6ca006a851c39a54783d",
+      "width": 1448,
+      "height": 1086,
+      "rowIds": [
+        "image-089",
+        "image-040",
+        "image-132"
+      ],
+      "notes": [
+        "Not a real job photo; do not present as proof.",
+        "Hero also used on Get a Free Cleaning Quote. Replace with a distinct photo when you have one. Not a real job photo; do not present as proof.",
+        "Hero also used on Cleaning Prices and Estimates. Replace with a distinct photo when you have one. Not a real job photo; do not present as proof."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1448,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 23,
+      "filename": "end-of-lease-cleaning-studio-living-area.webp",
+      "sourceSha256": "18e673c16f5c2e614359dc9af367dd6f6424e875224a924a4ffc6cb15ad47340",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-075",
+        "image-082"
+      ],
+      "notes": [
+        "Not a Geelong photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 24,
+      "filename": "end-of-lease-cleaning-team-studio-kitchenette.webp",
+      "sourceSha256": "85c48a76549266eda4ba1117b687471a9fa0898406389061c2267cc633da8818",
+      "width": 1920,
+      "height": 1440,
+      "rowIds": [
+        "image-087",
+        "image-113",
+        "image-129"
+      ],
+      "notes": [
+        "Hero also used on Instant Cleaning Experts Blog. Replace with a distinct photo when you have one.",
+        "Hero also used on Instant Cleaning Experts Australia. Replace with a distinct photo when you have one."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-2.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1920,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 25,
+      "filename": "end-of-lease-cleaning-tiled-bedroom-in-progress.webp",
+      "sourceSha256": "d840625956aad01c47948a66a621047bcb43a4d1a631067134bc0be24f6f374f",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-062",
+        "image-084",
+        "image-112",
+        "image-138"
+      ],
+      "notes": [
+        "Not a Gold Coast photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 26,
+      "filename": "end-of-lease-cleaning-tiled-room-built-in-wardrobe.webp",
+      "sourceSha256": "4e9ee7ddf553461ec9a2e52ea24acdcef6aec501353f8939de8b2490c09958d8",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-057",
+        "image-078",
+        "image-115"
+      ],
+      "notes": [
+        "Not a Brisbane photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 27,
+      "filename": "floor-cleaning-surfaces-carpet-tile-stone-timber-concrete.webp",
+      "sourceSha256": "2a6ff3ecaaa1f78eeb92732063047e241fe58e794f0f1ca9e29c7f01d2c0dac2",
+      "width": 491,
+      "height": 492,
+      "rowIds": [
+        "image-023",
+        "image-036"
+      ],
+      "notes": [],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 491,
+      "proofPermissionApproved": false,
+      "resolutionHandling": "small image at measured width or replacement; do not enlarge to fill a hero"
+    },
+    {
+      "index": 28,
+      "filename": "hardwood-floor-cleaning-polished-timber-hallway.webp",
+      "sourceSha256": "4a2043ff88a27355429b2e1253ee63c2176da0deecaeb554b44f9dc1e472afe3",
+      "width": 1080,
+      "height": 1350,
+      "rowIds": [
+        "image-020",
+        "image-035"
+      ],
+      "notes": [
+        "Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 29,
+      "filename": "instant-cleaning-experts-branded-van.webp",
+      "sourceSha256": "a97d22a745ea08e01ed1c52ce005fb68c1b6aca4d6272c6b4cca68e131885646",
+      "width": 739,
+      "height": 415,
+      "rowIds": [
+        "image-092",
+        "image-128",
+        "image-135"
+      ],
+      "notes": [
+        "Hero also used on Contact Instant Cleaning Experts. Replace with a distinct photo when you have one. Use this edited copy, which shows 1800 934 009.",
+        "Use this edited copy, which shows 1800 934 009.",
+        "Hero also used on Cleaning Service Locations. Replace with a distinct photo when you have one. Use this edited copy, which shows 1800 934 009."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 739,
+      "proofPermissionApproved": false,
+      "editedSourcePhoneInspection": "Edited supplied van image shows 1800 934 009; keep original supplied image."
+    },
+    {
+      "index": 30,
+      "filename": "kitchen-after-cleaning-timber-cupboards.webp",
+      "sourceSha256": "81695ef11da43b1a0b7de96c70ce9fc5a254b7d8071f82605fbbf748da40c0f5",
+      "width": 512,
+      "height": 330,
+      "rowIds": [
+        "image-045"
+      ],
+      "notes": [
+        "Low resolution for a hero. Use as a small image or replace."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 512,
+      "proofPermissionApproved": false,
+      "resolutionHandling": "small image at measured width or replacement; do not enlarge to fill a hero"
+    },
+    {
+      "index": 31,
+      "filename": "kitchen-sink-cleaning-before-and-after.webp",
+      "sourceSha256": "b641618af77e8450a9295d94277d42aca3147f0063a8664584253a4cf055aa82",
+      "width": 1080,
+      "height": 1080,
+      "rowIds": [
+        "image-046",
+        "image-076",
+        "image-081",
+        "image-095"
+      ],
+      "notes": [
+        "Not a Wollongong photo. Keep the city out of the alt text until you have a local photo."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 32,
+      "filename": "kitchen-sink-grime-removal-before-and-after.webp",
+      "sourceSha256": "8b99ab86743d202048a06c34209658468ac3fdfac30c95240357c1643ee762e7",
+      "width": 1080,
+      "height": 1350,
+      "rowIds": [
+        "image-070",
+        "image-077",
+        "image-120"
+      ],
+      "notes": [
+        "Not a Newcastle photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 33,
+      "filename": "kitchenette-benchtop-and-sink-after-cleaning.webp",
+      "sourceSha256": "4c9b3f668eccd7f28ca6d679e9a01748e5da6d4d65f83d0e8dbb01e78cea42e6",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-041",
+        "image-063",
+        "image-074",
+        "image-093"
+      ],
+      "notes": [
+        "Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 34,
+      "filename": "living-room-after-house-cleaning-white-sofa.webp",
+      "sourceSha256": "71260997dc850b56ec324eca10006fd79d60040c4c2d2af668764a7de79c831d",
+      "width": 1080,
+      "height": 1350,
+      "rowIds": [
+        "image-060"
+      ],
+      "notes": [
+        "Not a Brisbane photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 35,
+      "filename": "living-room-after-house-cleaning.webp",
+      "sourceSha256": "209356e9302908e540eb6eb5caec68cd58fbb15f19ea2f40334d142f87abc723",
+      "width": 1328,
+      "height": 1184,
+      "rowIds": [
+        "image-006",
+        "image-029",
+        "image-061",
+        "image-102",
+        "image-116"
+      ],
+      "notes": [
+        "Hero also used on End-of-Lease Cleaning for a Furnished Rental. Replace with a distinct photo when you have one.",
+        "Hero also used on House Cleaning. Replace with a distinct photo when you have one."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1328,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 36,
+      "filename": "open-plan-kitchen-tiled-floor-after-cleaning.webp",
+      "sourceSha256": "b6bcea6799690339905890edcea65683dcd8dd04c663abb5f0d865a364505a55",
+      "width": 1440,
+      "height": 1920,
+      "rowIds": [
+        "image-016",
+        "image-055",
+        "image-104"
+      ],
+      "notes": [
+        "Not a Sydney photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-3.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1440,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 37,
+      "filename": "pressure-washing-brick-pavers.webp",
+      "sourceSha256": "a362c9105d081f333e3f33c3abb123f9455ba20a7875305c3fe1d9b6f5dca5b0",
+      "width": 1080,
+      "height": 1350,
+      "rowIds": [
+        "image-024",
+        "image-037"
+      ],
+      "notes": [
+        "Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-4.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 38,
+      "filename": "property-manager-final-inspection-clean-apartment.webp",
+      "sourceSha256": "d613536924cc6760fbee92db82acdeb349a490f0bd24b33181cb4000f110ad7f",
+      "width": 1448,
+      "height": 1086,
+      "rowIds": [
+        "image-106",
+        "image-111",
+        "image-130",
+        "image-137"
+      ],
+      "notes": [
+        "Not a real job photo; do not present as proof.",
+        "Hero also used on Partner with Instant Cleaning Experts, End-of-Lease Rectification Process. Replace with a distinct photo when you have one. Not a real job photo; do not present as proof.",
+        "Hero also used on After the End-of-Lease Clean, End-of-Lease Rectification Process. Replace with a distinct photo when you have one. Not a real job photo; do not present as proof.",
+        "Hero also used on After the End-of-Lease Clean, Partner with Instant Cleaning Experts. Replace with a distinct photo when you have one. Not a real job photo; do not present as proof."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-4.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1448,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 39,
+      "filename": "rangehood-filter-degreasing-before-and-after.webp",
+      "sourceSha256": "e1aadcd40cd35d8521bb527b8cd98fc541d1f6d819078dcb75f823e75c064507",
+      "width": 1080,
+      "height": 1350,
+      "rowIds": [
+        "image-043",
+        "image-085",
+        "image-094",
+        "image-122"
+      ],
+      "notes": [
+        "Not a Darwin photo. Keep the city out of the alt text until you have a local photo. Portrait photo: crop to the banner ratio (focus on the centre)."
+      ],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-4.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 40,
+      "filename": "tile-and-grout-cleaning-before-and-after.webp",
+      "sourceSha256": "f97fbd7498c00fe6c00d501257abb6fa1b5d49812b7950a37ee1df67ab709d36",
+      "width": 1080,
+      "height": 1080,
+      "rowIds": [
+        "image-017",
+        "image-034",
+        "image-123"
+      ],
+      "notes": [],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-4.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 41,
+      "filename": "timber-floor-living-room-after-cleaning.webp",
+      "sourceSha256": "cc5a531ee6a04641c250784572550f8fe1f4b89aa364baa16037375a6f4c2c3f",
+      "width": 360,
+      "height": 450,
+      "rowIds": [
+        "image-022"
+      ],
+      "notes": [],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-4.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 360,
+      "proofPermissionApproved": false,
+      "resolutionHandling": "small image at measured width or replacement; do not enlarge to fill a hero"
+    },
+    {
+      "index": 42,
+      "filename": "upholstery-cleaning-fabric-couch-before-and-after.webp",
+      "sourceSha256": "2505c1aa63cc3f2d78e5dd790d3aa0068b430a60b0cb0b5b5d19a1b62d405ba5",
+      "width": 1080,
+      "height": 1080,
+      "rowIds": [
+        "image-013",
+        "image-031",
+        "image-124"
+      ],
+      "notes": [],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-4.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "retain full natural proportions; do not crop comparison panels, review text or circular graphic",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    },
+    {
+      "index": 43,
+      "filename": "window-cleaning-streak-free-sliding-window.webp",
+      "sourceSha256": "5225e4d1631f05aacafd84ed250ef87f905457a7df16818a2c2841571c549f52",
+      "width": 1080,
+      "height": 1080,
+      "rowIds": [
+        "image-014",
+        "image-032"
+      ],
+      "notes": [],
+      "sourceContactSheet": ".data/h02-source/asset-inspection/sheet-4.png",
+      "visualReview": "inspected original and centre-crop contact sheet",
+      "browserAcceptance": false,
+      "activeUpload": false,
+      "recommendedHandling": "natural proportions for sections/cards; 16:9 centre frame may be selected for a banner after page review",
+      "preventUpscaling": true,
+      "maxDisplayWidth": 1080,
+      "proofPermissionApproved": false
+    }
+  ],
+  "frameContract": "optional reviewed aspect ratio with contain/cover and source-width cap; natural proportions by default; print restores natural proportions",
+  "nativePrintAcceptance": false,
+  "browserAcceptance": false,
+  "activeUpload": false,
+  "activeApply": false
+}

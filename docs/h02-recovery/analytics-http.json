@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "checks": [
+    "true 404 retained with optional signed receipt",
+    "no script without consent, for staff/bots or unsafe paths",
+    "queries/fragments/search terms excluded",
+    "served standalone JS executes successfully",
+    "one consented view reaches existing RPC contract",
+    "unsigned/tampered/cross-path/wrong-purpose events rejected",
+    "no-consent/staff/bot/cross-origin/extra-field requests excluded",
+    "RPC replay contract retained",
+    "ordinary published-route views remain compatible",
+    "existing analytics report filters by not-found family and requested path",
+    "disabled collection emits no script and makes no RPC calls",
+    "original capture unchanged"
+  ],
+  "transport": "Loopback RPC stub with external fetches denied; no hosted writes or SQL/schema changes",
+  "databaseDeduplicationAndRateLimits": "existing unchanged RPC implementation; transport contract tested here, no new database acceptance claimed",
+  "browser": "Real Chromium + mobile touch consent/privacy/disabled-mode checks passed; analytics-browser.json",
+  "activeApply": false,
+  "productionCollectionActivated": false
+}

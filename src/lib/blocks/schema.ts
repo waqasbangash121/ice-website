@@ -1,4 +1,8 @@
+import {validateAuthored,type AuthoredFields} from "./authored";
+import {validateMediaSlots,type MediaSlotFields} from "./media-slots";
+import { validateRecovery, type RecoveryFields } from "./recovery";
 import {validateQuoteExperience,type QuoteExperienceFields}from "./quote-experience";
+import { isQuoteBlock } from "./quote-composition";
 import {validateOrganisationFields,type OrganisationFields}from "./organisation";
 import {validateEvidenceFields,type EvidenceFields}from "./evidence";
 import {validatePolicyFields,type PolicyFields}from "./policy";
@@ -16,7 +20,7 @@ export const supportedBlocks = ["B01", "B02", "B03", "B04", "B05", "B06", "B07",
 export type SupportedBlock = typeof supportedBlocks[number];
 export type BlockType = `G0${1 | 2 | 3 | 4}` | `B${"01" | "02" | "03" | "04" | "05" | "06" | "07" | "08" | "09" | "10" | "11" | "12" | "13" | "14" | "15" | "16" | "17" | "18" | "19" | "20" | "21" | "22" | "23" | "24" | "25" | "26" | "27" | "28" | "29" | "30" | "31" | "32" | "33" | "34" | "35" | "36" | "37" | "38" | "39" | "40"}`;
 export const isBlockType = (type: unknown): type is BlockType => typeof type === "string" && contracts.blocks.some(block => block.id === type);
-export interface BlockContent extends EditorialFields, StructuredFields, PresentationFields, ScopeFields, RichFields, PolicyFields, EvidenceFields, OrganisationFields, QuoteExperienceFields {
+export interface BlockContent extends EditorialFields, StructuredFields, PresentationFields, ScopeFields, RichFields, PolicyFields, EvidenceFields, OrganisationFields, QuoteExperienceFields, RecoveryFields, AuthoredFields, MediaSlotFields {
   id: string;
   finder?: FinderContent;
   listing?: ListingContent;
@@ -25,7 +29,7 @@ export interface BlockContent extends EditorialFields, StructuredFields, Present
   eyebrow: string;
   body: string;
   items: { title: string; text: string }[];
-  links: { label: string; href: string }[];
+  links: { label: string; href: string; summary?: string }[];
 }
 export interface Placement { slot?: string; type: string; ref: string; enabled: boolean }
 export interface TemplateSlot { id: string; block: string; rule: string; contract: string }
@@ -69,6 +73,8 @@ export interface CompositionStore {
 export const blockContracts = contracts.blocks;
 export const templateContracts = contracts.templates;
 export const supportsBlock = (type: string): type is SupportedBlock => (supportedBlocks as readonly string[]).includes(type);
+// Private composition authoring is separate from approval/publication capability.
+export const supportsDraftBlock = (type: string) => supportsBlock(type) || isQuoteBlock(type) || ["B11","B13","B14","B18","B30","B31","B32","B37","B39"].includes(type);
 export const knownLinks = ["/", "/services", "/services/end-of-lease-cleaning", "/locations", "/locations/nsw", "/locations/nsw/suburbs/sydney", "/locations/nsw/suburbs/sydney/end-of-lease-cleaning", "/get-a-free-quote"];
 export function slotsFor(id: string, templates: CompositionStore["templates"] = {}, published = false): TemplateSlot[] {
   const builtIn = templateContracts.find((template) => template.id === id);
@@ -78,7 +84,7 @@ export function slotsFor(id: string, templates: CompositionStore["templates"] = 
 }
 export function validatePublicPath(value: unknown) {
   const result = text(value, "Public URL", 200);
-  if (!/^\/[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*){0,5}$/.test(result) || /^\/(admin|api|get-a-free-quote)(\/|$)/.test(result) || ["/guides", "/blog"].includes(result) || knownLinks.includes(result)) fail("Choose an unused public URL such as /guides/service/preparation. Reserved routes cannot be replaced.");
+  if (!/^\/[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*){0,5}$/.test(result) || /^\/(admin|api|get-a-free-quote)(\/|$)/.test(result) || ["/guides", "/blog", "/search", "/404"].includes(result) || knownLinks.includes(result)) fail("Choose an unused public URL such as /guides/service/preparation. Reserved routes cannot be replaced.");
   return result;
 }
 export function validateTemplate(input: unknown, previous: ManagedTemplate): ManagedTemplate {
@@ -122,30 +128,30 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   if (!isBlockType(value.type) || value.id !== previous.id || value.type !== previous.type) fail("Block identity and type cannot change.");
   const title = text(value.title, "Heading", 150);
   const eyebrow = text(value.eyebrow, "Eyebrow", 100, false);
-  const body = text(value.body, "Description", 2500, !allowIncomplete && !value.policy && !value.reassurance && !["B10", "B15", "B16", "B19", "B21", "B23", "B24", "B25", "B26"].includes(previous.type));
+  const body = text(value.body, "Description", 2500, !allowIncomplete && !value.policy && !value.reassurance && !value.quoteForm && !value.quoteSummary && !value.quoteRecovery && !value.recovery && !value.authored && !["B10", "B15", "B16", "B19", "B21", "B23", "B24", "B25", "B26"].includes(previous.type));
   if (!Array.isArray(value.items) || value.items.length > 30) fail("Use at most 30 items.");
   const items = value.items.map((item) => {
     if (!item || typeof item !== "object") fail("Invalid item.");
     return { title: text(item.title, "Item title", 200), text: text(item.text, "Item description", 1500) };
   });
-  if (["B06", "B07", "B10", "B15"].includes(previous.type) && !allowIncomplete && !items.length && !(previous.type === "B06" && value.scope)) fail("This block requires at least one item.");
+  if (["B06", "B07", "B10", "B15"].includes(previous.type) && !allowIncomplete && !items.length && !(previous.type === "B06" && value.scope) && !value.authored) fail("This block requires at least one item.");
   if (!itemBlockTypes.includes(previous.type) && items.length) fail("This block type does not support content items.");
   if (!Array.isArray(value.links) || value.links.length > 12) fail("Use at most 12 related links.");
   const links = value.links.map((link) => {
     if (!link || typeof link !== "object") fail("Invalid link.");
     const href = text(link.href, "Link destination", 200);
     if (!publicLinks.includes(href)) fail("Choose an existing published page for related links.");
-    return { label: text(link.label, "Link label", 120), href };
+    return { label: text(link.label, "Link label", 120), href, ...(link.summary !== undefined ? {summary:text(link.summary,"Link summary",3000,false)} : {}) };
   });
   if (new Set(links.map(link => link.href)).size !== links.length) fail("Use each destination only once in a block.");
-  if (linkBlockTypes.includes(previous.type) && previous.type !== "B38" && !allowIncomplete && !links.length) fail("Related links require a destination.");
+  if (linkBlockTypes.includes(previous.type) && previous.type !== "B38" && !allowIncomplete && !links.length && !value.authored) fail("Related links require a destination.");
   if (!linkBlockTypes.includes(previous.type) && links.length) fail("This block type does not support destinations.");
   if (previous.type === "B05" && links.some(link => !/^\/locations(?:\/|$)/.test(link.href))) fail("Geographic directories link only to published location pages.");
   if (previous.type === "B22" && !allowIncomplete && !value.comparison) fail("Add comparison columns and criteria.");
-  if (previous.type === "B08" && /[$£€]|\bAUD\s*\d/i.test(JSON.stringify({ title, body, items }))) fail("Prices remain disabled. Describe assessment factors without quoting a rate.");
+  if (previous.type === "B08" && !allowIncomplete && /[$£€]|\bAUD\s*\d/i.test(JSON.stringify({ title, body, items, authored:value.authored, note:value.note }))) fail("Prices remain disabled. Describe assessment factors without quoting a rate.");
   if (value.listing !== undefined && !["B25","B26"].includes(previous.type)) fail("Listing fields belong in B25/B26.");
   if (value.finder !== undefined && previous.type !== "B04") fail("Location search fields belong in B04.");
-  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value), ...validateScopeFields(previous.type, value, publicLinks, allowIncomplete), ...validateRichFields(previous.type, value, publicLinks, allowIncomplete), ...validatePolicyFields(previous.type,value,publicLinks,allowIncomplete), ...validateEvidenceFields(previous.type,value,allowIncomplete), ...validateOrganisationFields(previous.type,value,publicLinks,allowIncomplete), ...validateQuoteExperience(previous.type,value), ...validatePresentation(value, publicLinks), ...(value.listing !== undefined ? { listing: validateListing(value.listing) } : {}), ...(value.finder !== undefined ? { finder: validateFinder(value.finder) } : {}) }; }
+  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value), ...validateScopeFields(previous.type, value, publicLinks, allowIncomplete), ...validateRichFields(previous.type, value, publicLinks, allowIncomplete), ...validatePolicyFields(previous.type,value,publicLinks,allowIncomplete), ...validateEvidenceFields(previous.type,value,allowIncomplete), ...validateOrganisationFields(previous.type,value,publicLinks,allowIncomplete), ...validateQuoteExperience(previous.type,value), ...validateRecovery(previous.type,value), ...validateAuthored(previous.type,value,publicLinks,allowIncomplete), ...validateMediaSlots(value), ...validatePresentation(value, publicLinks), ...(value.listing !== undefined ? { listing: validateListing(value.listing) } : {}), ...(value.finder !== undefined ? { finder: validateFinder(value.finder) } : {}) }; }
   catch (error) { fail(error instanceof Error ? error.message : "Invalid editorial fields."); }
 }
 export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false, allowIncomplete = false, publicPaths = knownLinks): PageComposition {
@@ -163,7 +169,7 @@ export function validatePage(input: unknown, previous: PageComposition, blocks: 
     if (!slot || seen.has(slotId) || typeof placement.enabled !== "boolean" || typeof placement.ref !== "string") fail("Unknown or duplicate block placement.");
     seen.add(slotId);
     if (slot.rule === "R" && !placement.enabled) fail(`${slot.block} is required by ${previous.template}.`);
-    if (placement.enabled && !(allowIncomplete && placement.ref === "") && (!supportsBlock(placement.type) || !Object.hasOwn(blocks, placement.ref) || blocks[placement.ref].draft.type !== placement.type)) fail(`${placement.type}: choose a supported content record of the same type.`);
+    if (placement.enabled && !(allowIncomplete && placement.ref === "") && (!(supportsBlock(placement.type) || (allowIncomplete && supportsDraftBlock(placement.type))) || !Object.hasOwn(blocks, placement.ref) || blocks[placement.ref].draft.type !== placement.type)) fail(`${placement.type}: choose a supported content record of the same type.`);
     return { ...(placement.slot ? { slot: slot.id } : {}), type: placement.type as string, ref: placement.ref as string, enabled: placement.enabled as boolean };
   });
   const visible = placements.filter((p) => p.enabled);

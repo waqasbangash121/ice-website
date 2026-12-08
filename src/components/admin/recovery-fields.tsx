@@ -1,0 +1,9 @@
+"use client";
+import type {BlockContent} from '@/lib/blocks/schema';
+import {defaultRecovery} from '@/lib/blocks/recovery';
+export function RecoveryFieldsEditor({block,change}:{block:BlockContent;change:(patch:Partial<BlockContent>)=>void}){
+  if(block.type!=='B39')return null;
+  const copy=block.recovery;
+  if(!copy)return <button type="button" onClick={()=>change({recovery:structuredClone(defaultRecovery)})}>Add recovery copy fields</button>;
+  return <fieldset><legend>Not-found recovery copy</legend>{Object.entries(copy).filter(([key])=>key!=='links').map(([key,value])=><label className="field" key={key}>{key.replace(/([A-Z])/g,c=>' '+c.toLowerCase())}<textarea maxLength={5000} value={value as string} onChange={e=>change({recovery:{...copy,[key]:e.target.value}})}/></label>)}{copy.links.map((link,index)=><div key={index}><label className="field">Recovery link {index+1} label<input maxLength={500} value={link.label} onChange={e=>change({recovery:{...copy,links:copy.links.map((item,i)=>i===index?{...item,label:e.target.value}:item)}})}/></label><label className="field">Recovery link {index+1} destination<input maxLength={200} value={link.href} onChange={e=>change({recovery:{...copy,links:copy.links.map((item,i)=>i===index?{...item,href:e.target.value}:item)}})}/></label><button type="button" onClick={()=>change({recovery:{...copy,links:copy.links.filter((_,i)=>i!==index)}})}>Remove recovery link {index+1}</button></div>)}<button type="button" disabled={copy.links.length>=12} onClick={()=>change({recovery:{...copy,links:[...copy.links,{label:'',href:'/services/'}]}})}>Add recovery link</button><p>Private copy retains every destination. Visitors only see links to published destinations. Search uses published page and service metadata; it never searches drafts or proof records. Approval and publication remain gated.</p></fieldset>;
+}

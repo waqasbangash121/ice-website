@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "unitComponentTests": 103,
+  "fullEslint": "passed",
+  "typeScript": "passed",
+  "productionBuild": "passed",
+  "buildId": "BQMv8PjfRYRwNUAe-Zjvz",
+  "sourceRowsVerified": 18,
+  "recommendedDestinationsVerified": 6,
+  "http": "passed; see http-verification.json",
+  "routePrivacyRegression": "passed; see route-regression.json",
+  "browser": "not verified; local browser access unavailable in this chat",
+  "analytics404Tracking": "implementation and guarded loopback HTTP/VM checks passed; see analytics-http.json; no production activation",
+  "sourceImport": false,
+  "activeApply": false,
+  "originalCapturedWorkspaceHashUnchanged": true,
+  "trackerRows": 261,
+  "trackerBindingsAndHoldFieldsUnchanged": true,
+  "hostedAcceptance": false,
+  "realBrowserAcceptance": "OPEN: browser inventory again returned no enabled surfaces",
+  "analyticsDatabaseSchemaChanges": false
+}

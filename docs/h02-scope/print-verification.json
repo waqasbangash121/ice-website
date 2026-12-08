@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "engine": "Chromium 151 native PDF print renderer; A4",
+  "checks": [
+    {
+      "id": "source-page-039-checklist",
+      "pages": 4,
+      "tasks": 19,
+      "everyTaskExactlyOnceOnOnePage": true,
+      "conditionsAndGroupsPresent": true,
+      "noBlankPages": true,
+      "controlsAndNavigationHidden": true,
+      "glyphsWithinPaperBounds": true,
+      "pdfSha256": "85d1c58fe2cb331766fdb26404383b9d14dd93c0aa85640ee2f47de3456ae7dd",
+      "path": ".data/h02-browser/source-page-039-checklist.pdf"
+    },
+    {
+      "id": "source-page-040-checklist",
+      "pages": 3,
+      "tasks": 16,
+      "everyTaskExactlyOnceOnOnePage": true,
+      "conditionsAndGroupsPresent": true,
+      "noBlankPages": true,
+      "controlsAndNavigationHidden": true,
+      "glyphsWithinPaperBounds": true,
+      "pdfSha256": "2ed15ca753599656ba4825fe4dd66c76c999ddab7a722c1a31a30a64a8577b83",
+      "path": ".data/h02-browser/source-page-040-checklist.pdf"
+    },
+    {
+      "id": "source-page-041-checklist",
+      "pages": 3,
+      "tasks": 15,
+      "everyTaskExactlyOnceOnOnePage": true,
+      "conditionsAndGroupsPresent": true,
+      "noBlankPages": true,
+      "controlsAndNavigationHidden": true,
+      "glyphsWithinPaperBounds": true,
+      "pdfSha256": "07e623cf11acb6f24fc6bff2c4ca0619b80e29dee958b6d5811120761c05c408",
+      "path": ".data/h02-browser/source-page-041-checklist.pdf"
+    }
+  ],
+  "visualInspection": "All 10 pages rendered with PDFium and inspected in two contact sheets; readable tasks, checkboxes, status badges and page breaks",
+  "physicalPrinterTested": false,
+  "operatingSystemPrintDialogTested": false,
+  "activeApply": false
+}

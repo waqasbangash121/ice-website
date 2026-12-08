@@ -1,8 +1,9 @@
+import {MediaSlots} from "./media-slots";
 import { quoteHref } from "@/components/quote/quote-link";
 import Link from "@/components/ui/public-link";
 import type { Service } from "@/types/content";
 import type { BlockContent } from "@/lib/blocks/schema";
-export function ServiceCatalogue({ services, settings, directory = false, locationLabel, sourcePath }: { locationLabel?: string; sourcePath?: string; services: Service[]; settings?: BlockContent["serviceCards"]; directory?: boolean }) {
+export function ServiceCatalogue({ services, settings, directory = false, locationLabel, sourcePath, mediaBlock, preview=false }: {mediaBlock?:BlockContent;preview?:boolean; locationLabel?: string; sourcePath?: string; services: Service[]; settings?: BlockContent["serviceCards"]; directory?: boolean }) {
   const ordered = settings?.sort === "name" ? [...services].sort((a,b) => a.name.localeCompare(b.name, "en-AU")) : services;
   const limit = settings?.limit ?? (directory ? 0 : 6);
   const visible = limit === 0 ? ordered : ordered.slice(0,limit);
@@ -10,7 +11,7 @@ export function ServiceCatalogue({ services, settings, directory = false, locati
     const override = settings?.actionOverrides?.find(item => item.serviceId === service.id);
     const href = override?.href || settings?.actionHref || `/services/${service.slug}`;
     const label = override?.label || (settings?.actionLabel ?? "Explore") + (settings?.appendServiceName === false ? "" : ` ${service.name}`);
-    return <article className="service-card" id={directory ? service.id : undefined} key={service.id}>{!directory && !locationLabel && <span className="service-category">{service.category}</span>}<h3>{service.name}</h3><p>{service.summary}</p><Link href={href === "/get-a-free-quote" ? quoteHref({serviceId:service.id,location:locationLabel,sourcePath}) : href}>{label}</Link></article>;
+    return <article className="service-card" id={directory ? service.id : undefined} key={service.id}>{mediaBlock&&<MediaSlots block={mediaBlock} slot="card" targetId={service.id} preview={preview}/>} {!directory && !locationLabel && <span className="service-category">{service.category}</span>}<h3>{service.name}</h3><p>{service.summary}</p><Link href={href === "/get-a-free-quote" ? quoteHref({serviceId:service.id,location:locationLabel,sourcePath}) : href}>{label}</Link></article>;
   };
 
   if (!visible.length) return <p role="status">{settings?.emptyText ?? "Published services will appear here."}</p>;

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "sourcePath": "5-site-wide/page-not-found.md",
+  "sourceSha256": "2478f48ab4d8e06a19f8c687495aebd692be10220f2a0eaa27762cd0011a20f2",
+  "exactScalarFields": 12,
+  "exactRecommendedLinks": 6,
+  "exactDestinations": 6,
+  "queryPlaceholderPreserved": true,
+  "activeApply": false
+}

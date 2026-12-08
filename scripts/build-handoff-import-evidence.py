@@ -37,6 +37,18 @@ def main():
    fields.append(dict(id=f'page-{item}:B37:legal-page-text',itemId=f'page-{item}',block='B37',source=dict(path=path,sha256=sha(data),start=start,end=len(data)),format='utf8'))
   original_holds=list(csv.DictReader(io.StringIO(z.read(root+'6-for-the-owner/fields-left-blank.csv').decode('utf-8-sig'))))
   assert len(original_holds)==72
+  buttons=json.loads((ROOT/'docs/handoff-conflicts/button-link-joins.json').read_text(encoding='utf-8'))
+  for link in buttons:
+   if not link['field_exists'] or not link['label_equal']:continue
+   path=link['source'];data=z.read(root+path);lines=data.splitlines(keepends=True);line=lines[link['source_line']-1]
+   delimiters=list(re.finditer(rb'(?<!\\)\|',line));assert len(delimiters)==7
+   start=delimiters[3].end();end=delimiters[4].start()
+   while start<end and line[start:start+1]in(b' ',b'\t'):start+=1
+   while end>start and line[end-1:end]in(b' ',b'\t'):end-=1
+   if line[start:start+1]==b'`' and line[end-1:end]==b'`':start+=1;end-=1
+   assert line[start:end].decode('utf-8').replace('\\|','|')==link['destination']
+   offset=sum(map(len,lines[:link['source_line']-1]))
+   fields.append(dict(id=f"{link['item_id']}:{link['block']}:{link['row_id']}:destination",itemId=link['item_id'],block=link['block'],labelFieldId=f"{link['item_id']}:{link['block']}:{link['field']}",source=dict(path=path,sha256=sha(data),start=offset+start,end=offset+end),format='markdown-cell'))
   joins=json.loads((ROOT/'docs/handoff-conflicts/sentence-link-joins.json').read_text(encoding='utf-8'))
   for link in joins:
    path=link['source'];data=z.read(root+path);lines=data.splitlines(keepends=True);line=lines[link['source_line']-1];delimiters=list(re.finditer(rb'(?<!\\)\|',line));assert len(delimiters)==4

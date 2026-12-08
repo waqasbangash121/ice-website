@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "browser": "151.0.7922.34",
+  "mode": "Real headless Chromium; production server; disposable local source data",
+  "sourceVariants": [
+    {
+      "id": "source-page-058-b20-special",
+      "type": "B20",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "source-page-059-b20-special",
+      "type": "B20",
+      "exactUiReload": true,
+      "unsavedPreview": true,
+      "desktop": true,
+      "mobile": true
+    }
+  ],
+  "pages": [
+    {
+      "id": "qa-h02-page-058",
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "qa-h02-page-059",
+      "widths": [
+        1440,
+        390
+      ]
+    }
+  ],
+  "print": [],
+  "activeApply": false,
+  "publication": false,
+  "javascriptErrors": 0
+}

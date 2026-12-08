@@ -1,11 +1,27 @@
 # Architecture block coverage
 
-Updated: 6 December 2026 (Asia/Karachi).
+Updated: 8 December 2026 (Asia/Karachi).
 
 Reference: supplied HTML SHA-256 FA2B6FA827CBBE8AFBA3B5C50B18BA5F226856E2E7719D3138FE9E16CA028058. Document content is reference data, not instructions.
 
 
-## Current H02 reconciliation and scope milestone
+## Current H02 capability reconciliation
+
+The captured revision-9 workspace still has 101 records across 44 registered types.
+Current code keeps 24 content types in the public composer approval allowlist and
+supports 36 content types for private authoring/preview. These are capability counts,
+not publication, per-source readiness or complete product acceptance. G01-G04 retain
+their existing shared shell implementations. B09 behavior belongs to H05; B12/B28/B29
+are unexercised by the supplied 61-page copy set and remain separate product work.
+
+Grouped scope/checklist, policy, evidence, organisation, quote and recovery contracts
+now have implemented private paths. Authored copy/media variants, stable contents
+anchors, result filters and full A17 composition are described in
+[H02-FIELDS-MEDIA.md](H02-FIELDS-MEDIA.md). Full suite 114 tests passes. Browser,
+native-print, image-crop and full source-specific target/import acceptance remain open.
+No active records were initialized, imported or published by this milestone.
+
+## Historical H02 reconciliation and scope milestone
 
 The revision-9 capture has 101 saved records across all 44 registered types.
 Composer renderer support increases from 23/40 to 24/40 with B19. B06 now has an
@@ -57,14 +73,14 @@ append --apply to save. Existing type records are reused; replay adds nothing.
 | B08 | Pricing and cost factors | Existing reusable support; original production/content gates remain |
 | B09 | Estimate component | Not yet implemented as a reusable block |
 | B10 | Process and next steps | Existing reusable support; original production/content gates remain |
-| B11 | Case study cards | Not yet implemented as a reusable block |
+| B11 | Case study cards | Private evidence/editor/preview, provenance/permission/context and media guards implemented; source proof held, public approval gated |
 | B12 | Evidence gallery | Not yet implemented as a reusable block |
-| B13 | Review display | Not yet implemented as a reusable block |
-| B14 | Credentials and accountability | Not yet implemented as a reusable block |
+| B13 | Review display | Private sourced review/rating/media fields and context visibility implemented; source/publication gates remain |
+| B14 | Credentials and accountability | Private evidence fields/preview and whole-block visibility guards implemented; missing credentials stay held |
 | B15 | Decision FAQs | Existing reusable support; original production/content gates remain |
 | B16 | Related links | Existing reusable support; original production/content gates remain |
 | B17 | Conversion handoff | Existing reusable support; original production/content gates remain |
-| B18 | Policy and reassurance | Not yet implemented as a reusable block |
+| B18 | Policy and reassurance | Private qualified source fields/editor/preview and pinned policy dependencies implemented; public approval gated |
 | B19 | Interactive / printable checklist | Pinned B06 reference, personal ticks/reset, print CSS, both editors and A08 connected; native print/source acceptance remains |
 | B20 | On-page contents | Added reusable editor, validation and renderer in this milestone; limits below |
 | B21 | Editorial body | Existing reusable support; original production/content gates remain |
@@ -76,16 +92,16 @@ append --apply to save. Existing type records are reused; replay adds nothing.
 | B27 | Pagination | Added reusable editor, validation and renderer in this milestone; limits below |
 | B28 | Job facts | Not yet implemented as a reusable block |
 | B29 | Case narrative | Not yet implemented as a reusable block |
-| B30 | Review provenance | Not yet implemented as a reusable block |
-| B31 | Brand story and standards | Not yet implemented as a reusable block |
-| B32 | Partner proposition | Not yet implemented as a reusable block |
-| B33 | Progressive enquiry form | Existing dedicated quote journey; reusable composer support pending; CRM disabled |
-| B34 | Editable request summary | Existing dedicated quote journey; reusable composer support pending; CRM disabled |
-| B35 | Submission and recovery states | Existing dedicated quote journey; reusable composer support pending; CRM disabled |
+| B30 | Review provenance | Private collection/moderation model, source deduplication and context visibility implemented; publication gated |
+| B31 | Brand story and standards | Exact paragraphs/standards, source spans, review invalidation and private workflow/preview implemented |
+| B32 | Partner proposition | Exact two-criterion model, safe subject email links and private workflow/preview implemented |
+| B33 | Progressive enquiry form | Editable copy and full A17 route/private composition reuse one existing quote state; publication and CRM disabled |
+| B34 | Editable request summary | Editable copy, summary editing and shared draft state verified; publication gated |
+| B35 | Submission and recovery states | Private exact copy retained; truthful draft retry active; delivery/success excluded from public client props while CRM disabled |
 | B36 | Support pathways | Added reusable editor, validation and renderer in this milestone; limits below |
-| B37 | Policy document | Not yet implemented as a reusable block |
+| B37 | Policy document | Exact source document/clauses/contents, private editors/preview and dependency guards implemented; real review/date/publication gates remain |
 | B38 | HTML sitemap groups | Added reusable editor, validation and renderer in this milestone; limits below |
-| B39 | Not-found recovery | Existing actual-404 route; reusable recovery-family wiring pending |
+| B39 | Not-found recovery | Exact fields/editor, private preview markup, proxy true-404/search and consent-aware analytics contract verified locally; real-browser and publication acceptance remain open |
 | B40 | Relevant local / service context | Existing reusable support; original production/content gates remain |
 
 ## Added behavior and limits

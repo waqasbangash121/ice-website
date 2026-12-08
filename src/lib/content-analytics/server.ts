@@ -6,6 +6,7 @@ import { privateDatabase } from "@/lib/supabase/storage";
 import { operationScope } from "@/lib/content-automation/repository";
 import { safePath, type AnalyticsPayload, type AnalyticsReport } from "./model";
 import { readContentStamp } from "./stamp";
+import { recoveryAnalyticsIdentity } from "./recovery-identity";
 export function analyticsEnvironment(): "production" | "qa" | null { const value = process.env.ICE_DEPLOYMENT_ENV; if (process.env.CONTEXT && process.env.CONTEXT !== "production") return null; return process.env.ICE_ANALYTICS_ENABLED === "true" && (value === "production" || value === "qa") ? value : null; }
 export async function resolveContentIdentity(path: string) {
   if (!safePath(path)) return null;
@@ -21,8 +22,10 @@ export async function resolveContentIdentity(path: string) {
 }
 export async function recordAnalytics(payload: AnalyticsPayload, networkIdentity: string) {
   const environment = analyticsEnvironment(); if (!environment) return false;
-  const identity = await resolveContentIdentity(payload.path); if (!identity) return false;
-  if (payload.contentStamp) { const stamp = readContentStamp(payload.contentStamp, payload.path); if (!stamp) return false; identity.revision = stamp.revision; }
+  const stamp = payload.contentStamp ? readContentStamp(payload.contentStamp, payload.path) : null;
+  if (payload.contentStamp && !stamp) return false;
+  const identity = stamp?.kind === "not-found" ? recoveryAnalyticsIdentity(payload) : await resolveContentIdentity(payload.path); if (!identity) return false;
+  if (stamp) identity.revision = stamp.revision;
   const target = payload.targetPath ? await resolveContentIdentity(payload.targetPath) : null;
   if (payload.eventName === "internal_link_click" && !target) return false;
   if (["quote_started", "quote_review_reached"].includes(payload.eventName) && payload.path !== "/get-a-free-quote") return false;

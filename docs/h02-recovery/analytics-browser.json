@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "browser": "151.0.7922.34",
+  "checks": [
+    {
+      "name": "consented desktop",
+      "passed": true
+    },
+    {
+      "name": "consented mobile",
+      "passed": true
+    },
+    {
+      "name": "no consent",
+      "passed": true
+    },
+    {
+      "name": "missing stored choice",
+      "passed": true
+    },
+    {
+      "name": "expired choice",
+      "passed": true
+    },
+    {
+      "name": "staff excluded",
+      "passed": true
+    },
+    {
+      "name": "default headless bot excluded",
+      "passed": true
+    },
+    {
+      "name": "disabled collection",
+      "passed": true
+    }
+  ],
+  "realBrowserScriptExecution": true,
+  "mobileTouchSearch": true,
+  "queriesFragmentsAndSearchExcluded": true,
+  "transport": "Existing app routes plus loopback RPC stub; external fetches denied",
+  "productionCollectionActivated": false,
+  "hostedWrites": false
+}

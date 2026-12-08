@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "storage": "Disposable local captured-state production fixture",
+  "checks": [
+    "public published copy",
+    "summary edit and field retention",
+    "save/reload retains frequency and latest notes",
+    "injected persistence failure retains latest entries",
+    "retry after restoring disposable storage persists latest entries",
+    "submission remains disabled",
+    "Block Studio unsaved copy live preview",
+    "exact helper spaces/newlines after editor save/reload",
+    "Page Studio unsaved summary live preview",
+    "Page Studio shared-summary save/reload",
+    "introduction remains visible alongside one quote state",
+    "390px mobile canvas inspected"
+  ],
+  "previewApiTraffic": {
+    "quoteDraftRequests": 0,
+    "paths": [
+      "Block Studio unsaved form edits and preview entries",
+      "authenticated page preview entries"
+    ],
+    "instrumentation": "Disposable server request hook, exact /api/quote-draft path"
+  },
+  "activeApply": false
+}

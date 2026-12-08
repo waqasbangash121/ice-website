@@ -10,6 +10,7 @@ export const extraOptions = [
 ] as const;
 
 export interface QuoteDetails {
+  frequency?: string;
   serviceId: string;
   location: string;
   property: string;

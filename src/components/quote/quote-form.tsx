@@ -11,15 +11,15 @@ import {
 } from "@/lib/quote/schema";
 
 type SaveStatus = "loading" | "saving" | "saved" | "error";
-type Props = { services: Service[]; serviceId?: string; location?: string; sourcePath: string; copy?:QuoteExperienceFields };
+type Props = { services: Service[]; serviceId?: string; location?: string; sourcePath: string; copy?:QuoteExperienceFields; preview?: boolean };
 
-export function QuoteForm({ services, serviceId, location, sourcePath, copy={} }: Props) {
-  const formCopy=copy.quoteForm||defaultQuoteForm,summaryCopy=copy.quoteSummary||defaultQuoteSummary,recoveryCopy=copy.quoteRecovery||defaultQuoteRecovery;
+export function QuoteForm({ services, serviceId, location, sourcePath, copy={}, preview=false }: Props) {
+  const formCopy=copy.quoteForm||defaultQuoteForm,summaryCopy=copy.quoteSummary||defaultQuoteSummary,recoveryCopy=defaultQuoteRecovery;
   const entryKey = serviceId || location ? [sourcePath, serviceId || "", location || ""].join("|") : "";
   const [details, setDetails] = useState<QuoteDetails>({ ...emptyDetails, extras: [] });
-  const [loaded, setLoaded] = useState(false);
+  const [loaded, setLoaded] = useState(preview);
   const [step, setStep] = useState(1);
-  const [status, setStatus] = useState<SaveStatus>("loading");
+  const [status, setStatus] = useState<SaveStatus>(preview ? "saved" : "loading");
   const [message, setMessage] = useState("");
   const [errors, setErrors] = useState<QuoteErrors>({});
   const [expiresAt, setExpiresAt] = useState("");
@@ -36,6 +36,7 @@ export function QuoteForm({ services, serviceId, location, sourcePath, copy={} }
   const analyticsSource = useRef(sourcePath); const analyticsStarted = useRef(false);
 
   useEffect(() => {
+    if (preview) return;
     let active = true;
     fetch("/api/quote-draft", { cache: "no-store" })
       .then(async (response) => {
@@ -49,7 +50,7 @@ export function QuoteForm({ services, serviceId, location, sourcePath, copy={} }
         const next = { ...(draft?.details ?? emptyDetails) };
         const applyEntry = entryKey && draft?.entryKey !== entryKey;
         if (applyEntry && serviceId && serviceId !== next.serviceId) {
-          next.serviceId = serviceId; next.extras = []; next.otherDescription = "";
+          next.serviceId = serviceId; next.frequency = serviceId === "end-of-lease-cleaning" ? "one-off" : ""; next.extras = []; next.otherDescription = "";
           next.bedrooms = ""; next.bathrooms = ""; next.furnished = ""; next.condition = "";
         }
         if (applyEntry && location) next.location = location;
@@ -59,9 +60,10 @@ export function QuoteForm({ services, serviceId, location, sourcePath, copy={} }
       })
       .catch(() => { if (active) { setStatus("error"); setMessage("We couldn’t load your draft. Reload this page to try again, or call our team."); } });
     return () => { active = false; };
-  }, [serviceId, location, entryKey, sourcePath]);
+  }, [serviceId, location, entryKey, sourcePath, preview]);
 
   const persist = useCallback((snapshot: QuoteDetails, complete = false) => {
+    if (preview) return Promise.resolve(null);
     const task = queue.current.catch(() => null).then(async () => {
       setStatus("saving"); setMessage("");
       const response = await fetch("/api/quote-draft", {
@@ -84,25 +86,26 @@ export function QuoteForm({ services, serviceId, location, sourcePath, copy={} }
       setStatus("error"); setMessage(error.message);
       throw error;
     });
-  }, [sourcePath, entryKey]);
+  }, [sourcePath, entryKey, preview]);
 
   useEffect(() => {
-    if (!loaded || JSON.stringify(details) === lastSaved.current) return;
+    if (preview || !loaded || JSON.stringify(details) === lastSaved.current) return;
     autosaveTimer.current = window.setTimeout(() => { void persist(details).catch(() => {}); }, 700);
     return () => { if (autosaveTimer.current !== null) window.clearTimeout(autosaveTimer.current); };
-  }, [details, loaded, persist]);
+  }, [details, loaded, persist, preview]);
 
   function change<K extends keyof QuoteDetails>(key: K, value: QuoteDetails[K]) {
-    if (!analyticsStarted.current) { analyticsStarted.current = true; analyticsAction("quote_started", analyticsSource.current); }
+    if (!preview && !analyticsStarted.current) { analyticsStarted.current = true; analyticsAction("quote_started", analyticsSource.current); }
     const next = { ...latest.current, [key]: value };
     if (key === "serviceId") {
+      next.frequency = value === "end-of-lease-cleaning" ? "one-off" : "";
       next.bedrooms = ""; next.bathrooms = ""; next.furnished = ""; next.condition = "";
       next.extras = []; next.otherDescription = "";
     }
     if (key === "property" && value === "studio") next.bedrooms = "0";
     if (key === "property" && value !== "studio" && next.bedrooms === "0") next.bedrooms = "";
     if (key === "extras" && !(value as string[]).includes("other")) next.otherDescription = "";
-    latest.current = next; setDetails(next); setStatus("saving");
+    latest.current = next; setDetails(next); setStatus(preview ? "saved" : "saving");
     setErrors((previous) => key === "serviceId" ? {} : ({ ...previous, [key]: undefined, ...(key === "property" ? { bedrooms: undefined } : {}), ...(key === "extras" ? { otherDescription: undefined } : {}) }));
   }
   async function continueQuote(event: React.FormEvent<HTMLFormElement>) {
@@ -110,14 +113,15 @@ export function QuoteForm({ services, serviceId, location, sourcePath, copy={} }
     if (autosaveTimer.current !== null) window.clearTimeout(autosaveTimer.current);
     setBusy(true); setErrors({});
     try {
-      await persist(latest.current, true);
+      if (!preview) await persist(latest.current, true);
       setStep(2);
-      analyticsAction("quote_review_reached", analyticsSource.current);
+      if (!preview) analyticsAction("quote_review_reached", analyticsSource.current);
       window.requestAnimationFrame(() => stepHeading.current?.focus());
     } catch { window.requestAnimationFrame(() => errorBox.current?.focus()); }
     finally { setBusy(false); }
   }
   async function resetDraft() {
+    if (preview) return;
     if (autosaveTimer.current !== null) window.clearTimeout(autosaveTimer.current);
     setBusy(true); setLoaded(false);
     try {
@@ -164,7 +168,8 @@ export function QuoteForm({ services, serviceId, location, sourcePath, copy={} }
             <label className="field" htmlFor="condition">Property Condition <span>(required)</span><select id="condition" value={details.condition} onChange={(e) => change("condition", e.target.value)} {...errorProps("condition")}><option value="">Choose condition</option><option value="standard">Standard cleaning needs</option><option value="needs-attention">Heavy build-up or extra attention</option><option value="unsure">Not sure — needs assessment</option></select>{fieldError("condition")}</label>
           </div><fieldset className="extras"><legend>Additional Requirements <span>(optional)</span></legend><p>Request assessment of these items. Selecting an item does not include it in an agreed price.</p>{extraOptions.map((extra) => <label className="check-field" key={extra.value}><input type="checkbox" checked={details.extras.includes(extra.value)} onChange={(e) => change("extras", e.target.checked ? [...details.extras, extra.value] : details.extras.filter((item) => item !== extra.value))} />{extra.label}</label>)}{fieldError("extras")}</fieldset>
           {details.extras.includes("other") && <label className="field" htmlFor="otherDescription">Other Requirements <span>(required when Other is selected)</span><textarea id="otherDescription" rows={3} maxLength={500} value={details.otherDescription} onChange={(e) => change("otherDescription", e.target.value)} {...errorProps("otherDescription")} />{fieldError("otherDescription")}</label>}</fieldset>}
-          <label className="field" htmlFor="requirements">Anything Else We Should Know? <span>(optional)</span><textarea id="requirements" rows={4} maxLength={500} value={details.requirements} onChange={(e) => change("requirements", e.target.value)} {...errorProps("requirements")} />{fieldError("requirements")}<small>Maximum 500 characters. Please leave out names, contact details and sensitive information.</small></label>
+          <label className="field" htmlFor="frequency">Cleaning Frequency<select id="frequency" value={isEndOfLease ? "one-off" : details.frequency || ""} disabled={isEndOfLease} onChange={e => change("frequency", e.target.value)} {...errorProps("frequency")}><option value="">Choose frequency</option><option value="one-off">One-off</option><option value="weekly">Weekly</option><option value="fortnightly">Fortnightly</option><option value="monthly">Monthly</option></select>{fieldError("frequency")}{formCopy.frequencyHelp && <small>{formCopy.frequencyHelp}</small>}</label>
+          <label className="field" htmlFor="requirements">Anything Else We Should Know? <span>(optional)</span><textarea id="requirements" rows={4} maxLength={500} value={details.requirements} onChange={(e) => change("requirements", e.target.value)} {...errorProps("requirements")} />{fieldError("requirements")}{formCopy.detailsHelp && <small>{formCopy.detailsHelp}</small>}<small>Maximum 500 characters. Please leave out names, contact details and sensitive information.</small></label>
           <div className="actions"><button className="button button-primary" type="submit">{busy ? "Saving…" : formCopy.continueLabel}</button></div>
         </fieldset>
       </form> : <section className="quote-form" aria-labelledby="review-heading"><h2 id="review-heading" tabIndex={-1} ref={stepHeading}>{formCopy.step2Heading}</h2><p>{formCopy.step2Introduction}</p>
@@ -180,7 +185,7 @@ export function QuoteForm({ services, serviceId, location, sourcePath, copy={} }
       <div className="draft-controls"><button type="button" className="text-button" onClick={resetDraft} disabled={busy || !loaded}>Clear Draft and Start Again</button><span>Contact fields clear on refresh. Cleaning drafts expire after 24 hours.</span></div>
     </div>
     <aside className="quote-summary" aria-labelledby="summary-heading"><p className="eyebrow">Your Quote Draft</p><h2 id="summary-heading">{summaryCopy.heading}</h2><button type="button" className="text-button" disabled={!loaded||busy} onClick={()=>{setStep(1);setErrors({});window.requestAnimationFrame(()=>document.getElementById("serviceId")?.focus());}}>{summaryCopy.editLabel}</button><dl>
-      <div><dt>Service</dt><dd>{selected?.name || "Not selected"}</dd></div><div><dt>Location</dt><dd>{details.location || "Not entered"}</dd></div><div><dt>Property</dt><dd>{details.property ? details.property.replaceAll("-", " ") : "Not selected"}</dd></div>
+      <div><dt>Service</dt><dd>{selected?.name || "Not selected"}</dd></div>{details.frequency && <div><dt>Frequency</dt><dd>{details.frequency}</dd></div>}<div><dt>Location</dt><dd>{details.location || "Not entered"}</dd></div><div><dt>Property</dt><dd>{details.property ? details.property.replaceAll("-", " ") : "Not selected"}</dd></div>
       {isEndOfLease && details.bedrooms && <div><dt>Bedrooms / bathrooms</dt><dd>{details.bedrooms} / {details.bathrooms || "Not selected"}</dd></div>}
       {isEndOfLease && details.furnished && <div><dt>Furnishing</dt><dd>{details.furnished.replaceAll("-", " ")}</dd></div>}
       {isEndOfLease && details.condition && <div><dt>Condition</dt><dd>{details.condition.replaceAll("-", " ")}</dd></div>}
