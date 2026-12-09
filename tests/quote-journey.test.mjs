@@ -129,3 +129,15 @@ test("expired local test drafts are not recovered or silently overwritten", asyn
     await fetch(endpoint, { method: "DELETE", headers: { Origin: origin.origin, Cookie: cookie } });
   }
 });
+
+test("all new selection quantities and exact notes survive stale-save retry and recovery",async()=>{
+ const full={...details,location:"Parramatta, 2150, NSW",condition:"mostly-clean",kitchens:"2",livingAreas:"3",extras:["carpets","windows","blinds","walls","balcony","dishwasher","fridge","garage","microwave","flea_treatment","special_access","other"],extraQuantities:{carpets:4,windows:3,blinds:2,walls:5,balcony:1,dishwasher:2,fridge:1},otherDescription:"  Exact other service\nSecond line  ",requirements:"  Exact notes\nSecond line  "};
+ const body=(value,version)=>({...payload(value,version),entryKey:"/services/end-of-lease-cleaning|end-of-lease-cleaning|Parramatta, 2150, NSW|"+"a".repeat(64)});
+ const created=await post(body(full,0));assert.equal(created.status,200);const cookie=created.headers.get("set-cookie").split(";")[0];
+ try{assert.deepEqual((await created.json()).draft.details,full);assert.equal((await post({...body(full,1),entryKey:body(full,1).entryKey+"invalid"},cookie)).status,400);const changed={...full,extraQuantities:{...full.extraQuantities,carpets:6},requirements:"  Newest exact notes\nKept on retry  "};
+ assert.equal((await post(body(changed,1),cookie)).status,200);
+ assert.equal((await post(body(full,1),cookie)).status,409);
+ assert.equal((await post(body(changed,2),cookie)).status,200);
+ const saved=(await(await fetch(endpoint,{headers:{Cookie:cookie}})).json()).draft;assert.deepEqual(saved.details,changed);assert.equal(saved.localityId,undefined);
+ }finally{await fetch(endpoint,{method:"DELETE",headers:{Origin:origin.origin,Cookie:cookie}});}
+});

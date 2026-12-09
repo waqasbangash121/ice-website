@@ -71,3 +71,27 @@ test('a scope cannot be approved for an unpublished service',()=>{
  const form=new FormData();form.set('action','approve');form.set('version',String(store.blocks[scope.id].version));
  assert.throws(()=>applyCompositionCommand(store,'blocks',scope.id,form,'QA',[{draft:{id:'end-of-lease-cleaning'}}]),/Publish the scope's service/);
 });
+
+test('scope sentence links follow the pinned scope source in both scope and checklist rendering',()=>{
+ const scope=scopeFixture();scope.conditions=['Exact condition: read the policy before booking.'];
+ const source={...baseBlock('linked-scope','B06'),scope,inlineLinks:[{field:'/scope/conditions/0',start:26,end:32,quote:'policy',href:'/guides'}]};
+ validateBlock(source,source,['/guides',scope.policyHref]);
+ const sources={'linked-scope':{content:source,publishedRevision:4}};
+ const checklist={...baseBlock('linked-checklist','B19'),checklist:{scopeId:'linked-scope',scopeRevision:4,printLabel:'Print',resetLabel:'Reset',selectionNote:'Personal notes'}};
+ for(const block of [source,checklist]){
+  const html=renderToStaticMarkup(<ScopeBlock block={block} sources={sources} serviceId={scope.serviceId}/>);
+  assert.match(html,/href="\/guides\/?"[^>]*>policy<\/a>/);
+  assert.ok(html.includes('Exact condition: read the '));
+ }
+ const wrong={...sources,'linked-scope':{content:{...source,scope:{...scope,serviceId:'house-cleaning'}},publishedRevision:4}};
+ assert.equal(renderToStaticMarkup(<ScopeBlock block={checklist} sources={wrong} serviceId={scope.serviceId}/>),'');
+});
+
+test('composed source layouts use saved breadcrumb labels and parents',()=>{
+ const store=seedCompositions(),page=structuredClone(store.pages['lease-national'].draft);
+ page.breadcrumbLabel='Source service';page.breadcrumbParents=[{label:'Source directory',href:'/services'}];
+ const block=structuredClone(store.blocks['lease-introduction'].draft);
+ const html=renderToStaticMarkup(<ComposedServicePage page={page} blocks={[block]}/>);
+ assert.ok(html.includes('Source directory'));assert.ok(html.includes('Source service'));
+ assert.match(html,/href="\/services\/?"/);
+});

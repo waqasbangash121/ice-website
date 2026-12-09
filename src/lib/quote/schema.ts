@@ -1,16 +1,26 @@
 export const propertyTypes = ["house", "apartment", "townhouse", "studio", "commercial", "other"] as const;
 export const furnishingOptions = ["unfurnished", "furnished", "partly-furnished", "unsure"] as const;
-export const conditionOptions = ["standard", "needs-attention", "unsure"] as const;
+export const conditionOptions = ["mostly-clean","standard", "needs-attention", "unsure"] as const;
 export const extraOptions = [
-  { value: "carpets", label: "Carpet cleaning" },
-  { value: "windows", label: "Windows" },
-  { value: "walls", label: "Walls" },
-  { value: "balcony", label: "Balcony" },
-  { value: "other", label: "Other requirements" },
+ {value:"carpets",label:"Carpet steam cleaning (rooms)",quantity:true},
+ {value:"windows",label:"Accessible external windows up to 1.5 m (windows)",quantity:true},
+ {value:"blinds",label:"Blinds wet wipe (blinds)",quantity:true},
+ {value:"walls",label:"Standard wall washing (walls)",quantity:true},
+ {value:"balcony",label:"Standard balcony or veranda (balconies)",quantity:true},
+ {value:"dishwasher",label:"Dishwasher cleaning",quantity:true},
+ {value:"fridge",label:"Inside small or standard fridge",quantity:true},
+ {value:"garage",label:"Garage or external areas",quantity:false},
+ {value:"microwave",label:"Microwave cleaning",quantity:false},
+ {value:"flea_treatment",label:"Flea treatment",quantity:false},
+ {value:"special_access",label:"High or inaccessible windows or unusual balcony",quantity:false},
+ {value:"other",label:"Other service",quantity:false},
 ] as const;
 
 export interface QuoteDetails {
   frequency?: string;
+  kitchens?:string;
+  livingAreas?:string;
+  extraQuantities?:Record<string,number>;
   serviceId: string;
   location: string;
   property: string;
@@ -44,3 +54,15 @@ export const quoteSourcePaths = [
   "/locations/nsw/suburbs/sydney", "/locations/nsw/suburbs/sydney/end-of-lease-cleaning",
   "/get-a-free-quote",
 ] as const;
+
+/** Editable defaults for older drafts; raw API payload compatibility stays unchanged. */
+export function editableQuoteDetails(details:QuoteDetails):QuoteDetails {
+ const next={...details,extras:[...details.extras],...(details.extraQuantities?{extraQuantities:{...details.extraQuantities}}:{})};
+ if(next.serviceId==="end-of-lease-cleaning"){
+  if(next.property==="studio"){next.bedrooms="0";next.livingAreas="0";}
+  next.kitchens??="1";next.livingAreas??=next.property==="studio"||next.bedrooms==="0"?"0":"1";
+  const quantities={...next.extraQuantities};for(const option of extraOptions)if(option.quantity&&next.extras.includes(option.value))quantities[option.value]??=1;
+  if(Object.keys(quantities).length)next.extraQuantities=quantities;
+ }
+ return next;
+}

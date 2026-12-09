@@ -7,7 +7,7 @@ import { canonicalPath } from "../canonical-url";
 import { sydney } from "@/data/locations";
 import { editorialPublicationIssues, validateArticle } from "./editorial";
 import { publishedScopeSources, resolveChecklist, scopeDependency } from "./scope";
-import { CompositionInputError, isBlockType, knownLinks, slotsFor, templatePublicationIssues, supportsBlock, templateContracts, validateBlock, validatePage, validatePublicPath, validateTemplate, type BlockContent, type CompositionStore, type ManagedTemplate, type PageComposition, type Revision } from "./schema";
+import { CompositionInputError, isReservedLayout, isBlockType, knownLinks, slotsFor, templatePublicationIssues, supportsBlock, templateContracts, validateBlock, validatePage, validatePublicPath, validateTemplate, type BlockContent, type CompositionStore, type ManagedTemplate, type PageComposition, type Revision } from "./schema";
 export type RecordKind = "blocks" | "pages" | "templates";
 export function publicLinks(store: CompositionStore, additionalPaths: string[] = []) {
   const paths = [...new Set([...knownLinks, "/guides", "/blog", ...additionalPaths, ...Object.values(store.pages).filter((record) => record.publishedRevision > 0).map((record) => record.published.path)])];
@@ -83,21 +83,23 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
       } else {
         const input = inputFrom(form);
         const template = required(input.template, "a template", 80);
-        if ((/^guides-index.*-layout$|^blog-index-layout$/.test(template) || ["homepage-layout", "services-directory-layout"].includes(template) || /^locations-(directory|nsw|sydney)-layout$/.test(template))) throw new CompositionInputError("This existing-page layout is reserved. Edit its page from Pages.");
-        if (!["A03", "A06", "A08", "A09", "A10", "A11", "A12"].includes(template) && (!Object.hasOwn(store.templates, template) || !store.templates[template].publishedRevision)) throw new CompositionInputError("Choose a published custom template or an implemented page family.");
-        const publicPath = validatePublicPath(input.path);
+        if (isReservedLayout(template)) throw new CompositionInputError("This existing-page layout is reserved. Edit its page from Pages.");
+        if (!templateContracts.some(t=>t.id===template) && !Object.hasOwn(store.templates,template)) throw new CompositionInputError("Choose a registered page family or saved template.");
+        const selectedFamily=store.templates[template]?.draft.referenceId||template;
+        const publicPath=selectedFamily==="A17"&&input.path==="/get-a-free-quote"?input.path:validatePublicPath(input.path);
         if (Object.values(store.pages).some((page) => canonicalPath(page.draft.path) === canonicalPath(publicPath) || canonicalPath(page.published.path) === canonicalPath(publicPath))) throw new CompositionInputError("This public URL is already reserved by another page.");
         const serviceId = typeof input.serviceId === "string" ? input.serviceId : "";
         const localityId = typeof input.localityId === "string" ? input.localityId : "";
         if (serviceId && !services.some((service) => service.draft.id === serviceId)) throw new CompositionInputError("Choose an existing service.");
         if (localityId && localityId !== sydney.id) throw new CompositionInputError("Choose an existing locality.");
-        const family = store.templates[template]?.published.referenceId || template;
+        const family = store.templates[template]?.draft.referenceId || template;
+        if(family==="A17"&&publicPath!=="/get-a-free-quote")throw new CompositionInputError("Use the reserved quote entry for the quote layout.");
         if (["A03", "A06", "A08"].includes(family) && !serviceId) throw new CompositionInputError(`${family} needs a service context.`);
         if (["A10", "A12"].includes(family) && (!serviceId || localityId)) throw new CompositionInputError("Editorial articles need a service and no locality in this release.");
         if (family === "A06" && !localityId) throw new CompositionInputError("A06 needs a locality context.");
         if (family === "A03" && localityId) throw new CompositionInputError("A03 is a national service family. Choose A06 for a local service page.");
         if ((family === "A10" && !publicPath.startsWith(`/guides/${serviceId}/`)) || (family === "A12" && !/^\/blog\/[^/]+$/.test(publicPath))) throw new CompositionInputError("Use /guides/{service}/{article} or /blog/{article} for editorial pages.");
-        const draft: PageComposition = { id: nextId, template, path: publicPath, serviceId, ...(localityId ? { localityId } : {}), title: required(input.title, "a page title", 150), description: required(input.description, "a meta description", 320), intent: required(input.intent, "the canonical intent", 500), ...(input.article ? { article: validateArticle(input.article) } : ["A10", "A12"].includes(family) ? { article: { kind: family === "A10" ? "guide" as const : "blog" as const, focusKeyword: String(input.title), publishedOn: "", updatedOn: "" } } : {}), placements: slotsFor(template, store.templates, true).map((slot) => ({ slot: slot.id, type: slot.block, ref: "", enabled: slot.rule === "R" })) };
+        const draft: PageComposition = { id: nextId, template, path: publicPath, serviceId, ...(localityId ? { localityId } : {}), title: required(input.title, "a page title", 150), description: required(input.description, "a meta description", 320), intent: required(input.intent, "the canonical intent", 500), ...(input.article ? { article: validateArticle(input.article) } : ["A10", "A12"].includes(family) ? { article: { kind: family === "A10" ? "guide" as const : "blog" as const, focusKeyword: String(input.title), publishedOn: "", updatedOn: "" } } : {}), placements: slotsFor(template, store.templates, false).map((slot) => ({ slot: slot.id, type: slot.block, ref: "", enabled: slot.rule === "R" })) };
         store.pages[nextId] = revision(draft, actor);
         form.set("content", JSON.stringify(draft));
         creatingPage = true;
@@ -128,7 +130,31 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
       return template;
     };
     const action = form.get("action");
-    if (action === "save") {
+    if(action==="change-template"){
+      if(kind!=="pages")throw new CompositionInputError("Layout changes belong to pages.");
+      const target=String(form.get("template")||"");
+      if(!templateContracts.some(t=>t.id===target)&&!Object.hasOwn(store.templates,target))throw new CompositionInputError("Choose a registered page family or saved template.");
+      const previous=store.pages[id].draft;
+      if(isReservedLayout(target))throw new CompositionInputError("Choose a saved variant instead of a reserved layout.");
+      if(target===previous.template)throw new CompositionInputError("Choose a different layout.");
+      const family=store.templates[target]?.draft.referenceId||target;
+      if((["A03","A06","A08","A10","A12"].includes(family)&&!previous.serviceId)||(family==="A06"&&!previous.localityId)||(family==="A03"&&previous.localityId)||(["A10","A12"].includes(family)&&previous.localityId))throw new CompositionInputError("The new layout must match the existing service and locality context.");
+      if(family==="A17"&&previous.path!=="/get-a-free-quote")throw new CompositionInputError("The quote layout belongs to the reserved quote entry.");
+      if((family==="A10"&&!previous.path.startsWith("/guides/"+previous.serviceId+"/"))||(family==="A12"&&!/^\/blog\/[^/]+$/.test(previous.path)))throw new CompositionInputError("The editorial layout must match the existing article route.");
+      const used=new Set<number>();
+      const placements=slotsFor(target,store.templates).map(slot=>{
+        let index=previous.placements.findIndex((p,i)=>!used.has(i)&&(p.slot||p.type)===slot.id&&p.type===slot.block);
+        if(index<0)index=previous.placements.findIndex((p,i)=>!used.has(i)&&p.type===slot.block);
+        if(index>=0)used.add(index);
+        const old=index>=0?previous.placements[index]:undefined;
+        return {slot:slot.id,type:slot.block,ref:old?.ref||"",enabled:slot.rule==="R"||!!old?.enabled};
+      });
+      const next={...previous,template:target,placements};
+      record.draft=validatePage(next,{...previous,template:target},store.blocks,store.templates,false,true,privateLinks(store,additionalPaths));
+      record.owner=required(form.get("owner")||record.owner,"a responsible owner",100);
+      record.source=required(form.get("source")||record.source,"a source reference");
+      record.status="draft";delete record.approvedDependencies;
+    } else if (action === "save") {
       if (!creatingPage) record.draft = validate(inputFrom(form), false, kind === "pages" || kind === "blocks");
       record.owner = required(form.get("owner"), "a responsible owner", 100);
       record.source = required(form.get("source"), "a source reference");

@@ -30,7 +30,9 @@ test("pending and shell records can save but cannot be approved or published", (
     const store = seedCompositions(); const content = fixture(type);
     const form = new FormData(); form.set("action", "create"); form.set("newId", content.id); form.set("content", JSON.stringify(content)); form.set("owner", "QA"); form.set("source", "Synthetic source");
     applyCompositionCommand(store, "blocks", "new", form, "QA", []);
-    form.set("action", "review"); form.set("version", "1"); applyCompositionCommand(store, "blocks", content.id, form, "QA", []);
+    form.set("action", "review"); form.set("version", "1");
+    if(type==="B09"){assert.throws(()=>applyCompositionCommand(store,"blocks",content.id,form,"QA",[]),/Complete the estimator copy/);assert.equal(store.blocks[content.id].publishedRevision,0);continue;}
+    applyCompositionCommand(store, "blocks", content.id, form, "QA", []);
     form.set("action", "approve"); form.set("version", "2");
     assert.throws(() => applyCompositionCommand(store, "blocks", content.id, form, "QA", []), /renderer is not connected/);
     assert.equal(store.blocks[content.id].publishedRevision, 0);

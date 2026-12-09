@@ -1,3 +1,5 @@
+import pricing from "@/data/estimator-pricing.json";
+import {validateEstimatorCopy,type EstimatorCopy} from "../quote/estimator-copy";
 import {validateAuthored,type AuthoredFields} from "./authored";
 import {validateMediaSlots,type MediaSlotFields} from "./media-slots";
 import { validateRecovery, type RecoveryFields } from "./recovery";
@@ -7,6 +9,7 @@ import {validateOrganisationFields,type OrganisationFields}from "./organisation"
 import {validateEvidenceFields,type EvidenceFields}from "./evidence";
 import {validatePolicyFields,type PolicyFields}from "./policy";
 import { validateListing, type ListingContent } from "./listing";
+import {validateCoverageCopy,type CoverageCopy} from "@/lib/geography/coverage-model";
 import { validateFinder, type FinderContent } from "@/lib/geography/model";
 import type { SiteSettings } from "@/lib/site-settings/schema";
 import { validatePresentation, type PresentationFields } from "./presentation";
@@ -16,13 +19,15 @@ import { validateArticle, validateEditorialFields, type ArticleMetadata, type Ed
 import { itemBlockTypes, linkBlockTypes, validateStructuredFields, type StructuredFields } from "./structured";
 import { validateScopeFields, type ScopeFields } from "./scope";
 import { validateRichFields, type RichFields } from "./rich-content";
-export const supportedBlocks = ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08", "B10", "B15", "B16", "B17", "B19", "B20", "B21", "B22", "B23", "B24", "B25", "B26", "B27", "B36", "B38", "B40"] as const;
+export const supportedBlocks = ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08", "B09", "B10", "B15", "B16", "B17", "B19", "B20", "B21", "B22", "B23", "B24", "B25", "B26", "B27", "B36", "B38", "B40"] as const;
 export type SupportedBlock = typeof supportedBlocks[number];
 export type BlockType = `G0${1 | 2 | 3 | 4}` | `B${"01" | "02" | "03" | "04" | "05" | "06" | "07" | "08" | "09" | "10" | "11" | "12" | "13" | "14" | "15" | "16" | "17" | "18" | "19" | "20" | "21" | "22" | "23" | "24" | "25" | "26" | "27" | "28" | "29" | "30" | "31" | "32" | "33" | "34" | "35" | "36" | "37" | "38" | "39" | "40"}`;
 export const isBlockType = (type: unknown): type is BlockType => typeof type === "string" && contracts.blocks.some(block => block.id === type);
 export interface BlockContent extends EditorialFields, StructuredFields, PresentationFields, ScopeFields, RichFields, PolicyFields, EvidenceFields, OrganisationFields, QuoteExperienceFields, RecoveryFields, AuthoredFields, MediaSlotFields {
   id: string;
   finder?: FinderContent;
+  checker?: CoverageCopy;
+  estimator?: EstimatorCopy;
   listing?: ListingContent;
   type: BlockType;
   title: string;
@@ -72,9 +77,10 @@ export interface CompositionStore {
 }
 export const blockContracts = contracts.blocks;
 export const templateContracts = contracts.templates;
-export const supportsBlock = (type: string): type is SupportedBlock => (supportedBlocks as readonly string[]).includes(type);
+export const supportsBlock = (type: string): type is SupportedBlock => (supportedBlocks as readonly string[]).includes(type)&&(type!=="B09"||pricing.complete);
 // Private composition authoring is separate from approval/publication capability.
-export const supportsDraftBlock = (type: string) => supportsBlock(type) || isQuoteBlock(type) || ["B11","B13","B14","B18","B30","B31","B32","B37","B39"].includes(type);
+export const isReservedLayout=(id:string)=>["homepage-layout","services-directory-layout"].includes(id)||/^locations-(directory|nsw|sydney)-layout$/.test(id)||/^guides-index.*-layout$|^blog-index-layout$/.test(id);
+export const supportsDraftBlock = (type: string) => supportsBlock(type) || isQuoteBlock(type) || ["B09","B11","B13","B14","B18","B30","B31","B32","B37","B39"].includes(type);
 export const knownLinks = ["/", "/services", "/services/end-of-lease-cleaning", "/locations", "/locations/nsw", "/locations/nsw/suburbs/sydney", "/locations/nsw/suburbs/sydney/end-of-lease-cleaning", "/get-a-free-quote"];
 export function slotsFor(id: string, templates: CompositionStore["templates"] = {}, published = false): TemplateSlot[] {
   const builtIn = templateContracts.find((template) => template.id === id);
@@ -129,6 +135,7 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   const title = text(value.title, "Heading", 150);
   const eyebrow = text(value.eyebrow, "Eyebrow", 100, false);
   const body = text(value.body, "Description", 2500, !allowIncomplete && !value.policy && !value.reassurance && !value.quoteForm && !value.quoteSummary && !value.quoteRecovery && !value.recovery && !value.authored && !["B10", "B15", "B16", "B19", "B21", "B23", "B24", "B25", "B26"].includes(previous.type));
+  if(previous.type==="B09"&&!allowIncomplete&&!value.estimator)fail("Complete the estimator copy before review.");
   if (!Array.isArray(value.items) || value.items.length > 30) fail("Use at most 30 items.");
   const items = value.items.map((item) => {
     if (!item || typeof item !== "object") fail("Invalid item.");
@@ -150,8 +157,10 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   if (previous.type === "B22" && !allowIncomplete && !value.comparison) fail("Add comparison columns and criteria.");
   if (previous.type === "B08" && !allowIncomplete && /[$£€]|\bAUD\s*\d/i.test(JSON.stringify({ title, body, items, authored:value.authored, note:value.note }))) fail("Prices remain disabled. Describe assessment factors without quoting a rate.");
   if (value.listing !== undefined && !["B25","B26"].includes(previous.type)) fail("Listing fields belong in B25/B26.");
+  if(value.estimator!==undefined&&previous.type!=="B09")fail("Estimator fields belong in B09.");
+  if (value.checker !== undefined && previous.type !== "B04") fail("National checker fields belong in B04.");
   if (value.finder !== undefined && previous.type !== "B04") fail("Location search fields belong in B04.");
-  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value), ...validateScopeFields(previous.type, value, publicLinks, allowIncomplete), ...validateRichFields(previous.type, value, publicLinks, allowIncomplete), ...validatePolicyFields(previous.type,value,publicLinks,allowIncomplete), ...validateEvidenceFields(previous.type,value,allowIncomplete), ...validateOrganisationFields(previous.type,value,publicLinks,allowIncomplete), ...validateQuoteExperience(previous.type,value), ...validateRecovery(previous.type,value), ...validateAuthored(previous.type,value,publicLinks,allowIncomplete), ...validateMediaSlots(value), ...validatePresentation(value, publicLinks), ...(value.listing !== undefined ? { listing: validateListing(value.listing) } : {}), ...(value.finder !== undefined ? { finder: validateFinder(value.finder) } : {}) }; }
+  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value), ...validateScopeFields(previous.type, value, publicLinks, allowIncomplete), ...validateRichFields(previous.type, value, publicLinks, allowIncomplete), ...validatePolicyFields(previous.type,value,publicLinks,allowIncomplete), ...validateEvidenceFields(previous.type,value,allowIncomplete), ...validateOrganisationFields(previous.type,value,publicLinks,allowIncomplete), ...validateQuoteExperience(previous.type,value), ...validateRecovery(previous.type,value), ...validateAuthored(previous.type,value,publicLinks,allowIncomplete), ...validateMediaSlots(value), ...validatePresentation(value, publicLinks), ...(value.listing !== undefined ? { listing: validateListing(value.listing) } : {}), ...(value.finder !== undefined ? { finder: validateFinder(value.finder) } : {}), ...(value.checker !== undefined ? {checker:validateCoverageCopy(value.checker)} : {}),...(value.estimator!==undefined?{estimator:validateEstimatorCopy(value.estimator,allowIncomplete)}:{}) }; }
   catch (error) { fail(error instanceof Error ? error.message : "Invalid editorial fields."); }
 }
 export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false, allowIncomplete = false, publicPaths = knownLinks): PageComposition {
@@ -168,6 +177,7 @@ export function validatePage(input: unknown, previous: PageComposition, blocks: 
     const slot = specification.find((slot) => slot.id === slotId && slot.block === placement.type);
     if (!slot || seen.has(slotId) || typeof placement.enabled !== "boolean" || typeof placement.ref !== "string") fail("Unknown or duplicate block placement.");
     seen.add(slotId);
+    if(placement.enabled&&placement.type==="B09"&&previous.serviceId!=="end-of-lease-cleaning")fail("The estimator is only available for end-of-lease cleaning.");
     if (slot.rule === "R" && !placement.enabled) fail(`${slot.block} is required by ${previous.template}.`);
     if (placement.enabled && !(allowIncomplete && placement.ref === "") && (!(supportsBlock(placement.type) || (allowIncomplete && supportsDraftBlock(placement.type))) || !Object.hasOwn(blocks, placement.ref) || blocks[placement.ref].draft.type !== placement.type)) fail(`${placement.type}: choose a supported content record of the same type.`);
     return { ...(placement.slot ? { slot: slot.id } : {}), type: placement.type as string, ref: placement.ref as string, enabled: placement.enabled as boolean };

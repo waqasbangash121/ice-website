@@ -1,0 +1,3 @@
+const zones:Record<string,string>={ACT:"Australia/Sydney",NSW:"Australia/Sydney",QLD:"Australia/Brisbane",VIC:"Australia/Melbourne",WA:"Australia/Perth",SA:"Australia/Adelaide",TAS:"Australia/Hobart",NT:"Australia/Darwin"};
+export function serviceTimezone(location=""){const state=location.toUpperCase().match(/\b(ACT|NSW|QLD|VIC|WA|SA|TAS|NT)\b/)?.[1];return state?zones[state]:"Australia/Sydney";}
+export function serviceDate(now=new Date(),location=""){const p=new Intl.DateTimeFormat("en-AU",{timeZone:serviceTimezone(location),year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now);return ["year","month","day"].map(k=>p.find(v=>v.type===k)!.value).join("-");}

@@ -1,3 +1,4 @@
+import {coverageSelectionByLabel} from "@/lib/geography/national-coverage";
 import { databaseEnabled, readDocument, writeDocument, deleteDocument, cleanExpiredDocuments, StorageConflict } from "@/lib/supabase/storage";
 import { sydney, sydneyLabel } from "../../data/locations";
 import "server-only";
@@ -39,7 +40,7 @@ export async function saveDraft(token: string, details: QuoteDetails, version: n
     const snapshot = await readDocument<SavedQuote>("quotes", key(token));
     const previous = snapshot && Date.parse(snapshot.payload.expiresAt) > Date.now() ? snapshot.payload : null;
     if ((previous?.version ?? 0) !== version) throw new DraftConflict("Your draft changed in another tab. Reload to use the latest saved version.");
-    const record: SavedQuote = { details, version: version + 1, localityId: details.location.toLowerCase() === sydneyLabel.toLowerCase() ? sydney.id : undefined, expiresAt: previous?.expiresAt ?? new Date(Date.now() + draftLifetimeMs).toISOString(), sourcePath: previous?.sourcePath ?? sourcePath, entryKey: entryKey || previous?.entryKey || "" };
+    const record: SavedQuote = { details, version: version + 1, localityId: details.location.toLowerCase() === sydneyLabel.toLowerCase() ? sydney.id : coverageSelectionByLabel(details.location)?.localityId||undefined, expiresAt: previous?.expiresAt ?? new Date(Date.now() + draftLifetimeMs).toISOString(), sourcePath: previous?.sourcePath ?? sourcePath, entryKey: entryKey || previous?.entryKey || "" };
     try { await writeDocument("quotes", key(token), record, snapshot?.revision ?? 0, record.expiresAt); }
     catch (error) { if (error instanceof StorageConflict) throw new DraftConflict(error.message); throw error; }
     return record;
@@ -62,7 +63,7 @@ export async function saveDraft(token: string, details: QuoteDetails, version: n
     if ((previous?.version ?? 0) !== version) throw new DraftConflict("Your draft changed in another tab. Reload to use the latest saved version.");
     const record: SavedQuote = {
       details, version: version + 1,
-      localityId: details.location.toLowerCase() === sydneyLabel.toLowerCase() ? sydney.id : undefined,
+      localityId: details.location.toLowerCase() === sydneyLabel.toLowerCase() ? sydney.id : coverageSelectionByLabel(details.location)?.localityId||undefined,
       expiresAt: previous?.expiresAt ?? new Date(Date.now() + draftLifetimeMs).toISOString(),
       sourcePath: previous?.sourcePath ?? sourcePath,
       entryKey: entryKey || previous?.entryKey || "",

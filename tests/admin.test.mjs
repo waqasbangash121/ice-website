@@ -16,7 +16,7 @@ test("staff authentication, publication isolation, concurrency and revocation", 
   let logs = "";
   server.stdout.on("data", (chunk) => { logs += chunk; });
   server.stderr.on("data", (chunk) => { logs += chunk; });
-  const request = (route, options) => fetch(base + route, { redirect: "manual", ...options });
+  const request = (route, options) => fetch(base + route, { redirect: route.startsWith("/api/")||route.startsWith("/admin")?"manual":"follow", ...options });
   const post = (route, values, cookie = "", origin = base) => request(route, { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded", origin, cookie }, body: new URLSearchParams(values) });
   try {
     let ready = false;
@@ -233,7 +233,11 @@ test("staff authentication, publication isolation, concurrency and revocation", 
     assert.ok(composedPublic.includes(metaMarker), `Expected ${metaMarker}; received ${composedPublic.match(/<title>(.*?)<\/title>/)?.[1]}`);
     assert.ok(composedPublic.indexOf('id="block-b08"') < composedPublic.indexOf('id="block-b07"'));
     assert.equal((composedPublic.match(/<h1[\s>]/g) || []).length, 1);
-    assert.ok((await saveContent("blocks", "lease-pricing", { ...(await workspace()).blocks["lease-pricing"].draft, body: "Costs $99" }, (await workspace()).blocks["lease-pricing"].version)).headers.get("location").includes("error="));
+    const priceBefore=(await workspace()).blocks["lease-pricing"];
+    assert.ok((await saveContent("blocks","lease-pricing",{...priceBefore.draft,body:"Costs $99"},priceBefore.version)).headers.get("location").includes("saved=1"));
+    assert.deepEqual((await workspace()).blocks["lease-pricing"].published,priceBefore.published);
+    assert.ok((await compose("blocks","lease-pricing",{action:"review",version:String(priceBefore.version+1)})).headers.get("location").includes("error="));
+    assert.ok((await saveContent("blocks","lease-pricing",priceBefore.draft,priceBefore.version+1)).headers.get("location").includes("saved=1"));
     const variant = await compose("blocks", "new", { action: "create", copyFrom: "lease-faqs", newId: "sydney-specific-faqs" });
     assert.ok(variant.headers.get("location").includes("/admin/blocks/sydney-specific-faqs?saved=1"));
     assert.equal((await workspace()).blocks["sydney-specific-faqs"].publishedRevision, 0);
@@ -256,7 +260,7 @@ test("staff authentication, publication isolation, concurrency and revocation", 
     assert.equal((libraryMarkup.match(/data-block-type=/g) || []).length, 44);
     assert.ok(libraryMarkup.replace(/<!--.*?-->/g, "").includes("All 44 block types"));
     assert.ok((await (await request("/admin/blocks/qa-all-g01", { headers: { cookie } })).text()).includes("Shared layout block"));
-    assert.ok((await (await request("/admin/blocks/qa-all-b19", { headers: { cookie } })).text()).includes("Renderer pending"));
+    assert.ok((await (await request("/admin/blocks/qa-all-b19", { headers: { cookie } })).text()).includes("Shared checklist scope"));
     const reference = JSON.parse(await readFile("src/config/template-reference.json", "utf8"));
     assert.equal(reference.templates.length, 20);
     for (const spec of contracts.templates) {
@@ -287,7 +291,11 @@ test("staff authentication, publication isolation, concurrency and revocation", 
     const newPublicPath = "/guides/qa-created-" + randomBytes(6).toString("hex");
     const newPage = { id: "qa-new-page", template: customTemplate.id, path: newPublicPath, serviceId: "", localityId: "", title: "QA newly published page", description: "A new page published from the admin.", intent: "Verify administrator page creation and publication." };
     assert.equal((await request(newPublicPath)).status, 404);
-    assert.ok((await create("pages", newPage.id, newPage)).headers.get("location").includes("error="));
+    const privatePage={...newPage,id:newPage.id+"-private",path:newPublicPath+"-private"};
+    assert.ok((await create("pages",privatePage.id,privatePage)).headers.get("location").includes("saved=1"));
+    assert.equal((await workspace()).pages[privatePage.id].publishedRevision,0);
+    assert.equal((await request(privatePage.path)).status,404);
+    assert.ok((await compose("pages",privatePage.id,{action:"approve",version:"1"})).headers.get("location").includes("error="));
     async function advance(kind, id, startVersion) {
       let version = startVersion;
       for (const action of ["review", "approve", "publish"]) assert.ok((await compose(kind, id, { action, version: String(version++) })).headers.get("location").includes("saved=1"), `${kind}/${id}: ${action}`);

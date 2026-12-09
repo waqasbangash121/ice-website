@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "inputWorkspaceHash": "dc2266636bfcf54473706112b4b9650eebf9b207d49ac66010463f6c90a00598",
+  "pages": [
+    {
+      "itemId": "page-001",
+      "id": "lease-national",
+      "widths": [
+        1440,
+        390
+      ],
+      "exactSaveReload": true,
+      "staleCASRejected": true,
+      "sourceCopyChecked": true,
+      "privateLayoutOnly": true
+    },
+    {
+      "itemId": "page-015",
+      "id": "h03-page-015",
+      "widths": [
+        1440,
+        390
+      ],
+      "exactSaveReload": true,
+      "staleCASRejected": true,
+      "sourceCopyChecked": true,
+      "privateLayoutOnly": true
+    },
+    {
+      "itemId": "page-018",
+      "id": "lease-sydney",
+      "widths": [
+        1440,
+        390
+      ],
+      "exactSaveReload": true,
+      "staleCASRejected": true,
+      "sourceCopyChecked": true,
+      "privateLayoutOnly": true
+    },
+    {
+      "itemId": "page-020",
+      "id": "locations-sydney",
+      "widths": [
+        1440,
+        390
+      ],
+      "exactSaveReload": true,
+      "staleCASRejected": true,
+      "sourceCopyChecked": true,
+      "privateLayoutOnly": true
+    },
+    {
+      "itemId": "page-039",
+      "id": "h03-page-039",
+      "widths": [
+        1440,
+        390
+      ],
+      "exactSaveReload": true,
+      "staleCASRejected": true,
+      "sourceCopyChecked": true,
+      "privateLayoutOnly": true
+    },
+    {
+      "itemId": "page-053",
+      "id": "h03-page-053",
+      "widths": [
+        1440,
+        390
+      ],
+      "exactSaveReload": true,
+      "staleCASRejected": true,
+      "sourceCopyChecked": true,
+      "privateLayoutOnly": true
+    },
+    {
+      "itemId": "page-038",
+      "id": "locations-directory",
+      "widths": [
+        1440,
+        390
+      ],
+      "exactSaveReload": true,
+      "staleCASRejected": true,
+      "sourceCopyChecked": true,
+      "privateLayoutOnly": true
+    }
+  ],
+  "media": [
+    {
+      "rowId": "image-001",
+      "blockId": "source-page-001-b01",
+      "sourceSha256": "8bbffcd8f3dc987bd35079f89b701ddb59dd87254ddcaaf0648c5dfd59278721",
+      "held": true
+    },
+    {
+      "rowId": "image-002",
+      "blockId": "source-page-001-b06-scope",
+      "sourceSha256": "b92eb64395807c347a59806cc9875622bcf33f6467ba4cc45495ad43c64337d2",
+      "held": true
+    },
+    {
+      "rowId": "image-004",
+      "blockId": "source-page-001-b06-scope",
+      "sourceSha256": "6d3a44fc22652b8199faeae6a2f5b5c160be395cbd1378353fae5cecc45dbc42",
+      "held": true
+    },
+    {
+      "rowId": "image-042",
+      "blockId": "source-page-015-b01",
+      "sourceSha256": "762ce976450b17d21431ea93f25661b4424b239ef07e8b3312f0ae5c49cbd078",
+      "held": true
+    },
+    {
+      "rowId": "image-043",
+      "blockId": "source-page-015-b08",
+      "sourceSha256": "e1aadcd40cd35d8521bb527b8cd98fc541d1f6d819078dcb75f823e75c064507",
+      "held": true
+    },
+    {
+      "rowId": "image-044",
+      "blockId": "source-page-015-b08",
+      "sourceSha256": "6d3a44fc22652b8199faeae6a2f5b5c160be395cbd1378353fae5cecc45dbc42",
+      "held": true
+    },
+    {
+      "rowId": "image-049",
+      "blockId": "source-page-018-b01",
+      "sourceSha256": "417ed4ca385f599740d1b4b2962d5a365f2311c5e272a56b2079f5fe8fe6c5a0",
+      "held": true
+    },
+    {
+      "rowId": "image-052",
+      "blockId": "source-page-018-b06-scope",
+      "sourceSha256": "33e973ab3e0e1617409d9428e5e1ba328b0e639080affe2ef5c1d05a77623637",
+      "held": true
+    },
+    {
+      "rowId": "image-055",
+      "blockId": "source-page-020-b01",
+      "sourceSha256": "b6bcea6799690339905890edcea65683dcd8dd04c663abb5f0d865a364505a55",
+      "held": true
+    },
+    {
+      "rowId": "image-093",
+      "blockId": "source-page-039-b01",
+      "sourceSha256": "4c9b3f668eccd7f28ca6d679e9a01748e5da6d4d65f83d0e8dbb01e78cea42e6",
+      "held": true
+    },
+    {
+      "rowId": "image-094",
+      "blockId": "source-page-039-checklist",
+      "sourceSha256": "e1aadcd40cd35d8521bb527b8cd98fc541d1f6d819078dcb75f823e75c064507",
+      "held": true
+    },
+    {
+      "rowId": "image-095",
+      "blockId": "source-page-039-checklist",
+      "sourceSha256": "b641618af77e8450a9295d94277d42aca3147f0063a8664584253a4cf055aa82",
+      "held": true
+    },
+    {
+      "rowId": "image-096",
+      "blockId": "source-page-039-checklist",
+      "sourceSha256": "33e973ab3e0e1617409d9428e5e1ba328b0e639080affe2ef5c1d05a77623637",
+      "held": true
+    },
+    {
+      "rowId": "image-097",
+      "blockId": "source-page-039-checklist",
+      "sourceSha256": "6fc499e3d5b85c9b5077405a27a85cbf83fc4c14f8501f312d2323adcea4c965",
+      "held": true
+    },
+    {
+      "rowId": "image-098",
+      "blockId": "source-page-039-b07",
+      "sourceSha256": "6d3a44fc22652b8199faeae6a2f5b5c160be395cbd1378353fae5cecc45dbc42",
+      "held": true
+    },
+    {
+      "rowId": "image-132",
+      "blockId": "source-page-053-b01",
+      "sourceSha256": "4458f1dd12bfa8f5f6b69a3268945aced722f146409d6ca006a851c39a54783d",
+      "held": true
+    },
+    {
+      "rowId": "image-092",
+      "blockId": "source-page-038-b01",
+      "sourceSha256": "a97d22a745ea08e01ed1c52ce005fb68c1b6aca4d6272c6b4cca68e131885646",
+      "held": true
+    }
+  ],
+  "sourceFields": 773,
+  "pilotPages": 6,
+  "dependencyPages": 1,
+  "browser": "151.0.7922.34",
+  "javascriptErrors": [],
+  "quoteRequests": [],
+  "linkTargetHolds": [],
+  "activeApply": false,
+  "publication": false,
+  "layoutHTTPRoundTrip": true,
+  "sourceRowBeyond1000Found": true,
+  "anonymousMediaDenied": true,
+  "publishedSnapshotsUnchanged": true,
+  "CRMDisabled": true,
+  "privateQuoteStateIsolated": true,
+  "quoteAPIRecoveryTests": 4,
+  "legacyCompatibleQuoteCases": 3,
+  "nationalChecker": {
+    "rows": 15648,
+    "sourceVariants": 15,
+    "editorUnsavedSaveReload": true,
+    "keyboardSelection": true,
+    "selectedQuoteHandoff": true,
+    "askAndNoMatch": true,
+    "staleResponseIsolation": true,
+    "errorRecovery": true,
+    "mobileTouch": true,
+    "existingSydneyIdentityPreserved": true
+  },
+  "sourceQuotePreviewSummaryEdit": true,
+  "approvedSydneyLocationsJourney": true,
+  "authenticatedDraftNavigation": true,
+  "canonicalCTAContextPreserved": true,
+  "fullQuantityQuoteRefreshRecovery": true,
+  "opaqueEstimatorEntryRefreshRecovery": true,
+  "twoTabConflictChoices": true,
+  "expiredDraftRecoveryRetainsSelections": true,
+  "estimatorCopyVariants": 15,
+  "estimatorEditorUnsavedSaveReload": true,
+  "pricingReferenceVersion": "ICE-EOL-2026-11-13",
+  "estimatorPilotJourneys": 3,
+  "renderedMappedLinksChecked": true,
+  "checklistNativePDF": ".data/h03/browser/pilot-checklist.pdf",
+  "acceptanceScope": "Component evidence; final H03 acceptance is docs/h03/acceptance.json",
+  "browserChecksPassed": true
+}

@@ -1,0 +1,15 @@
+{
+  "pricingVersion": "ICE-EOL-2026-11-13",
+  "browser": "151.0.7922.34",
+  "normalLocalReviewPublication": true,
+  "nationalCheckerToEstimatorToPublicQuote": true,
+  "mobileTouch": true,
+  "allSelectionsAndExactNotesRetained": true,
+  "refreshAndReview": true,
+  "opaqueTokenOnlyInURL": true,
+  "indicativeEstimateRecomputedFromRules": true,
+  "contactsNotSaved": true,
+  "leadRequests": 0,
+  "activeApply": false,
+  "passed": true
+}

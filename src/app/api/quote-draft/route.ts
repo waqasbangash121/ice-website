@@ -1,6 +1,5 @@
 import { publicQuoteSourcePaths } from "@/lib/quote/source-paths";
 import { getServices } from "@/lib/content";
-import { sydneyLabel } from "@/data/locations";
 import { NextRequest, NextResponse } from "next/server";
 import { cleanExpiredDrafts, DraftConflict, newToken, readDraft, removeDraft, saveDraft } from "@/lib/quote/store";
 import { validateDetails } from "@/lib/quote/validation";
@@ -56,9 +55,9 @@ export async function POST(request: NextRequest) {
   const entryKey = typeof input.entryKey === "string" ? input.entryKey : "";
   if (entryKey) {
     const parts = entryKey.split("|");
-    if (parts.length !== 3 || !sourcePaths.has(parts[0]) ||
+    if (![3,4].includes(parts.length) || (parts.length===4&&!/^[a-f0-9]{64}$/.test(parts[3])) || !sourcePaths.has(parts[0]) ||
         (parts[1] && !services.some((service) => service.id === parts[1])) ||
-        (parts[2] && parts[2] !== sydneyLabel)) return json({ error: "Invalid entry context." }, 400);
+        (parts[2] && (parts[2].length>120||/[\u0000-\u001f\u007f]/.test(parts[2])))) return json({ error: "Invalid entry context." }, 400);
   }
   try {
     await cleanExpiredDrafts();

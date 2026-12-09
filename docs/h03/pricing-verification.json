@@ -1,0 +1,2020 @@
+{
+  "reference": "https://www.instantcleaningexperts.com.au/property-handover-cleaning/",
+  "version": "ICE-EOL-2026-11-13",
+  "observedUTC": "2026-12-09T09:30:41.284555+00:00",
+  "captureSha256": "dd7c27d69d51e98548121422c82e4bd83543bbbf949975e1091f9903b02b102c",
+  "matrixContexts": 290,
+  "quantityPairs": 210,
+  "successfulComparisons": 376,
+  "validationEdges": 3,
+  "page015RangesMatch": true,
+  "fourBedroomExampleBathroomCount": 2,
+  "method": "Explicit base classifications and per-service price lines; no missing monetary values inferred",
+  "serviceTimezone": "Australian state service timezone; Sydney by default",
+  "leadRequests": 0,
+  "complete": true,
+  "baseEvidence": {
+    "4|3|apartment|well_maintained": {
+      "observation": "31f1a18c955788fb9e9289082a592a2c725a6f7a1ecabf14bb9bcc269db15af4",
+      "line": 0
+    },
+    "4|5|house|standard": {
+      "observation": "5e0cfc31cb415412a5c64e35fe1dfa29a6aa062ae5e2147f8d1f61c772aadc40",
+      "line": null
+    },
+    "3|5|apartment|standard": {
+      "observation": "a80b0910e467e81421339d3dcb29043271a59e909cf8ce522828377a0fa860ce",
+      "line": null
+    },
+    "5|3|house|standard": {
+      "observation": "813b400d3b0035383ff237c16f3c6e619142ee38f8b36e55fa8e541a8469f805",
+      "line": 0
+    },
+    "1|1|apartment|standard": {
+      "observation": "7dabece8d490e7fff25946279db0e31c13437397d5ca41ca4f6a2319f91ec4d0",
+      "line": 0
+    },
+    "2|4|other|standard": {
+      "observation": "82d4dd8e0ed5bcec1cef67d7a6bb7ebd351067a39afce4996b5e7fa1cbd70104",
+      "line": null
+    },
+    "2|1|apartment|standard": {
+      "observation": "25a5db93d61297089f4134e93e879280e00053bca74cd559b5f27308a0417d07",
+      "line": 0
+    },
+    "1|4|townhouse|well_maintained": {
+      "observation": "9b1778906f0156e001acce8209cf620f5fd91e070cf6196a134402af1e73006a",
+      "line": null
+    },
+    "3|2|other|standard": {
+      "observation": "fdf361542662765b2dc5d1a2b5c29bbe1ec383310d51388651fe45cf36e42a9a",
+      "line": null
+    },
+    "4|1|apartment|well_maintained": {
+      "observation": "eb806e067d2022a14cd57c52dad814fbe2184f1d96eeea4fc4c9e9f3c505e169",
+      "line": 0
+    },
+    "1|3|other|standard": {
+      "observation": "bb7ca3cf35ae3536dd53a496ad2fad2fdf81154c070b64bf59925914d7bfb55c",
+      "line": null
+    },
+    "2|3|townhouse|standard": {
+      "observation": "fc70d7f431edd30ce7d17c1d280d7d810a9cc067105f353f49f30e04163bbf20",
+      "line": null
+    },
+    "1|4|other|well_maintained": {
+      "observation": "386e6ab9d539f3ad8171751c7b7b853a433622045ee31aa5f7e56a0ac850e3ea",
+      "line": null
+    },
+    "2|3|other|well_maintained": {
+      "observation": "258d84b6da7c9243e5dcb575710edd8b0acef1e34a65624e1ae93638ad2a0db1",
+      "line": null
+    },
+    "2|4|house|well_maintained": {
+      "observation": "35238ab4523e8f876e5687b0558de37956847785b4ef05d79c812241139ed504",
+      "line": null
+    },
+    "6|1|apartment|well_maintained": {
+      "observation": "c56c0822e46980ac91b8753e18bb8693452f02ec55894216329629875371f234",
+      "line": 0
+    },
+    "5|1|apartment|standard": {
+      "observation": "327352b4de1def2e45d88e77826f4bbb05ad628ac29c25856390cea19125991a",
+      "line": 0
+    },
+    "5|2|other|well_maintained": {
+      "observation": "3a17b4fa70e9adb5dc92315db7f97a4ca8314f972c32765ffa98986cd41bb205",
+      "line": null
+    },
+    "3|1|townhouse|well_maintained": {
+      "observation": "f286129a3545fc1045ee2e45123ffdc23b599770a90f2a3ede9bbea1cbb74265",
+      "line": 0
+    },
+    "5|2|apartment|standard": {
+      "observation": "bca4c666fa9c3df9656d043c1958dd0aad0dcff47b5924b428f07c0b332baa57",
+      "line": 0
+    },
+    "4|3|apartment|standard": {
+      "observation": "1ffda138bfbe1292f6a09872e799ad410315df80d3385618004435aca8987b9a",
+      "line": 0
+    },
+    "2|3|house|standard": {
+      "observation": "949fd9dca5a97af2a2090f6eb5f4f3246c442264ad07517164c449c37802be6f",
+      "line": null
+    },
+    "5|3|apartment|standard": {
+      "observation": "e9b106fdf9d5be9768377fd817e54abef2f0b5a8f3ebc9cf53da394f5fa9d2a6",
+      "line": 0
+    },
+    "1|5|house|standard": {
+      "observation": "6a83b8a413037c878c34751fbaab95c60f7021ed398dd368dd174a692b194588",
+      "line": null
+    },
+    "2|1|other|well_maintained": {
+      "observation": "7815c6c6e3e9ffdbff3f45835a2c31c5ddd462de2cfbc83e6931456238f43161",
+      "line": null
+    },
+    "3|1|other|well_maintained": {
+      "observation": "887a398b654386c2abda62471fb117c81878b44e73382d9bbad1cac5cc65c3e2",
+      "line": null
+    },
+    "1|4|house|well_maintained": {
+      "observation": "1d9344da6cebdfa5fd9798709d06329f83028b7633998c8a5ae790205d059a8e",
+      "line": null
+    },
+    "4|2|other|standard": {
+      "observation": "6b11ef2c339edac2085af802508c1ad8a37778e621f828967eb04e62caf0ff12",
+      "line": null
+    },
+    "3|1|house|standard": {
+      "observation": "fd788b65f73e679cc5028142f7a4e0dc20d5f9bfb4ccd730f722ad517828f6ec",
+      "line": 0
+    },
+    "3|2|apartment|standard": {
+      "observation": "ad743b66e909f10f4abf1700f73c5444c348cec43961670eec613dfd14286f8f",
+      "line": 0
+    },
+    "3|3|apartment|standard": {
+      "observation": "d062342ad714b9d4fa81a1e3286caf4abe0fe8f2ffdca67167ad6b3e17ab250c",
+      "line": 0
+    },
+    "2|3|other|standard": {
+      "observation": "e4637c67390778350c69c794c23bf32ef2cd6b76911d629c3b5688d88dcfd61a",
+      "line": null
+    },
+    "5|2|other|standard": {
+      "observation": "d96c98e685aff7ac511f3322f225f175e34dccd2cc443e5cb0c2756ae26178f0",
+      "line": null
+    },
+    "1|1|house|well_maintained": {
+      "observation": "7195877a4e007557e796f41e8f1860c45966de69fcccd57a856dd2afb78199ad",
+      "line": 0
+    },
+    "5|5|apartment|well_maintained": {
+      "observation": "7b303ddd9e6bf74ddffeb5d5b18726611609e636f0fa3b013e6c4f3193308805",
+      "line": null
+    },
+    "3|1|other|standard": {
+      "observation": "664017ae41c546d377faf3ec50f1c828ab7b9065081016e5334240843720075e",
+      "line": null
+    },
+    "1|3|apartment|standard": {
+      "observation": "998ede22270197aaf4a8f465cee72f2646165ed90b90df1e9f5b6386721a134a",
+      "line": null
+    },
+    "1|3|townhouse|standard": {
+      "observation": "16089c4104c611af12dde9856759cae3c6e79adc12aeaae74a15e06400c16340",
+      "line": null
+    },
+    "4|3|house|standard": {
+      "observation": "e118aad72a2c350d4d5e53f480e2ca50a50809acab2335c80c116c73d4d1dd47",
+      "line": 0
+    },
+    "3|5|other|well_maintained": {
+      "observation": "c456b8e68bee854fced8fa6f2e36224b8e7d27702b985285df80334dd3ba4800",
+      "line": null
+    },
+    "5|4|townhouse|well_maintained": {
+      "observation": "123df006d86fadb7b6626cb850e27bb1a66026ac6c55707bcb2bb1b0e46aeefd",
+      "line": null
+    },
+    "4|1|other|standard": {
+      "observation": "ef59f8b6a6d8e9f796c97266c1f990dfc86a08613115df27d7d3e442ec3617ff",
+      "line": null
+    },
+    "1|3|house|well_maintained": {
+      "observation": "07bc9a7344f1afb8f16f0a799ce59775de19989fbb135450fd05670af560e522",
+      "line": null
+    },
+    "4|2|apartment|standard": {
+      "observation": "84013c41c79beba452c3e91794cf22ce47170ffb438a16e0209bc1ccb5f47823",
+      "line": 0
+    },
+    "0|1|studio|standard": {
+      "observation": "2cda8fceb43c756ce4ee8a8da719c0ae45a7936da7d826d6135a7571c184add5",
+      "line": 0
+    },
+    "4|1|house|standard": {
+      "observation": "9013a8a247f6b00838ca3d9825955f532aafd5f99d76932cbe951c6d834aaa4a",
+      "line": 0
+    },
+    "4|1|townhouse|standard": {
+      "observation": "da8f69abd10f2a6000bcb06ef98703d53084d5235aea706bb88fb41c997fd36d",
+      "line": 0
+    },
+    "3|4|townhouse|well_maintained": {
+      "observation": "1274092d7478b626d8909e33cbe0d02bc87ebaa779111aea5ffe0c8599f655f2",
+      "line": null
+    },
+    "5|3|house|well_maintained": {
+      "observation": "58ad41b28d48bcb2a2964cd0dfa5aa7f28182edb82ad549b46e6f125410bc5c6",
+      "line": 0
+    },
+    "3|1|house|well_maintained": {
+      "observation": "de3f0950dc08e97fe9629d6c7f02cbdfeedf5bf8166e9fb914484d2ac63492eb",
+      "line": 0
+    },
+    "3|2|apartment|well_maintained": {
+      "observation": "a28b39807a427744956446cf65ef141dce9fc13d2f6ca57f8c1f1968d69e3d94",
+      "line": 0
+    },
+    "2|5|house|standard": {
+      "observation": "226e94ee8894ca37fb982e52f9c7fba043307c9efca8cebadb74dc99464c33eb",
+      "line": null
+    },
+    "1|5|other|well_maintained": {
+      "observation": "e5ac4ad20f51a289dac207fd21077e557e7f27e222f5c32eb467cdd5ac3e1854",
+      "line": null
+    },
+    "5|1|other|standard": {
+      "observation": "44cfefeb86b76ab3ef70e2ce1c6fbf74492c8517e82215a66ea2a5b545cf3afb",
+      "line": null
+    },
+    "3|2|other|well_maintained": {
+      "observation": "221ed0e0197cd96a7c21152248f8ba696c0f35c83526c518a8f6decca2802d5d",
+      "line": null
+    },
+    "4|5|house|well_maintained": {
+      "observation": "4a400a4cf61186e1df1f0dacf7f2470bdfa27d7e00cd90061e8f27ac787c1d6c",
+      "line": null
+    },
+    "1|5|house|well_maintained": {
+      "observation": "e1b9be23cfa9315ec71f26cabb62df1890acbaeb5596668871fa11fda04a1cde",
+      "line": null
+    },
+    "6|2|apartment|standard": {
+      "observation": "1c828656fc3a949f9f4e4143bf4c44b59cebde6038587bc9b4b1fec6c9e6ea41",
+      "line": null
+    },
+    "1|2|townhouse|well_maintained": {
+      "observation": "e95dc612add189106fe7b1e45e2fd0a49d4a127a853a7460ee62971f1c336aaf",
+      "line": null
+    },
+    "5|1|other|well_maintained": {
+      "observation": "41e60a38e520e4f5c3b4eb0349718db1d1f4f75eacb6cf41ee3e6dd9537d1bbb",
+      "line": null
+    },
+    "5|4|townhouse|standard": {
+      "observation": "959bd1af92bd1ca55a8dadefc40b2e6e6512ce03f3e135661ecb09ed39756e71",
+      "line": null
+    },
+    "4|3|townhouse|standard": {
+      "observation": "e733224cac0ac77d5724813781557dcab641389f5a7b223afea8add5680176fc",
+      "line": 0
+    },
+    "5|4|other|well_maintained": {
+      "observation": "ccf30c0d8d274d7d0d27e05181fb87e0aa3e2764a1f87121c516dfce06d7e523",
+      "line": null
+    },
+    "6|2|house|standard": {
+      "observation": "83c15da44261674745b481200fbb7aa5009177a11050962cb79178f88ef74cee",
+      "line": null
+    },
+    "2|2|townhouse|well_maintained": {
+      "observation": "f8c35a036ba4c31268d9249878a9d6d5622b6c61e0e45963cf9475537163e108",
+      "line": 0
+    },
+    "3|5|house|well_maintained": {
+      "observation": "0e9fb246c1ed80dbc1a1343ff5dba74dcfc56689315ab399a908179ebbd39a05",
+      "line": null
+    },
+    "4|5|townhouse|standard": {
+      "observation": "1de3c689548bca3e36fb6f59eb90fe512a4e4c63d2594f75bbe81447f77e3080",
+      "line": null
+    },
+    "5|2|apartment|well_maintained": {
+      "observation": "6f5e6cdf54eea6bc67e8989951822b8154f7a98ec2d35455fa7260e75a7e4cb9",
+      "line": 0
+    },
+    "1|4|other|standard": {
+      "observation": "75947682f0c526cf1fcb1b154d5fc288442f3fbdb08db5e481bfe2200c394e5b",
+      "line": null
+    },
+    "4|1|house|well_maintained": {
+      "observation": "43fdd871f543acfddfd344b6846d7871322faf2a15b08621f89ac8c2fd63916f",
+      "line": 0
+    },
+    "3|4|apartment|well_maintained": {
+      "observation": "b55528a437ed5560ff24cc303d623e2134b2c1acb3d9f869f9e8fe73c6231102",
+      "line": null
+    },
+    "5|3|townhouse|well_maintained": {
+      "observation": "ed4c67f4960ebbd5fad1b6c3cb76891ee00c8e9a2426d79aa22a324509391051",
+      "line": 0
+    },
+    "2|1|house|well_maintained": {
+      "observation": "de24f217f790b751fb3522172ae8af799b94cdaa7c9dd1f22d3469afcf3b5c7a",
+      "line": 0
+    },
+    "5|1|house|standard": {
+      "observation": "15518bcd8942715fb20071de3d423082231f58e0461dd8f7bc84bb0443f94d0a",
+      "line": 0
+    },
+    "6|2|apartment|well_maintained": {
+      "observation": "243a4bd89b426c4364148c5c68bfdf9b450ce30f3083b0238f705d45c23639d6",
+      "line": null
+    },
+    "4|1|townhouse|well_maintained": {
+      "observation": "1ab259eddff369e777d415e28e33a9880b359bdfb7a61a51766a3908c49ac77e",
+      "line": 0
+    },
+    "5|2|townhouse|standard": {
+      "observation": "6ec6da112d67e19286a89d19207a00eca55e231ee6b92aa7be5e10d3735b0986",
+      "line": 0
+    },
+    "4|3|house|well_maintained": {
+      "observation": "b216275a7301b98a7b86b46d7bda5e08fe1d09ec355302cde230dca2a6cb7139",
+      "line": 0
+    },
+    "1|1|townhouse|well_maintained": {
+      "observation": "94b9fcd6a15ef86ac8bd135353c6c37c8970e72c0695f9cdc62f8d1e64ca1bfd",
+      "line": 0
+    },
+    "5|4|apartment|standard": {
+      "observation": "f00b1edec599eae53e8d32bf989f5b653a1196baa37ab6d713ef23baafa7cfa3",
+      "line": null
+    },
+    "2|5|other|well_maintained": {
+      "observation": "976427fcb0fd665190c0eb70edcc40ccb0ae4268298731b7bcd3317387a71dea",
+      "line": null
+    },
+    "3|2|house|standard": {
+      "observation": "4a5eff3150256a5b04e85d9fda46e178cb65670802103edafbd5626f2f0b5f99",
+      "line": 0
+    },
+    "4|1|other|well_maintained": {
+      "observation": "4d424e8efc6bad94e949dba97d29494dc8b641a38bdfdcb9c332fe48bdcb2f71",
+      "line": null
+    },
+    "1|5|apartment|standard": {
+      "observation": "048d0f553c2981dde3eb981c909819b043e24ccbaf97e24051cca262a6d5afa1",
+      "line": null
+    },
+    "2|1|other|standard": {
+      "observation": "55b28b7676d4843845ef2daa82aac72c7b7f00f95fe249912a3d8cb3de281470",
+      "line": null
+    },
+    "5|2|house|standard": {
+      "observation": "496d61111585ae0f6cb8c0f8b8e075f659aaf8a78728af9216d5ccc73da5f69a",
+      "line": 0
+    },
+    "3|4|apartment|standard": {
+      "observation": "998fcff376ab900993461f49f82ca635a879615e2d0e1024ffdd0e82aabf44bf",
+      "line": null
+    },
+    "2|1|townhouse|well_maintained": {
+      "observation": "9f13ccc3c067cf4722be0e56716a8ca845975295c851944dbfdf578c9d30fb10",
+      "line": 0
+    },
+    "1|4|house|standard": {
+      "observation": "3763c4df92fe47741eb36e20d80f3756ea4fc803e27e3063d25a5d227dd0e6bf",
+      "line": null
+    },
+    "1|1|townhouse|standard": {
+      "observation": "c8a5992249d31a98bc330fd193dd4d606acba4252e56c8e6f6c0f7d40fce4af2",
+      "line": 0
+    },
+    "2|2|other|well_maintained": {
+      "observation": "47d1a01014725aba0ac93ed52849f14cf65da9bbaa7c036241da5b49122e8d2a",
+      "line": null
+    },
+    "2|4|apartment|standard": {
+      "observation": "09d14c161270dacaff34e1ae4db3d3f311d7513efdbbdc42cbb10828c5c9b5f0",
+      "line": null
+    },
+    "4|5|apartment|well_maintained": {
+      "observation": "97fc0dc30e1937784fc9c6608cb9146099ae97f2d637371be7baf3533ed9becf",
+      "line": null
+    },
+    "2|4|other|well_maintained": {
+      "observation": "e2d0bfdc2f02cb1ef373518cec01ecfc0590a31309192f2a34f73b7a4df57b05",
+      "line": null
+    },
+    "4|5|other|well_maintained": {
+      "observation": "0b743e3e5aebf9fef2d99035eb8a4fd8a411ea7e1a91ce3c7bfeb6dfe616c081",
+      "line": null
+    },
+    "3|1|townhouse|standard": {
+      "observation": "145673f1253d934153bc009a1a1b7a749bddb342b7916da80519211b054c894e",
+      "line": 0
+    },
+    "3|5|apartment|well_maintained": {
+      "observation": "52ffc4ca0d8cccb1c9dabd724e629c90a3a13a0cd25ab09cf77d7ef804a04752",
+      "line": null
+    },
+    "5|1|townhouse|well_maintained": {
+      "observation": "e7dc9d8058fad5309cfd756bbfe9d6428fb6891db11b5744c196b9b75a46de66",
+      "line": 0
+    },
+    "2|3|apartment|well_maintained": {
+      "observation": "96fa021b0c71e5c8b5d9f7b7e3c6fc93f17882d5a0f38e768ca68d0680f94463",
+      "line": null
+    },
+    "6|1|apartment|standard": {
+      "observation": "4a5ecf961830ce561b682963692c8a8639b31854b3ab53f9c4d5090ebdf54d72",
+      "line": 0
+    },
+    "2|3|house|well_maintained": {
+      "observation": "910cd7d8fdd346f673b82f138e0b955d1b443f8d495c3e4ad80b70ea87ee43f1",
+      "line": null
+    },
+    "3|3|house|standard": {
+      "observation": "469f8f1e83bddc198bc0118cb7d9313306cd9a2ed3bd680ada2ec3d11b68ad9a",
+      "line": 0
+    },
+    "3|3|other|standard": {
+      "observation": "2157c134529b15b5a14a43feefae84e9902ccae7e62c967c29b4d47b6b04fa3b",
+      "line": null
+    },
+    "3|3|townhouse|standard": {
+      "observation": "ab28f54a237e0a2b48347b6d5cd592839f38d4dec4d8df7fe22e2e78e9aaec84",
+      "line": 0
+    },
+    "2|5|townhouse|standard": {
+      "observation": "0b15bba87df8b7a79aec2d5229b0bc50c3aab1ba69381d02a6191585c9aa72c5",
+      "line": null
+    },
+    "2|3|townhouse|well_maintained": {
+      "observation": "82ecc9fc44d2b6a777004ee499c8bb693185af71b1152c888dbdb8cd931ad2e4",
+      "line": null
+    },
+    "4|4|apartment|well_maintained": {
+      "observation": "b149c1e3c145a2eb85f66f5e90cbad4a75f0ca0cf52330a88a91af155eb49bef",
+      "line": null
+    },
+    "2|4|townhouse|well_maintained": {
+      "observation": "5d0caf9fda409af83df543ac768ba869eda430c679839c25ea2b5cf0333c2444",
+      "line": null
+    },
+    "3|2|townhouse|standard": {
+      "observation": "76337b2877d1bcf90687fa9cfc0fb2c95bc2c8467d675d8c7ec13d076ffede2d",
+      "line": 0
+    },
+    "4|2|apartment|well_maintained": {
+      "observation": "f2c4bf488f94ece05ce6e35fb5763f28b12207f7d741e4422b24f4c4c8e9c31a",
+      "line": 0
+    },
+    "5|1|apartment|well_maintained": {
+      "observation": "6ff89256bd59b957a1388d402be242096dc2fc391494dd24a7488a6b231edcae",
+      "line": 0
+    },
+    "1|4|apartment|standard": {
+      "observation": "62eb110a8472495868b3f63730e6699c56d11edcce0264ceaff882f64066ed4c",
+      "line": null
+    },
+    "5|3|other|well_maintained": {
+      "observation": "615cf4a8cb3302fef9cd785184101702e1dcfdbeae3c34752b2d3e304ff7f7ca",
+      "line": null
+    },
+    "5|5|apartment|standard": {
+      "observation": "955cbb75f45bf2420efd53af9bbbe8808bbbd9450a65d91b8027debb68e39d31",
+      "line": null
+    },
+    "2|2|townhouse|standard": {
+      "observation": "9f735e3fe8b0c836001c45c7636c47572b3a563135ac93e02b574e76c3488453",
+      "line": 0
+    },
+    "3|4|house|standard": {
+      "observation": "c56864292094b7cb9df792307eb2a47191fed997851122960cdc0a9e743b9db7",
+      "line": null
+    },
+    "1|5|townhouse|standard": {
+      "observation": "13869cfec1a51fe1b55c06c195c2ebdbe7cb79814f1f6954e15401d782833291",
+      "line": null
+    },
+    "5|1|townhouse|standard": {
+      "observation": "be3625648e54856fca41f0bb7e51932b1059025838b8c74a1b1f10a928cc9dd4",
+      "line": 0
+    },
+    "5|5|other|well_maintained": {
+      "observation": "a56bc3282f5e98cba563e4533e4e860db84c00c235b81d592c38ff7679046397",
+      "line": null
+    },
+    "7|5|other|standard": {
+      "observation": "c9c12958ac8214a9a3f5ab8e6a32d07c41c6c6b7fbc9dbbe579dc20f58801c9a",
+      "line": null
+    },
+    "3|4|townhouse|standard": {
+      "observation": "403bc08e68b19aa25bc76874243bfa2c72f8ad7a537707e098b924d750ff039e",
+      "line": null
+    },
+    "1|2|other|standard": {
+      "observation": "389a8f0ad4bcb3dbb756018eb94908b276a3155426885f2db558f6bbf783e8bd",
+      "line": null
+    },
+    "5|4|house|well_maintained": {
+      "observation": "5eb1f585195b518705abcca5fbeb3310979a1225ba4550ceab0d87f3f9f07b72",
+      "line": null
+    },
+    "3|5|townhouse|well_maintained": {
+      "observation": "66ac54838bc3afe8f49998421462cf2d435146622155c6deced2f8da1fc5848e",
+      "line": null
+    },
+    "2|5|townhouse|well_maintained": {
+      "observation": "34237d3ef84b5c858f26d187d0dad73005158a70e7ae4b5f5681804a5406a7b6",
+      "line": null
+    },
+    "4|4|apartment|standard": {
+      "observation": "d39be1f86679761cbde1fd65d1b7b3a635cbf6b0a59ed7cb916b5cc67207d049",
+      "line": null
+    },
+    "4|2|house|well_maintained": {
+      "observation": "cc026784f34594e17d848a271f5903489186203050f8aaccead00fa62fd42491",
+      "line": 0
+    },
+    "2|2|other|standard": {
+      "observation": "863197f2b924732b6c47e107d7991ec4fe467103fbad28c62b3ca9500c1dc034",
+      "line": null
+    },
+    "2|1|house|standard": {
+      "observation": "7afe9f8aa1bf9ce889b2d186798ee4d77b0ce27415cf17738c1bd85151fe1142",
+      "line": 0
+    },
+    "1|2|other|well_maintained": {
+      "observation": "fb3f4604f5695307ac7a0d091fa8a73eef1c261333e8018b5e8f48a0f399a9b3",
+      "line": null
+    },
+    "4|4|house|standard": {
+      "observation": "4184cb2734fa6276d263c173cdb386190ea89b22918e26a9025e3c6d511780c9",
+      "line": null
+    },
+    "4|2|other|well_maintained": {
+      "observation": "a01753425e5a56e9123bc3ec2a5ec274a10f38f5d50c164543a0dfeaecf3cf2f",
+      "line": null
+    },
+    "1|5|apartment|well_maintained": {
+      "observation": "35068967757f4d38776aef7b08057833044a921c2ea2ec119983d41e08bf9204",
+      "line": null
+    },
+    "4|5|other|standard": {
+      "observation": "3039c2b594bee5df0b1f456d4fe28ebfb40252750bec0357e4496bdb58d71749",
+      "line": null
+    },
+    "5|5|townhouse|well_maintained": {
+      "observation": "9c509c039fef9e72821c61949a54268805d10d1c6121179fff6054714b656c1a",
+      "line": null
+    },
+    "1|3|townhouse|well_maintained": {
+      "observation": "5586317773547d66a6971e2427a664e9b2c227b67749f8d790ac3a990f8259ba",
+      "line": null
+    },
+    "1|2|house|well_maintained": {
+      "observation": "984059bb26029a4c20f664f6ae02f69307460be98098eb809121803dc6fd9927",
+      "line": null
+    },
+    "4|2|house|standard": {
+      "observation": "f46deb8da25ea36c5a027f33f02d7a2c7d7e428dee1f9c3d103716f0e0ca98f9",
+      "line": 0
+    },
+    "2|1|apartment|well_maintained": {
+      "observation": "81a3434eed82737f00ca6d252a0f05058dbf4f5ee77f0be184ef3c56c65c12b3",
+      "line": 0
+    },
+    "2|4|townhouse|standard": {
+      "observation": "5ff6367543e5479bf4e3cc65fd596915d77b0f0e152aa3b524cc4f630c4a475c",
+      "line": null
+    },
+    "5|3|townhouse|standard": {
+      "observation": "2438f9e007bfbb275f385f6064f1ce4d76c4e1d545152a402af5d042ee188f17",
+      "line": 0
+    },
+    "1|3|other|well_maintained": {
+      "observation": "23ed9c44972b52e9758e64a231453341ea1a7ec1259ea3250b2cb77d6fb8c563",
+      "line": null
+    },
+    "1|1|other|standard": {
+      "observation": "5fa57938fe0972b89ecf9983feb86261094148f8d8c418afa79eb2c8d61c9c89",
+      "line": null
+    },
+    "4|2|townhouse|standard": {
+      "observation": "34ac9e022ef608546a53d3a5260193b5b097d9da824dd07a5283e96a25caea39",
+      "line": 0
+    },
+    "4|4|other|standard": {
+      "observation": "a3c1784195c78008f5283d1576375f25db4b13f0ed887532b9a879b8fcb3a89f",
+      "line": null
+    },
+    "6|1|house|standard": {
+      "observation": "e4f2157a5da41fb7036f90f6357d66675d335fc04c7bb05f9e5a1b42d2708ec9",
+      "line": 0
+    },
+    "1|5|other|standard": {
+      "observation": "c132a333d3560c88d2e88e44a65d2b5cfac5a9e7c6cb3fa5a5609821d4531071",
+      "line": null
+    },
+    "1|3|apartment|well_maintained": {
+      "observation": "93bd4ea79959a6545a7bf43f870dc181100dff37367c6718c2407fe2f8840ce4",
+      "line": null
+    },
+    "3|3|house|well_maintained": {
+      "observation": "dd09d00ea052a23f16641c5a81fc92c3b3722d8d95a1fff1df6aa8feec4246d6",
+      "line": 0
+    },
+    "3|4|house|well_maintained": {
+      "observation": "12fd89ba012422a7f273a561efadeb17a5e9979ac7f58034fe0bbce485197e17",
+      "line": null
+    },
+    "5|5|house|standard": {
+      "observation": "19f650b7bd010f73a4643d546a3d5ee6d9d8aa49a20de9d9e819c1ab2fd2b547",
+      "line": null
+    },
+    "5|4|other|standard": {
+      "observation": "e5b1634b50b4616d8d1f97917c6309d63a08fb37ff3cd00f31adc7184fda87bc",
+      "line": null
+    },
+    "5|5|house|well_maintained": {
+      "observation": "9fa1ab4355b8c3640d3c99ab3bbc971cffbe5c3011aa13b0a81d10f4639344c5",
+      "line": null
+    },
+    "3|3|townhouse|well_maintained": {
+      "observation": "0f6507a4cf5200f785da0e5bab4ee6dda7d60a9c443b52a48ea5ebbe6433faff",
+      "line": 0
+    },
+    "2|5|house|well_maintained": {
+      "observation": "8846ccd1d21f0133a16f15a44d8f6807a401f4122088755de2862352c9fffd3e",
+      "line": null
+    },
+    "6|1|townhouse|standard": {
+      "observation": "910c61f6421ff35fd7bc0bd3aca3d2ee589388b2785c308e8c169e4c24fd0d0e",
+      "line": 0
+    },
+    "6|1|other|standard": {
+      "observation": "e08b00a7034cacb583e170eff3b693eca54071575a71811c76c14438e542a36d",
+      "line": null
+    },
+    "3|5|townhouse|standard": {
+      "observation": "1ebbc44bfa0c6995011d2bf57652948b70805e4c17f16fb6b12bd58f77795599",
+      "line": null
+    },
+    "1|4|apartment|well_maintained": {
+      "observation": "b837a3f87667e5c97ea0f3bf5c04b8f76e8edc33b8e0ed4c978ec441a4bdd8c5",
+      "line": null
+    },
+    "6|1|townhouse|well_maintained": {
+      "observation": "383602b7e0031ca789c10cb8249d493fdc1a50219658cb2ea9f388d611130b57",
+      "line": 0
+    },
+    "5|1|house|well_maintained": {
+      "observation": "41a7e3cfece07eabcc3673d6e072c4f5e956d665bb7945247e0b2e49fab41c5c",
+      "line": 0
+    },
+    "1|1|house|standard": {
+      "observation": "1dd17143aeb56dc41e5f9b2018fe742269b162c81ea1a383d67be65f3114e7c0",
+      "line": 0
+    },
+    "3|2|house|well_maintained": {
+      "observation": "5d75a7b9a45cd3a29022fac7662afac2a2079677ff184901ce1cf0980029ad2d",
+      "line": 0
+    },
+    "4|4|townhouse|well_maintained": {
+      "observation": "c611e3f5242f20a1b642313f12e68536af110e1de54180f1b982700365be6815",
+      "line": null
+    },
+    "6|1|other|well_maintained": {
+      "observation": "42903bfc13ea9b1a326078f17c3ae22be4e4974f105e3c86af38971e6d04a000",
+      "line": null
+    },
+    "4|1|apartment|standard": {
+      "observation": "0afbddcd2c0ad34f9851b61def591a4089e64bca5db30a6e5efdb76a7e1b6449",
+      "line": 0
+    },
+    "5|4|apartment|well_maintained": {
+      "observation": "6f9262abfe7f9f75af181ee4e3935f70e0b778928c4dcf2255bde8037a3a478f",
+      "line": null
+    },
+    "4|4|house|well_maintained": {
+      "observation": "f515a44348d0b1ea97c7c1d96dbc71d154b2756b481b46c7dbd0683c5bc8b38e",
+      "line": null
+    },
+    "5|2|house|well_maintained": {
+      "observation": "4c256968b6e51b6bd7c2471acccde08cc02ca61a0b3ebe28ff7847aea1c2dd1c",
+      "line": 0
+    },
+    "2|4|apartment|well_maintained": {
+      "observation": "cd5b91dff48205b126e8f3051148878dec86a62fd182e91d303a0fa741869df2",
+      "line": null
+    },
+    "4|4|other|well_maintained": {
+      "observation": "73ddae0568f75f63ccb2820270ac593e5d31a5e7fd79d3d2d0dedc7611e7b4b5",
+      "line": null
+    },
+    "2|2|house|well_maintained": {
+      "observation": "e6afe58909e28b452f410c3653ae4bf3b9f42dad17f22eba6833ec26c03fe443",
+      "line": 0
+    },
+    "3|3|apartment|well_maintained": {
+      "observation": "fd2f114ca06e425e0e69e2dd44a8452344cff1f7b99bd8b9f33f18ca694ba77e",
+      "line": 0
+    },
+    "3|3|other|well_maintained": {
+      "observation": "712386fb75fac88085aad85cabe37ca56ece588e7a5fb82550df7cb6205e7427",
+      "line": null
+    },
+    "1|2|house|standard": {
+      "observation": "6d522e67428292546f49190488e6eadf9261efbfb3e4ac021fd2cb0513e7f458",
+      "line": null
+    },
+    "4|3|other|standard": {
+      "observation": "da543b6a0f89d2cefa9ee65b3d60eb24758347837e31e2601ee0198ef6d2132f",
+      "line": null
+    },
+    "3|4|other|well_maintained": {
+      "observation": "a9c3c443f1fb2f158760c4ee38e274dd84c1fbcf7cade5e7ab1be79ac0698482",
+      "line": null
+    },
+    "1|4|townhouse|standard": {
+      "observation": "59a1526a209f3a9f1e297662510b22bb3e08a354ea95b2978868f155fd2dc591",
+      "line": null
+    },
+    "2|4|house|standard": {
+      "observation": "ebbb49af410a541e81d98cd624b246c06158ebf29863ee67a9983575eabfc33b",
+      "line": null
+    },
+    "3|4|other|standard": {
+      "observation": "98c842fe76f2ca504b1fe255fb8c7cc7347bacfc24d92a38d27787bedccc32f3",
+      "line": null
+    },
+    "4|5|apartment|standard": {
+      "observation": "78279579ddf2b08a350b01ec9b2c01ad993ad6b22a21096904b4c1f86cf5ddf0",
+      "line": null
+    },
+    "2|5|apartment|standard": {
+      "observation": "3371d96b69355f0309e56f0c07abdd2894136de7a8951000761895bab7b2d705",
+      "line": null
+    },
+    "2|5|other|standard": {
+      "observation": "e872e2734c24ff8d9f2228b2562063357b4aaeb7264330f1c80f84a183a39f8a",
+      "line": null
+    },
+    "2|3|apartment|standard": {
+      "observation": "e53d87ecc5305734ffe68101e7b3ea4ce8eed8de8e0ba5306c8693c3ba85b663",
+      "line": null
+    },
+    "3|5|house|standard": {
+      "observation": "3c6ab4d468ccdb4f279ebbb5fbe554d75a517aa80fe3a4144ca5726a0023e995",
+      "line": null
+    },
+    "3|1|apartment|well_maintained": {
+      "observation": "a2a52800d6030b4b69e7ff968e59ade30d41c7a7b063a89849d2c7e40b9d8c17",
+      "line": 0
+    },
+    "5|3|apartment|well_maintained": {
+      "observation": "331cb722790ae7c0458272cf2582e0bdd4a35f7bf82a142b54ba00d1a14c7670",
+      "line": 0
+    },
+    "6|1|house|well_maintained": {
+      "observation": "1b01558075b9256a214347e13b8ba7da03d17e924a5ab16639bc8304316e00bc",
+      "line": 0
+    },
+    "4|3|townhouse|well_maintained": {
+      "observation": "5b999876e12918f080371944054bf1be955dbd1e4cf24690231d5e4e6b5b9e7a",
+      "line": 0
+    },
+    "2|2|house|standard": {
+      "observation": "047b78de47454c656d7a9369230b18133942fbd1a09f1b80d63fe8b8d9e6700b",
+      "line": 0
+    },
+    "4|2|townhouse|well_maintained": {
+      "observation": "9cb21ed5aa9c3d862573a628a3164cf9050d0576fb41c2b0cc8e145a8f4f3c50",
+      "line": 0
+    },
+    "2|5|apartment|well_maintained": {
+      "observation": "7ff5a3f71d6a17e5c1ba816138cd66f2997755c4628bed4de56973b8bb6dd4a5",
+      "line": null
+    },
+    "1|1|other|well_maintained": {
+      "observation": "6f609d475e17d8d13c8fdad003ee582d895ec60286ccecd8c4112966f3432a24",
+      "line": null
+    },
+    "1|2|apartment|well_maintained": {
+      "observation": "9d71a29b4d4a465ea948ff48a88c1bff9c536cd8e92d778a9eb1639301cf0780",
+      "line": null
+    },
+    "5|2|townhouse|well_maintained": {
+      "observation": "4ec384547b156bc09b4988a99b0d39fb93d8dd7155e64472f962d0e342164b31",
+      "line": 0
+    },
+    "1|3|house|standard": {
+      "observation": "8406c1d23a78c2d4af16e4b3b1503db9c1a6223422879334f0e360f42d750046",
+      "line": null
+    },
+    "3|5|other|standard": {
+      "observation": "59d68ae59186f146447016f185f2b2228e6f82011d406150c201becf11b3bba8",
+      "line": null
+    },
+    "1|1|apartment|well_maintained": {
+      "observation": "e1a895d24288252985da5543a4d14f638b5feb63ca1bd7872bbb8ea31fddd6f5",
+      "line": 0
+    },
+    "2|2|apartment|standard": {
+      "observation": "313c912d716f11a2546f2fee582378c543cce07895a2c10775b5c6d95c9371b5",
+      "line": 0
+    },
+    "1|2|townhouse|standard": {
+      "observation": "cc1d5957f62857d6eb77dc3e86f1ca55431b8715604d4caf32456e6aadf7e3f2",
+      "line": null
+    },
+    "4|3|other|well_maintained": {
+      "observation": "66ac6a9fe01fb04f2c6abd9906090c937b98b606b3474bfebd5e09d9ee8a1e5c",
+      "line": null
+    },
+    "5|5|other|standard": {
+      "observation": "11c8a29e080ed715e49880700cdec0fbe3dfa531d5f2aece3cc5aa2f42e5d6d3",
+      "line": null
+    },
+    "5|5|townhouse|standard": {
+      "observation": "31881917a45bc07e053e6d3f3c2d5e75f70291273029c7f97b6f05308afe4730",
+      "line": null
+    },
+    "5|4|house|standard": {
+      "observation": "a76b8a2eab8864ca3e86c0c70d32089910ac2696432ce7a26a6e9c63271caf2b",
+      "line": null
+    },
+    "4|5|townhouse|well_maintained": {
+      "observation": "8c3b1e0ecd6759e14fcb25ba5237b52747ff5304158af6aaf676a8550752ad87",
+      "line": null
+    },
+    "3|1|apartment|standard": {
+      "observation": "ca9be0175630aa1ea94b448f3a7d58aa8a8ffcb98b761b7f4643dc77a6579566",
+      "line": 0
+    },
+    "1|2|apartment|standard": {
+      "observation": "a2faaef88d55031a081fe45772bdcbad9bb37067c63dd380845798d4a05d8f6f",
+      "line": null
+    },
+    "2|1|townhouse|standard": {
+      "observation": "fe88fa0bb7bf2aba45ea06106d4c509e883644357fbc0f51db3db8b9a856432c",
+      "line": 0
+    },
+    "1|5|townhouse|well_maintained": {
+      "observation": "b973afd8ced872036cd887a28e3ebc39c1dd6e9ba34ef81978354422ba867d20",
+      "line": null
+    },
+    "4|4|townhouse|standard": {
+      "observation": "0c78bb1d8d1f8a212a6d9371bfca598963d915a519448bb1cad6efdbcd55e5d4",
+      "line": null
+    },
+    "3|2|townhouse|well_maintained": {
+      "observation": "2a58d331d4794a87c7298bbed9a81df90068c1b079715400de7770992d82016f",
+      "line": 0
+    },
+    "2|2|apartment|well_maintained": {
+      "observation": "57871c9634aa3075e909b4e0d20cf6e283221fd309a3ad31517429a7a63884ea",
+      "line": 0
+    },
+    "6|2|house|well_maintained": {
+      "observation": "fbab9f7a9df04932aca6fd3f4130687dd845bb8a5019a231e94251933d74905b",
+      "line": null
+    },
+    "5|3|other|standard": {
+      "observation": "399b284ea20058e6c085492725a971548673d38b289f8436793c82785a06fd9f",
+      "line": null
+    },
+    "6|2|townhouse|well_maintained": {
+      "observation": "46f46fb7073f8ab719090f75ed75f5d412c52d76b962ae42ab1916b3a2ba1bcb",
+      "line": null
+    },
+    "6|2|townhouse|standard": {
+      "observation": "ad7b567ef5e57bd53bbb5f0280a02faf2a0e021ea9f6ea640a91a97c13b40cf5",
+      "line": null
+    },
+    "6|2|other|well_maintained": {
+      "observation": "40ac84393c8d85fbf956de466762e335729a8ddffadbe3e17217656a26dcad75",
+      "line": null
+    },
+    "6|2|other|standard": {
+      "observation": "6b350d6db2a7aa821dad56946f918c2e4c06024beb0aeac03fe440ee751fa606",
+      "line": null
+    },
+    "6|3|apartment|well_maintained": {
+      "observation": "3b28c583c86f639b43bd55bc910a4d1aed2e10133b27adfaec67ca03ff54a717",
+      "line": null
+    },
+    "6|3|apartment|standard": {
+      "observation": "bc7cf13b55a131959ba0fae3f1bf3a55d27035b8a9a9b9a854fedd64dc0da6ce",
+      "line": null
+    },
+    "6|3|house|well_maintained": {
+      "observation": "d96727c893cb22696737f9c0e91bb3f9a3963cd2774bb133c806b182ac36ccfe",
+      "line": null
+    },
+    "6|3|house|standard": {
+      "observation": "45e727b795fddadda03cad1af2731b74fb767e2eefe62900dd62f3619634493b",
+      "line": null
+    },
+    "6|3|townhouse|well_maintained": {
+      "observation": "2d4209b8d30ed30cc1d72c2754250794d14b4f888a59617b4abb7df7f7593065",
+      "line": null
+    },
+    "6|3|townhouse|standard": {
+      "observation": "4bee20b4172cdf4ccb4a542e255cadaf344b5b9be0ec53e443a06f3a0bc810ea",
+      "line": null
+    },
+    "6|3|other|well_maintained": {
+      "observation": "46b2bdefd86aa15ff8eb95a147db4c22e1434fab4cd95ed2aeee757b787868c8",
+      "line": null
+    },
+    "6|3|other|standard": {
+      "observation": "2ee35b658646040057d9fb529bb9fdeebc96bcbc799a36f7218f74525d515413",
+      "line": null
+    },
+    "6|4|apartment|well_maintained": {
+      "observation": "7848e8bd059c451474392cef8d724938175851e89c6061d4b497ec27c1e538ba",
+      "line": null
+    },
+    "6|4|apartment|standard": {
+      "observation": "4033f4f769db4a77ac01f567239e87b0516964f30e0ef208ed3ffde3736f095b",
+      "line": null
+    },
+    "6|4|house|well_maintained": {
+      "observation": "c1fb4b6dadc93bb6449abd1e98376ac935c68092d089ac77593870a15393658d",
+      "line": null
+    },
+    "6|4|house|standard": {
+      "observation": "6af323d858aad6cfc928ed6a04a3e842a3d8791da0eda7722f91a26f7d268981",
+      "line": null
+    },
+    "6|4|townhouse|well_maintained": {
+      "observation": "7439621b5ef70c61295d44441275afc1e5ddedb0c7193249208526406b919571",
+      "line": null
+    },
+    "6|4|townhouse|standard": {
+      "observation": "a6812799c2c7ed4526da18b28a32cf1f0c1f9d93afb31ed0d004ce39aa48e604",
+      "line": null
+    },
+    "6|4|other|well_maintained": {
+      "observation": "cc6868f794bede934874ba37ea4147d92720e7a689f52a3fa31ed7b0ebda4c2e",
+      "line": null
+    },
+    "6|4|other|standard": {
+      "observation": "952fdafea9b4edee017ab1c4155d9543d67fa796c21d500bef20451036abc3fa",
+      "line": null
+    },
+    "6|5|apartment|well_maintained": {
+      "observation": "5caff40042ec9114b5dc764e2e2b3ddf7fbe2b878116197fca4b164ae4798863",
+      "line": null
+    },
+    "6|5|apartment|standard": {
+      "observation": "9ce7b112767a77a1b753ae1b034029990e7b8edd79bdf93d6560f44923ac7964",
+      "line": null
+    },
+    "6|5|house|well_maintained": {
+      "observation": "ec5e78a5d8221beb50440b8b393f3f5d3bf67f331cc7218fca52700d626910fe",
+      "line": null
+    },
+    "6|5|house|standard": {
+      "observation": "598c5f9963363f89318df81637e88dc0d0263374d12c52f5be24328f95619a17",
+      "line": null
+    },
+    "6|5|townhouse|well_maintained": {
+      "observation": "e82d253c07906c4d4b7a7e4672f0c58405d4b26e5e77d9e0ba873f13e7bebdc6",
+      "line": null
+    },
+    "6|5|townhouse|standard": {
+      "observation": "67bbb85c091e87b5f2a3448a858cee6ca7d1dfaaffee469c4e8ce57907cae6ad",
+      "line": null
+    },
+    "6|5|other|well_maintained": {
+      "observation": "14407c6a96db67ebe550648c4bec821e2a881457ab0e5ed40b92866b2c83a41a",
+      "line": null
+    },
+    "6|5|other|standard": {
+      "observation": "48236befbeddf44d133dbc1196b40ad928078c5d514449bd41905086491cea95",
+      "line": null
+    },
+    "7|1|apartment|well_maintained": {
+      "observation": "42521ecf6ebbb7039dfb5c495dbee60c5d9728b78d8c9d4f318025a5d01c9ef1",
+      "line": null
+    },
+    "7|1|apartment|standard": {
+      "observation": "349e6a4d3030f1a3f3c11a902dd4e94c7f920f076dd9948958f5d8ddbc736b15",
+      "line": null
+    },
+    "7|1|house|well_maintained": {
+      "observation": "0e5035f0aa13f99bf370ddeecf420fae488f384b70f7e436ae79d235b0c14014",
+      "line": null
+    },
+    "7|1|house|standard": {
+      "observation": "4e8606ed27118d2d47127474cd1f3b3182ca76da91e1003b9ef906dffb073a82",
+      "line": null
+    },
+    "7|1|townhouse|well_maintained": {
+      "observation": "a388703c66dc23fe8eab4010f3707618f587b10ed3d5e6a1a086022aef30ba44",
+      "line": null
+    },
+    "7|1|townhouse|standard": {
+      "observation": "72725e64c88eef824f7df374453b2f1c29a9f2cada0d307a2c2cec101401612b",
+      "line": null
+    },
+    "7|1|other|well_maintained": {
+      "observation": "37f393fbcd08ec6b36f28ab628d0aa1247fdfb530d1c528c6d93f66f0be368c0",
+      "line": null
+    },
+    "7|1|other|standard": {
+      "observation": "069a7cfb29053690d78f521a2b415209a2e6979df1d6ebd967d84a7bf0b5aa08",
+      "line": null
+    },
+    "7|2|apartment|well_maintained": {
+      "observation": "07e95ca9d0278435d1cc73ed03f09daa9474be00e53bf1a5c8f2218b8f2567a0",
+      "line": null
+    },
+    "7|2|apartment|standard": {
+      "observation": "ab52bbf972527d6ebae97b0b2be4c2c061c35a92f98698a10ac17bddf210ec93",
+      "line": null
+    },
+    "7|2|house|well_maintained": {
+      "observation": "af8bf1e6bffc18d3b493278ff937b75466d7941f23910f41c9e0cdad95fcc036",
+      "line": null
+    },
+    "7|2|house|standard": {
+      "observation": "a121e4d62188c3b178f322082a5409b3af6035c036c4a6b83c0aee44de1d3a7f",
+      "line": null
+    },
+    "7|2|townhouse|well_maintained": {
+      "observation": "caf9bfeba1b903d26ec3cb32a2963e990f16b3ff9dfa6c85a9bcd712f543801e",
+      "line": null
+    },
+    "7|2|townhouse|standard": {
+      "observation": "ba8e871c38e17cc456b748650b33e554d70b19713df06f02743f2c1793c2a953",
+      "line": null
+    },
+    "7|2|other|well_maintained": {
+      "observation": "f4e1ad3a84609d390a71ab78267a259cf762bc3e731e3b042fa35d103d5017b8",
+      "line": null
+    },
+    "7|2|other|standard": {
+      "observation": "a80d966d701c6c6e3420e6ecf708f154bd692db98ef9f098d55272766b50e391",
+      "line": null
+    },
+    "7|3|apartment|well_maintained": {
+      "observation": "5b89328781ab0bbedb009fddc305688d609b168950c44a8dad77b6d191c95ae5",
+      "line": null
+    },
+    "7|3|apartment|standard": {
+      "observation": "55d60bce31a70431aeb2fc6ae5ce3744f5b5301c324463201a31e1a89f09dbe0",
+      "line": null
+    },
+    "7|3|house|well_maintained": {
+      "observation": "e417f454495713b7546fb25d81d82f3352435baa25b868cb591460fb6f2d4f3e",
+      "line": null
+    },
+    "7|3|house|standard": {
+      "observation": "472e51fb818272e130276ba50858f584dcc83f9abee17cf3b21adede525af240",
+      "line": null
+    },
+    "7|3|townhouse|well_maintained": {
+      "observation": "71acca6c4474bf6d66a8883c8650a0918ad03a6409086c22d62b7907f498c0f9",
+      "line": null
+    },
+    "7|3|townhouse|standard": {
+      "observation": "c3e24fd93d48b32714bf120070bccb92a04417751a8fa22ad91c24b10f205357",
+      "line": null
+    },
+    "7|3|other|well_maintained": {
+      "observation": "50ae91054db20849cd3555bea49a317aa1bbaa5924bb2be2de251b133ee6e4c9",
+      "line": null
+    },
+    "7|3|other|standard": {
+      "observation": "6f970a71ae0b2b11bcdee15dd57ec060c7086e8756a315bde57ddf1784e4a11f",
+      "line": null
+    },
+    "7|4|apartment|well_maintained": {
+      "observation": "8d8bf64371922d0eb27f66dec651682312186a6ff0241d9fd63599bf537721e3",
+      "line": null
+    },
+    "7|4|apartment|standard": {
+      "observation": "b6aa9ecd2db1b5291ab651a77ff841ad9a7b55a09bf251868d56aff0f6c25342",
+      "line": null
+    },
+    "7|4|house|well_maintained": {
+      "observation": "130eb90135672458bbaf7605648c3c011ff421adab9e7c3cbe49cf4f3427b654",
+      "line": null
+    },
+    "7|4|house|standard": {
+      "observation": "6abea90edab0a9c5255cfbbab367b6f3f5fd7c64777e5695beec4f3a1d912201",
+      "line": null
+    },
+    "7|4|townhouse|well_maintained": {
+      "observation": "c8f7254d0e1ce4f30a27c4f6418d4354b2d514b863f387323385db5dcbea57d5",
+      "line": null
+    },
+    "7|4|townhouse|standard": {
+      "observation": "72bc59b6c89bbc18fb34b7211066f1bfba56dc8dce4a7dcff4daa55e29273d67",
+      "line": null
+    },
+    "7|4|other|well_maintained": {
+      "observation": "8b6d5009c5fc3c715d5ba74fb7cfccad95411cd04f1e8f7ff64a017a90b256d2",
+      "line": null
+    },
+    "7|4|other|standard": {
+      "observation": "55318231ccf069a939e826cef28789b37388d7b275bd001ae8adab99524b7646",
+      "line": null
+    },
+    "7|5|apartment|well_maintained": {
+      "observation": "245e6095d6c8fc9bd6466985615750894ec06d8db0930f836f1cfd1b13ec2a52",
+      "line": null
+    },
+    "7|5|apartment|standard": {
+      "observation": "e9d85675cb62e608598ca39a346206e584df18e1240fc1c6e5e0081f24906bce",
+      "line": null
+    },
+    "7|5|house|well_maintained": {
+      "observation": "5eca3e149479945bc92c634c1eeda7d3364d774cc293e0305c8ea965d7bf04aa",
+      "line": null
+    },
+    "7|5|house|standard": {
+      "observation": "9fee5b1f3b2d32f99e69279d2db232ff4c22ab29d2890d7c4df4901fffd6efc4",
+      "line": null
+    },
+    "7|5|townhouse|well_maintained": {
+      "observation": "02a2a035b86476177ff4633f6f9ca65ebd8fde6269eff26cd673ecd41c51291e",
+      "line": null
+    },
+    "7|5|townhouse|standard": {
+      "observation": "aeb073e3cf4dbc6a42fd5ba2b2f3c9795cd877398f7dee1164af25cbbd5be935",
+      "line": null
+    },
+    "7|5|other|well_maintained": {
+      "observation": "fc4777f3dc5af767374042a6dd2523fa4df741f9616730389714f9d1622ffc76",
+      "line": null
+    },
+    "0|1|studio|well_maintained": {
+      "observation": "1cb8033047d5b7c35a39e1cb0849f85901376de481cf8a8a77d4ffff97e9bc34",
+      "line": 0
+    },
+    "0|2|studio|well_maintained": {
+      "observation": "0cb79b360a1cee6ad95bc03366728bbc4a3e3b29ee7f53656a7feaa1532f1de8",
+      "line": null
+    },
+    "0|2|studio|standard": {
+      "observation": "062ba9223687eb160af37805483b430e2c791a1ac2c49c70bd6159e3ecb432aa",
+      "line": null
+    },
+    "0|3|studio|well_maintained": {
+      "observation": "ca5f3761ed3f485bd8353435b1eac814d14e9a61c86bcbd7e78d7a34141a8e0a",
+      "line": null
+    },
+    "0|3|studio|standard": {
+      "observation": "3b08c21c6326f56afdc0b2a6d20e6f4bbf198ed4e51ea1f807f31ca4d2852669",
+      "line": null
+    },
+    "0|4|studio|well_maintained": {
+      "observation": "19a668835abdcf449e3c07e399321919ec9a8b64233e15c208437765410679b2",
+      "line": null
+    },
+    "0|4|studio|standard": {
+      "observation": "62d4d5569ad1012c7887ad71d33ec0b9e051a1b9858abecd4d83ac0514709666",
+      "line": null
+    },
+    "0|5|studio|well_maintained": {
+      "observation": "dc0e7f3f33bc5bb3736c560411a1682d0815f546c618402f0f9818c8df9d2c5e",
+      "line": null
+    },
+    "0|5|studio|standard": {
+      "observation": "e2669bf97b88f1a6c3fb09d2a6810f0bc2ed3fee4a91a5349ce343530b1c76f8",
+      "line": null
+    }
+  },
+  "quantityEvidence": {
+    "dishwasher|2": {
+      "observation": "25a5db93d61297089f4134e93e879280e00053bca74cd559b5f27308a0417d07",
+      "line": 6
+    },
+    "full_wall_washing|2": {
+      "observation": "25a5db93d61297089f4134e93e879280e00053bca74cd559b5f27308a0417d07",
+      "line": 4
+    },
+    "external_windows|2": {
+      "observation": "25a5db93d61297089f4134e93e879280e00053bca74cd559b5f27308a0417d07",
+      "line": 2
+    },
+    "blinds|2": {
+      "observation": "25a5db93d61297089f4134e93e879280e00053bca74cd559b5f27308a0417d07",
+      "line": 3
+    },
+    "carpet_steam|2": {
+      "observation": "25a5db93d61297089f4134e93e879280e00053bca74cd559b5f27308a0417d07",
+      "line": 1
+    },
+    "balcony_veranda|2": {
+      "observation": "25a5db93d61297089f4134e93e879280e00053bca74cd559b5f27308a0417d07",
+      "line": 5
+    },
+    "fridge|2": {
+      "observation": "25a5db93d61297089f4134e93e879280e00053bca74cd559b5f27308a0417d07",
+      "line": 7
+    },
+    "dishwasher|1": {
+      "observation": "cffc2748bd9acfae7ffeb9448d897237149e3dfaa68e581211eb7c7f1d11e543",
+      "line": 1
+    },
+    "full_wall_washing|1": {
+      "observation": "1ad7ae3c40febbed506ee37497d89ca6205baa5745130e0bef6858e9779fdf16",
+      "line": 1
+    },
+    "external_windows|30": {
+      "observation": "80703be6cf3d29aa971bf97d3467e195af027b0efd7a1e32cd089ddc5f64d29a",
+      "line": 1
+    },
+    "full_wall_washing|30": {
+      "observation": "c49bf2455700a032a7a747243b87dd46e06f39f4bb0c51f2dfee683767338866",
+      "line": 1
+    },
+    "blinds|30": {
+      "observation": "4a4f4bd3c50d1b78a61a9f7d500c6ed98dc88ccbe9527d0253ad1ab26b2a674f",
+      "line": 1
+    },
+    "blinds|1": {
+      "observation": "1a75b1723011b5ff18b9ab00f07f673f25fc999492ba06da19876ad8566e0460",
+      "line": 1
+    },
+    "balcony_veranda|30": {
+      "observation": "6ec6b9d3c6b18cf78dea63a0f9103e68ba86bf04b26f169976d4ad97e3a5bed4",
+      "line": 1
+    },
+    "dishwasher|30": {
+      "observation": "f5ef58141ad007be737a0549b1c10e88525ea06475f7aaac3bf079514d3a30b4",
+      "line": 6
+    },
+    "carpet_steam|30": {
+      "observation": "f5ef58141ad007be737a0549b1c10e88525ea06475f7aaac3bf079514d3a30b4",
+      "line": 1
+    },
+    "fridge|30": {
+      "observation": "f5ef58141ad007be737a0549b1c10e88525ea06475f7aaac3bf079514d3a30b4",
+      "line": 7
+    },
+    "external_windows|1": {
+      "observation": "51edb09e4500743acc2b2c054e8578ed75a2d67d7c74d3c61ec494cbcb06271e",
+      "line": 2
+    },
+    "carpet_steam|1": {
+      "observation": "51edb09e4500743acc2b2c054e8578ed75a2d67d7c74d3c61ec494cbcb06271e",
+      "line": 1
+    },
+    "balcony_veranda|1": {
+      "observation": "51edb09e4500743acc2b2c054e8578ed75a2d67d7c74d3c61ec494cbcb06271e",
+      "line": 5
+    },
+    "fridge|1": {
+      "observation": "51edb09e4500743acc2b2c054e8578ed75a2d67d7c74d3c61ec494cbcb06271e",
+      "line": 7
+    },
+    "dishwasher|3": {
+      "observation": "19c3f0e4d609490840c1bb521f7abfae2c3f31c76f342417e3f3b0b7aed58c56",
+      "line": 6
+    },
+    "full_wall_washing|3": {
+      "observation": "19c3f0e4d609490840c1bb521f7abfae2c3f31c76f342417e3f3b0b7aed58c56",
+      "line": 4
+    },
+    "external_windows|3": {
+      "observation": "19c3f0e4d609490840c1bb521f7abfae2c3f31c76f342417e3f3b0b7aed58c56",
+      "line": 2
+    },
+    "blinds|3": {
+      "observation": "19c3f0e4d609490840c1bb521f7abfae2c3f31c76f342417e3f3b0b7aed58c56",
+      "line": 3
+    },
+    "carpet_steam|3": {
+      "observation": "19c3f0e4d609490840c1bb521f7abfae2c3f31c76f342417e3f3b0b7aed58c56",
+      "line": 1
+    },
+    "balcony_veranda|3": {
+      "observation": "19c3f0e4d609490840c1bb521f7abfae2c3f31c76f342417e3f3b0b7aed58c56",
+      "line": 5
+    },
+    "fridge|3": {
+      "observation": "19c3f0e4d609490840c1bb521f7abfae2c3f31c76f342417e3f3b0b7aed58c56",
+      "line": 7
+    },
+    "dishwasher|4": {
+      "observation": "46f46fb7073f8ab719090f75ed75f5d412c52d76b962ae42ab1916b3a2ba1bcb",
+      "line": 5
+    },
+    "full_wall_washing|4": {
+      "observation": "46f46fb7073f8ab719090f75ed75f5d412c52d76b962ae42ab1916b3a2ba1bcb",
+      "line": 3
+    },
+    "external_windows|4": {
+      "observation": "46f46fb7073f8ab719090f75ed75f5d412c52d76b962ae42ab1916b3a2ba1bcb",
+      "line": 1
+    },
+    "blinds|4": {
+      "observation": "46f46fb7073f8ab719090f75ed75f5d412c52d76b962ae42ab1916b3a2ba1bcb",
+      "line": 2
+    },
+    "carpet_steam|4": {
+      "observation": "46f46fb7073f8ab719090f75ed75f5d412c52d76b962ae42ab1916b3a2ba1bcb",
+      "line": 0
+    },
+    "balcony_veranda|4": {
+      "observation": "46f46fb7073f8ab719090f75ed75f5d412c52d76b962ae42ab1916b3a2ba1bcb",
+      "line": 4
+    },
+    "fridge|4": {
+      "observation": "46f46fb7073f8ab719090f75ed75f5d412c52d76b962ae42ab1916b3a2ba1bcb",
+      "line": 6
+    },
+    "dishwasher|5": {
+      "observation": "ad7b567ef5e57bd53bbb5f0280a02faf2a0e021ea9f6ea640a91a97c13b40cf5",
+      "line": 5
+    },
+    "full_wall_washing|5": {
+      "observation": "ad7b567ef5e57bd53bbb5f0280a02faf2a0e021ea9f6ea640a91a97c13b40cf5",
+      "line": 3
+    },
+    "external_windows|5": {
+      "observation": "ad7b567ef5e57bd53bbb5f0280a02faf2a0e021ea9f6ea640a91a97c13b40cf5",
+      "line": 1
+    },
+    "blinds|5": {
+      "observation": "ad7b567ef5e57bd53bbb5f0280a02faf2a0e021ea9f6ea640a91a97c13b40cf5",
+      "line": 2
+    },
+    "carpet_steam|5": {
+      "observation": "ad7b567ef5e57bd53bbb5f0280a02faf2a0e021ea9f6ea640a91a97c13b40cf5",
+      "line": 0
+    },
+    "balcony_veranda|5": {
+      "observation": "ad7b567ef5e57bd53bbb5f0280a02faf2a0e021ea9f6ea640a91a97c13b40cf5",
+      "line": 4
+    },
+    "fridge|5": {
+      "observation": "ad7b567ef5e57bd53bbb5f0280a02faf2a0e021ea9f6ea640a91a97c13b40cf5",
+      "line": 6
+    },
+    "dishwasher|6": {
+      "observation": "40ac84393c8d85fbf956de466762e335729a8ddffadbe3e17217656a26dcad75",
+      "line": 5
+    },
+    "full_wall_washing|6": {
+      "observation": "40ac84393c8d85fbf956de466762e335729a8ddffadbe3e17217656a26dcad75",
+      "line": 3
+    },
+    "external_windows|6": {
+      "observation": "40ac84393c8d85fbf956de466762e335729a8ddffadbe3e17217656a26dcad75",
+      "line": 1
+    },
+    "blinds|6": {
+      "observation": "40ac84393c8d85fbf956de466762e335729a8ddffadbe3e17217656a26dcad75",
+      "line": 2
+    },
+    "carpet_steam|6": {
+      "observation": "40ac84393c8d85fbf956de466762e335729a8ddffadbe3e17217656a26dcad75",
+      "line": 0
+    },
+    "balcony_veranda|6": {
+      "observation": "40ac84393c8d85fbf956de466762e335729a8ddffadbe3e17217656a26dcad75",
+      "line": 4
+    },
+    "fridge|6": {
+      "observation": "40ac84393c8d85fbf956de466762e335729a8ddffadbe3e17217656a26dcad75",
+      "line": 6
+    },
+    "dishwasher|7": {
+      "observation": "6b350d6db2a7aa821dad56946f918c2e4c06024beb0aeac03fe440ee751fa606",
+      "line": 5
+    },
+    "full_wall_washing|7": {
+      "observation": "6b350d6db2a7aa821dad56946f918c2e4c06024beb0aeac03fe440ee751fa606",
+      "line": 3
+    },
+    "external_windows|7": {
+      "observation": "6b350d6db2a7aa821dad56946f918c2e4c06024beb0aeac03fe440ee751fa606",
+      "line": 1
+    },
+    "blinds|7": {
+      "observation": "6b350d6db2a7aa821dad56946f918c2e4c06024beb0aeac03fe440ee751fa606",
+      "line": 2
+    },
+    "carpet_steam|7": {
+      "observation": "6b350d6db2a7aa821dad56946f918c2e4c06024beb0aeac03fe440ee751fa606",
+      "line": 0
+    },
+    "balcony_veranda|7": {
+      "observation": "6b350d6db2a7aa821dad56946f918c2e4c06024beb0aeac03fe440ee751fa606",
+      "line": 4
+    },
+    "fridge|7": {
+      "observation": "6b350d6db2a7aa821dad56946f918c2e4c06024beb0aeac03fe440ee751fa606",
+      "line": 6
+    },
+    "dishwasher|8": {
+      "observation": "3b28c583c86f639b43bd55bc910a4d1aed2e10133b27adfaec67ca03ff54a717",
+      "line": 5
+    },
+    "full_wall_washing|8": {
+      "observation": "3b28c583c86f639b43bd55bc910a4d1aed2e10133b27adfaec67ca03ff54a717",
+      "line": 3
+    },
+    "external_windows|8": {
+      "observation": "3b28c583c86f639b43bd55bc910a4d1aed2e10133b27adfaec67ca03ff54a717",
+      "line": 1
+    },
+    "blinds|8": {
+      "observation": "3b28c583c86f639b43bd55bc910a4d1aed2e10133b27adfaec67ca03ff54a717",
+      "line": 2
+    },
+    "carpet_steam|8": {
+      "observation": "3b28c583c86f639b43bd55bc910a4d1aed2e10133b27adfaec67ca03ff54a717",
+      "line": 0
+    },
+    "balcony_veranda|8": {
+      "observation": "3b28c583c86f639b43bd55bc910a4d1aed2e10133b27adfaec67ca03ff54a717",
+      "line": 4
+    },
+    "fridge|8": {
+      "observation": "3b28c583c86f639b43bd55bc910a4d1aed2e10133b27adfaec67ca03ff54a717",
+      "line": 6
+    },
+    "dishwasher|9": {
+      "observation": "bc7cf13b55a131959ba0fae3f1bf3a55d27035b8a9a9b9a854fedd64dc0da6ce",
+      "line": 5
+    },
+    "full_wall_washing|9": {
+      "observation": "bc7cf13b55a131959ba0fae3f1bf3a55d27035b8a9a9b9a854fedd64dc0da6ce",
+      "line": 3
+    },
+    "external_windows|9": {
+      "observation": "bc7cf13b55a131959ba0fae3f1bf3a55d27035b8a9a9b9a854fedd64dc0da6ce",
+      "line": 1
+    },
+    "blinds|9": {
+      "observation": "bc7cf13b55a131959ba0fae3f1bf3a55d27035b8a9a9b9a854fedd64dc0da6ce",
+      "line": 2
+    },
+    "carpet_steam|9": {
+      "observation": "bc7cf13b55a131959ba0fae3f1bf3a55d27035b8a9a9b9a854fedd64dc0da6ce",
+      "line": 0
+    },
+    "balcony_veranda|9": {
+      "observation": "bc7cf13b55a131959ba0fae3f1bf3a55d27035b8a9a9b9a854fedd64dc0da6ce",
+      "line": 4
+    },
+    "fridge|9": {
+      "observation": "bc7cf13b55a131959ba0fae3f1bf3a55d27035b8a9a9b9a854fedd64dc0da6ce",
+      "line": 6
+    },
+    "dishwasher|10": {
+      "observation": "d96727c893cb22696737f9c0e91bb3f9a3963cd2774bb133c806b182ac36ccfe",
+      "line": 5
+    },
+    "full_wall_washing|10": {
+      "observation": "d96727c893cb22696737f9c0e91bb3f9a3963cd2774bb133c806b182ac36ccfe",
+      "line": 3
+    },
+    "external_windows|10": {
+      "observation": "d96727c893cb22696737f9c0e91bb3f9a3963cd2774bb133c806b182ac36ccfe",
+      "line": 1
+    },
+    "blinds|10": {
+      "observation": "d96727c893cb22696737f9c0e91bb3f9a3963cd2774bb133c806b182ac36ccfe",
+      "line": 2
+    },
+    "carpet_steam|10": {
+      "observation": "d96727c893cb22696737f9c0e91bb3f9a3963cd2774bb133c806b182ac36ccfe",
+      "line": 0
+    },
+    "balcony_veranda|10": {
+      "observation": "d96727c893cb22696737f9c0e91bb3f9a3963cd2774bb133c806b182ac36ccfe",
+      "line": 4
+    },
+    "fridge|10": {
+      "observation": "d96727c893cb22696737f9c0e91bb3f9a3963cd2774bb133c806b182ac36ccfe",
+      "line": 6
+    },
+    "dishwasher|11": {
+      "observation": "45e727b795fddadda03cad1af2731b74fb767e2eefe62900dd62f3619634493b",
+      "line": 5
+    },
+    "full_wall_washing|11": {
+      "observation": "45e727b795fddadda03cad1af2731b74fb767e2eefe62900dd62f3619634493b",
+      "line": 3
+    },
+    "external_windows|11": {
+      "observation": "45e727b795fddadda03cad1af2731b74fb767e2eefe62900dd62f3619634493b",
+      "line": 1
+    },
+    "blinds|11": {
+      "observation": "45e727b795fddadda03cad1af2731b74fb767e2eefe62900dd62f3619634493b",
+      "line": 2
+    },
+    "carpet_steam|11": {
+      "observation": "45e727b795fddadda03cad1af2731b74fb767e2eefe62900dd62f3619634493b",
+      "line": 0
+    },
+    "balcony_veranda|11": {
+      "observation": "45e727b795fddadda03cad1af2731b74fb767e2eefe62900dd62f3619634493b",
+      "line": 4
+    },
+    "fridge|11": {
+      "observation": "45e727b795fddadda03cad1af2731b74fb767e2eefe62900dd62f3619634493b",
+      "line": 6
+    },
+    "dishwasher|12": {
+      "observation": "2d4209b8d30ed30cc1d72c2754250794d14b4f888a59617b4abb7df7f7593065",
+      "line": 5
+    },
+    "full_wall_washing|12": {
+      "observation": "2d4209b8d30ed30cc1d72c2754250794d14b4f888a59617b4abb7df7f7593065",
+      "line": 3
+    },
+    "external_windows|12": {
+      "observation": "2d4209b8d30ed30cc1d72c2754250794d14b4f888a59617b4abb7df7f7593065",
+      "line": 1
+    },
+    "blinds|12": {
+      "observation": "2d4209b8d30ed30cc1d72c2754250794d14b4f888a59617b4abb7df7f7593065",
+      "line": 2
+    },
+    "carpet_steam|12": {
+      "observation": "2d4209b8d30ed30cc1d72c2754250794d14b4f888a59617b4abb7df7f7593065",
+      "line": 0
+    },
+    "balcony_veranda|12": {
+      "observation": "2d4209b8d30ed30cc1d72c2754250794d14b4f888a59617b4abb7df7f7593065",
+      "line": 4
+    },
+    "fridge|12": {
+      "observation": "2d4209b8d30ed30cc1d72c2754250794d14b4f888a59617b4abb7df7f7593065",
+      "line": 6
+    },
+    "dishwasher|13": {
+      "observation": "4bee20b4172cdf4ccb4a542e255cadaf344b5b9be0ec53e443a06f3a0bc810ea",
+      "line": 5
+    },
+    "full_wall_washing|13": {
+      "observation": "4bee20b4172cdf4ccb4a542e255cadaf344b5b9be0ec53e443a06f3a0bc810ea",
+      "line": 3
+    },
+    "external_windows|13": {
+      "observation": "4bee20b4172cdf4ccb4a542e255cadaf344b5b9be0ec53e443a06f3a0bc810ea",
+      "line": 1
+    },
+    "blinds|13": {
+      "observation": "4bee20b4172cdf4ccb4a542e255cadaf344b5b9be0ec53e443a06f3a0bc810ea",
+      "line": 2
+    },
+    "carpet_steam|13": {
+      "observation": "4bee20b4172cdf4ccb4a542e255cadaf344b5b9be0ec53e443a06f3a0bc810ea",
+      "line": 0
+    },
+    "balcony_veranda|13": {
+      "observation": "4bee20b4172cdf4ccb4a542e255cadaf344b5b9be0ec53e443a06f3a0bc810ea",
+      "line": 4
+    },
+    "fridge|13": {
+      "observation": "4bee20b4172cdf4ccb4a542e255cadaf344b5b9be0ec53e443a06f3a0bc810ea",
+      "line": 6
+    },
+    "dishwasher|14": {
+      "observation": "46b2bdefd86aa15ff8eb95a147db4c22e1434fab4cd95ed2aeee757b787868c8",
+      "line": 5
+    },
+    "full_wall_washing|14": {
+      "observation": "46b2bdefd86aa15ff8eb95a147db4c22e1434fab4cd95ed2aeee757b787868c8",
+      "line": 3
+    },
+    "external_windows|14": {
+      "observation": "46b2bdefd86aa15ff8eb95a147db4c22e1434fab4cd95ed2aeee757b787868c8",
+      "line": 1
+    },
+    "blinds|14": {
+      "observation": "46b2bdefd86aa15ff8eb95a147db4c22e1434fab4cd95ed2aeee757b787868c8",
+      "line": 2
+    },
+    "carpet_steam|14": {
+      "observation": "46b2bdefd86aa15ff8eb95a147db4c22e1434fab4cd95ed2aeee757b787868c8",
+      "line": 0
+    },
+    "balcony_veranda|14": {
+      "observation": "46b2bdefd86aa15ff8eb95a147db4c22e1434fab4cd95ed2aeee757b787868c8",
+      "line": 4
+    },
+    "fridge|14": {
+      "observation": "46b2bdefd86aa15ff8eb95a147db4c22e1434fab4cd95ed2aeee757b787868c8",
+      "line": 6
+    },
+    "dishwasher|15": {
+      "observation": "2ee35b658646040057d9fb529bb9fdeebc96bcbc799a36f7218f74525d515413",
+      "line": 5
+    },
+    "full_wall_washing|15": {
+      "observation": "2ee35b658646040057d9fb529bb9fdeebc96bcbc799a36f7218f74525d515413",
+      "line": 3
+    },
+    "external_windows|15": {
+      "observation": "2ee35b658646040057d9fb529bb9fdeebc96bcbc799a36f7218f74525d515413",
+      "line": 1
+    },
+    "blinds|15": {
+      "observation": "2ee35b658646040057d9fb529bb9fdeebc96bcbc799a36f7218f74525d515413",
+      "line": 2
+    },
+    "carpet_steam|15": {
+      "observation": "2ee35b658646040057d9fb529bb9fdeebc96bcbc799a36f7218f74525d515413",
+      "line": 0
+    },
+    "balcony_veranda|15": {
+      "observation": "2ee35b658646040057d9fb529bb9fdeebc96bcbc799a36f7218f74525d515413",
+      "line": 4
+    },
+    "fridge|15": {
+      "observation": "2ee35b658646040057d9fb529bb9fdeebc96bcbc799a36f7218f74525d515413",
+      "line": 6
+    },
+    "dishwasher|16": {
+      "observation": "7848e8bd059c451474392cef8d724938175851e89c6061d4b497ec27c1e538ba",
+      "line": 5
+    },
+    "full_wall_washing|16": {
+      "observation": "7848e8bd059c451474392cef8d724938175851e89c6061d4b497ec27c1e538ba",
+      "line": 3
+    },
+    "external_windows|16": {
+      "observation": "7848e8bd059c451474392cef8d724938175851e89c6061d4b497ec27c1e538ba",
+      "line": 1
+    },
+    "blinds|16": {
+      "observation": "7848e8bd059c451474392cef8d724938175851e89c6061d4b497ec27c1e538ba",
+      "line": 2
+    },
+    "carpet_steam|16": {
+      "observation": "7848e8bd059c451474392cef8d724938175851e89c6061d4b497ec27c1e538ba",
+      "line": 0
+    },
+    "balcony_veranda|16": {
+      "observation": "7848e8bd059c451474392cef8d724938175851e89c6061d4b497ec27c1e538ba",
+      "line": 4
+    },
+    "fridge|16": {
+      "observation": "7848e8bd059c451474392cef8d724938175851e89c6061d4b497ec27c1e538ba",
+      "line": 6
+    },
+    "dishwasher|17": {
+      "observation": "4033f4f769db4a77ac01f567239e87b0516964f30e0ef208ed3ffde3736f095b",
+      "line": 5
+    },
+    "full_wall_washing|17": {
+      "observation": "4033f4f769db4a77ac01f567239e87b0516964f30e0ef208ed3ffde3736f095b",
+      "line": 3
+    },
+    "external_windows|17": {
+      "observation": "4033f4f769db4a77ac01f567239e87b0516964f30e0ef208ed3ffde3736f095b",
+      "line": 1
+    },
+    "blinds|17": {
+      "observation": "4033f4f769db4a77ac01f567239e87b0516964f30e0ef208ed3ffde3736f095b",
+      "line": 2
+    },
+    "carpet_steam|17": {
+      "observation": "4033f4f769db4a77ac01f567239e87b0516964f30e0ef208ed3ffde3736f095b",
+      "line": 0
+    },
+    "balcony_veranda|17": {
+      "observation": "4033f4f769db4a77ac01f567239e87b0516964f30e0ef208ed3ffde3736f095b",
+      "line": 4
+    },
+    "fridge|17": {
+      "observation": "4033f4f769db4a77ac01f567239e87b0516964f30e0ef208ed3ffde3736f095b",
+      "line": 6
+    },
+    "dishwasher|18": {
+      "observation": "c1fb4b6dadc93bb6449abd1e98376ac935c68092d089ac77593870a15393658d",
+      "line": 5
+    },
+    "full_wall_washing|18": {
+      "observation": "c1fb4b6dadc93bb6449abd1e98376ac935c68092d089ac77593870a15393658d",
+      "line": 3
+    },
+    "external_windows|18": {
+      "observation": "c1fb4b6dadc93bb6449abd1e98376ac935c68092d089ac77593870a15393658d",
+      "line": 1
+    },
+    "blinds|18": {
+      "observation": "c1fb4b6dadc93bb6449abd1e98376ac935c68092d089ac77593870a15393658d",
+      "line": 2
+    },
+    "carpet_steam|18": {
+      "observation": "c1fb4b6dadc93bb6449abd1e98376ac935c68092d089ac77593870a15393658d",
+      "line": 0
+    },
+    "balcony_veranda|18": {
+      "observation": "c1fb4b6dadc93bb6449abd1e98376ac935c68092d089ac77593870a15393658d",
+      "line": 4
+    },
+    "fridge|18": {
+      "observation": "c1fb4b6dadc93bb6449abd1e98376ac935c68092d089ac77593870a15393658d",
+      "line": 6
+    },
+    "dishwasher|19": {
+      "observation": "6af323d858aad6cfc928ed6a04a3e842a3d8791da0eda7722f91a26f7d268981",
+      "line": 5
+    },
+    "full_wall_washing|19": {
+      "observation": "6af323d858aad6cfc928ed6a04a3e842a3d8791da0eda7722f91a26f7d268981",
+      "line": 3
+    },
+    "external_windows|19": {
+      "observation": "6af323d858aad6cfc928ed6a04a3e842a3d8791da0eda7722f91a26f7d268981",
+      "line": 1
+    },
+    "blinds|19": {
+      "observation": "6af323d858aad6cfc928ed6a04a3e842a3d8791da0eda7722f91a26f7d268981",
+      "line": 2
+    },
+    "carpet_steam|19": {
+      "observation": "6af323d858aad6cfc928ed6a04a3e842a3d8791da0eda7722f91a26f7d268981",
+      "line": 0
+    },
+    "balcony_veranda|19": {
+      "observation": "6af323d858aad6cfc928ed6a04a3e842a3d8791da0eda7722f91a26f7d268981",
+      "line": 4
+    },
+    "fridge|19": {
+      "observation": "6af323d858aad6cfc928ed6a04a3e842a3d8791da0eda7722f91a26f7d268981",
+      "line": 6
+    },
+    "dishwasher|20": {
+      "observation": "7439621b5ef70c61295d44441275afc1e5ddedb0c7193249208526406b919571",
+      "line": 5
+    },
+    "full_wall_washing|20": {
+      "observation": "7439621b5ef70c61295d44441275afc1e5ddedb0c7193249208526406b919571",
+      "line": 3
+    },
+    "external_windows|20": {
+      "observation": "7439621b5ef70c61295d44441275afc1e5ddedb0c7193249208526406b919571",
+      "line": 1
+    },
+    "blinds|20": {
+      "observation": "7439621b5ef70c61295d44441275afc1e5ddedb0c7193249208526406b919571",
+      "line": 2
+    },
+    "carpet_steam|20": {
+      "observation": "7439621b5ef70c61295d44441275afc1e5ddedb0c7193249208526406b919571",
+      "line": 0
+    },
+    "balcony_veranda|20": {
+      "observation": "7439621b5ef70c61295d44441275afc1e5ddedb0c7193249208526406b919571",
+      "line": 4
+    },
+    "fridge|20": {
+      "observation": "7439621b5ef70c61295d44441275afc1e5ddedb0c7193249208526406b919571",
+      "line": 6
+    },
+    "dishwasher|21": {
+      "observation": "a6812799c2c7ed4526da18b28a32cf1f0c1f9d93afb31ed0d004ce39aa48e604",
+      "line": 5
+    },
+    "full_wall_washing|21": {
+      "observation": "a6812799c2c7ed4526da18b28a32cf1f0c1f9d93afb31ed0d004ce39aa48e604",
+      "line": 3
+    },
+    "external_windows|21": {
+      "observation": "a6812799c2c7ed4526da18b28a32cf1f0c1f9d93afb31ed0d004ce39aa48e604",
+      "line": 1
+    },
+    "blinds|21": {
+      "observation": "a6812799c2c7ed4526da18b28a32cf1f0c1f9d93afb31ed0d004ce39aa48e604",
+      "line": 2
+    },
+    "carpet_steam|21": {
+      "observation": "a6812799c2c7ed4526da18b28a32cf1f0c1f9d93afb31ed0d004ce39aa48e604",
+      "line": 0
+    },
+    "balcony_veranda|21": {
+      "observation": "a6812799c2c7ed4526da18b28a32cf1f0c1f9d93afb31ed0d004ce39aa48e604",
+      "line": 4
+    },
+    "fridge|21": {
+      "observation": "a6812799c2c7ed4526da18b28a32cf1f0c1f9d93afb31ed0d004ce39aa48e604",
+      "line": 6
+    },
+    "dishwasher|22": {
+      "observation": "cc6868f794bede934874ba37ea4147d92720e7a689f52a3fa31ed7b0ebda4c2e",
+      "line": 5
+    },
+    "full_wall_washing|22": {
+      "observation": "cc6868f794bede934874ba37ea4147d92720e7a689f52a3fa31ed7b0ebda4c2e",
+      "line": 3
+    },
+    "external_windows|22": {
+      "observation": "cc6868f794bede934874ba37ea4147d92720e7a689f52a3fa31ed7b0ebda4c2e",
+      "line": 1
+    },
+    "blinds|22": {
+      "observation": "cc6868f794bede934874ba37ea4147d92720e7a689f52a3fa31ed7b0ebda4c2e",
+      "line": 2
+    },
+    "carpet_steam|22": {
+      "observation": "cc6868f794bede934874ba37ea4147d92720e7a689f52a3fa31ed7b0ebda4c2e",
+      "line": 0
+    },
+    "balcony_veranda|22": {
+      "observation": "cc6868f794bede934874ba37ea4147d92720e7a689f52a3fa31ed7b0ebda4c2e",
+      "line": 4
+    },
+    "fridge|22": {
+      "observation": "cc6868f794bede934874ba37ea4147d92720e7a689f52a3fa31ed7b0ebda4c2e",
+      "line": 6
+    },
+    "dishwasher|23": {
+      "observation": "952fdafea9b4edee017ab1c4155d9543d67fa796c21d500bef20451036abc3fa",
+      "line": 5
+    },
+    "full_wall_washing|23": {
+      "observation": "952fdafea9b4edee017ab1c4155d9543d67fa796c21d500bef20451036abc3fa",
+      "line": 3
+    },
+    "external_windows|23": {
+      "observation": "952fdafea9b4edee017ab1c4155d9543d67fa796c21d500bef20451036abc3fa",
+      "line": 1
+    },
+    "blinds|23": {
+      "observation": "952fdafea9b4edee017ab1c4155d9543d67fa796c21d500bef20451036abc3fa",
+      "line": 2
+    },
+    "carpet_steam|23": {
+      "observation": "952fdafea9b4edee017ab1c4155d9543d67fa796c21d500bef20451036abc3fa",
+      "line": 0
+    },
+    "balcony_veranda|23": {
+      "observation": "952fdafea9b4edee017ab1c4155d9543d67fa796c21d500bef20451036abc3fa",
+      "line": 4
+    },
+    "fridge|23": {
+      "observation": "952fdafea9b4edee017ab1c4155d9543d67fa796c21d500bef20451036abc3fa",
+      "line": 6
+    },
+    "dishwasher|24": {
+      "observation": "5caff40042ec9114b5dc764e2e2b3ddf7fbe2b878116197fca4b164ae4798863",
+      "line": 5
+    },
+    "full_wall_washing|24": {
+      "observation": "5caff40042ec9114b5dc764e2e2b3ddf7fbe2b878116197fca4b164ae4798863",
+      "line": 3
+    },
+    "external_windows|24": {
+      "observation": "5caff40042ec9114b5dc764e2e2b3ddf7fbe2b878116197fca4b164ae4798863",
+      "line": 1
+    },
+    "blinds|24": {
+      "observation": "5caff40042ec9114b5dc764e2e2b3ddf7fbe2b878116197fca4b164ae4798863",
+      "line": 2
+    },
+    "carpet_steam|24": {
+      "observation": "5caff40042ec9114b5dc764e2e2b3ddf7fbe2b878116197fca4b164ae4798863",
+      "line": 0
+    },
+    "balcony_veranda|24": {
+      "observation": "5caff40042ec9114b5dc764e2e2b3ddf7fbe2b878116197fca4b164ae4798863",
+      "line": 4
+    },
+    "fridge|24": {
+      "observation": "5caff40042ec9114b5dc764e2e2b3ddf7fbe2b878116197fca4b164ae4798863",
+      "line": 6
+    },
+    "dishwasher|25": {
+      "observation": "9ce7b112767a77a1b753ae1b034029990e7b8edd79bdf93d6560f44923ac7964",
+      "line": 5
+    },
+    "full_wall_washing|25": {
+      "observation": "9ce7b112767a77a1b753ae1b034029990e7b8edd79bdf93d6560f44923ac7964",
+      "line": 3
+    },
+    "external_windows|25": {
+      "observation": "9ce7b112767a77a1b753ae1b034029990e7b8edd79bdf93d6560f44923ac7964",
+      "line": 1
+    },
+    "blinds|25": {
+      "observation": "9ce7b112767a77a1b753ae1b034029990e7b8edd79bdf93d6560f44923ac7964",
+      "line": 2
+    },
+    "carpet_steam|25": {
+      "observation": "9ce7b112767a77a1b753ae1b034029990e7b8edd79bdf93d6560f44923ac7964",
+      "line": 0
+    },
+    "balcony_veranda|25": {
+      "observation": "9ce7b112767a77a1b753ae1b034029990e7b8edd79bdf93d6560f44923ac7964",
+      "line": 4
+    },
+    "fridge|25": {
+      "observation": "9ce7b112767a77a1b753ae1b034029990e7b8edd79bdf93d6560f44923ac7964",
+      "line": 6
+    },
+    "dishwasher|26": {
+      "observation": "ec5e78a5d8221beb50440b8b393f3f5d3bf67f331cc7218fca52700d626910fe",
+      "line": 5
+    },
+    "full_wall_washing|26": {
+      "observation": "ec5e78a5d8221beb50440b8b393f3f5d3bf67f331cc7218fca52700d626910fe",
+      "line": 3
+    },
+    "external_windows|26": {
+      "observation": "ec5e78a5d8221beb50440b8b393f3f5d3bf67f331cc7218fca52700d626910fe",
+      "line": 1
+    },
+    "blinds|26": {
+      "observation": "ec5e78a5d8221beb50440b8b393f3f5d3bf67f331cc7218fca52700d626910fe",
+      "line": 2
+    },
+    "carpet_steam|26": {
+      "observation": "ec5e78a5d8221beb50440b8b393f3f5d3bf67f331cc7218fca52700d626910fe",
+      "line": 0
+    },
+    "balcony_veranda|26": {
+      "observation": "ec5e78a5d8221beb50440b8b393f3f5d3bf67f331cc7218fca52700d626910fe",
+      "line": 4
+    },
+    "fridge|26": {
+      "observation": "ec5e78a5d8221beb50440b8b393f3f5d3bf67f331cc7218fca52700d626910fe",
+      "line": 6
+    },
+    "dishwasher|27": {
+      "observation": "598c5f9963363f89318df81637e88dc0d0263374d12c52f5be24328f95619a17",
+      "line": 5
+    },
+    "full_wall_washing|27": {
+      "observation": "598c5f9963363f89318df81637e88dc0d0263374d12c52f5be24328f95619a17",
+      "line": 3
+    },
+    "external_windows|27": {
+      "observation": "598c5f9963363f89318df81637e88dc0d0263374d12c52f5be24328f95619a17",
+      "line": 1
+    },
+    "blinds|27": {
+      "observation": "598c5f9963363f89318df81637e88dc0d0263374d12c52f5be24328f95619a17",
+      "line": 2
+    },
+    "carpet_steam|27": {
+      "observation": "598c5f9963363f89318df81637e88dc0d0263374d12c52f5be24328f95619a17",
+      "line": 0
+    },
+    "balcony_veranda|27": {
+      "observation": "598c5f9963363f89318df81637e88dc0d0263374d12c52f5be24328f95619a17",
+      "line": 4
+    },
+    "fridge|27": {
+      "observation": "598c5f9963363f89318df81637e88dc0d0263374d12c52f5be24328f95619a17",
+      "line": 6
+    },
+    "dishwasher|28": {
+      "observation": "e82d253c07906c4d4b7a7e4672f0c58405d4b26e5e77d9e0ba873f13e7bebdc6",
+      "line": 5
+    },
+    "full_wall_washing|28": {
+      "observation": "e82d253c07906c4d4b7a7e4672f0c58405d4b26e5e77d9e0ba873f13e7bebdc6",
+      "line": 3
+    },
+    "external_windows|28": {
+      "observation": "e82d253c07906c4d4b7a7e4672f0c58405d4b26e5e77d9e0ba873f13e7bebdc6",
+      "line": 1
+    },
+    "blinds|28": {
+      "observation": "e82d253c07906c4d4b7a7e4672f0c58405d4b26e5e77d9e0ba873f13e7bebdc6",
+      "line": 2
+    },
+    "carpet_steam|28": {
+      "observation": "e82d253c07906c4d4b7a7e4672f0c58405d4b26e5e77d9e0ba873f13e7bebdc6",
+      "line": 0
+    },
+    "balcony_veranda|28": {
+      "observation": "e82d253c07906c4d4b7a7e4672f0c58405d4b26e5e77d9e0ba873f13e7bebdc6",
+      "line": 4
+    },
+    "fridge|28": {
+      "observation": "e82d253c07906c4d4b7a7e4672f0c58405d4b26e5e77d9e0ba873f13e7bebdc6",
+      "line": 6
+    },
+    "dishwasher|29": {
+      "observation": "67bbb85c091e87b5f2a3448a858cee6ca7d1dfaaffee469c4e8ce57907cae6ad",
+      "line": 5
+    },
+    "full_wall_washing|29": {
+      "observation": "67bbb85c091e87b5f2a3448a858cee6ca7d1dfaaffee469c4e8ce57907cae6ad",
+      "line": 3
+    },
+    "external_windows|29": {
+      "observation": "67bbb85c091e87b5f2a3448a858cee6ca7d1dfaaffee469c4e8ce57907cae6ad",
+      "line": 1
+    },
+    "blinds|29": {
+      "observation": "67bbb85c091e87b5f2a3448a858cee6ca7d1dfaaffee469c4e8ce57907cae6ad",
+      "line": 2
+    },
+    "carpet_steam|29": {
+      "observation": "67bbb85c091e87b5f2a3448a858cee6ca7d1dfaaffee469c4e8ce57907cae6ad",
+      "line": 0
+    },
+    "balcony_veranda|29": {
+      "observation": "67bbb85c091e87b5f2a3448a858cee6ca7d1dfaaffee469c4e8ce57907cae6ad",
+      "line": 4
+    },
+    "fridge|29": {
+      "observation": "67bbb85c091e87b5f2a3448a858cee6ca7d1dfaaffee469c4e8ce57907cae6ad",
+      "line": 6
+    }
+  }
+}

@@ -1,4 +1,7 @@
 "use client";
+import {privatePreviewHref} from "@/lib/blocks/private-preview";
+import {QuoteForm} from "@/components/quote/quote-form";
+import {quoteCompositionCopy} from "@/lib/blocks/quote-composition";
 import type { ScopeSources } from "@/lib/blocks/scope";
 import type { SiteSettings } from "@/lib/site-settings/schema";
 import type { ArticleCard } from "@/components/content/article-results";
@@ -11,8 +14,10 @@ import { ComposedServicePage } from "@/components/content/block-renderer";
 import { knownLinks, supportsDraftBlock, validateBlock, type BlockContent, type PageComposition } from "@/lib/blocks/schema";
 import { slotKey, type BuilderBlock, type BuilderCommand } from "@/lib/blocks/builder-model";
 
-export function PreviewCanvas({ scopeSources = {}, initialPage, blocks, embedded, destinations = knownLinks, records = [], services = [], articles = [], family, siteSettings, locationLabel }: { scopeSources?: ScopeSources; locationLabel?: string; siteSettings?: SiteSettings; articles?: ArticleCard[]; family?: string; services?: Service[]; initialPage: PageComposition; blocks: BlockContent[]; embedded: boolean; destinations?: string[]; records?: BuilderBlock[] }) {
+export function PreviewCanvas({ previewLinks={},previewEntry,scopeSources = {}, initialPage, blocks, embedded, destinations = knownLinks, records = [], services = [], articles = [], family, siteSettings, locationLabel }: { previewLinks?:Record<string,string>;previewEntry?:{serviceId?:string;location?:string;selectionKey?:string};scopeSources?: ScopeSources; locationLabel?: string; siteSettings?: SiteSettings; articles?: ArticleCard[]; family?: string; services?: Service[]; initialPage: PageComposition; blocks: BlockContent[]; embedded: boolean; destinations?: string[]; records?: BuilderBlock[] }) {
   const [page, setPage] = useState(initialPage);
+  useEffect(()=>{const handoff=(event:Event)=>{const e=event as CustomEvent<{href:string}>;if(!e.detail?.href)return;const href=privatePreviewHref(e.detail.href,initialPage.path,previewLinks,window.location.origin);if(embedded||href){e.preventDefault();if(!embedded&&href)window.location.assign(href);}};window.addEventListener("ice-estimator-handoff",handoff);return()=>window.removeEventListener("ice-estimator-handoff",handoff);},[embedded,initialPage.path,previewLinks]);
+
   const [drafts, setDrafts] = useState(blocks);
   const [selected, setSelected] = useState("");
   useEffect(() => {
@@ -51,8 +56,8 @@ export function PreviewCanvas({ scopeSources = {}, initialPage, blocks, embedded
   const visible = visiblePlacements.map((placement) => drafts.find((block) => block.id === placement.ref)!);
   function command(command: BuilderCommand) { window.parent.postMessage({ type: "ice-preview-action", command }, window.location.origin); }
   return <div onClickCapture={(event) => {
-    if (!embedded) return;
     const link = (event.target as Element).closest("a");
-    if (link && !link.getAttribute("href")?.startsWith("#")) event.preventDefault();
-  }}><SiteShell settings={siteSettings}><ComposedServicePage draftPreview scopeSources={scopeSources} locationLabel={locationLabel} publicPaths={destinations} family={family} articles={articles} services={services} page={page} blocks={visible} editor={embedded ? { slots: visiblePlacements.map(slotKey), selected, onCommand: command } : undefined} /></SiteShell></div>;
+    if(embedded){if(link&&!link.getAttribute("href")?.startsWith("#"))event.preventDefault();return;}
+    if(!link||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;const href=privatePreviewHref(link.getAttribute("href")||"",page.path,previewLinks,window.location.origin);if(href){event.preventDefault();if(href.startsWith("#"))window.location.hash=href;else window.location.assign(href);}
+  }}><SiteShell settings={siteSettings}><ComposedServicePage quoteJourney={page.path.replace(/\/$/,"")==="/get-a-free-quote"&&visible.some(b=>b.type==="B33")?<QuoteForm preview selectionKey={previewEntry?.selectionKey} services={services} serviceId={previewEntry?.serviceId} location={previewEntry?.location} sourcePath={page.path} copy={quoteCompositionCopy(page,visible)}/>:undefined} draftPreview scopeSources={scopeSources} locationLabel={locationLabel} publicPaths={destinations} family={family} articles={articles} services={services} page={page} blocks={visible} editor={embedded ? { slots: visiblePlacements.map(slotKey), selected, onCommand: command } : undefined} /></SiteShell></div>;
 }

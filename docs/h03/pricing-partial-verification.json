@@ -1,0 +1,17 @@
+{
+  "reference": "https://www.instantcleaningexperts.com.au/property-handover-cleaning/",
+  "version": "ICE-EOL-2026-11-13",
+  "observedUTC": "2026-12-09T09:25:26.409Z",
+  "captureSha256": "c5f1f6dddfb2f3592b2d60f734200a77b9206d86e1a4e454f110b5f76d1cbfb0",
+  "matrixContexts": 228,
+  "quantityPairs": 126,
+  "successfulComparisons": 314,
+  "validationEdges": 3,
+  "page015RangesMatch": true,
+  "fourBedroomExampleBathroomCount": 2,
+  "method": "Explicit base classifications and per-service price lines; no missing monetary values inferred",
+  "serviceTimezone": "Australian state service timezone; Sydney by default",
+  "leadRequests": 0,
+  "complete": false,
+  "publicationEnabled": false
+}

@@ -1,0 +1,26 @@
+{
+  "sourceItems": [
+    "page-001",
+    "page-015",
+    "page-018",
+    "page-021",
+    "page-024",
+    "page-027",
+    "page-028",
+    "page-029",
+    "page-030",
+    "page-031",
+    "page-032",
+    "page-033",
+    "page-034",
+    "page-035",
+    "page-036"
+  ],
+  "blocks": 15,
+  "copyFields": 150,
+  "projectionEntries": 161,
+  "sentenceLinks": 11,
+  "replayVerified": true,
+  "pricingEnabled": true,
+  "activeApply": false
+}

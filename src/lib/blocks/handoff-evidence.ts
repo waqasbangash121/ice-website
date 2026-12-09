@@ -43,6 +43,8 @@ export function sourceHref(raw:string,index:number){
  const fragment=value.match(/^(#[a-z][a-z0-9-]*)(?: \([^\r\n]*\))?$/);return fragment?fragment[1]:value;
 }
 function sourceStructure(op:ImportOperation,pointer:string,value:unknown){
+ if(op.content.type==="B04"&&pointer==="/checker/schema")return value===1;
+ if(op.content.type==="B09"&&pointer==="/estimator/schema")return value===1;
  if(/^\/authored\/schema$/.test(pointer))return value===1;
  if(/^\/authored\/groups\/\d+\/(id|items\/\d+\/(id|serviceId))$/.test(pointer))return typeof value==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value);
  if(/^\/scope\/schema$/.test(pointer))return value===1;

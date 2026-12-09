@@ -1,3 +1,4 @@
+import {PriceEstimator} from "./price-estimator";
 import {recoveryDocument} from "@/lib/recovery-html";
 import {EvidenceResults} from "./evidence-results";
 import {ArticleResultsBlock} from "./article-results-block";
@@ -65,12 +66,12 @@ function CompositionContents({ quoteJourney, page, blocks: inputBlocks, editor, 
   const lease = page.serviceId === "end-of-lease-cleaning";
   const quoteLabel = lease ? "Get My End-of-Lease Quote" : "Get a Free Quote";
   const context = { serviceId: page.serviceId, location: local ? sydneyLabel : undefined, sourcePath: page.path };
-  return <><div className="tinted"><Container><Breadcrumbs items={lease ? local ? [{ label: "Locations", href: "/locations" }, { label: "New South Wales", href: "/locations/nsw" }, { label: "Sydney", href: "/locations/nsw/suburbs/sydney" }, { label: page.title }] : [{ label: "Services", href: "/services" }, { label: page.title }] : [{ label: page.title }]} /></Container></div>{blocks.map((block, position) => {
+  return <><div className="tinted"><Container><Breadcrumbs items={page.breadcrumbParents ? [...page.breadcrumbParents, {label:page.breadcrumbLabel||page.title}] : lease ? local ? [{ label: "Locations", href: "/locations" }, { label: "New South Wales", href: "/locations/nsw" }, { label: "Sydney", href: "/locations/nsw/suburbs/sydney" }, { label: page.title }] : [{ label: "Services", href: "/services" }, { label: page.title }] : [{ label: page.title }]} /></Container></div>{blocks.map((block, position) => {
 
     if(draftPreview&&block.type==="B39")return <EditorSection key={block.id} editor={editor} slot={editor?.slots[position]||""} pageId={page.id} title={block.title} pinned={false}><iframe title="Private not-found recovery preview" sandbox="" srcDoc={recoveryDocument(block.recovery)} style={{width:"100%",minHeight:650,border:0}}/></EditorSection>;
     if (isQuoteBlock(block.type)) {
       if ((!quotePreview && !quoteJourney) || block.type !== "B33" || blocks.find(item => item.type === "B33") !== block) return null;
-      return <EditorSection key={block.id} editor={editor} slot={editor?.slots[position] || ""} pageId={page.id} title={block.title} pinned={false}><Section>{quoteJourney || <QuoteForm preview services={services} sourcePath="/get-a-free-quote" copy={quoteCompositionCopy(page, blocks)} />}</Section></EditorSection>;
+      return <EditorSection key={block.id} editor={editor} slot={editor?.slots[position] || ""} pageId={page.id} title={block.title} pinned={false}><Section id={blockSectionId(blocks, position)}>{quoteJourney || <QuoteForm preview services={services} sourcePath="/get-a-free-quote" copy={quoteCompositionCopy(page, blocks)} />}</Section></EditorSection>;
     }
     if(proofFilters&&["B11","B13","B14"].includes(block.type))return null;
     const sectionId = blockSectionId(blocks, position);
@@ -79,7 +80,8 @@ function CompositionContents({ quoteJourney, page, blocks: inputBlocks, editor, 
       {block.eyebrow && <p className="eyebrow">{block.eyebrow}</p>}<h2>{block.title}</h2>{block.body && <p className="intro-copy block-copy">{<LinkedText block={block} field="/body"/>}</p>}
       {block.type==="B25"&&proofFilters&&<EvidenceResults blocks={blocks} filters={proofFilters} context={page}/>}<MediaSlots block={block} preview={draftPreview}/>{block.type!=="B26"&&<AuthoredBlock block={block} services={services} preview={draftPreview}/>}{block.note&&<p className="block-copy">{block.note}</p>}
       {block.type === "B03" && !block.authored && <ServiceCatalogue services={services} settings={block.serviceCards} mediaBlock={block} preview={draftPreview}/> }
-      {block.type === "B26" && <ArticleResultsBlock block={block} filters={blocks.find(b=>b.type==="B25")} articles={articles} kind={page.article?.kind|| (page.path.startsWith("/blog")?"blog":"guide")} serviceId={page.listingServiceId||page.serviceId} preview={draftPreview}/>}{block.type === "B04" && <LocationFinder content={block.finder} sourcePath={page.path}/>}
+      {block.type==="B09"&&block.estimator&&lease&&<PriceEstimator inlineLinks={block.inlineLinks} handoffDisabled={!!editor} copy={block.estimator} sourcePath={page.path} location={context.location}/>}
+      {block.type === "B26" && <ArticleResultsBlock block={block} filters={blocks.find(b=>b.type==="B25")} articles={articles} kind={page.article?.kind|| (page.path.startsWith("/blog")?"blog":"guide")} serviceId={page.listingServiceId||page.serviceId} preview={draftPreview}/>}{block.type === "B04" && <LocationFinder checker={block.checker} serviceId={page.serviceId} publicPaths={publicPaths} content={block.finder} sourcePath={page.path}/>}
       {draftPreview&&isEvidenceType(block.type)?<PrivateEvidencePreview block={block}/>:<EvidenceBlock block={block} context={page}/>}<EditorialBlock block={block}/>{!block.authored&&<StructuredBlock block={block} blocks={blocks} publicPaths={publicPaths} path={page.path}/>}
       <ScopeBlock block={block} sources={scopeSources} serviceId={page.serviceId} preview={!!editor||draftPreview}/>
       {block.type === "B15" && !block.authored ? <div className="faq-list">{block.items.map((item, index) => <details key={index}><summary>{<LinkedText block={block} field={`/items/${index}/title`}/>}</summary><p>{<LinkedText block={block} field={`/items/${index}/text`}/>}</p></details>)}</div>

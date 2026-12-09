@@ -1,6 +1,48 @@
 # Website handoff implementation plan
 
-## Current checkpoint — H02 accepted locally, 8 December 2026
+## Current checkpoint - H03 accepted locally, 9 December 2026
+
+H03 is complete within its planned local pilot scope. H00/H01/H02 remain accepted.
+Six linked pilots (001, 015, 018, 020, 039, 053) plus the approved Locations
+dependency 038 reconcile 773 source fields with zero unaccounted copy and 17
+mapped images. Normal versioned commands, source replay, review guards, exact
+copy/links, editing and private navigation pass. The four Sydney helpers use
+/locations/#block-b04 as explicitly selected by the user.
+
+The pricing retry completed at 09:30:41 UTC on 9 December. Version
+ICE-EOL-2026-11-13 is verified against 376 successful reference responses and
+three boundary rejections: 290 base contexts, 210 actual quantity prices, all
+seven supplied page-015 examples, tailored cases, separately quoted extras and
+priority-date behavior. No missing prices were interpolated. B09 is enabled from
+the verified artifact; runtime estimates do not depend on the reference API.
+
+H04 and H05 shared capabilities are accepted locally: 15,648 coverage rows
+(4,017 Yes / 11,631 Ask), all 15 checker and estimator source variants, 150
+estimator copy fields and 11 exact sentence links. Stable locality identities
+remain unchanged. Quote handoff uses an opaque expiring same-tab token; all
+selections, quantities, dates and exact notes survive editing, refresh, both
+two-tab conflict choices and expired-draft recovery. Australian service-state
+timezones determine priority dates. Contacts are not persisted; leads are disabled.
+
+Verification passes: 137 unit/component tests, four builder tests, four isolated
+quote API cases, full admin smoke, TypeScript, ESLint and a 53-route production
+build. Chromium 151 verifies seven source drafts at 1440/390, all three pilot
+estimators, normal CMS saves, and a separate public mobile touch journey through
+local review/publication, quote review and refresh. Three A4 print pages contain
+all 19 checklist tasks exactly once; all pages and estimator/recovery layouts were
+visually inspected. A physical printer was not tested.
+
+See H03-ACCEPTANCE.md and h03/acceptance.json for scope and evidence. Active
+backend apply, hosted publication/deployment, indexing and CRM activation did
+not occur. Original source/capture hashes, 20 bindings and 90 holds are preserved.
+The captured main revision remains 9.
+
+Exact next step: H06 page rollout, beginning with a fresh actual backend revision
+and scoped backup, then source-bound versioned import and normal review.
+No H06 rollout was started during this run.
+
+
+## Previous checkpoint - H02 accepted locally, 8 December 2026
 
 H00/H01/H02 are accepted locally. H02 has 35 verified checked tasks and no open
 plan tasks. See `docs/H02-ACCEPTANCE.md` for acceptance scope and linked receipts.
@@ -946,9 +988,9 @@ A saved block record or passing local build never implies complete implementatio
 | H00 | Source baseline, full mapping and decision/hold dispositions | None | Complete — audit baseline only | H00-ACCEPTANCE.md: 8 passed checks; 18 decisions/14 conflicts/72 source holds/18 proof gates; later implementation/owner gates retained |
 | H01 | Canonical routes and safe migration/import foundation | H00 audit accepted | Complete — local foundation scope | H01-ACCEPTANCE.md; source/identity plans, eight import/rollback DB groups, current route/quote/media HTTP checks |
 | H02 | Required CMS blocks, templates and media support | H01 contracts | Complete locally — H02-ACCEPTANCE.md | Representative editor/save/preview/render/publication checks |
-| H03 | Complete end-of-lease pilot journey | Required H02 capabilities; H04/H05 for tool acceptance | Not started | Exact-copy/media/link comparison and reviewed mobile/desktop journey |
+| H03 | Complete end-of-lease pilot journey | Required H02 capabilities; H04/H05 for tool acceptance | Accepted locally; rollout H06 | Exact-copy/media/link comparison and reviewed mobile/desktop journey |
 | H04 | National suburb/postcode checker | H00 source; H01 identity/route mapping | Not started | Dataset reconciliation and Yes/Ask/no-match/ambiguous lookup/handoff checks |
-| H05 | Reference estimator and lossless quote handoff | H00 pricing capture; H01 contracts; H02 B09 | Not started | Verified pricing matrix, tailored cases, all selection round trips |
+| H05 | Reference estimator and lossless quote handoff | H00 pricing capture; H01 contracts; H02 B09 | Accepted locally; rollout H06 | Verified pricing matrix, tailored cases, all selection round trips |
 | H06 | All 61 pages migrated and reviewed | H03 pilot; applicable H04/H05 capabilities | Not started | 61-row tracker, exact copy/link/media/hold checks and reviewed layouts |
 | H07 | All 200 blog posts migrated and discoverable | H01/H02 editorial support; canonical service destinations | Not started | 200-row tracker, exact bodies/slugs/links, author and pagination checks |
 | H08 | Site-wide SEO, search and form delivery readiness | H06/H07; external delivery setup when authorized | Not started | Redirect crawl, schema/canonical/sitemap checks, real 404/search, delivery evidence |
@@ -1130,12 +1172,16 @@ handoff does not exercise a contract.
 
 ## H03 — End-of-lease pilot
 
-- [ ] Assemble 001 national service, 015 prices, 018 Sydney end-of-lease, 020 Sydney
+Accepted locally on 9 December 2026. Complete pricing, linked pilots, source editing,
+desktop/mobile, print and quote recovery pass. See H03-ACCEPTANCE.md.
+Active rollout remains H06. No local H03 acceptance gates remain open.
+
+- [x] Assemble 001 national service, 015 prices, 018 Sydney end-of-lease, 020 Sydney
   hub, 039 checklist and 053 quote entry as linked private drafts.
-- [ ] Add their mapped images, sentence links, CTAs, breadcrumbs, policies and scope
+- [x] Add their mapped images, sentence links, CTAs, breadcrumbs, policies and scope
   dependencies. Preserve exact legal/review/locked copy; hide unresolved proof blocks.
-- [ ] Connect B04/B09 and the full editable quote summary as H04/H05 land.
-- [ ] Compare source fields against rendered/retained CMS content; inspect actual
+- [x] Connect B04/B09 and the full editable quote summary as H04/H05 land.
+- [x] Compare source fields against rendered/retained CMS content; inspect actual
   desktop/mobile layouts, keyboard use, print checklist and quote recovery.
 
 Acceptance: complete end-to-end reference journey and reusable implementation for
@@ -1145,15 +1191,18 @@ real leads remains disabled until delivery is configured and explicitly authoriz
 
 ## H04 — National checker
 
-- [ ] Import/reconcile all 15,648 rows with provenance; preserve 4,017 Yes and
+Accepted locally against the complete source CSV and all 15 source-copy variants;
+active site placement/import remains H06. No new locality identities were created.
+
+- [x] Import/reconcile all 15,648 rows with provenance; preserve 4,017 Yes and
   11,631 Ask outcomes and supplied city destinations without claiming availability.
-- [ ] Implement suggestions after two letters or a four-digit postcode, displayed
+- [x] Implement suggestions after two letters or a four-digit postcode, displayed
   as Suburb, Postcode, State, with keyboard selection and duplicate-name disambiguation.
-- [ ] Show selected result on-page, qualification line, supplied city link when
+- [x] Show selected result on-page, qualification line, supplied city link when
   applicable, and quote action retaining selected suburb/postcode/state.
-- [ ] Ask/no match invites manual confirmation; never report an area as not serviced.
-- [ ] Apply per-page B04 copy on 001-012, 013, 037 and 038 (15 pages).
-- [ ] Check scale, input normalization, ambiguous postcodes, stale responses, errors,
+- [x] Ask/no match invites manual confirmation; never report an area as not serviced.
+- [x] Apply per-page B04 copy on 001-012, 013, 037 and 038 (15 pages).
+- [x] Check scale, input normalization, ambiguous postcodes, stale responses, errors,
   short/invalid inputs, state handling and distinction between coverage and booking.
 
 Acceptance: source counts reconcile; national lookup is not truncated by the current
@@ -1161,19 +1210,23 @@ Acceptance: source counts reconcile; national lookup is not truncated by the cur
 
 ## H05 — Estimator and quote selections
 
-- [ ] Capture the existing reference pricing rules and version them with provenance;
+Accepted locally: shared capability and all 15 source-bound variants verified.
+Active placement on remaining pages belongs to H06.
+
+
+- [x] Capture the existing reference pricing rules and version them with provenance;
   do not reverse-engineer a guessed formula from only two observed sample prices.
-- [ ] Verify the full supported bedroom/bathroom/property matrix, priced extras,
+- [x] Verify the full supported bedroom/bathroom/property matrix, priced extras,
   quantities, priority dates and edge cases against reference and page 015.
-- [ ] Keep supplied field labels/options, default kitchen/living counts, studio
+- [x] Keep supplied field labels/options, default kitchen/living counts, studio
   behavior, range excluding GST and included oven/vacuuming.
-- [ ] Furnished/partially furnished, dirty/unsure, additional kitchens/living areas
+- [x] Furnished/partially furnished, dirty/unsure, additional kitchens/living areas
   and unsupported sizes produce the appropriate verified tailored-quote behavior.
-- [ ] Unpriced extras stay quoted separately. Other-service text is limited to 500
+- [x] Unpriced extras stay quoted separately. Other-service text is limited to 500
   characters. Automatic recalculation and changed-selection notice follow the brief.
-- [ ] Preserve every selection, quantities and selected location into the quote,
+- [x] Preserve every selection, quantities and selected location into the quote,
   through editing, refresh/recovery and final review; migrate older drafts safely.
-- [ ] Place B09 only on 001, 015, 018, 021, 024 and 027-036 (15 pages); outside
+- [x] Place B09 only on 001, 015, 018, 021, 024 and 027-036 (15 pages); outside
   Sydney, estimator ranges do not authorize adding fixed-price body copy.
 
 Acceptance: no invented prices; complete matrix and lossless handoff checks pass.
@@ -1280,7 +1333,7 @@ A disposition is not a claim that its implementation or business release gate pa
 | D04 | Pending cases and populated proof | content-provenance-held: Preserve supplied case text privately. Hide affected B11 proof including headings, and empty case-result main content, until genuine job/provenance and permission are reconciled. Mapped photos and source publish labels are not proof approval. | H02 evidence/visibility; H06 proof publication; H09 release exception review |
 | D05 | 24-hour legal wording and 72-hour marketing process | owner-review-held: Preserve both supplied wordings exactly; do not interpret one as permission to rewrite the other. Terms found here remains plain supplied text because no URL was given. Keep re-clean conditional, not a bond-refund promise; omit effective/review dates not supplied. | H08 policy/process review; H09 mandatory owner release review |
 | D06 | Estimator automatic recalculation | settled-source-rule: Follow specific brief: recalculate on change and show supplied changed-selection notice. The reference manual-update UI is not copied as a contradictory requirement. Keep verified pricing separate from this interaction choice. | H05 behavior acceptance |
-| D07 | Verified pricing and source parity | pricing-verification-held: Do not infer a formula from two samples. Preserve supplied fixed copy in drafts; keep unverified calculations unavailable to visitors. Estimator ranges on the allowed outside-Sydney pages follow the specific brief, not permission to add fixed-price body copy. | H05 full matrix/price version; H06 fixed-copy checks; H09 launch |
+| D07 | Verified pricing and source parity | pricing-verified-locally: ICE-EOL-2026-11-13 complete observed matrix; active rollout remains H06. Do not infer a formula from two samples. Preserve supplied fixed copy in drafts; keep unverified calculations unavailable to visitors. Estimator ranges on the allowed outside-Sydney pages follow the specific brief, not permission to add fixed-price body copy. | H05 full matrix/price version; H06 fixed-copy checks; H09 launch |
 | D08 | Missing image workbook and provenance metadata | metadata-provenance-held: Use page files/CSV, supplied WebP names/alt/captions/stock notes and measured dimensions as the available baseline. Do not invent absent workbook warnings, photos-to-take facts, locations, consent or catalogue claims. Source/receipt provenance survives UUID storage paths. | H02 media metadata/slots; H06 visual/proof checks |
 | D09 | Original 72 field instructions and future deltas | content-and-omission-rules: Retain all 72 instructions individually. Omit DO NOT BUILD elements; hide LEAVE BLANK fields and content-empty main blocks/headings; generate the two policy contents from actual clauses. Show only two approved partner criteria. No borrowed locality reviews, invented accessibility/insurance or outside-Sydney fixed prices. | H02 visibility contracts; H06 per-field rollout; H09 release inventory |
 | D10 | CRM and support delivery | activation-held: Keep delivery disabled. Build draft UI and truthful unsent/failure/retry states without transmitting leads or pretending success. Existing CMS image storage is not a problem-report photo workflow; server owns routing/defaults and private delivery credentials. | H08 delivery/storage acceptance; H09 hosted receipts and authorization |

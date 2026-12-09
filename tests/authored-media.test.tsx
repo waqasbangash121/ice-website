@@ -48,7 +48,7 @@ test('authoritative create, copy and image changes require a separate review sav
  scopeCommand(store,'blocks',block.id,'create',block);assert.equal(store.blocks[block.id].draft.mediaSlots!.entries[0].reviewedBy,'');
  const saved=structuredClone(store.blocks[block.id].draft);saved.mediaSlots!.entries[0].reviewedBy='Synthetic reviewer';saved.mediaSlots!.entries[0].reviewedOn='2026-12-08';scopeCommand(store,'blocks',block.id,'save',saved);assert.equal(store.blocks[block.id].draft.mediaSlots!.entries[0].reviewedBy,'Synthetic reviewer');
  saved.mediaSlots!.entries[0].alt+=' changed';scopeCommand(store,'blocks',block.id,'save',saved);assert.equal(store.blocks[block.id].draft.mediaSlots!.entries[0].reviewedBy,'');
- assert.ok(supportsDraftBlock('B37'));assert.ok(!supportsBlock('B37'));assert.ok(!supportsDraftBlock('B09'));
+ assert.ok(supportsDraftBlock('B37'));assert.ok(!supportsBlock('B37'));assert.ok(supportsDraftBlock('B09'));
 });
 test('full A17 composition uses one supplied journey and excludes inactive state copy',()=>{
  const blocks=[baseBlock('intro','B01'),baseBlock('form','B33'),baseBlock('summary','B34'),baseBlock('recovery','B35'),baseBlock('pathways','B36')];blocks[4].links=[{label:'Existing enquiry',href:'/services'}];

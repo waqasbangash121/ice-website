@@ -1,0 +1,6209 @@
+{
+  "schema": 1,
+  "complete": true,
+  "version": "ICE-EOL-2026-11-13",
+  "matrix": {
+    "4|3|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 78500,
+      "max_cents": 87500,
+      "lines": [
+        {
+          "label": "4 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 78500,
+          "max_cents": 87500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|5|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|5|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|3|house|standard": {
+      "tailored": false,
+      "min_cents": 89500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "5 Bed / 3 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 89500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|1|apartment|standard": {
+      "tailored": false,
+      "min_cents": 39500,
+      "max_cents": 44500,
+      "lines": [
+        {
+          "label": "1 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 39500,
+          "max_cents": 44500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|4|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|1|apartment|standard": {
+      "tailored": false,
+      "min_cents": 43500,
+      "max_cents": 49500,
+      "lines": [
+        {
+          "label": "2 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 43500,
+          "max_cents": 49500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|4|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|2|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|1|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 64500,
+      "max_cents": 72500,
+      "lines": [
+        {
+          "label": "4 Bed / 1 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 64500,
+          "max_cents": 72500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|3|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|3|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|4|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|3|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|4|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|1|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 98500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "6 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 98500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|1|apartment|standard": {
+      "tailored": false,
+      "min_cents": 77000,
+      "max_cents": 84500,
+      "lines": [
+        {
+          "label": "5 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 77000,
+          "max_cents": 84500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|2|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|1|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 49500,
+      "max_cents": 57500,
+      "lines": [
+        {
+          "label": "3 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 49500,
+          "max_cents": 57500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|2|apartment|standard": {
+      "tailored": false,
+      "min_cents": 84500,
+      "max_cents": 97500,
+      "lines": [
+        {
+          "label": "5 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 84500,
+          "max_cents": 97500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|3|apartment|standard": {
+      "tailored": false,
+      "min_cents": 78500,
+      "max_cents": 87500,
+      "lines": [
+        {
+          "label": "4 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 78500,
+          "max_cents": 87500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|3|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|3|apartment|standard": {
+      "tailored": false,
+      "min_cents": 89500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "5 Bed / 3 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 89500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|5|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|1|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|1|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|4|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|2|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|1|house|standard": {
+      "tailored": false,
+      "min_cents": 49500,
+      "max_cents": 57500,
+      "lines": [
+        {
+          "label": "3 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 49500,
+          "max_cents": 57500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|2|apartment|standard": {
+      "tailored": false,
+      "min_cents": 56500,
+      "max_cents": 62500,
+      "lines": [
+        {
+          "label": "3 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 56500,
+          "max_cents": 62500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|3|apartment|standard": {
+      "tailored": false,
+      "min_cents": 62500,
+      "max_cents": 69500,
+      "lines": [
+        {
+          "label": "3 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 62500,
+          "max_cents": 69500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|3|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|2|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|1|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 39500,
+      "max_cents": 44500,
+      "lines": [
+        {
+          "label": "1 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 39500,
+          "max_cents": 44500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|5|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|1|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|3|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|3|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|3|house|standard": {
+      "tailored": false,
+      "min_cents": 78500,
+      "max_cents": 87500,
+      "lines": [
+        {
+          "label": "4 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 78500,
+          "max_cents": 87500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|5|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|4|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|1|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|3|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|2|apartment|standard": {
+      "tailored": false,
+      "min_cents": 72500,
+      "max_cents": 79500,
+      "lines": [
+        {
+          "label": "4 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 72500,
+          "max_cents": 79500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "0|1|studio|standard": {
+      "tailored": false,
+      "min_cents": 36500,
+      "max_cents": 42500,
+      "lines": [
+        {
+          "label": "Studio standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 36500,
+          "max_cents": 42500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|1|house|standard": {
+      "tailored": false,
+      "min_cents": 64500,
+      "max_cents": 72500,
+      "lines": [
+        {
+          "label": "4 Bed / 1 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 64500,
+          "max_cents": 72500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|1|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 64500,
+      "max_cents": 72500,
+      "lines": [
+        {
+          "label": "4 Bed / 1 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 64500,
+          "max_cents": 72500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|4|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|3|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 89500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "5 Bed / 3 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 89500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|1|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 49500,
+      "max_cents": 57500,
+      "lines": [
+        {
+          "label": "3 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 49500,
+          "max_cents": 57500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|2|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 56500,
+      "max_cents": 62500,
+      "lines": [
+        {
+          "label": "3 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 56500,
+          "max_cents": 62500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|5|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|5|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|1|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|2|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|5|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|5|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|2|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|2|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|1|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|4|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|3|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 78500,
+      "max_cents": 87500,
+      "lines": [
+        {
+          "label": "4 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 78500,
+          "max_cents": 87500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|4|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|2|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|2|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 47500,
+      "max_cents": 51500,
+      "lines": [
+        {
+          "label": "2 Bed / 2 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 47500,
+          "max_cents": 51500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|5|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|5|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|2|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 84500,
+      "max_cents": 97500,
+      "lines": [
+        {
+          "label": "5 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 84500,
+          "max_cents": 97500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|4|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|1|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 64500,
+      "max_cents": 72500,
+      "lines": [
+        {
+          "label": "4 Bed / 1 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 64500,
+          "max_cents": 72500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|4|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|3|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 89500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "5 Bed / 3 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 89500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|1|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 43500,
+      "max_cents": 49500,
+      "lines": [
+        {
+          "label": "2 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 43500,
+          "max_cents": 49500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|1|house|standard": {
+      "tailored": false,
+      "min_cents": 77000,
+      "max_cents": 84500,
+      "lines": [
+        {
+          "label": "5 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 77000,
+          "max_cents": 84500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|2|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|1|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 64500,
+      "max_cents": 72500,
+      "lines": [
+        {
+          "label": "4 Bed / 1 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 64500,
+          "max_cents": 72500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|2|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 84500,
+      "max_cents": 97500,
+      "lines": [
+        {
+          "label": "5 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 84500,
+          "max_cents": 97500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|3|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 78500,
+      "max_cents": 87500,
+      "lines": [
+        {
+          "label": "4 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 78500,
+          "max_cents": 87500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|1|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 39500,
+      "max_cents": 44500,
+      "lines": [
+        {
+          "label": "1 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 39500,
+          "max_cents": 44500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|4|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|5|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|2|house|standard": {
+      "tailored": false,
+      "min_cents": 56500,
+      "max_cents": 62500,
+      "lines": [
+        {
+          "label": "3 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 56500,
+          "max_cents": 62500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|1|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|5|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|1|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|2|house|standard": {
+      "tailored": false,
+      "min_cents": 84500,
+      "max_cents": 97500,
+      "lines": [
+        {
+          "label": "5 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 84500,
+          "max_cents": 97500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|4|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|1|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 43500,
+      "max_cents": 49500,
+      "lines": [
+        {
+          "label": "2 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 43500,
+          "max_cents": 49500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|4|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|1|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 39500,
+      "max_cents": 44500,
+      "lines": [
+        {
+          "label": "1 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 39500,
+          "max_cents": 44500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|2|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|4|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|5|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|4|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|5|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|1|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 49500,
+      "max_cents": 57500,
+      "lines": [
+        {
+          "label": "3 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 49500,
+          "max_cents": 57500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|5|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|1|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 77000,
+      "max_cents": 84500,
+      "lines": [
+        {
+          "label": "5 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 77000,
+          "max_cents": 84500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|3|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|1|apartment|standard": {
+      "tailored": false,
+      "min_cents": 98500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "6 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 98500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|3|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|3|house|standard": {
+      "tailored": false,
+      "min_cents": 62500,
+      "max_cents": 69500,
+      "lines": [
+        {
+          "label": "3 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 62500,
+          "max_cents": 69500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|3|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|3|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 62500,
+      "max_cents": 69500,
+      "lines": [
+        {
+          "label": "3 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 62500,
+          "max_cents": 69500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|5|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|3|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|4|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|4|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|2|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 56500,
+      "max_cents": 62500,
+      "lines": [
+        {
+          "label": "3 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 56500,
+          "max_cents": 62500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|2|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 72500,
+      "max_cents": 79500,
+      "lines": [
+        {
+          "label": "4 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 72500,
+          "max_cents": 79500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|1|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 77000,
+      "max_cents": 84500,
+      "lines": [
+        {
+          "label": "5 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 77000,
+          "max_cents": 84500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|4|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|3|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|5|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|2|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 47500,
+      "max_cents": 51500,
+      "lines": [
+        {
+          "label": "2 Bed / 2 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 47500,
+          "max_cents": 51500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|4|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|5|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|1|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 77000,
+      "max_cents": 84500,
+      "lines": [
+        {
+          "label": "5 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 77000,
+          "max_cents": 84500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|5|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|5|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|4|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|2|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|4|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|5|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|5|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|4|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|2|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 72500,
+      "max_cents": 79500,
+      "lines": [
+        {
+          "label": "4 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 72500,
+          "max_cents": 79500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|2|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|1|house|standard": {
+      "tailored": false,
+      "min_cents": 43500,
+      "max_cents": 49500,
+      "lines": [
+        {
+          "label": "2 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 43500,
+          "max_cents": 49500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|2|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|4|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|2|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|5|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|5|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|5|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|3|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|2|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|2|house|standard": {
+      "tailored": false,
+      "min_cents": 72500,
+      "max_cents": 79500,
+      "lines": [
+        {
+          "label": "4 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 72500,
+          "max_cents": 79500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|1|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 43500,
+      "max_cents": 49500,
+      "lines": [
+        {
+          "label": "2 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 43500,
+          "max_cents": 49500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|4|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|3|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 89500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "5 Bed / 3 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 89500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|3|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|1|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|2|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 72500,
+      "max_cents": 79500,
+      "lines": [
+        {
+          "label": "4 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 72500,
+          "max_cents": 79500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|4|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|1|house|standard": {
+      "tailored": false,
+      "min_cents": 98500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "6 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 98500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|5|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|3|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|3|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 62500,
+      "max_cents": 69500,
+      "lines": [
+        {
+          "label": "3 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 62500,
+          "max_cents": 69500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|4|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|5|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|4|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|5|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|3|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 62500,
+      "max_cents": 69500,
+      "lines": [
+        {
+          "label": "3 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 62500,
+          "max_cents": 69500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|5|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|1|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 98500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "6 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 98500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|1|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|5|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|4|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|1|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 98500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "6 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 98500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|1|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 77000,
+      "max_cents": 84500,
+      "lines": [
+        {
+          "label": "5 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 77000,
+          "max_cents": 84500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|1|house|standard": {
+      "tailored": false,
+      "min_cents": 39500,
+      "max_cents": 44500,
+      "lines": [
+        {
+          "label": "1 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 39500,
+          "max_cents": 44500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|2|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 56500,
+      "max_cents": 62500,
+      "lines": [
+        {
+          "label": "3 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 56500,
+          "max_cents": 62500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|4|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|1|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|1|apartment|standard": {
+      "tailored": false,
+      "min_cents": 64500,
+      "max_cents": 72500,
+      "lines": [
+        {
+          "label": "4 Bed / 1 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 64500,
+          "max_cents": 72500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|4|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|4|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|2|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 84500,
+      "max_cents": 97500,
+      "lines": [
+        {
+          "label": "5 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 84500,
+          "max_cents": 97500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|4|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|4|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|2|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 47500,
+      "max_cents": 51500,
+      "lines": [
+        {
+          "label": "2 Bed / 2 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 47500,
+          "max_cents": 51500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|3|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 62500,
+      "max_cents": 69500,
+      "lines": [
+        {
+          "label": "3 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 62500,
+          "max_cents": 69500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|3|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|2|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|3|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|4|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|4|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|4|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|4|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|5|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|5|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|5|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|3|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|5|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|1|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 49500,
+      "max_cents": 57500,
+      "lines": [
+        {
+          "label": "3 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 49500,
+          "max_cents": 57500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|3|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 89500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "5 Bed / 3 Bath / 1 Lounge + Dining standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 89500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|1|house|well_maintained": {
+      "tailored": false,
+      "min_cents": 98500,
+      "max_cents": 109500,
+      "lines": [
+        {
+          "label": "6 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 98500,
+          "max_cents": 109500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|3|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 78500,
+      "max_cents": 87500,
+      "lines": [
+        {
+          "label": "4 Bed / 3 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 78500,
+          "max_cents": 87500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|2|house|standard": {
+      "tailored": false,
+      "min_cents": 47500,
+      "max_cents": 51500,
+      "lines": [
+        {
+          "label": "2 Bed / 2 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 47500,
+          "max_cents": 51500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|2|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 72500,
+      "max_cents": 79500,
+      "lines": [
+        {
+          "label": "4 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 72500,
+          "max_cents": 79500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|5|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|1|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|2|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|2|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 84500,
+      "max_cents": 97500,
+      "lines": [
+        {
+          "label": "5 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 84500,
+          "max_cents": 97500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|3|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|5|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|1|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 39500,
+      "max_cents": 44500,
+      "lines": [
+        {
+          "label": "1 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 39500,
+          "max_cents": 44500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|2|apartment|standard": {
+      "tailored": false,
+      "min_cents": 47500,
+      "max_cents": 51500,
+      "lines": [
+        {
+          "label": "2 Bed / 2 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 47500,
+          "max_cents": 51500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|2|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|3|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|5|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|5|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|4|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|5|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|1|apartment|standard": {
+      "tailored": false,
+      "min_cents": 49500,
+      "max_cents": 57500,
+      "lines": [
+        {
+          "label": "3 Bed / 1 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 49500,
+          "max_cents": 57500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|2|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|1|townhouse|standard": {
+      "tailored": false,
+      "min_cents": 43500,
+      "max_cents": 49500,
+      "lines": [
+        {
+          "label": "2 Bed / 1 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 43500,
+          "max_cents": 49500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "1|5|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "4|4|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "3|2|townhouse|well_maintained": {
+      "tailored": false,
+      "min_cents": 56500,
+      "max_cents": 62500,
+      "lines": [
+        {
+          "label": "3 Bed / 2 Bath standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 56500,
+          "max_cents": 62500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "2|2|apartment|well_maintained": {
+      "tailored": false,
+      "min_cents": 47500,
+      "max_cents": 51500,
+      "lines": [
+        {
+          "label": "2 Bed / 2 Bath / 1 Lounge standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 47500,
+          "max_cents": 51500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|2|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "5|3|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|2|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|2|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|2|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|2|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|3|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|3|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|3|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|3|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|3|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|3|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|3|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|3|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|4|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|4|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|4|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|4|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|4|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|4|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|4|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|4|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|5|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|5|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|5|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|5|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|5|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|5|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|5|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "6|5|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|1|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|1|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|1|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|1|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|1|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|1|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|1|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|1|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|2|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|2|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|2|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|2|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|2|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|2|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|2|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|2|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|3|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|3|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|3|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|3|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|3|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|3|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|3|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|3|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|4|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|4|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|4|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|4|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|4|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|4|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|4|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|4|other|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|5|apartment|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|5|apartment|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|5|house|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|5|house|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|5|townhouse|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|5|townhouse|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "7|5|other|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "0|1|studio|well_maintained": {
+      "tailored": false,
+      "min_cents": 36500,
+      "max_cents": 42500,
+      "lines": [
+        {
+          "label": "Studio standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 36500,
+          "max_cents": 42500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "0|2|studio|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "0|2|studio|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "0|3|studio|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "0|3|studio|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "0|4|studio|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "0|4|studio|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "0|5|studio|well_maintained": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "0|5|studio|standard": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    }
+  },
+  "extras": {
+    "dishwasher": {
+      "1": {
+        "min_cents": 3500,
+        "max_cents": 6500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 1,
+            "unit": "dishwasher",
+            "min_cents": 3500,
+            "max_cents": 6500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "2": {
+        "min_cents": 7000,
+        "max_cents": 13000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 2,
+            "unit": "dishwasher",
+            "min_cents": 7000,
+            "max_cents": 13000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "3": {
+        "min_cents": 10500,
+        "max_cents": 19500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 3,
+            "unit": "dishwasher",
+            "min_cents": 10500,
+            "max_cents": 19500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "4": {
+        "min_cents": 14000,
+        "max_cents": 26000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 4,
+            "unit": "dishwasher",
+            "min_cents": 14000,
+            "max_cents": 26000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "5": {
+        "min_cents": 17500,
+        "max_cents": 32500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 5,
+            "unit": "dishwasher",
+            "min_cents": 17500,
+            "max_cents": 32500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "6": {
+        "min_cents": 21000,
+        "max_cents": 39000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 6,
+            "unit": "dishwasher",
+            "min_cents": 21000,
+            "max_cents": 39000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "7": {
+        "min_cents": 24500,
+        "max_cents": 45500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 7,
+            "unit": "dishwasher",
+            "min_cents": 24500,
+            "max_cents": 45500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "8": {
+        "min_cents": 28000,
+        "max_cents": 52000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 8,
+            "unit": "dishwasher",
+            "min_cents": 28000,
+            "max_cents": 52000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "9": {
+        "min_cents": 31500,
+        "max_cents": 58500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 9,
+            "unit": "dishwasher",
+            "min_cents": 31500,
+            "max_cents": 58500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "10": {
+        "min_cents": 35000,
+        "max_cents": 65000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 10,
+            "unit": "dishwasher",
+            "min_cents": 35000,
+            "max_cents": 65000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "11": {
+        "min_cents": 38500,
+        "max_cents": 71500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 11,
+            "unit": "dishwasher",
+            "min_cents": 38500,
+            "max_cents": 71500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "12": {
+        "min_cents": 42000,
+        "max_cents": 78000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 12,
+            "unit": "dishwasher",
+            "min_cents": 42000,
+            "max_cents": 78000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "13": {
+        "min_cents": 45500,
+        "max_cents": 84500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 13,
+            "unit": "dishwasher",
+            "min_cents": 45500,
+            "max_cents": 84500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "14": {
+        "min_cents": 49000,
+        "max_cents": 91000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 14,
+            "unit": "dishwasher",
+            "min_cents": 49000,
+            "max_cents": 91000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "15": {
+        "min_cents": 52500,
+        "max_cents": 97500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 15,
+            "unit": "dishwasher",
+            "min_cents": 52500,
+            "max_cents": 97500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "16": {
+        "min_cents": 56000,
+        "max_cents": 104000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 16,
+            "unit": "dishwasher",
+            "min_cents": 56000,
+            "max_cents": 104000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "17": {
+        "min_cents": 59500,
+        "max_cents": 110500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 17,
+            "unit": "dishwasher",
+            "min_cents": 59500,
+            "max_cents": 110500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "18": {
+        "min_cents": 63000,
+        "max_cents": 117000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 18,
+            "unit": "dishwasher",
+            "min_cents": 63000,
+            "max_cents": 117000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "19": {
+        "min_cents": 66500,
+        "max_cents": 123500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 19,
+            "unit": "dishwasher",
+            "min_cents": 66500,
+            "max_cents": 123500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "20": {
+        "min_cents": 70000,
+        "max_cents": 130000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 20,
+            "unit": "dishwasher",
+            "min_cents": 70000,
+            "max_cents": 130000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "21": {
+        "min_cents": 73500,
+        "max_cents": 136500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 21,
+            "unit": "dishwasher",
+            "min_cents": 73500,
+            "max_cents": 136500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "22": {
+        "min_cents": 77000,
+        "max_cents": 143000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 22,
+            "unit": "dishwasher",
+            "min_cents": 77000,
+            "max_cents": 143000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "23": {
+        "min_cents": 80500,
+        "max_cents": 149500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 23,
+            "unit": "dishwasher",
+            "min_cents": 80500,
+            "max_cents": 149500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "24": {
+        "min_cents": 84000,
+        "max_cents": 156000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 24,
+            "unit": "dishwasher",
+            "min_cents": 84000,
+            "max_cents": 156000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "25": {
+        "min_cents": 87500,
+        "max_cents": 162500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 25,
+            "unit": "dishwasher",
+            "min_cents": 87500,
+            "max_cents": 162500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "26": {
+        "min_cents": 91000,
+        "max_cents": 169000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 26,
+            "unit": "dishwasher",
+            "min_cents": 91000,
+            "max_cents": 169000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "27": {
+        "min_cents": 94500,
+        "max_cents": 175500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 27,
+            "unit": "dishwasher",
+            "min_cents": 94500,
+            "max_cents": 175500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "28": {
+        "min_cents": 98000,
+        "max_cents": 182000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 28,
+            "unit": "dishwasher",
+            "min_cents": 98000,
+            "max_cents": 182000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "29": {
+        "min_cents": 101500,
+        "max_cents": 188500,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 29,
+            "unit": "dishwasher",
+            "min_cents": 101500,
+            "max_cents": 188500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "30": {
+        "min_cents": 105000,
+        "max_cents": 195000,
+        "lines": [
+          {
+            "label": "Dishwasher cleaning",
+            "quantity": 30,
+            "unit": "dishwasher",
+            "min_cents": 105000,
+            "max_cents": 195000
+          }
+        ],
+        "separately_quoted": []
+      }
+    },
+    "full_wall_washing": {
+      "1": {
+        "min_cents": 2500,
+        "max_cents": 2500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 1,
+            "unit": "wall",
+            "min_cents": 2500,
+            "max_cents": 2500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "2": {
+        "min_cents": 5000,
+        "max_cents": 5000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 2,
+            "unit": "wall",
+            "min_cents": 5000,
+            "max_cents": 5000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "3": {
+        "min_cents": 7500,
+        "max_cents": 7500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 3,
+            "unit": "wall",
+            "min_cents": 7500,
+            "max_cents": 7500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "4": {
+        "min_cents": 10000,
+        "max_cents": 10000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 4,
+            "unit": "wall",
+            "min_cents": 10000,
+            "max_cents": 10000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "5": {
+        "min_cents": 12500,
+        "max_cents": 12500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 5,
+            "unit": "wall",
+            "min_cents": 12500,
+            "max_cents": 12500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "6": {
+        "min_cents": 15000,
+        "max_cents": 15000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 6,
+            "unit": "wall",
+            "min_cents": 15000,
+            "max_cents": 15000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "7": {
+        "min_cents": 17500,
+        "max_cents": 17500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 7,
+            "unit": "wall",
+            "min_cents": 17500,
+            "max_cents": 17500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "8": {
+        "min_cents": 20000,
+        "max_cents": 20000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 8,
+            "unit": "wall",
+            "min_cents": 20000,
+            "max_cents": 20000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "9": {
+        "min_cents": 22500,
+        "max_cents": 22500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 9,
+            "unit": "wall",
+            "min_cents": 22500,
+            "max_cents": 22500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "10": {
+        "min_cents": 25000,
+        "max_cents": 25000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 10,
+            "unit": "wall",
+            "min_cents": 25000,
+            "max_cents": 25000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "11": {
+        "min_cents": 27500,
+        "max_cents": 27500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 11,
+            "unit": "wall",
+            "min_cents": 27500,
+            "max_cents": 27500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "12": {
+        "min_cents": 30000,
+        "max_cents": 30000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 12,
+            "unit": "wall",
+            "min_cents": 30000,
+            "max_cents": 30000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "13": {
+        "min_cents": 32500,
+        "max_cents": 32500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 13,
+            "unit": "wall",
+            "min_cents": 32500,
+            "max_cents": 32500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "14": {
+        "min_cents": 35000,
+        "max_cents": 35000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 14,
+            "unit": "wall",
+            "min_cents": 35000,
+            "max_cents": 35000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "15": {
+        "min_cents": 37500,
+        "max_cents": 37500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 15,
+            "unit": "wall",
+            "min_cents": 37500,
+            "max_cents": 37500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "16": {
+        "min_cents": 40000,
+        "max_cents": 40000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 16,
+            "unit": "wall",
+            "min_cents": 40000,
+            "max_cents": 40000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "17": {
+        "min_cents": 42500,
+        "max_cents": 42500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 17,
+            "unit": "wall",
+            "min_cents": 42500,
+            "max_cents": 42500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "18": {
+        "min_cents": 45000,
+        "max_cents": 45000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 18,
+            "unit": "wall",
+            "min_cents": 45000,
+            "max_cents": 45000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "19": {
+        "min_cents": 47500,
+        "max_cents": 47500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 19,
+            "unit": "wall",
+            "min_cents": 47500,
+            "max_cents": 47500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "20": {
+        "min_cents": 50000,
+        "max_cents": 50000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 20,
+            "unit": "wall",
+            "min_cents": 50000,
+            "max_cents": 50000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "21": {
+        "min_cents": 52500,
+        "max_cents": 52500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 21,
+            "unit": "wall",
+            "min_cents": 52500,
+            "max_cents": 52500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "22": {
+        "min_cents": 55000,
+        "max_cents": 55000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 22,
+            "unit": "wall",
+            "min_cents": 55000,
+            "max_cents": 55000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "23": {
+        "min_cents": 57500,
+        "max_cents": 57500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 23,
+            "unit": "wall",
+            "min_cents": 57500,
+            "max_cents": 57500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "24": {
+        "min_cents": 60000,
+        "max_cents": 60000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 24,
+            "unit": "wall",
+            "min_cents": 60000,
+            "max_cents": 60000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "25": {
+        "min_cents": 62500,
+        "max_cents": 62500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 25,
+            "unit": "wall",
+            "min_cents": 62500,
+            "max_cents": 62500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "26": {
+        "min_cents": 65000,
+        "max_cents": 65000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 26,
+            "unit": "wall",
+            "min_cents": 65000,
+            "max_cents": 65000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "27": {
+        "min_cents": 67500,
+        "max_cents": 67500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 27,
+            "unit": "wall",
+            "min_cents": 67500,
+            "max_cents": 67500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "28": {
+        "min_cents": 70000,
+        "max_cents": 70000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 28,
+            "unit": "wall",
+            "min_cents": 70000,
+            "max_cents": 70000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "29": {
+        "min_cents": 72500,
+        "max_cents": 72500,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 29,
+            "unit": "wall",
+            "min_cents": 72500,
+            "max_cents": 72500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "30": {
+        "min_cents": 75000,
+        "max_cents": 75000,
+        "lines": [
+          {
+            "label": "Standard wall washing",
+            "quantity": 30,
+            "unit": "wall",
+            "min_cents": 75000,
+            "max_cents": 75000
+          }
+        ],
+        "separately_quoted": []
+      }
+    },
+    "external_windows": {
+      "1": {
+        "min_cents": 900,
+        "max_cents": 900,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 1,
+            "unit": "window",
+            "min_cents": 900,
+            "max_cents": 900
+          }
+        ],
+        "separately_quoted": []
+      },
+      "2": {
+        "min_cents": 1800,
+        "max_cents": 1800,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 2,
+            "unit": "window",
+            "min_cents": 1800,
+            "max_cents": 1800
+          }
+        ],
+        "separately_quoted": []
+      },
+      "3": {
+        "min_cents": 2700,
+        "max_cents": 2700,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 3,
+            "unit": "window",
+            "min_cents": 2700,
+            "max_cents": 2700
+          }
+        ],
+        "separately_quoted": []
+      },
+      "4": {
+        "min_cents": 3600,
+        "max_cents": 3600,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 4,
+            "unit": "window",
+            "min_cents": 3600,
+            "max_cents": 3600
+          }
+        ],
+        "separately_quoted": []
+      },
+      "5": {
+        "min_cents": 4500,
+        "max_cents": 4500,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 5,
+            "unit": "window",
+            "min_cents": 4500,
+            "max_cents": 4500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "6": {
+        "min_cents": 5400,
+        "max_cents": 5400,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 6,
+            "unit": "window",
+            "min_cents": 5400,
+            "max_cents": 5400
+          }
+        ],
+        "separately_quoted": []
+      },
+      "7": {
+        "min_cents": 6300,
+        "max_cents": 6300,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 7,
+            "unit": "window",
+            "min_cents": 6300,
+            "max_cents": 6300
+          }
+        ],
+        "separately_quoted": []
+      },
+      "8": {
+        "min_cents": 7200,
+        "max_cents": 7200,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 8,
+            "unit": "window",
+            "min_cents": 7200,
+            "max_cents": 7200
+          }
+        ],
+        "separately_quoted": []
+      },
+      "9": {
+        "min_cents": 8100,
+        "max_cents": 8100,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 9,
+            "unit": "window",
+            "min_cents": 8100,
+            "max_cents": 8100
+          }
+        ],
+        "separately_quoted": []
+      },
+      "10": {
+        "min_cents": 9000,
+        "max_cents": 9000,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 10,
+            "unit": "window",
+            "min_cents": 9000,
+            "max_cents": 9000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "11": {
+        "min_cents": 9900,
+        "max_cents": 9900,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 11,
+            "unit": "window",
+            "min_cents": 9900,
+            "max_cents": 9900
+          }
+        ],
+        "separately_quoted": []
+      },
+      "12": {
+        "min_cents": 10800,
+        "max_cents": 10800,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 12,
+            "unit": "window",
+            "min_cents": 10800,
+            "max_cents": 10800
+          }
+        ],
+        "separately_quoted": []
+      },
+      "13": {
+        "min_cents": 11700,
+        "max_cents": 11700,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 13,
+            "unit": "window",
+            "min_cents": 11700,
+            "max_cents": 11700
+          }
+        ],
+        "separately_quoted": []
+      },
+      "14": {
+        "min_cents": 12600,
+        "max_cents": 12600,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 14,
+            "unit": "window",
+            "min_cents": 12600,
+            "max_cents": 12600
+          }
+        ],
+        "separately_quoted": []
+      },
+      "15": {
+        "min_cents": 13500,
+        "max_cents": 13500,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 15,
+            "unit": "window",
+            "min_cents": 13500,
+            "max_cents": 13500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "16": {
+        "min_cents": 14400,
+        "max_cents": 14400,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 16,
+            "unit": "window",
+            "min_cents": 14400,
+            "max_cents": 14400
+          }
+        ],
+        "separately_quoted": []
+      },
+      "17": {
+        "min_cents": 15300,
+        "max_cents": 15300,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 17,
+            "unit": "window",
+            "min_cents": 15300,
+            "max_cents": 15300
+          }
+        ],
+        "separately_quoted": []
+      },
+      "18": {
+        "min_cents": 16200,
+        "max_cents": 16200,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 18,
+            "unit": "window",
+            "min_cents": 16200,
+            "max_cents": 16200
+          }
+        ],
+        "separately_quoted": []
+      },
+      "19": {
+        "min_cents": 17100,
+        "max_cents": 17100,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 19,
+            "unit": "window",
+            "min_cents": 17100,
+            "max_cents": 17100
+          }
+        ],
+        "separately_quoted": []
+      },
+      "20": {
+        "min_cents": 18000,
+        "max_cents": 18000,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 20,
+            "unit": "window",
+            "min_cents": 18000,
+            "max_cents": 18000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "21": {
+        "min_cents": 18900,
+        "max_cents": 18900,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 21,
+            "unit": "window",
+            "min_cents": 18900,
+            "max_cents": 18900
+          }
+        ],
+        "separately_quoted": []
+      },
+      "22": {
+        "min_cents": 19800,
+        "max_cents": 19800,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 22,
+            "unit": "window",
+            "min_cents": 19800,
+            "max_cents": 19800
+          }
+        ],
+        "separately_quoted": []
+      },
+      "23": {
+        "min_cents": 20700,
+        "max_cents": 20700,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 23,
+            "unit": "window",
+            "min_cents": 20700,
+            "max_cents": 20700
+          }
+        ],
+        "separately_quoted": []
+      },
+      "24": {
+        "min_cents": 21600,
+        "max_cents": 21600,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 24,
+            "unit": "window",
+            "min_cents": 21600,
+            "max_cents": 21600
+          }
+        ],
+        "separately_quoted": []
+      },
+      "25": {
+        "min_cents": 22500,
+        "max_cents": 22500,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 25,
+            "unit": "window",
+            "min_cents": 22500,
+            "max_cents": 22500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "26": {
+        "min_cents": 23400,
+        "max_cents": 23400,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 26,
+            "unit": "window",
+            "min_cents": 23400,
+            "max_cents": 23400
+          }
+        ],
+        "separately_quoted": []
+      },
+      "27": {
+        "min_cents": 24300,
+        "max_cents": 24300,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 27,
+            "unit": "window",
+            "min_cents": 24300,
+            "max_cents": 24300
+          }
+        ],
+        "separately_quoted": []
+      },
+      "28": {
+        "min_cents": 25200,
+        "max_cents": 25200,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 28,
+            "unit": "window",
+            "min_cents": 25200,
+            "max_cents": 25200
+          }
+        ],
+        "separately_quoted": []
+      },
+      "29": {
+        "min_cents": 26100,
+        "max_cents": 26100,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 29,
+            "unit": "window",
+            "min_cents": 26100,
+            "max_cents": 26100
+          }
+        ],
+        "separately_quoted": []
+      },
+      "30": {
+        "min_cents": 27000,
+        "max_cents": 27000,
+        "lines": [
+          {
+            "label": "Accessible external windows (up to 1.5m)",
+            "quantity": 30,
+            "unit": "window",
+            "min_cents": 27000,
+            "max_cents": 27000
+          }
+        ],
+        "separately_quoted": []
+      }
+    },
+    "blinds": {
+      "1": {
+        "min_cents": 2500,
+        "max_cents": 2500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 1,
+            "unit": "blind",
+            "min_cents": 2500,
+            "max_cents": 2500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "2": {
+        "min_cents": 5000,
+        "max_cents": 5000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 2,
+            "unit": "blind",
+            "min_cents": 5000,
+            "max_cents": 5000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "3": {
+        "min_cents": 7500,
+        "max_cents": 7500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 3,
+            "unit": "blind",
+            "min_cents": 7500,
+            "max_cents": 7500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "4": {
+        "min_cents": 10000,
+        "max_cents": 10000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 4,
+            "unit": "blind",
+            "min_cents": 10000,
+            "max_cents": 10000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "5": {
+        "min_cents": 12500,
+        "max_cents": 12500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 5,
+            "unit": "blind",
+            "min_cents": 12500,
+            "max_cents": 12500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "6": {
+        "min_cents": 15000,
+        "max_cents": 15000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 6,
+            "unit": "blind",
+            "min_cents": 15000,
+            "max_cents": 15000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "7": {
+        "min_cents": 17500,
+        "max_cents": 17500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 7,
+            "unit": "blind",
+            "min_cents": 17500,
+            "max_cents": 17500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "8": {
+        "min_cents": 20000,
+        "max_cents": 20000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 8,
+            "unit": "blind",
+            "min_cents": 20000,
+            "max_cents": 20000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "9": {
+        "min_cents": 22500,
+        "max_cents": 22500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 9,
+            "unit": "blind",
+            "min_cents": 22500,
+            "max_cents": 22500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "10": {
+        "min_cents": 25000,
+        "max_cents": 25000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 10,
+            "unit": "blind",
+            "min_cents": 25000,
+            "max_cents": 25000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "11": {
+        "min_cents": 27500,
+        "max_cents": 27500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 11,
+            "unit": "blind",
+            "min_cents": 27500,
+            "max_cents": 27500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "12": {
+        "min_cents": 30000,
+        "max_cents": 30000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 12,
+            "unit": "blind",
+            "min_cents": 30000,
+            "max_cents": 30000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "13": {
+        "min_cents": 32500,
+        "max_cents": 32500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 13,
+            "unit": "blind",
+            "min_cents": 32500,
+            "max_cents": 32500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "14": {
+        "min_cents": 35000,
+        "max_cents": 35000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 14,
+            "unit": "blind",
+            "min_cents": 35000,
+            "max_cents": 35000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "15": {
+        "min_cents": 37500,
+        "max_cents": 37500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 15,
+            "unit": "blind",
+            "min_cents": 37500,
+            "max_cents": 37500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "16": {
+        "min_cents": 40000,
+        "max_cents": 40000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 16,
+            "unit": "blind",
+            "min_cents": 40000,
+            "max_cents": 40000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "17": {
+        "min_cents": 42500,
+        "max_cents": 42500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 17,
+            "unit": "blind",
+            "min_cents": 42500,
+            "max_cents": 42500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "18": {
+        "min_cents": 45000,
+        "max_cents": 45000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 18,
+            "unit": "blind",
+            "min_cents": 45000,
+            "max_cents": 45000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "19": {
+        "min_cents": 47500,
+        "max_cents": 47500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 19,
+            "unit": "blind",
+            "min_cents": 47500,
+            "max_cents": 47500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "20": {
+        "min_cents": 50000,
+        "max_cents": 50000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 20,
+            "unit": "blind",
+            "min_cents": 50000,
+            "max_cents": 50000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "21": {
+        "min_cents": 52500,
+        "max_cents": 52500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 21,
+            "unit": "blind",
+            "min_cents": 52500,
+            "max_cents": 52500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "22": {
+        "min_cents": 55000,
+        "max_cents": 55000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 22,
+            "unit": "blind",
+            "min_cents": 55000,
+            "max_cents": 55000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "23": {
+        "min_cents": 57500,
+        "max_cents": 57500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 23,
+            "unit": "blind",
+            "min_cents": 57500,
+            "max_cents": 57500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "24": {
+        "min_cents": 60000,
+        "max_cents": 60000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 24,
+            "unit": "blind",
+            "min_cents": 60000,
+            "max_cents": 60000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "25": {
+        "min_cents": 62500,
+        "max_cents": 62500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 25,
+            "unit": "blind",
+            "min_cents": 62500,
+            "max_cents": 62500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "26": {
+        "min_cents": 65000,
+        "max_cents": 65000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 26,
+            "unit": "blind",
+            "min_cents": 65000,
+            "max_cents": 65000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "27": {
+        "min_cents": 67500,
+        "max_cents": 67500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 27,
+            "unit": "blind",
+            "min_cents": 67500,
+            "max_cents": 67500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "28": {
+        "min_cents": 70000,
+        "max_cents": 70000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 28,
+            "unit": "blind",
+            "min_cents": 70000,
+            "max_cents": 70000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "29": {
+        "min_cents": 72500,
+        "max_cents": 72500,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 29,
+            "unit": "blind",
+            "min_cents": 72500,
+            "max_cents": 72500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "30": {
+        "min_cents": 75000,
+        "max_cents": 75000,
+        "lines": [
+          {
+            "label": "Blinds wet wipe",
+            "quantity": 30,
+            "unit": "blind",
+            "min_cents": 75000,
+            "max_cents": 75000
+          }
+        ],
+        "separately_quoted": []
+      }
+    },
+    "carpet_steam": {
+      "1": {
+        "min_cents": 4500,
+        "max_cents": 4500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 1,
+            "unit": "standard room",
+            "min_cents": 4500,
+            "max_cents": 4500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "2": {
+        "min_cents": 9000,
+        "max_cents": 9000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 2,
+            "unit": "standard room",
+            "min_cents": 9000,
+            "max_cents": 9000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "3": {
+        "min_cents": 13500,
+        "max_cents": 13500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 3,
+            "unit": "standard room",
+            "min_cents": 13500,
+            "max_cents": 13500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "4": {
+        "min_cents": 18000,
+        "max_cents": 18000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 4,
+            "unit": "standard room",
+            "min_cents": 18000,
+            "max_cents": 18000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "5": {
+        "min_cents": 22500,
+        "max_cents": 22500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 5,
+            "unit": "standard room",
+            "min_cents": 22500,
+            "max_cents": 22500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "6": {
+        "min_cents": 27000,
+        "max_cents": 27000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 6,
+            "unit": "standard room",
+            "min_cents": 27000,
+            "max_cents": 27000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "7": {
+        "min_cents": 31500,
+        "max_cents": 31500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 7,
+            "unit": "standard room",
+            "min_cents": 31500,
+            "max_cents": 31500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "8": {
+        "min_cents": 36000,
+        "max_cents": 36000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 8,
+            "unit": "standard room",
+            "min_cents": 36000,
+            "max_cents": 36000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "9": {
+        "min_cents": 40500,
+        "max_cents": 40500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 9,
+            "unit": "standard room",
+            "min_cents": 40500,
+            "max_cents": 40500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "10": {
+        "min_cents": 45000,
+        "max_cents": 45000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 10,
+            "unit": "standard room",
+            "min_cents": 45000,
+            "max_cents": 45000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "11": {
+        "min_cents": 49500,
+        "max_cents": 49500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 11,
+            "unit": "standard room",
+            "min_cents": 49500,
+            "max_cents": 49500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "12": {
+        "min_cents": 54000,
+        "max_cents": 54000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 12,
+            "unit": "standard room",
+            "min_cents": 54000,
+            "max_cents": 54000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "13": {
+        "min_cents": 58500,
+        "max_cents": 58500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 13,
+            "unit": "standard room",
+            "min_cents": 58500,
+            "max_cents": 58500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "14": {
+        "min_cents": 63000,
+        "max_cents": 63000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 14,
+            "unit": "standard room",
+            "min_cents": 63000,
+            "max_cents": 63000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "15": {
+        "min_cents": 67500,
+        "max_cents": 67500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 15,
+            "unit": "standard room",
+            "min_cents": 67500,
+            "max_cents": 67500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "16": {
+        "min_cents": 72000,
+        "max_cents": 72000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 16,
+            "unit": "standard room",
+            "min_cents": 72000,
+            "max_cents": 72000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "17": {
+        "min_cents": 76500,
+        "max_cents": 76500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 17,
+            "unit": "standard room",
+            "min_cents": 76500,
+            "max_cents": 76500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "18": {
+        "min_cents": 81000,
+        "max_cents": 81000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 18,
+            "unit": "standard room",
+            "min_cents": 81000,
+            "max_cents": 81000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "19": {
+        "min_cents": 85500,
+        "max_cents": 85500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 19,
+            "unit": "standard room",
+            "min_cents": 85500,
+            "max_cents": 85500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "20": {
+        "min_cents": 90000,
+        "max_cents": 90000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 20,
+            "unit": "standard room",
+            "min_cents": 90000,
+            "max_cents": 90000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "21": {
+        "min_cents": 94500,
+        "max_cents": 94500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 21,
+            "unit": "standard room",
+            "min_cents": 94500,
+            "max_cents": 94500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "22": {
+        "min_cents": 99000,
+        "max_cents": 99000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 22,
+            "unit": "standard room",
+            "min_cents": 99000,
+            "max_cents": 99000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "23": {
+        "min_cents": 103500,
+        "max_cents": 103500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 23,
+            "unit": "standard room",
+            "min_cents": 103500,
+            "max_cents": 103500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "24": {
+        "min_cents": 108000,
+        "max_cents": 108000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 24,
+            "unit": "standard room",
+            "min_cents": 108000,
+            "max_cents": 108000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "25": {
+        "min_cents": 112500,
+        "max_cents": 112500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 25,
+            "unit": "standard room",
+            "min_cents": 112500,
+            "max_cents": 112500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "26": {
+        "min_cents": 117000,
+        "max_cents": 117000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 26,
+            "unit": "standard room",
+            "min_cents": 117000,
+            "max_cents": 117000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "27": {
+        "min_cents": 121500,
+        "max_cents": 121500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 27,
+            "unit": "standard room",
+            "min_cents": 121500,
+            "max_cents": 121500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "28": {
+        "min_cents": 126000,
+        "max_cents": 126000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 28,
+            "unit": "standard room",
+            "min_cents": 126000,
+            "max_cents": 126000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "29": {
+        "min_cents": 130500,
+        "max_cents": 130500,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 29,
+            "unit": "standard room",
+            "min_cents": 130500,
+            "max_cents": 130500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "30": {
+        "min_cents": 135000,
+        "max_cents": 135000,
+        "lines": [
+          {
+            "label": "Carpet steam cleaning",
+            "quantity": 30,
+            "unit": "standard room",
+            "min_cents": 135000,
+            "max_cents": 135000
+          }
+        ],
+        "separately_quoted": []
+      }
+    },
+    "balcony_veranda": {
+      "1": {
+        "min_cents": 4500,
+        "max_cents": 8500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 1,
+            "unit": "balcony",
+            "min_cents": 4500,
+            "max_cents": 8500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "2": {
+        "min_cents": 9000,
+        "max_cents": 17000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 2,
+            "unit": "balcony",
+            "min_cents": 9000,
+            "max_cents": 17000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "3": {
+        "min_cents": 13500,
+        "max_cents": 25500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 3,
+            "unit": "balcony",
+            "min_cents": 13500,
+            "max_cents": 25500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "4": {
+        "min_cents": 18000,
+        "max_cents": 34000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 4,
+            "unit": "balcony",
+            "min_cents": 18000,
+            "max_cents": 34000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "5": {
+        "min_cents": 22500,
+        "max_cents": 42500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 5,
+            "unit": "balcony",
+            "min_cents": 22500,
+            "max_cents": 42500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "6": {
+        "min_cents": 27000,
+        "max_cents": 51000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 6,
+            "unit": "balcony",
+            "min_cents": 27000,
+            "max_cents": 51000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "7": {
+        "min_cents": 31500,
+        "max_cents": 59500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 7,
+            "unit": "balcony",
+            "min_cents": 31500,
+            "max_cents": 59500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "8": {
+        "min_cents": 36000,
+        "max_cents": 68000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 8,
+            "unit": "balcony",
+            "min_cents": 36000,
+            "max_cents": 68000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "9": {
+        "min_cents": 40500,
+        "max_cents": 76500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 9,
+            "unit": "balcony",
+            "min_cents": 40500,
+            "max_cents": 76500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "10": {
+        "min_cents": 45000,
+        "max_cents": 85000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 10,
+            "unit": "balcony",
+            "min_cents": 45000,
+            "max_cents": 85000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "11": {
+        "min_cents": 49500,
+        "max_cents": 93500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 11,
+            "unit": "balcony",
+            "min_cents": 49500,
+            "max_cents": 93500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "12": {
+        "min_cents": 54000,
+        "max_cents": 102000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 12,
+            "unit": "balcony",
+            "min_cents": 54000,
+            "max_cents": 102000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "13": {
+        "min_cents": 58500,
+        "max_cents": 110500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 13,
+            "unit": "balcony",
+            "min_cents": 58500,
+            "max_cents": 110500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "14": {
+        "min_cents": 63000,
+        "max_cents": 119000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 14,
+            "unit": "balcony",
+            "min_cents": 63000,
+            "max_cents": 119000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "15": {
+        "min_cents": 67500,
+        "max_cents": 127500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 15,
+            "unit": "balcony",
+            "min_cents": 67500,
+            "max_cents": 127500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "16": {
+        "min_cents": 72000,
+        "max_cents": 136000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 16,
+            "unit": "balcony",
+            "min_cents": 72000,
+            "max_cents": 136000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "17": {
+        "min_cents": 76500,
+        "max_cents": 144500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 17,
+            "unit": "balcony",
+            "min_cents": 76500,
+            "max_cents": 144500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "18": {
+        "min_cents": 81000,
+        "max_cents": 153000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 18,
+            "unit": "balcony",
+            "min_cents": 81000,
+            "max_cents": 153000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "19": {
+        "min_cents": 85500,
+        "max_cents": 161500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 19,
+            "unit": "balcony",
+            "min_cents": 85500,
+            "max_cents": 161500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "20": {
+        "min_cents": 90000,
+        "max_cents": 170000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 20,
+            "unit": "balcony",
+            "min_cents": 90000,
+            "max_cents": 170000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "21": {
+        "min_cents": 94500,
+        "max_cents": 178500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 21,
+            "unit": "balcony",
+            "min_cents": 94500,
+            "max_cents": 178500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "22": {
+        "min_cents": 99000,
+        "max_cents": 187000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 22,
+            "unit": "balcony",
+            "min_cents": 99000,
+            "max_cents": 187000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "23": {
+        "min_cents": 103500,
+        "max_cents": 195500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 23,
+            "unit": "balcony",
+            "min_cents": 103500,
+            "max_cents": 195500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "24": {
+        "min_cents": 108000,
+        "max_cents": 204000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 24,
+            "unit": "balcony",
+            "min_cents": 108000,
+            "max_cents": 204000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "25": {
+        "min_cents": 112500,
+        "max_cents": 212500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 25,
+            "unit": "balcony",
+            "min_cents": 112500,
+            "max_cents": 212500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "26": {
+        "min_cents": 117000,
+        "max_cents": 221000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 26,
+            "unit": "balcony",
+            "min_cents": 117000,
+            "max_cents": 221000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "27": {
+        "min_cents": 121500,
+        "max_cents": 229500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 27,
+            "unit": "balcony",
+            "min_cents": 121500,
+            "max_cents": 229500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "28": {
+        "min_cents": 126000,
+        "max_cents": 238000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 28,
+            "unit": "balcony",
+            "min_cents": 126000,
+            "max_cents": 238000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "29": {
+        "min_cents": 130500,
+        "max_cents": 246500,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 29,
+            "unit": "balcony",
+            "min_cents": 130500,
+            "max_cents": 246500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "30": {
+        "min_cents": 135000,
+        "max_cents": 255000,
+        "lines": [
+          {
+            "label": "Standard balcony / veranda",
+            "quantity": 30,
+            "unit": "balcony",
+            "min_cents": 135000,
+            "max_cents": 255000
+          }
+        ],
+        "separately_quoted": []
+      }
+    },
+    "fridge": {
+      "1": {
+        "min_cents": 3500,
+        "max_cents": 3500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 1,
+            "unit": "fridge",
+            "min_cents": 3500,
+            "max_cents": 3500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "2": {
+        "min_cents": 7000,
+        "max_cents": 7000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 2,
+            "unit": "fridge",
+            "min_cents": 7000,
+            "max_cents": 7000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "3": {
+        "min_cents": 10500,
+        "max_cents": 10500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 3,
+            "unit": "fridge",
+            "min_cents": 10500,
+            "max_cents": 10500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "4": {
+        "min_cents": 14000,
+        "max_cents": 14000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 4,
+            "unit": "fridge",
+            "min_cents": 14000,
+            "max_cents": 14000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "5": {
+        "min_cents": 17500,
+        "max_cents": 17500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 5,
+            "unit": "fridge",
+            "min_cents": 17500,
+            "max_cents": 17500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "6": {
+        "min_cents": 21000,
+        "max_cents": 21000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 6,
+            "unit": "fridge",
+            "min_cents": 21000,
+            "max_cents": 21000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "7": {
+        "min_cents": 24500,
+        "max_cents": 24500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 7,
+            "unit": "fridge",
+            "min_cents": 24500,
+            "max_cents": 24500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "8": {
+        "min_cents": 28000,
+        "max_cents": 28000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 8,
+            "unit": "fridge",
+            "min_cents": 28000,
+            "max_cents": 28000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "9": {
+        "min_cents": 31500,
+        "max_cents": 31500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 9,
+            "unit": "fridge",
+            "min_cents": 31500,
+            "max_cents": 31500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "10": {
+        "min_cents": 35000,
+        "max_cents": 35000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 10,
+            "unit": "fridge",
+            "min_cents": 35000,
+            "max_cents": 35000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "11": {
+        "min_cents": 38500,
+        "max_cents": 38500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 11,
+            "unit": "fridge",
+            "min_cents": 38500,
+            "max_cents": 38500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "12": {
+        "min_cents": 42000,
+        "max_cents": 42000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 12,
+            "unit": "fridge",
+            "min_cents": 42000,
+            "max_cents": 42000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "13": {
+        "min_cents": 45500,
+        "max_cents": 45500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 13,
+            "unit": "fridge",
+            "min_cents": 45500,
+            "max_cents": 45500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "14": {
+        "min_cents": 49000,
+        "max_cents": 49000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 14,
+            "unit": "fridge",
+            "min_cents": 49000,
+            "max_cents": 49000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "15": {
+        "min_cents": 52500,
+        "max_cents": 52500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 15,
+            "unit": "fridge",
+            "min_cents": 52500,
+            "max_cents": 52500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "16": {
+        "min_cents": 56000,
+        "max_cents": 56000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 16,
+            "unit": "fridge",
+            "min_cents": 56000,
+            "max_cents": 56000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "17": {
+        "min_cents": 59500,
+        "max_cents": 59500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 17,
+            "unit": "fridge",
+            "min_cents": 59500,
+            "max_cents": 59500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "18": {
+        "min_cents": 63000,
+        "max_cents": 63000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 18,
+            "unit": "fridge",
+            "min_cents": 63000,
+            "max_cents": 63000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "19": {
+        "min_cents": 66500,
+        "max_cents": 66500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 19,
+            "unit": "fridge",
+            "min_cents": 66500,
+            "max_cents": 66500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "20": {
+        "min_cents": 70000,
+        "max_cents": 70000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 20,
+            "unit": "fridge",
+            "min_cents": 70000,
+            "max_cents": 70000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "21": {
+        "min_cents": 73500,
+        "max_cents": 73500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 21,
+            "unit": "fridge",
+            "min_cents": 73500,
+            "max_cents": 73500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "22": {
+        "min_cents": 77000,
+        "max_cents": 77000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 22,
+            "unit": "fridge",
+            "min_cents": 77000,
+            "max_cents": 77000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "23": {
+        "min_cents": 80500,
+        "max_cents": 80500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 23,
+            "unit": "fridge",
+            "min_cents": 80500,
+            "max_cents": 80500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "24": {
+        "min_cents": 84000,
+        "max_cents": 84000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 24,
+            "unit": "fridge",
+            "min_cents": 84000,
+            "max_cents": 84000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "25": {
+        "min_cents": 87500,
+        "max_cents": 87500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 25,
+            "unit": "fridge",
+            "min_cents": 87500,
+            "max_cents": 87500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "26": {
+        "min_cents": 91000,
+        "max_cents": 91000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 26,
+            "unit": "fridge",
+            "min_cents": 91000,
+            "max_cents": 91000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "27": {
+        "min_cents": 94500,
+        "max_cents": 94500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 27,
+            "unit": "fridge",
+            "min_cents": 94500,
+            "max_cents": 94500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "28": {
+        "min_cents": 98000,
+        "max_cents": 98000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 28,
+            "unit": "fridge",
+            "min_cents": 98000,
+            "max_cents": 98000
+          }
+        ],
+        "separately_quoted": []
+      },
+      "29": {
+        "min_cents": 101500,
+        "max_cents": 101500,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 29,
+            "unit": "fridge",
+            "min_cents": 101500,
+            "max_cents": 101500
+          }
+        ],
+        "separately_quoted": []
+      },
+      "30": {
+        "min_cents": 105000,
+        "max_cents": 105000,
+        "lines": [
+          {
+            "label": "Inside small / standard fridge",
+            "quantity": 30,
+            "unit": "fridge",
+            "min_cents": 105000,
+            "max_cents": 105000
+          }
+        ],
+        "separately_quoted": []
+      }
+    }
+  },
+  "separate": {
+    "flea_treatment": [
+      "Flea treatment"
+    ],
+    "special_access": [
+      "High / inaccessible windows or unusual balcony"
+    ],
+    "garage": [
+      "Garage / external areas"
+    ],
+    "other": [
+      "Other service"
+    ],
+    "microwave": [
+      "Microwave cleaning"
+    ]
+  },
+  "branches": {
+    "studio|kitchens|2": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "townhouse|condition|unsure": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "house|lounges|2": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "apartment|condition|heavily_soiled": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "apartment|furnished|yes": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "apartment|lounges|2": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "house|lounges|3": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "apartment|condition|unsure": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "other|lounges|2": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "studio|lounges|0": {
+      "tailored": false,
+      "min_cents": 36500,
+      "max_cents": 42500,
+      "lines": [
+        {
+          "label": "Studio standard end-of-lease clean",
+          "quantity": 1,
+          "min_cents": 36500,
+          "max_cents": 42500
+        }
+      ],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "studio|furnished|partial": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "apartment|lounges|3": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "townhouse|furnished|yes": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "other|condition|heavily_soiled": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "house|furnished|yes": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "studio|condition|unsure": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "townhouse|kitchens|2": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "other|lounges|3": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "other|furnished|yes": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "house|kitchens|2": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "townhouse|furnished|partial": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "apartment|kitchens|2": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "townhouse|kitchens|3": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "apartment|furnished|partial": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "other|condition|unsure": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "other|kitchens|2": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "townhouse|lounges|3": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "house|condition|heavily_soiled": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "house|kitchens|3": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "studio|condition|heavily_soiled": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "townhouse|condition|heavily_soiled": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "studio|furnished|yes": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "other|furnished|partial": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "townhouse|lounges|2": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "apartment|kitchens|3": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "other|kitchens|3": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "house|furnished|partial": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "studio|kitchens|3": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    },
+    "house|condition|unsure": {
+      "tailored": true,
+      "min_cents": null,
+      "max_cents": null,
+      "lines": [],
+      "separately_quoted": [],
+      "priority": false
+    }
+  },
+  "priority": {
+    "min_cents": 10000,
+    "max_cents": 10000,
+    "lines": [
+      {
+        "label": "Priority request: today / tomorrow (subject to availability)",
+        "quantity": 1,
+        "min_cents": 10000,
+        "max_cents": 10000
+      }
+    ]
+  },
+  "provenance": {
+    "reference": "https://www.instantcleaningexperts.com.au/property-handover-cleaning/",
+    "version": "ICE-EOL-2026-11-13",
+    "observedUTC": "2026-12-09T09:30:41.284555+00:00",
+    "captureSha256": "dd7c27d69d51e98548121422c82e4bd83543bbbf949975e1091f9903b02b102c",
+    "matrixContexts": 290,
+    "quantityPairs": 210,
+    "successfulComparisons": 376,
+    "validationEdges": 3,
+    "page015RangesMatch": true,
+    "fourBedroomExampleBathroomCount": 2,
+    "method": "Explicit base classifications and per-service price lines; no missing monetary values inferred",
+    "serviceTimezone": "Australian state service timezone; Sydney by default",
+    "leadRequests": 0,
+    "complete": true
+  }
+}

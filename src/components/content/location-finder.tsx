@@ -1,9 +1,11 @@
 "use client";
+import {CoverageFinder} from "./coverage-finder";
+import type {CoverageCopy} from "@/lib/geography/coverage-model";
 import { useId, useState, useRef } from "react";
 import Link from "@/components/ui/public-link";
 import { QuoteLink } from "@/components/quote/quote-link";
 import { defaultFinder, type FinderContent, type FinderLocality } from "@/lib/geography/model";
-export function LocationFinder({ content = defaultFinder, sourcePath = "/locations" }: { content?: FinderContent; sourcePath?: string }) {
+function PublishedLocalityFinder({ content = defaultFinder, sourcePath = "/locations" }: { content?: FinderContent; sourcePath?: string }) {
   const inputId = useId(); const requestId = useRef(0);
   const [query,setQuery] = useState(""); const [matches,setMatches] = useState<FinderLocality[] | null>(null);
   const [busy,setBusy] = useState(false); const [error,setError] = useState(false);
@@ -20,3 +22,5 @@ export function LocationFinder({ content = defaultFinder, sourcePath = "/locatio
     {matches && <div className="finder-result" role="status">{matches.length ? matches.map(entry => <div key={entry.id}><h3>{entry.label}</h3><p>{content.resultText}</p><Link href={entry.path}>{content.resultAction.replaceAll("{name}",entry.name)}</Link></div>) : <><h3>{content.emptyTitle}</h3><p>{content.emptyText}</p><QuoteLink sourcePath={sourcePath}>{content.emptyAction}</QuoteLink></>}</div>}
   </form>;
 }
+
+export function LocationFinder(props:{content?:FinderContent;checker?:CoverageCopy;sourcePath?:string;serviceId?:string;publicPaths?:string[]}){return props.checker?<CoverageFinder content={props.checker} sourcePath={props.sourcePath||"/locations"} serviceId={props.serviceId} publicPaths={props.publicPaths}/>:<PublishedLocalityFinder content={props.content} sourcePath={props.sourcePath}/>;}

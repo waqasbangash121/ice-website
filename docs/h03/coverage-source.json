@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "sourceItems": [
+    "page-001",
+    "page-002",
+    "page-003",
+    "page-004",
+    "page-005",
+    "page-006",
+    "page-007",
+    "page-008",
+    "page-009",
+    "page-010",
+    "page-011",
+    "page-012",
+    "page-013",
+    "page-037",
+    "page-038"
+  ],
+  "blocks": 15,
+  "fields": 195,
+  "replayVerified": true,
+  "activeApply": false
+}

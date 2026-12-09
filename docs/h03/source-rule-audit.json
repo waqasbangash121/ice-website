@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "date": "2026-12-09",
+  "sourceSha256": "8319a12eb2782a53fb87e7934a8d2747f34244d1f58b4b03a0db5c58d191fe75",
+  "topLevelFiles": 179,
+  "extensions": {
+    ".md": 71,
+    ".jpg": 17,
+    ".webp": 60,
+    ".png": 15,
+    ".csv": 8,
+    ".zip": 8
+  },
+  "nestedArchives": [
+    {
+      "path": "Instant_Cleaning_Experts_developer_handoff/4-blogs/Posts_151-175.zip",
+      "files": 25,
+      "sha256": "6d196a2c293718911ea1e85265d0786fbdbff84cb8971ef5dbd648a6b7504f4f"
+    },
+    {
+      "path": "Instant_Cleaning_Experts_developer_handoff/4-blogs/Posts_026-050.zip",
+      "files": 25,
+      "sha256": "a0f0d5f58d250c21f652a0dd99836add4541f3c527d7a508e7f9afbefa383842"
+    },
+    {
+      "path": "Instant_Cleaning_Experts_developer_handoff/4-blogs/Posts_101-125.zip",
+      "files": 25,
+      "sha256": "e395cda40f8c72f0cf070f1d60fe13386e1ebe3b86eae94a95f3d3c0e427bdb4"
+    },
+    {
+      "path": "Instant_Cleaning_Experts_developer_handoff/4-blogs/Posts_051-075.zip",
+      "files": 25,
+      "sha256": "2ca72d8188da70ed8c62c4882f0c14ec4c8e484281d4953a5ee71cd77bf30b8a"
+    },
+    {
+      "path": "Instant_Cleaning_Experts_developer_handoff/4-blogs/Posts_001-025.zip",
+      "files": 25,
+      "sha256": "6f7c8e75cf1a5bb1331d5f69ebff86b02e9a26f7139bb7715671f0702ea46688"
+    },
+    {
+      "path": "Instant_Cleaning_Experts_developer_handoff/4-blogs/Posts_076-100.zip",
+      "files": 25,
+      "sha256": "29aad3a72334562264bf763d8aa63e26b4eb497ff58d104abbcb3935e505f666"
+    },
+    {
+      "path": "Instant_Cleaning_Experts_developer_handoff/4-blogs/Posts_176-200.zip",
+      "files": 25,
+      "sha256": "a8528e8f80f1e1002bfac053b22730287dba15d0ad6fccffc42f1bd27bbfd151"
+    },
+    {
+      "path": "Instant_Cleaning_Experts_developer_handoff/4-blogs/Posts_126-150.zip",
+      "files": 25,
+      "sha256": "f7b83e43ef0b970757feba3b8ad703297d2e2264c3857473989423dbf4527c95"
+    }
+  ],
+  "nestedBlogFiles": 200,
+  "implementationFiles": [],
+  "ownerNotes": {
+    "path": "Instant_Cleaning_Experts_developer_handoff/6-for-the-owner/open-items-by-page.md",
+    "sha256": "47d5c44cd708f2538d36634bece7f1a901615ea13e7bdc62f8a6e7ad0d1f4a48",
+    "pricingLimitations": [
+      {
+        "line": 14,
+        "text": "8. **B09 estimator.** Helpers and notices are written from the inputs listed in your workflow (rooms, property type, furnishing, condition, date, extras). I could not open the live calculator's pricing rules, so no rule or rate is quoted. Please confirm the input names match the live estimator, including the \"Studio\" option and the two condition labels."
+      },
+      {
+        "line": 255,
+        "text": "9. **B09 estimator copy is written** because end-of-lease is the one service with documented inputs (bedrooms and bathrooms, condition, date, carpeted rooms, furnished). The pricing rules behind the range are not in my sources, so the copy states no numbers. Wording differs from the service page so the two do not repeat."
+      }
+    ]
+  },
+  "suppliedBrief": "source-data/handoff/2026-12-05/calculator-and-suburb-search-brief.md",
+  "referenceURL": "https://www.instantcleaningexperts.com.au/property-handover-cleaning/",
+  "referenceArtifacts": [
+    {
+      "path": ".data/h03/reference-tools.js.txt",
+      "sha256": "1f2cbb58dd034970c73167f2e3046b9dd275df39d5afc85e58ea33b89d5a9d74",
+      "bytes": 13863
+    },
+    {
+      "path": ".data/h03/reference-quote.js.txt",
+      "sha256": "91c33a65fa3d1e8d998be012561a4987a003beb0078ccb9118bbb06fa598dbda",
+      "bytes": 13761
+    }
+  ],
+  "referenceFinding": "Complete supported numeric matrix observed from explicit base/service line items. Independent engine matches all successful responses and seven page-015 examples. No PHP rules export supplied.",
+  "fullPricingRulesVerified": true,
+  "activeApply": false,
+  "referenceCapture": {
+    "version": "ICE-EOL-2026-11-13",
+    "successfulEstimates": 376,
+    "validationRejectionsInFinalCapture": 3,
+    "historicalValidationRejections": 74,
+    "cachedResponses": 453,
+    "finalCaptureObservations": 379,
+    "baseContexts": 290,
+    "quantityPairs": 210,
+    "complete": true,
+    "completedUTC": "2026-12-09T09:30:41Z",
+    "captureSha256": "dd7c27d69d51e98548121422c82e4bd83543bbbf949975e1091f9903b02b102c",
+    "leadRequests": 0,
+    "privateArtifacts": ".data/h03/reference-pricing",
+    "rateLimitsHonored": true,
+    "fallbackCooldownSeconds": 3600,
+    "workerFinished": true
+  }
+}

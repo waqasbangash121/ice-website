@@ -28,7 +28,7 @@ export function validRichHref(href:string,paths:string[]){
 }
 export function richHref(href:string){const target=internalRichTarget(href);try{validRichHref(href,target?.path?[target.path]:[]);}catch{return "#";}if(target?.path&&href.startsWith('https:')){const u=new URL(href);return canonicalOrigin+publicHref(u.pathname+u.search+u.hash);}return publicHref(href);}
 export function richTextValue(input:unknown,field:string):string{
- if(!/^\/(body|authored\/groups\/\d+\/(title|introduction|items\/\d+\/(title|text|helper))|brandStory\/(paragraphs\/\d+|standards\/\d+\/(title|text))|partner\/(proposition|criteria\/\d+|nextSteps)|items\/\d+\/(title|text)|sections\/\d+\/(heading|paragraphs\/\d+|list\/items\/\d+))$/.test(field))throw new Error('Choose a supported text field for sentence links.');
+ if(!/^\/(body|estimator\/(inputHelper[1-3]|extraDescription[12]|resultExplanation|changedNotice)|scope\/(conditions\/\d+|groups\/\d+\/(title|tasks\/\d+\/(text|condition)))|authored\/groups\/\d+\/(title|introduction|items\/\d+\/(title|text|helper))|brandStory\/(paragraphs\/\d+|standards\/\d+\/(title|text))|partner\/(proposition|criteria\/\d+|nextSteps)|items\/\d+\/(title|text)|sections\/\d+\/(heading|paragraphs\/\d+|list\/items\/\d+))$/.test(field))throw new Error('Choose a supported text field for sentence links.');
  let value:unknown=input;for(const key of field.slice(1).split('/'))value=value&&typeof value==='object'&&Object.hasOwn(value,key)?(value as Record<string,unknown>)[key]:undefined;
  if(typeof value!=='string')throw new Error('Sentence link field must contain text.');return value;
 }

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "phase": "H03",
+  "date": "2026-12-09",
+  "accepted": true,
+  "scope": "Complete disposable local pilot; active rollout remains H06",
+  "openLocalAcceptanceGates": [],
+  "pilotPages": 6,
+  "dependencyPages": 1,
+  "sourceFields": 773,
+  "pricingVersion": "ICE-EOL-2026-11-13",
+  "checks": {
+    "unitComponentTests": 137,
+    "builderTests": 4,
+    "isolatedQuoteAPICases": 4,
+    "adminSmoke": true,
+    "typescript": true,
+    "eslint": true,
+    "productionBuildRoutes": 53,
+    "privateDesktopMobile": true,
+    "publicMobileTouchQuote": true,
+    "allThreePilotEstimators": true,
+    "all15SourceVariants": true,
+    "twoTabAndExpiredDraftRecovery": true,
+    "printVisualReview": true
+  },
+  "receiptSha256": {
+    "assembly.json": "0f1abef2d4a53e0165b7f0a59f48a55ed4ba6df07081ddb5156c74cc32a1919f",
+    "pricing-verification.json": "4e7944ffc3b16968f9ad0ad08ec1dc6689a862d85d765973e43b8d0a8d3fa063",
+    "local-verification.json": "17e76acb97c88fb566e74472749b196e3902aa013a9da39736e7887347613861",
+    "public-estimator-verification.json": "62c567b0925736d0e07dfdb619ecd738cca1f940fdb7f1ce2ee03b3585bc99bb",
+    "print-verification.json": "09c2b59b495e0705dd1a53eb4cd9249a5c1b348b5edfb6776377fd16bf0a67ef",
+    "estimator-source-replay.json": "67c5e13ee5d2279765fd0b4736fe9a697cf1e5c3559652a9dd3118e3c6b14717",
+    "source-rule-audit.json": "22c14beb2a9f76c8c373df58f333eb6b93587ee25da4c957cfdacfc4ae672813"
+  },
+  "activeApply": false,
+  "hostedPublication": false,
+  "deployment": false,
+  "realLeadRequests": 0,
+  "physicalPrinterTested": false,
+  "nextStep": "H06: fresh actual backend revision, scoped backup, source-bound versioned import and normal review"
+}

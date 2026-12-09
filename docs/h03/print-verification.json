@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "pages": 3,
+  "tasks": 19,
+  "everyTaskExactlyOnceOnOnePage": true,
+  "conditionsAndGroupsPresent": true,
+  "noBlankPages": true,
+  "glyphsWithinPaperBounds": true,
+  "printControlsHidden": true,
+  "sha256": "74ce6a34b7e02770d63d2db08f077ac7519e76e783fbb3f20aa012327f8741d3",
+  "physicalPrinterTested": false,
+  "visualInspection": "Complete: all three rendered pages inspected; readable without clipping or print controls"
+}

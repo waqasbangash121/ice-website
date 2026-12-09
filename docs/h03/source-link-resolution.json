@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "status": "user-selected routing decision",
+  "originalLinks": [
+    {
+      "itemId": "page-020",
+      "label": "Check a CBD, Inner West or Eastern Suburbs postcode on the form.",
+      "href": "#block-b04"
+    },
+    {
+      "itemId": "page-020",
+      "label": "Check a North Shore or Northern Beaches postcode on the quote form.",
+      "href": "#block-b04"
+    },
+    {
+      "itemId": "page-020",
+      "label": "Check a North West, Western or South Western postcode on the form.",
+      "href": "#block-b04"
+    },
+    {
+      "itemId": "page-020",
+      "label": "Check a Southern Sydney postcode on the quote form before you ask.",
+      "href": "#block-b04"
+    }
+  ],
+  "conflictingSources": [
+    "2-internal-links/buttons-and-links.csv: button-196 through button-199 target same-page B04",
+    "1-pages/020_locations_nsw_regions_sydney.md has no B04 copy",
+    "calculator-and-suburb-search-brief.md limits B04 to 15 other source pages"
+  ],
+  "options": [
+    {
+      "id": "quote-field",
+      "target": "/get-a-free-quote/#location",
+      "reason": "Matches helpers mentioning the quote form; existing target is tested and retains source copy."
+    },
+    {
+      "id": "locations-checker",
+      "target": "/locations/#block-b04",
+      "reason": "Uses the source Locations national-checker placement; its source page rollout remains H06 work."
+    }
+  ],
+  "copyChanged": false,
+  "applied": false,
+  "selectedTarget": "/locations/#block-b04",
+  "authority": "User reply in this chat on 9 December 2026",
+  "appliedToDisposableDrafts": true,
+  "activeApply": false
+}
