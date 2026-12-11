@@ -20,6 +20,7 @@ import { handoffBlogBodyId, handoffBlogBodyMatches, handoffBlogPageId, handoffBl
 import { itemBlockTypes, linkBlockTypes, validateStructuredFields, type StructuredFields } from "./structured";
 import { validateScopeFields, type ScopeFields } from "./scope";
 import { validateRichFields, type RichFields } from "./rich-content";
+import { canonicalPath } from "../canonical-url";
 export const supportedBlocks = ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08", "B09", "B10", "B15", "B16", "B17", "B19", "B20", "B21", "B22", "B23", "B24", "B25", "B26", "B27", "B36", "B37", "B38", "B40"] as const;
 export type SupportedBlock = typeof supportedBlocks[number];
 export type BlockType = `G0${1 | 2 | 3 | 4}` | `B${"01" | "02" | "03" | "04" | "05" | "06" | "07" | "08" | "09" | "10" | "11" | "12" | "13" | "14" | "15" | "16" | "17" | "18" | "19" | "20" | "21" | "22" | "23" | "24" | "25" | "26" | "27" | "28" | "29" | "30" | "31" | "32" | "33" | "34" | "35" | "36" | "37" | "38" | "39" | "40"}`;
@@ -119,10 +120,18 @@ export function validateTemplate(input: unknown, previous: ManagedTemplate): Man
   }
   return { id: previous.id, name: text(value.name, "Template name", 150), description: text(value.description, "Template description", 1000), ...(previous.referenceId ? { referenceId: previous.referenceId } : {}), placements };
 }
+function isA19SitemapLayout(placements: TemplateSlot[]): boolean {
+  return placements.filter(slot => slot.block === "B38").length === 1 && !placements.some(slot => slot.block === "B37");
+}
+
 export function templatePublicationIssues(template: ManagedTemplate): string[] {
   const issues: string[] = [];
-  const legalLayout = template.referenceId === "A19" && template.placements.filter(slot => slot.block === "B37").length === 1 && !template.placements.some(slot => slot.block === "B38");
-  if (template.referenceId && !legalLayout && !["A02", "A03", "A06", "A07", "A08", "A09", "A10", "A11", "A12"].includes(template.referenceId)) issues.push(`${template.referenceId}: its dedicated page-family renderer is not connected to the composer yet.`);
+  const supportedA19Layout = template.referenceId === "A19" && (
+    isA19SitemapLayout(template.placements) || (
+      template.placements.filter(slot => slot.block === "B37").length === 1 && !template.placements.some(slot => slot.block === "B38")
+    )
+  );
+  if (template.referenceId && !supportedA19Layout && !["A02", "A03", "A06", "A07", "A08", "A09", "A10", "A11", "A12"].includes(template.referenceId)) issues.push(`${template.referenceId}: its dedicated page-family renderer is not connected to the composer yet.`);
   const missing = [...new Set(template.placements.filter((slot) => slot.rule === "R" && !supportsBlock(slot.block)).map((slot) => slot.block))];
   if (missing.length) issues.push(`Required blocks need renderers: ${missing.join(", ")}.`);
   return issues;
@@ -207,7 +216,9 @@ export function validatePage(input: unknown, previous: PageComposition, blocks: 
   if (publishedTemplate) {
     const family = templates[previous.template]?.published.referenceId || previous.template;
     const policies = visible.filter(slot => slot.type === "B37");
-    if (family === "A19") {
+    if (family === "A19" && isA19SitemapLayout(specification)) {
+      if (canonicalPath(previous.path) !== "/sitemap/" || !visible.some(slot => slot.type === "B38")) fail("Publish the A19 sitemap with its sitemap block enabled at /sitemap/.");
+    } else if (family === "A19") {
       if (policies.length !== 1 || visible.some(slot => slot.type === "B38")) fail("An A19 legal page needs one policy document and no sitemap block before publication.");
       const record = blocks[policies[0].ref];
       if (record.publishedRevision > 0) validateBlock(record.published, record.published, publicPaths);

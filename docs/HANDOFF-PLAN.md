@@ -1,8 +1,10 @@
 # Website handoff implementation plan
 
-## Current checkpoint - all H06 and H07 drafts in production, 11 December 2026 Sydney
+## Current checkpoint - approved lead-disabled release scope, 11 December 2026 Sydney
 
-The complete 261-entry draft rollout verified production revision 22. The public release remains open. The normal local workflow passed for `/services/` after the JSONB template-review fix, with media acceptance, compatible hosting and verified public rollback outstanding. H07 editorial evidence and eligible published links remain required. [Project checkpoint](PROJECT-STATUS.md)
+Production read-back verified all 261 private source entries and the owner’s timing update at revision 23. Reports are due within 24 hours of service completion. Eligible end-of-lease rectification is resolved within 72 hours of receiving the report. The update saved 112 draft records and preserved the original Terms and published snapshots.
+
+The owner approved deployment and public release of the 61 pages and 200 posts with live lead delivery disabled. Local checks passed, including the optimized build, 630 baseline crawl checks and 522 private desktop/mobile preview checks. Netlify deployment and the hosted release crawl remain open. `/services/` passed local text-only publication and public-content rollback, and its 13 supplied images passed private attachment and rendering. Public media review and permission remain open. H07 editorial evidence and eligible published links also remain open. [Project checkpoint](PROJECT-STATUS.md)
 
 ## Previous checkpoint - complete private review and partial production draft import, 11 December 2026 Sydney
 
@@ -1261,6 +1263,9 @@ and documented during implementation; host timezone must not decide priority fee
 
 - [x] Verify private compositions and preview rendering for all 61 supplied pages.
 - [x] Upload and read back all 61 private CMS drafts. Production revision 14 retains existing published snapshots.
+- [x] Verify the 19-item page 039 end-of-lease cleaning checklist in the private pilot, including the three-page A4 print.
+- [x] Verify all 13 Services Directory source image files, their private CMS attachment and the 12 service card destinations. Record the corrected hero description for review.
+- [x] Verify the four supplied Sydney helper sentences and the actual Locations checker anchor at `/locations/#block-b04`.
 - [ ] Review 001–017 service/directory/pricing drafts through the normal CMS workflow.
 - [ ] Review 018–036 city/service drafts and reconcile canonical region relationships.
 - [ ] Review and release 037–048 home, locations, checklists and editorial hubs and articles.
@@ -1284,8 +1289,8 @@ Pending second-update material is an intentional hold, not fabricated completene
   verifies 200 exact source projections/validator round trips, 4,806 links and 2,170 anchors.
   Parsing is complete.
 - [x] Verify all 200 exact source drafts and all eight private import batches offline. The same batches were verified against the actual production scope. [H07 rollout](H07-ROLLOUT.md)
-- [ ] Use April Soriano, Operations Manager. Record real dates without fabricating
-  editorial review or substituting the older automation pilot author defaults.
+- [x] Verify the supplied author and role, April Soriano, Operations Manager, across all 200 article drafts.
+- [ ] Record actual publication and review dates and the completed editorial review before release.
 - [x] Import and verify all eight private production batches of 25 with stable source receipts, conflict checks and read-back.
 - [ ] Review each batch and verify its publication dependencies.
 - [ ] Verify discovery/search/filtering, real pagination, canonical/Article metadata,
@@ -1311,37 +1316,34 @@ and paid-provider activation are unnecessary for this migration.
   FAQ and Article data. No invented office addresses, Review/AggregateRating,
   price/Offer or HowTo markup under this handoff.
 - [x] Verify the local quote consent and private report review, attachment, retry and recovery states. Preserve the supplied contact page without its omitted form.
-- [ ] Verify final public form eligibility, approved consent wording and the remaining report choices.
-- [ ] Configure authorized delivery with server-owned CRM defaults, spam controls,
-  validation, idempotency, failure/retry handling and receipt verification. No hidden
-  client-controlled Status/Origin/Type/Priority defaults. Verify photo uploads up to
-  the stated 20 MB for problem reports with documented type/count/storage controls.
-- [ ] Verify real destination inboxes/provider credentials without exposing secrets;
-  show success only after confirmed delivery. Do not infer CRM activation permission
-  from a source description while the existing explicit disabled-delivery gate holds.
+- [x] Verify the owner-approved 24-hour reporting deadline from service completion and 72-hour eligible resolution deadline from report receipt in 112 production draft records. Preserve the original Terms and published snapshots.
+- [ ] Verify public form eligibility, approved consent wording and the remaining report choices on the selected hosted build. Confirm delivery stays disabled.
+- [ ] Deferred outside the lead-disabled release. Configure authorized CRM and report delivery with server-owned defaults, spam controls, validation, idempotency and failure/retry handling. Keep Status, Origin, Type and Priority under server control. Verify the stated 20 MB report attachment limit with documented file type, count and storage controls.
+- [ ] Deferred outside the lead-disabled release. Verify the authorized delivery destinations and credentials privately. Show delivery success only after a confirmed provider receipt.
 
-Acceptance: crawl/schema/search checks and hosted form delivery evidence are recorded;
-missing provider access is explicit blocked delivery work, never a simulated success.
+Lead-disabled release acceptance requires hosted crawl, schema, search and form checks that verify delivery stays off. Provider configuration, real delivery and receipt evidence remain separate open work.
 
 ## H09 — Hosted verification and launch
 
-- [x] Build the reproducible 261-entry release inventory and crawl runner. [H09 release audit](H09-RELEASE-AUDIT.md)
-- [ ] Run appropriate lint/typecheck/build, meaningful CMS/import/content/tool/form
-  checks and a crawl of every intended route, redirect and internal anchor.
-- [ ] Verify hosted storage, public/private media, auth expiry, rollback/backups,
-  errors, secrets configuration and environment-specific noindex behavior.
-- [ ] Inspect representative families plus every unique interactive variant on
-  desktop/mobile; verify keyboard, labels/errors, layout, images and Core Web Vitals.
+- [x] Build the reproducible 261-entry release inventory and crawl runner.
+- [x] Run the version-pinned link and fragment audit on the verified revision-23 backup. Record the release groups and outstanding links for CMS review.
+- [x] Pass local lint, TypeScript, the optimized Next.js build, 199 unit and integration tests, five admin/builder smoke checks and four quote API cases.
+- [x] Pass the local published-baseline crawl with 630 checks across 275 paths and 332 distinct rendered links and fragments. Verify the historical redirects separately on loopback with their source hostnames and eligible test destinations.
+- [x] Pass 522 local desktop and mobile preview checks across all 261 supplied private drafts.
+- [x] Verify scoped production backup and projection read-back. Rehearse first-wave draft rollback in disposable storage and confirm that unrelated edits survive.
+- [x] Rehearse Services Directory public-content rollback on the verified revision-23 scope in isolated PostgreSQL. Restore byte-identical previous HTML and all 12 service links.
+- [x] Record the owner’s approval to deploy the verified code and publish all 61 pages and 200 posts with live lead delivery disabled.
+- [ ] Verify the selected hosted build matches the tested code. Crawl every intended route, redirect and internal anchor against its release disposition and verify final CMS, tool and form behavior.
+- [ ] Verify hosted storage, public/private media, auth expiry, backups, error handling, secret configuration and environment-specific noindex behavior. Rehearse code and public-content rollback for the selected deployment.
+- [ ] Inspect representative families and every unique interactive variant on the hosted desktop and mobile build. Verify keyboard use, labels, errors, layout, approved image crops and Core Web Vitals.
 - [ ] Review factual/legal/source exceptions and second-update holds with the owner.
   An absent approved accessibility statement is not a claim of conformance.
-- [ ] Prepare a concrete release inventory, remaining intentional holds, deployment
-  target, delivery proof and rollback instructions for explicit launch approval.
-- [ ] Only after approval, activate intended production indexing/domain changes;
-  staging stays blocked. Verify live delivery, canonicals, redirects and sitemaps.
+- [ ] Reconcile the final release inventory, remaining holds, verified deployment target and rollback instructions against the approved scope.
+- [ ] Verify live canonicals, redirects, sitemaps and indexing directives within the approved scope. Keep staging blocked and live lead delivery disabled.
+- [ ] Deferred outside the lead-disabled release. Verify live delivery and provider receipts in a separately authorized delivery test.
 - [ ] Record deployment/version/time, monitoring and ownership of post-launch checks.
 
-Acceptance: required hosted checks pass and explicit launch approval is recorded;
-a commit/push or staging publication is not launch acceptance.
+Lead-disabled launch acceptance requires the approved hosted build, the release crawl and hosted checks in the selected environment. [H09 release audit](H09-RELEASE-AUDIT.md)
 
 ## Decisions and holds
 

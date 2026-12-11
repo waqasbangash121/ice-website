@@ -28,6 +28,19 @@ The final optimized build preserved the two pre-existing pilot baselines, includ
 
 GitHub `main` received tested application code commit `13035f7`. Cloud's configured network returned 403 at the proxy before either the Netlify project or canonical domain was reached. GitHub returned a Supabase Preview check and no Netlify production deployment receipt. Hosted acceptance and publication remain open. Verify the exact deployed version on the existing project before publishing any source drafts. Lead delivery remains disabled.
 
+The Supabase check independently failed with SQLSTATE `42P07` because the first migration tries to create `ice_business_settings`, which already exists. The provider's default branch reports an empty migration ledger. In isolated PostgreSQL 17.12 with PGMQ 1.13.2, all eight tracked migrations bootstrapped a fresh schema. The same schema with an empty ledger reproduced the error. Reconciling only the isolated ledger left the schema and fixture-data dumps byte-identical and no pending versions. Production history and schema are untouched. Compare production parity against the exact tracked files before any provider migration-history repair.
+
+The owner authorizes the Netlify deployment and the public rollout with lead delivery disabled. The local Services Directory rollback passed against the exact revision-23 scope with byte-identical restored HTML. Hosted rollback and the public release crawl are still open.
+
+Run the offline dependency planner with the verified revision-23 receipt before preparing release batches. The receipt and report contain private release context. Keep them in owner-only storage.
+
+```sh
+umask 077
+node --import tsx scripts/handoff-release-dependencies.mts "$verified_backup_receipt" > .data/h09/release-dependencies.json
+```
+
+The planner checks all 261 canonical reservations and distinguishes published route contracts, private dependencies and missing fragments. It orders four waves of dependency groups on the revision-23 snapshot. The two groups of 100 posts require coordinated publication, with the second group depending on the first. The planner has no database or HTTP write path. Confirm actual hosted fragments and normal eligibility separately. In particular, the public Locations finder now renders the exact anchor used by the Sydney helpers.
+
 ## Release evidence still required
 
 | Gate | Evidence required for the selected deployment |

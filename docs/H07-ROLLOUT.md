@@ -2,6 +2,8 @@
 
 ## Release validation follow-up
 
+The verified revision-23 backup contains all 200 original article identities and bylines. Of the 200 bodies, 156 match the archive exactly and the 44 owner-approved edits preserve headings and link destinations. All 2,170 same-page links resolve in the draft anchor contract. The 200 posts still form two linked groups of 100 and require current factual review and eligible site destinations. The runner was unable to reach the 17 citation URLs because the outbound proxy rejected the connections before reaching those hosts.
+
 The exact supplied corpus cites 17 distinct external URLs across 82 articles. The other 118 supply no external URL. The inventory preserves those citations with the original body hashes. It records source presence only. Actual editorial review must tie current reference evidence to the relevant claims in each article. The owner-only source inventory is under `.data/h07/editorial-verification/`.
 
 The owner timing decision was applied to 44 article bodies in production revision 23. The reviewed changes only update the company-specific reporting and resolution clocks. Headings, anchors, links, bylines, metadata and unrelated statutory or practical timing remain unchanged. The changes are private drafts with editorial approval still open.

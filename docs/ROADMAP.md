@@ -2,7 +2,7 @@
 
 ## Current checkpoint - timing copy applied and application code pushed, 11 December 2026 Sydney
 
-Production revision 23 contains the owner-approved rectification timing revision across the existing private H06 and H07 drafts. Existing published content stays intact. GitHub main contains the verified release code, with the existing Netlify deployment and public content release still pending. Lead delivery remains disabled. [Project checkpoint](PROJECT-STATUS.md)
+Production revision 23 contains all 261 private drafts and the owner-approved rectification timing. The Services Directory's private media and isolated public rollback are verified. Handoff progress now tracks completed local milestones, the lead-disabled release and deferred delivery work separately. The offline dependency plan and the existing Netlify deployment are the next release controls. Public content release and hosted verification remain open. [Project checkpoint](PROJECT-STATUS.md)
 
 ## Previous checkpoint - production draft rollout and publication readiness, 11 December 2026 Sydney
 

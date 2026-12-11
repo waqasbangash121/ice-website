@@ -1,5 +1,13 @@
 # H06 page rollout
 
+## Release evidence follow-up · 11 December 2026 Sydney
+
+A local PostgreSQL 17 rehearsal rebuilt the page 013 candidate from the verified revision-23 production scope and original source receipts. It restored the previous public HTML byte for byte, including 12 eligible service links. It refused stale revisions and outside dependency changes and preserved the previous state after a forced failure. The recorded scope includes one page, one layout and eight draft blocks.
+
+All 13 mapped images passed source hashes, normal CMS image normalization, attachment and private rendering. The archived hero caption describes a kitchen caddy. The corresponding file shows a cleaner using a handheld squeegee on white bathroom tiles. The private review receipt retains the original and proposed corrected description. Record source permission, illustrative classification where applicable and hosted media checks before public use. The actual production drafts and assets were untouched by this rehearsal.
+
+The sitemap has an independently supported A19 layout at `/sitemap/`, with the B38 slot enabled. Legal A19 pages still require their own B37 document and source metadata. The sitemap's draft copy and the unpublished contact destination remain part of page 061 review.
+
 ## Owner decision on rectification timing
 
 The owner directed the updated end-of-lease process on 11 December 2026 Sydney time. Report within 24 hours of service completion. Resolve eligible requests within 72 hours of receiving the report. Production revision 23 verified the corresponding draft changes across 68 H06 records. Existing scope, formal inspection evidence, vacancy and re-clean conditions remain. The original archive and legal Terms are preserved. [Versioned decision](../source-data/handoff/2026-12-11/rectification-timing.json)

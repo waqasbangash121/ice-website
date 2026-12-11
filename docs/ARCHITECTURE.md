@@ -1,5 +1,9 @@
 # Architecture and implementation decisions
 
+## Release follow-up · 11 December 2026 Sydney
+
+The public Locations family uses the shared block-section identifier on the real finder section. The same fragment works in source layouts and seeded public Locations pages. A19 sitemap layouts use the existing published-only route inventory at `/sitemap/`, with an enabled B38 and no policy document. Legal A19 layouts still require valid B37 review and publication. The dependency planner accepts a verified owner-only backup and produces an offline target-first group order. It cannot publish content or change route eligibility. [Release audit](H09-RELEASE-AUDIT.md)
+
 ## Current checkpoint - versioned draft updates after source import, 11 December 2026 Sydney
 
 The owner timing decision is stored separately from the original archive. Existing drafts were saved through normal CMS commands and persisted using one serializable, scoped revision check. The source import receipts and published snapshots were preserved while 112 draft records advanced one version. Production Supabase revision 23 matched the exact workspace and projection checks on read-back.

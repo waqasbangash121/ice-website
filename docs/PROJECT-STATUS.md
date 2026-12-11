@@ -1,5 +1,17 @@
 # Project checkpoint
 
+## Release follow-up · 11 December 2026 Sydney
+
+The production read matched the verified revision-23 workspace hash. All 61 page drafts and 200 blog drafts matched their canonical source inventory, including the four legacy aliases. None of the supplied revisions had been published. The owner's approval covers deployment and publication of all 261 entries with live lead delivery disabled. The progress checklist now gives completed local and private work its own checks, keeps hosted verification open, and records future CRM and report delivery outside this release scope.
+
+The Services Directory's 13 supplied images passed private attachment and rendering. The hero shows bathroom wall tile cleaning, and its archive caption describes a kitchen caddy. The proposed correction and original source receipt are preserved privately. The local revision-23 release and rollback rehearsal restored the previous public HTML byte for byte and verified its 12 service links. Hosted media review and permission remain open. The supplied 19-task end-of-lease checklist and its three-page A4 print remain verified in private review.
+
+The read-only dependency planner binds every draft to the verified scoped backup and orders the interlinked groups while retaining missing fragment findings. The Locations renderer now gives the actual finder the approved `block-b04` fragment used by all four Sydney helper links. The sitemap template reaches the existing `/sitemap/` renderer through the normal CMS workflow. Legal templates still require a published policy document. The sitemap draft's factual copy and contact destination remain open.
+
+The integrated optimized Next.js build passed 55 static generation jobs and TypeScript. ESLint, 199 unit and integration tests, five admin/builder smoke checks and four local quote API cases passed. Anonymous GET rendered one `block-b04` on the Locations finder. The two lead endpoints returned `503` with delivery disabled on loopback.
+
+The selected runner still receives a proxy 403 for the Netlify dashboard, API and canonical domain. GitHub has no Netlify deployment receipt. Supabase independently reports a failed migration check with an empty migration ledger and an existing application schema. A local PostgreSQL rehearsal reproduced the failure and verified that reconciling the ledger alone preserved schema and fixture data. Production migration history was not changed. The next release step is to obtain the existing Netlify project's deployment receipt for the tested build, verify delivery off on that host, then use the source-bound dependency plan and normal CMS workflow to release eligible groups and run the public crawl. [H09 release audit](H09-RELEASE-AUDIT.md)
+
 ## Current checkpoint - owner timing update verified in production drafts, 11 December 2026 Sydney
 
 The owner set the end-of-lease process to report within 24 hours of service completion and resolve eligible rectification within 72 hours of receiving the report. The transaction ran 112 normal CMS saves, covering 68 H06 records and 44 H07 article bodies. Production workspace `main` is at verified revision 23. The independent workspace and projection checks matched the rehearsed transaction. Existing published snapshots, the original legal Terms, unrelated records and source import receipts stayed unchanged. The decision is versioned separately from the original archive.

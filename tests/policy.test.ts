@@ -24,12 +24,11 @@ test('source-backed policies keep exact bytes and need complete metadata before 
   assert.deepEqual(store.blocks[block.id].published.policy, completed.policy);
 });
 
-test('A19 policy pages need a real published B37 and leave the sitemap variant held', () => {
+test('A19 policy pages need a real published B37 and mixed-purpose layouts remain held', () => {
   const store = seedCompositions();
   const layout: ManagedTemplate = { id: 'qa-policy-layout', referenceId: 'A19', name: 'Policy layout', description: 'Synthetic policy verification', placements: slotsFor('A19').filter(slot => slot.block !== 'B38').map(slot => ({ ...slot, id: slot.id.toLowerCase() })) };
-  const sitemap = { ...layout, placements: slotsFor('A19').filter(slot => slot.block !== 'B37') };
   assert.deepEqual(templatePublicationIssues(layout), []);
-  assert.match(templatePublicationIssues(sitemap).join(' '), /not connected/);
+  assert.match(templatePublicationIssues({ ...layout, placements: slotsFor('A19') }).join(' '), /not connected/);
   scopeCommand(store, 'templates', layout.id, 'create', layout);
   publishScopeRecord(store, 'templates', layout.id);
 
@@ -64,6 +63,40 @@ test('A19 policy pages need a real published B37 and leave the sitemap variant h
   scopeCommand(store, 'pages', page.id, 'approve');
   scopeCommand(store, 'pages', page.id, 'publish');
   assert.ok(store.pages[page.id].publishedRevision > 0);
+});
+
+test('the A19 HTML sitemap requires its enabled B38 at the public sitemap route', () => {
+  const store = seedCompositions();
+  const layout: ManagedTemplate = {
+    id: 'qa-sitemap-layout', referenceId: 'A19', name: 'HTML sitemap layout', description: 'Sitemap verification',
+    placements: slotsFor('A19').filter(slot => ['B01', 'B36', 'B38'].includes(slot.block)).map(slot => ({ ...slot, id: slot.id.toLowerCase() })),
+  };
+  scopeCommand(store, 'templates', layout.id, 'create', layout);
+  publishScopeRecord(store, 'templates', layout.id);
+  const placements = layout.placements.map(slot => {
+    const block = baseBlock('qa-sitemap-' + slot.id, slot.block as BlockContent['type']);
+    if (block.type === 'B36') block.links = [{ label: 'Services', href: '/services' }];
+    scopeCommand(store, 'blocks', block.id, 'create', block);
+    publishScopeRecord(store, 'blocks', block.id);
+    return { slot: slot.id, type: slot.block, enabled: true, ref: block.id };
+  });
+  const page: PageComposition = {
+    id: 'qa-sitemap', path: '/sitemap', template: layout.id, serviceId: '', title: 'HTML sitemap',
+    description: 'Public sitemap verification', intent: 'Find published pages', placements,
+  };
+  function review(candidate: PageComposition) {
+    scopeCommand(store, 'pages', candidate.id, 'create', candidate);
+    scopeCommand(store, 'pages', candidate.id, 'save', candidate);
+    scopeCommand(store, 'pages', candidate.id, 'review');
+  }
+  const wrongRoute = { ...page, id: 'qa-other-sitemap', path: '/qa-other-sitemap' };
+  review(wrongRoute);
+  assert.throws(() => scopeCommand(store, 'pages', wrongRoute.id, 'approve'), /sitemap block enabled at \/sitemap\//);
+  review({ ...page, placements: placements.map(slot => slot.type === 'B38' ? { ...slot, enabled: false } : slot) });
+  assert.throws(() => scopeCommand(store, 'pages', page.id, 'approve'), /sitemap block enabled at \/sitemap\//);
+  scopeCommand(store, 'pages', page.id, 'save', page);
+  publishScopeRecord(store, 'pages', page.id);
+  assert.deepEqual(store.pages[page.id].published, page);
 });
 test('scoped rollback refuses a new indirect reassurance pin outside import ownership',()=>{const store=seedCompositions(),before=structuredClone(store),services=[{draft:{id:'end-of-lease-cleaning'}}];const content={id:'qa-policy',type:'B37' as const,title:'Synthetic policy',body:'',eyebrow:'',items:[],links:[],policy};const f=syntheticBatch(store,services,[{kind:'blocks',id:content.id,itemId:'qa-policy-source',version:null,content}]);applyHandoffImportIsolated(store,f.batch,services,f.sources,'QA',f.evidence);const unrelated=Object.values(store.blocks).find(r=>r.draft.id!==content.id)!;unrelated.draft.reassurance={schema:1,policyId:content.id,policyRevision:4,policyHref:'/qa-policy',eligibility:'QA',scope:'QA',window:'QA',exclusions:'QA',reporting:'QA'};assert.throws(()=>planHandoffRollback(store,before,f.batch.key),/policy dependency/);});
 

@@ -1,5 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { LocationPage } from "../src/components/content/location-page";
 import { defaultFinder,findLocalities,validateFinder } from "../src/lib/geography/model";
 import { ensureLocationPages } from "../src/lib/blocks/location-seed";
 import { ensureServicesDirectory } from "../src/lib/blocks/services-directory-seed";
@@ -18,4 +21,14 @@ test("location initialization is additive, validated and replay-safe",()=>{
   const snapshot=JSON.stringify(store);ensureLocationPages(store);assert.equal(JSON.stringify(store),snapshot);
   for(const id of ["locations-directory","locations-nsw","locations-sydney"]){const page=store.pages[id].draft;assert.deepEqual(validatePage(page,page,store.blocks,store.templates),page);for(const slot of page.placements){const block=store.blocks[slot.ref].draft;assert.deepEqual(validateBlock(block,block),block);}}
   assert.equal(store.pages["locations-sydney"].draft.localityId,"planning-sydney-nsw");
+});
+
+test("the public Locations finder renders the Sydney helper link target on its section", () => {
+  const store = ensureLocationPages(ensureServicesDirectory(seedCompositions()));
+  const page = store.pages["locations-directory"].published;
+  const blocks = page.placements.filter(slot => slot.enabled).map(slot => store.blocks[slot.ref].published);
+  const html = renderToStaticMarkup(createElement(LocationPage, { page, blocks, services: [], publicSeo: true }));
+
+  assert.equal((html.match(/\bid="block-b04"/g) ?? []).length, 1);
+  assert.match(html, /<section[^>]+id="block-b04"[^>]*>(?:(?!<\/section>)[\s\S])*<form\b/);
 });
