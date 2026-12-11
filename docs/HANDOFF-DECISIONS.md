@@ -14,7 +14,7 @@ No additional owner answer is needed to start independent H01 foundation work. M
 | D02 | April Soriano, Operations Manager for supplied editorial; retain unrelated Haider work and real reviewer evidence. | settled-source-rule; H02 editable byline; H07 migration review |
 | D03 | Required full business/ABN identity overrides old notes; keep legal clauses and held credentials intact. | settled-source-rule; H06 shell/policy checks |
 | D04 | Keep pending case copy private; require real job/provenance/permission and human approval before proof exposure. | content-provenance-held; H02 evidence/visibility; H06 proof publication; H09 release exception review |
-| D05 | Keep 24-hour legal and 72-hour marketing copy exact; owner clarification before launch. No invented Terms hyperlink. | owner-review-held; H08 policy/process review; H09 mandatory owner release review |
+| D05 | Owner decision on 11 December 2026: report within 24 hours of service completion and resolve eligible end-of-lease rectification within 72 hours of report receipt. Preserve supplied legal Terms and archive bytes. | timing approved; reviewed release copy required; separate furnished-rental and formal policy metadata holds remain |
 | D06 | Automatic recalculation and supplied change notice follow the specific brief; pricing verification is separate. | settled-source-rule; H05 behavior acceptance |
 | D07 | No guessed formula or public unverified estimator. Verify full rules/matrix and source parity; preserve fixed copy privately. | pricing-verification-held; H05 full matrix/price version; H06 fixed-copy checks; H09 launch |
 | D08 | Use supplied CSV/files/metadata; isolate absent workbook facts and unverified proof/crops without blocking private media work. | metadata-provenance-held; H02 media metadata/slots; H06 visual/proof checks |
@@ -39,7 +39,7 @@ Hide whole content-empty case/result/review/credential/policy blocks including h
 
 [derived-proof-holds.json](handoff-decisions/derived-proof-holds.json) separately retains D04 on populated B11 copy for pages 001, 018, 020, 021, 023, 024 and 026-037. These 18 block gates do not change the original count of 72 held source fields.
 
-Business inputs still needed at the appropriate later gate: real case/job permissions (D04), legal/process clarification before launch (D05), verified reference pricing and any actual parity discrepancy (D07), absent image facts or approved replacement material (D08/D09), authorized delivery/provider/retention facts (D10), operational timezone policy if not settled by authoritative reference evidence (D11), and actual editorial review/date/source evidence (D14). Ask when needed with concrete evidence; do not block unrelated private work or invent facts.
+Business inputs still needed at the appropriate later gate: real case/job permissions (D04), remaining furnished-rental and formal policy review evidence (D05), verified reference pricing and any actual parity discrepancy (D07), absent image facts or approved replacement material (D08/D09), authorized delivery/provider/retention facts (D10), operational timezone policy if not settled by authoritative reference evidence (D11), and actual editorial review/date/source evidence (D14). Ask when needed with concrete evidence; do not block unrelated private work or invent facts.
 
 ## Conflict dispositions and correction
 

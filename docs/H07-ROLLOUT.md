@@ -4,6 +4,8 @@
 
 The exact supplied corpus cites 17 distinct external URLs across 82 articles. The other 118 supply no external URL. The inventory preserves those citations with the original body hashes. It records source presence only. Actual editorial review must tie current reference evidence to the relevant claims in each article. The owner-only source inventory is under `.data/h07/editorial-verification/`.
 
+The owner timing decision was applied to 44 article bodies in production revision 23. The reviewed changes only update the company-specific reporting and resolution clocks. Headings, anchors, links, bylines, metadata and unrelated statutory or practical timing remain unchanged. The changes are private drafts with editorial approval still open.
+
 The validation follow-up uses Sydney publication, review and source dates, and recognizes eligible published service catalogue links when approving pages and shared blocks. Draft route reservations remain private. Neither change fills missing editorial evidence or changes the dependency between the two linked article groups.
 
 ## Production draft checkpoint, 11 December 2026 Sydney

@@ -1,5 +1,9 @@
 # H06 page rollout
 
+## Owner decision on rectification timing
+
+The owner directed the updated end-of-lease process on 11 December 2026 Sydney time. Report within 24 hours of service completion. Resolve eligible requests within 72 hours of receiving the report. Production revision 23 verified the corresponding draft changes across 68 H06 records. Existing scope, formal inspection evidence, vacancy and re-clean conditions remain. The original archive and legal Terms are preserved. [Versioned decision](../source-data/handoff/2026-12-11/rectification-timing.json)
+
 ## Source check for the 24-hour and 72-hour wording
 
 The original `1-pages/059_policy-text.md` requires written complaints within 24 hours of service and damage claims within 24 hours of completion. The original `1-pages/056_services_end-of-lease-cleaning_rectification.md` says “Deadline: report within 72 hours” and repeats the deadline in the report steps. It describes eligibility and evidence for a re-clean. It gives no deadline for completing the re-clean.

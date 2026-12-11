@@ -1,6 +1,14 @@
 # Project checkpoint
 
-## Current checkpoint - all production drafts verified, 11 December 2026 Sydney
+## Current checkpoint - owner timing update verified in production drafts, 11 December 2026 Sydney
+
+The owner set the end-of-lease process to report within 24 hours of service completion and resolve eligible rectification within 72 hours of receiving the report. The transaction ran 112 normal CMS saves, covering 68 H06 records and 44 H07 article bodies. Production workspace `main` is at verified revision 23. The independent workspace and projection checks matched the rehearsed transaction. Existing published snapshots, the original legal Terms, unrelated records and source import receipts stayed unchanged. The decision is versioned separately from the original archive.
+
+GitHub accepted the tested application code, including the legal renderer gate, Sydney editorial dates and published catalogue link fixes, on `main` at code commit `13035f7`. The optimized build, 197 tests, ESLint, and five HTTP/builder smoke cases passed. The public baseline check against the scoped fixture passed 630 checks. Netlify returned no production deployment receipt for the pushed software. Cloud access to the existing hosting project and live domain remains unavailable.
+
+All 261 source entries remain private drafts. The remaining public release gates are hosted deployment/verification, source media and other page checks, actual editorial evidence with dependency-closed publication, and a hosted public crawl. Live lead delivery remains disabled. The next release step is to verify the exact pushed runtime on the existing Netlify project and apply the normal versioned publication workflow only to pages with all release evidence. [H06](H06-ROLLOUT.md) · [H07](H07-ROLLOUT.md) · [H09](H09-RELEASE-AUDIT.md)
+
+## Previous checkpoint - all production drafts verified, 11 December 2026 Sydney
 
 After explicit authorization, the remaining H06 waves verified production revisions 12–14. All eight H07 batches then verified revisions 15–22. Production Supabase workspace `main` now contains all 61 H06 page drafts and 200 H07 article drafts. The read-back fingerprint matched the source-bound transaction rehearsal. Existing published snapshots, unrelated records, services and geography were preserved. The final owner-only backup and proof are indexed by `.data/h06/preflight/production-2026-12-11/revision-22-backup-receipt.json`.
 

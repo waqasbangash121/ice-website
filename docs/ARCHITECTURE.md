@@ -1,6 +1,12 @@
 # Architecture and implementation decisions
 
-## Current checkpoint - scoped production imports and template review, 11 December 2026 Sydney
+## Current checkpoint - versioned draft updates after source import, 11 December 2026 Sydney
+
+The owner timing decision is stored separately from the original archive. Existing drafts were saved through normal CMS commands and persisted using one serializable, scoped revision check. The source import receipts and published snapshots were preserved while 112 draft records advanced one version. Production Supabase revision 23 matched the exact workspace and projection checks on read-back.
+
+The release code recognizes eligible service-catalogue routes throughout article and shared block approval, uses the Sydney calendar for editorial dates, and supports the proven A19 policy composition behind the normal valid published B37 gate. The source text and legal headings remain protected. The source update does not weaken editorial, policy, media or publication dependencies. [Project checkpoint](PROJECT-STATUS.md)
+
+## Previous checkpoint - scoped production imports and template review, 11 December 2026 Sydney
 
 The scoped production transport locked and verified the expected workspace and dependency fingerprints before each revision. Its transaction checked the relational CMS projections after each update. Final independent read-back verified revision 22, including 273 workspace page records, 833 blocks, 45 layouts and row-level access protections on eight CMS collections. The 261 imported or updated compositions remain private drafts. Existing published snapshots stayed identical.
 

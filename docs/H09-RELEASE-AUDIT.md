@@ -24,6 +24,10 @@ All four findings in that intermediate run concerned page 018, the Sydney end-of
 
 The final optimized build preserved the two pre-existing pilot baselines, including the published Sydney service route. Its crawl checked 275 paths and 332 rendered links and fragments. All 630 checks passed with zero findings. The host-specific redirects were verified separately on loopback using the exact configured hostnames and eligible test destinations. Live-host verification remains open. The owner-only final receipts are `.data/h09/loopback-optimized-final.json`, `.data/h09/private-browser-final.json` and `.data/h09/private-blog-listing-final.json`.
 
+## Hosted checkpoint, 11 December 2026 Sydney
+
+GitHub `main` received tested application code commit `13035f7`. Cloud's configured network returned 403 at the proxy before either the Netlify project or canonical domain was reached. GitHub returned a Supabase Preview check and no Netlify production deployment receipt. Hosted acceptance and publication remain open. Verify the exact deployed version on the existing project before publishing any source drafts. Lead delivery remains disabled.
+
 ## Release evidence still required
 
 | Gate | Evidence required for the selected deployment |
@@ -38,5 +42,5 @@ The final optimized build preserved the two pre-existing pilot baselines, includ
 ## Release exceptions and rollback
 
 - The H06 ledger keeps 137 media mappings held and six as no-image. It also records 15 regional relationship gates, ten unresolved breadcrumb parents, 18 layout approval issues, enabled draft-only slots and five enabled unbound slots. Page 001’s exact reassurance depends on the eligible page 056 route. [H06 rollout](H06-ROLLOUT.md)
-- D04 requires original job evidence, permission and approval before exposing proof. D05 holds the 72-hour window start and furnished-rental applicability, alongside the retained 24-hour legal copy. The second-update and accessibility material still requires its source and owner evidence. [Owner decision register](HANDOFF-DECISIONS.md)
+- D04 requires original job evidence, permission and approval before exposing proof. The 11 December owner decision for D05 sets the 24-hour reporting clock from service completion and the 72-hour eligible resolution clock from report receipt. The supplied Terms are retained. Furnished-rental applicability and formal policy review metadata remain held. The second-update and accessibility material still requires its source and owner evidence. [Owner decision register](HANDOFF-DECISIONS.md)
 - For a code rollback, identify the previous approved hosting build and retain its deployment reference before launch. Use the host’s approved rollback flow, then rerun the public crawl and compare it with the previous receipt. For a CMS rollback, use the scoped record and revision checks described for the guarded drafts. Check incoming dependencies and verify source projection parity. Keep code and content rollback receipts with the release record. [Scoped backup and rollback](h06/backup.md)

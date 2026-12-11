@@ -1,6 +1,10 @@
 # Implementation roadmap
 
-## Current checkpoint - production draft rollout and publication readiness, 11 December 2026 Sydney
+## Current checkpoint - timing copy applied and application code pushed, 11 December 2026 Sydney
+
+Production revision 23 contains the owner-approved rectification timing revision across the existing private H06 and H07 drafts. Existing published content stays intact. GitHub main contains the verified release code, with the existing Netlify deployment and public content release still pending. Lead delivery remains disabled. [Project checkpoint](PROJECT-STATUS.md)
+
+## Previous checkpoint - production draft rollout and publication readiness, 11 December 2026 Sydney
 
 H06 saved all 61 site page drafts at production revision 14. H07 saved all 200 article drafts by production revision 22. Both source imports and read-back checks passed with existing published content preserved. Public release remains open. The `/services/` publication rehearsal passed the current local workflow after the JSONB comparison fix, with hosted compatibility, 13 media holds and rollback verification still pending. [Project checkpoint](PROJECT-STATUS.md)
 
