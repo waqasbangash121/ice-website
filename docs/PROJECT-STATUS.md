@@ -1,6 +1,70 @@
 # Project checkpoint
 
-## Current checkpoint - H03 accepted locally, 9 December 2026
+## Current checkpoint - all production drafts verified, 11 December 2026 Sydney
+
+After explicit authorization, the remaining H06 waves verified production revisions 12–14. All eight H07 batches then verified revisions 15–22. Production Supabase workspace `main` now contains all 61 H06 page drafts and 200 H07 article drafts. The read-back fingerprint matched the source-bound transaction rehearsal. Existing published snapshots, unrelated records, services and geography were preserved. The final owner-only backup and proof are indexed by `.data/h06/preflight/production-2026-12-11/revision-22-backup-receipt.json`.
+
+Public release was assessed after the request to publish. The JSONB layout comparison now accepts identical ordered slot fields despite PostgreSQL object key ordering. The optimized build passed TypeScript and all 55 static generation jobs, and 17 focused workflow tests passed. Of the 61 pages, only `/services/` passed the exact local publication rehearsal. Its 13 media mappings are held, the previous directory layout lacks a verified public restore path, and the compatible hosted build is unverified. The earlier `a01c341` build rejects the supplied A02 layout. The remaining pages have open source, policy, route, review, geography, pricing or capability requirements. The authored articles still require genuine editorial approval and eligible link destinations.
+
+Existing public content and lead delivery settings stayed unchanged. Code stayed local. Next release checkpoint is to identify and verify a compatible hosted build with deployment authorization, then verify the directory media and public rollback before running normal CMS publication. [H06 rollout](H06-ROLLOUT.md) · [H07 rollout](H07-ROLLOUT.md) · [H09 release audit](H09-RELEASE-AUDIT.md)
+
+## Previous checkpoint - H06 production drafts and full private review, 11 December 2026 Sydney
+
+Production Supabase workspace `main` advanced from verified revision 9 to 11 after source-bound draft imports of 001–017 and 018–036. The production read-back matched the planned workspace and relational projections. It contains 36 imported page drafts, 362 new draft blocks and five new source layouts. Published snapshots and unrelated records stayed identical. Scoped backup and write evidence are owner-only under `.data/backups/handoff/` and `.data/h06/preflight/production-2026-12-11/`.
+
+The remaining 25 H06 drafts and all 200 H07 posts are available in the isolated review build. The next production write, wave 037–048, passed the source plan and disposable transaction. Automatic approval review rejected the production request because it applied the earlier no-import constraint. A fresh production read confirmed revision 11. No additional production batch ran. The revision-11 offline H07 preflight produces eight exact 25-post plans, 401 create-only records, zero published changes and no import.
+
+Handoff progress links to the site pages and blog posts in the current workspace. The End-of-Lease Cleaning Checklist uses the original page 039 source. Review verified all 19 tasks, the three-page A4 print and the 001 → 056 → 039 and 056 → 057 journeys. The report form offers the six supplied reasons plus two separately labelled AI-generated suggestions only in private preview. Report review, attachment checks, clear and retry run locally. Actual case delivery and quote lead delivery remain disabled.
+
+The optimized Next.js build, TypeScript, ESLint, 189 unit and component checks, four quote API cases, four builder cases and the admin smoke passed. Chromium passed all 522 desktop and mobile checks across the 261 private drafts. The authored blog index displayed all 200 source articles and the two H06 articles across nine result pages. The final local public-baseline crawl passed 630 checks across 275 routes and 332 distinct links or anchors, with zero findings.
+
+H08 implements the 24 redirects, published-route sitemaps, an explicit indexing control, visible structured data and quote consent. H09 has a reproducible inventory and crawl. Hosted access was blocked by the Cloud proxy and the deployed application was not changed. The next rollout checkpoint is clearance of the automatic review block for private draft import, followed by a fresh production baseline and wave 037–048. Release and lead activation remain separate open checks. [H06 rollout](H06-ROLLOUT.md) · [H07 source articles](H07-ROLLOUT.md) · [H09 release audit](H09-RELEASE-AUDIT.md)
+
+## Current checkpoint - H06 reporting and ordered composition, 10 December 2026
+
+Page 057 has an authenticated A18 reporting preview with a single `#report-form` target for both source links. The preview includes the six supplied reason labels, local required-field checks and a 20 MB per-image check. It has no submission, storage or outbound request. The source phone and email alternatives remain available. Five mentioned reason labels and the delivery receipts remain unsupplied.
+
+The page 001 reassurance retains its page 056 rectification link. Page 056 keeps the exact checklist and reporting destinations and contains no separate lead form. Typed reassurance policy pins now require the exact published B37 revision, an enabled B37 placement and complete strict policy review metadata. The authored B18 links do not manufacture a B37 pin. The 24-hour legal wording and 72-hour rectification wording both remain intact under D05. Missing policy dates, the start of the 72-hour window and furnished-rental applicability remain held.
+
+Prepared and saved all 17 first-wave compositions in order against an in-memory copy of the verified production revision `9` backup. The rehearsal retained bound IDs `lease-national` and `services-directory`, added 15 drafts and three source layouts, and preserved all published snapshots, 20 bindings and 90 holds. Pages 002–017 entered draft review and stopped at normal layout approval. Page 001 still needs the eligible rectification route. Complete structured B06 scopes now use their authored groups without a duplicated description. The 12 supplied service scopes still lack evidenced effective dates.
+
+Carried that first-wave state through the next four waves in the same disposable rehearsal. All 61 draft saves passed with zero composition or identity conflicts. Across the five waves the plan retained nine existing page records and added 52 draft pages, 532 draft blocks and 24 source layouts. Published snapshots and unrelated records stayed identical. The backup has no region or locality-region membership rows, so 15 regional relationships and ten breadcrumb parents remain held. The 18 layout approval gates and source media holds remain in the page ledger.
+
+The integrated 53-route Next.js build, TypeScript, ESLint, 177 unit/component and builder tests, four quote API tests and admin smoke passed. Chromium passed all 122 private desktop/mobile viewport checks. The focused 056/057 browser replay verified both form jumps, required fields, email, non-image rejection, a 20 MB image accepted and one byte over refused. Clear reset the inputs and attachments. Enter and Send caused no report request. Owner-only receipts are under `.data/h06/preflight/`.
+
+The next H06 release gate is the public report/checklist dependency chain for page 056 and the exact source page-001 review. The independent private drafts and checks remain available for the ordered rollout. No active import, publication, deployment, lead activation or push occurred. See [H06 rollout](H06-ROLLOUT.md).
+
+## Previous checkpoint - H06 first-wave verification, 9 December 2026
+
+Fetched `origin/main` at `a01c34102480c93fa2ca8866d802888cafa6013c` and preserved the local H06 work on `work`. The current production `main` scoped backup and a separate freshness read matched revision `9`. All 17 first-wave plans passed with 168 proposed draft blocks. An in-memory ordered apply, replay and scoped rollback preserved the existing records and their published snapshots. The owner-only artifacts are in `.data/backups/handoff/` and `.data/h06/preflight/`.
+
+Reconstructed all 61 H06 candidates from the supplied archive in isolated storage. The replay preserved 4,918 source rows, 532 block operations, 24 layouts, 20 bindings and 90 holds. A local 53-route build and Chromium passed all 122 desktop/mobile draft checks. The four Sydney helpers retained their approved wording and destination. Loopback confirmed `noindex`, crawler blocking and quote delivery disabled. Source media attachment and hosted rendering remain open.
+
+Added guarded main draft-block apply and receipt-owned rollback for pages 001–017. The write path requires a project-bound scoped backup, a reviewed source-bound plan, the locked revision and dependency baseline, and pre/post projection parity. The existing read-only mode remains the default. A disposable PostgreSQL 17 run passed exact-source planning, tamper refusal, atomic draft apply, projection equality, no-op replay and scoped rollback preserving an unrelated edit. Page review now checks supported private B18 copy while retaining the eligible-link, approval and publication gates. The rollout ledger records enabled unbound and draft-only placements from each assembled candidate.
+
+The integrated Next.js build, TypeScript, ESLint, 169 unit/component and builder checks, four quote API cases and admin smoke passed. The integrated Chromium run repeated all 122 authenticated draft viewport checks without an issue. No production data was copied into the disposable PostgreSQL fixture.
+
+Page 001 recreated the existing `lease-national` draft in memory through versioned template and save commands. Its exact B18 link requires the eligible page 056 rectification route. The new layout and blocks require their normal review, and five mapped media rows remain held. Resolve those dependencies and verify the project-bound native backup and reviewed batch on the authorized runner before any separately authorized active apply. No production import, publish, deployment, lead activation or push occurred.
+
+## Previous checkpoint - H06 production page 001 dry run, 9 December 2026
+
+The owner confirmed production as the sole Supabase target. The checkout remained at `a01c341`, and the repeated attachment matched the patch already applied. The scoped `main` backup passed all projection checks and file and content SHA-256 read-back checks. It is kept with its receipt in the private `.data/backups/handoff/` directory.
+
+The first-wave planner proposed 12 create-only page-001 blocks. A fresh production snapshot matched revision `9`, the workspace and service baseline, the batch digest and the diff hash. The read-only dry run found zero conflicts. The connector performed SQL reads and the repository planner ran locally. No import, deployment, lead activation or push occurred.
+
+The next H06 checkpoint is review of the page-001 dry-run receipt. Any later write needs separate authorization and a current baseline.
+
+## Previous checkpoint - H06 local rollout preparation, 9 December 2026
+
+All 61 page candidates have been rehearsed in disposable local CMS storage from the original source ZIP. The 532 private block operations and 24 reusable source-derived layouts cover all five planning batches. The page ledger accounts for 4,918 original copy rows; inclusion in that ledger does not certify that every field is approved, visible or migrated. Original H03 receipts, the verified pricing artifact, 20 bindings and all 90 intentional holds are preserved. See [H06 rollout and verification](H06-ROLLOUT.md).
+
+Verification passed on the local production build: all 61 authenticated draft previews at desktop and mobile widths, 161 unit/component/builder checks, four isolated quote API checks, the admin smoke, TypeScript, ESLint and a 53-route build. H06 staging acceptance remains open.
+
+The H06 operator session verified the checkout at `a01c341` and applied the local patch without conflicts. The original source produced a local page-001 packet with 12 create-only block operations and 123 accounted source fields. Five backup-planner and source-projection tests passed. The owner confirmed that this session targets the configured production Supabase project. The Cloud runner could not resolve its PostgreSQL endpoint, including outside the command sandbox. The actual revision, scoped backup and page-001 backend dry run remain pending. The session made zero backend changes.
+
+Next: use an executor with authorized PostgreSQL access to the confirmed project, capture and verify a fresh scoped backup of workspace `main`, then prepare and run the page-001 read-only batch against the same backend. Record the observed revision and any conflicts.
+
+## Previous checkpoint - H03 accepted locally, 9 December 2026
 
 H03 is complete within its planned local pilot scope. H00/H01/H02 remain accepted.
 Six linked pilots (001, 015, 018, 020, 039, 053) plus the approved Locations

@@ -1,5 +1,7 @@
 # Validated handoff import commands - H01.4
 
+The H06 first-wave [backup and operator guide](h06/backup.md) describes the later guarded `main` draft-block apply and rollback. The H01.4 acceptance below describes the isolated operator and its original verification scope.
+
 6 December 2026. H01.4 accepted locally and in isolated database storage. H01 remains
 open. H01.5 fresh-backup/scoped-rollback evidence is tracked separately below and
 H01.6 still requires route/HTTP privacy regression checks.

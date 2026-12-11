@@ -1,3 +1,4 @@
+import { partnerHref } from "./organisation";
 import { site } from "@/config/site";
 export interface BlockAction { label: string; href: string; secondary: boolean }
 export interface PresentationFields {
@@ -19,7 +20,8 @@ export function validatePresentation(input: Record<string, unknown>, publicLinks
       const href = text(action.href, 220, true);
       const [path, anchor] = href.split("#");
       if (href.split("#").length > 2) throw new Error("Use a single page anchor.");
-      if (!(publicLinks.includes(path) && (anchor === undefined || /^[a-z][a-z0-9-]*$/.test(anchor))) && !/^tel:\+?[0-9]{6,16}$/.test(href)) throw new Error("Choose a published page, a page anchor or a valid telephone destination.");
+      if (href.startsWith("mailto:")) partnerHref(href, []);
+      else if (!(publicLinks.includes(path) && (anchor === undefined || /^[a-z][a-z0-9-]*$/.test(anchor))) && !/^tel:\+?[0-9]{6,16}$/.test(href)) throw new Error("Choose a published page, page anchor, telephone or email destination.");
       return { label: text(action.label, 120, true), href, secondary: action.secondary };
     });
   }

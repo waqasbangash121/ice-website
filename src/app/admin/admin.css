@@ -112,3 +112,11 @@
 @media(max-width:600px) { .policy-review-summary { grid-template-columns:1fr; gap:8px; }.policy-review-summary section { display:flex; align-items:center; justify-content:space-between; padding:16px; }.policy-review-summary strong { font-size:22px; }.policy-review-tabs button { padding:14px; flex:1; }.policy-review-document { padding:20px; }.policy-review-document header h2 { font-size:26px; }.policy-review-accessibility { flex-direction:column; align-items:flex-start; } }
 
 .handoff-phase-list { display:grid;gap:18px;margin-block:24px; }.handoff-phase-list header { display:flex;gap:14px;align-items:center;flex-wrap:wrap; }.handoff-phase-list header h2 { flex:1;font-size:20px;min-width:200px; }.handoff-phase-list header>strong { font-size:13px;color:#45685f; }.handoff-phase-list ul { list-style:none;padding:0;display:grid;gap:14px;line-height:1.65; }.handoff-phase-list li>span { color:#527b63;margin-right:8px; }
+
+.handoff-content-search { display: flex; gap: .65rem; align-items: end; flex-wrap: wrap; margin-block: 1rem; }
+.handoff-content-search label { flex-basis: 100%; }
+.handoff-content-search input { flex: 1; max-width: 32rem; min-width: 10rem; }
+.handoff-content-list { list-style: none; padding: 0; margin: 0; }
+.handoff-content-list li { display: flex; align-items: baseline; justify-content: space-between; gap: .65rem 1.25rem; flex-wrap: wrap; padding-block: .7rem; border-bottom: 1px solid #dce4e8; }
+.handoff-content-list li div { min-width: 0; overflow-wrap: anywhere; }
+.handoff-content-list small { display: block; margin-top: .2rem; }

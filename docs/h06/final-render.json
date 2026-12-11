@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "verification": "Static Next component output, no client hydration or CMS writes",
+  "pages": [
+    {
+      "itemId": "page-049",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 0,
+      "unresolvedSamePageLinks": {
+        "block-b26": 1
+      }
+    },
+    {
+      "itemId": "page-050",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 0,
+      "unresolvedSamePageLinks": {
+        "block-b13": 1
+      }
+    },
+    {
+      "itemId": "page-051",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 0,
+      "unresolvedSamePageLinks": {}
+    },
+    {
+      "itemId": "page-052",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 0,
+      "unresolvedSamePageLinks": {}
+    },
+    {
+      "itemId": "page-053",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 0,
+      "unresolvedSamePageLinks": {}
+    },
+    {
+      "itemId": "page-054",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 0,
+      "unresolvedSamePageLinks": {}
+    },
+    {
+      "itemId": "page-055",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 0,
+      "unresolvedSamePageLinks": {}
+    },
+    {
+      "itemId": "page-056",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 0,
+      "unresolvedSamePageLinks": {}
+    },
+    {
+      "itemId": "page-057",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 0,
+      "unresolvedSamePageLinks": {}
+    },
+    {
+      "itemId": "page-058",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 21,
+      "unresolvedSamePageLinks": {}
+    },
+    {
+      "itemId": "page-059",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 11,
+      "unresolvedSamePageLinks": {}
+    },
+    {
+      "itemId": "page-060",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 0,
+      "unresolvedSamePageLinks": {}
+    },
+    {
+      "itemId": "page-061",
+      "h1Verified": true,
+      "sourceInstructionsHidden": true,
+      "sourcePolicyTargets": 0,
+      "unresolvedSamePageLinks": {}
+    }
+  ],
+  "stagingReady": false
+}

@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "scope": "Twelve offline page candidates. Actual backend revision, scoped backup, live record reconciliation, review and staging verification remain open.",
+  "originalSha256": "8319a12eb2782a53fb87e7934a8d2747f34244d1f58b4b03a0db5c58d191fe75",
+  "operationCount": 98,
+  "operationsSha256": "c215289a98cf186e815f27f525a5572153ae84062ac5a2794b346a71beaa9744",
+  "replayVerified": true,
+  "sourceLayoutReplay": true,
+  "privatePageSaves": 12,
+  "accountedSourceFields": 1041,
+  "pages": [
+    {
+      "itemId": "page-037",
+      "route": "/",
+      "operations": 8,
+      "sourceFields": 138,
+      "projectedFields": 111,
+      "otherBlocks": [
+        "B11",
+        "B13"
+      ],
+      "holds": [
+        "D04:page-037"
+      ],
+      "mediaRows": 5
+    },
+    {
+      "itemId": "page-038",
+      "route": "/locations/",
+      "operations": 7,
+      "sourceFields": 122,
+      "projectedFields": 109,
+      "otherBlocks": [],
+      "holds": [],
+      "mediaRows": 1
+    },
+    {
+      "itemId": "page-039",
+      "route": "/services/end-of-lease-cleaning/checklist/",
+      "operations": 10,
+      "sourceFields": 104,
+      "projectedFields": 98,
+      "otherBlocks": [],
+      "holds": [],
+      "mediaRows": 6
+    },
+    {
+      "itemId": "page-040",
+      "route": "/services/house-cleaning/checklist/",
+      "operations": 9,
+      "sourceFields": 94,
+      "projectedFields": 88,
+      "otherBlocks": [],
+      "holds": [],
+      "mediaRows": 4
+    },
+    {
+      "itemId": "page-041",
+      "route": "/services/end-of-construction-cleaning/checklist/",
+      "operations": 9,
+      "sourceFields": 91,
+      "projectedFields": 85,
+      "otherBlocks": [],
+      "holds": [],
+      "mediaRows": 2
+    },
+    {
+      "itemId": "page-042",
+      "route": "/guides/",
+      "operations": 6,
+      "sourceFields": 54,
+      "projectedFields": 51,
+      "otherBlocks": [],
+      "holds": [],
+      "mediaRows": 2
+    },
+    {
+      "itemId": "page-043",
+      "route": "/guides/end-of-lease-cleaning/",
+      "operations": 5,
+      "sourceFields": 46,
+      "projectedFields": 41,
+      "otherBlocks": [],
+      "holds": [],
+      "mediaRows": 2
+    },
+    {
+      "itemId": "page-044",
+      "route": "/guides/end-of-lease-cleaning/preparation/",
+      "operations": 10,
+      "sourceFields": 91,
+      "projectedFields": 86,
+      "otherBlocks": [],
+      "holds": [],
+      "mediaRows": 2
+    },
+    {
+      "itemId": "page-045",
+      "route": "/guides/end-of-lease-cleaning/aftercare/",
+      "operations": 10,
+      "sourceFields": 89,
+      "projectedFields": 86,
+      "otherBlocks": [],
+      "holds": [],
+      "mediaRows": 2
+    },
+    {
+      "itemId": "page-046",
+      "route": "/blog/",
+      "operations": 6,
+      "sourceFields": 66,
+      "projectedFields": 51,
+      "otherBlocks": [],
+      "holds": [],
+      "mediaRows": 1
+    },
+    {
+      "itemId": "page-047",
+      "route": "/blog/when-to-book-end-of-lease-cleaning/",
+      "operations": 9,
+      "sourceFields": 75,
+      "projectedFields": 68,
+      "otherBlocks": [],
+      "holds": [],
+      "mediaRows": 2
+    },
+    {
+      "itemId": "page-048",
+      "route": "/blog/furnished-rental-end-of-lease-cleaning/",
+      "operations": 9,
+      "sourceFields": 71,
+      "projectedFields": 66,
+      "otherBlocks": [],
+      "holds": [],
+      "mediaRows": 2
+    }
+  ],
+  "activeApply": false,
+  "stagingVerified": false,
+  "publication": false
+}

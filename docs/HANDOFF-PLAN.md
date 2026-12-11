@@ -1,6 +1,28 @@
 # Website handoff implementation plan
 
-## Current checkpoint - H03 accepted locally, 9 December 2026
+## Current checkpoint - all H06 and H07 drafts in production, 11 December 2026 Sydney
+
+The complete 261-entry draft rollout verified production revision 22. The public release remains open. The normal local workflow passed for `/services/` after the JSONB template-review fix, with media acceptance, compatible hosting and verified public rollback outstanding. H07 editorial evidence and eligible published links remain required. [Project checkpoint](PROJECT-STATUS.md)
+
+## Previous checkpoint - complete private review and partial production draft import, 11 December 2026 Sydney
+
+The review build has all 261 supplied entries. Production workspace `main` is at revision 11 with source-bound private drafts for 001–036 and preserved published snapshots. Automatic approval review blocked wave 037–048. The remaining 25 H06 production drafts and all 200 H07 production drafts remain pending. The H08 code and H09 audit are locally testable. [Current project checkpoint](PROJECT-STATUS.md)
+
+## Current checkpoint - H06 reporting and ordered composition, 10 December 2026
+
+The report preparation preview, panel links and exact policy dependencies for 001, 056 and 057 have local implementation and checks. The fixture retained D05 and all other source holds. All 61 compositions saved in order across the five H06 waves against a disposable copy of the production backup. The H06 migration and release checkboxes remain open. See [H06 rollout and verification](H06-ROLLOUT.md).
+
+## Previous checkpoint - H06 first-wave verification, 9 December 2026
+
+Production is the confirmed Supabase target. A fresh scoped backup and subsequent read agreed at `main` revision `9`. The ordered 001–017 read-only and isolated plans proposed 168 block drafts with no conflicts. Page 001's exact composition still depends on page 056 link eligibility and normal layout, block and media review. The guarded first-wave operator is implemented locally. Active apply, publication and hosted acceptance remain open. See [H06 rollout and verification](H06-ROLLOUT.md).
+
+## Previous checkpoint - H06 local rollout preparation, 9 December 2026
+
+The five H06 waves have private source packets, source-validated layouts and disposable CMS rehearsal. All H06 migration, review and staging checkboxes remain open. H00–H05 retain their recorded local acceptance scopes. See [H06 rollout and verification](H06-ROLLOUT.md).
+
+Next: capture a fresh scoped backup from the actual ICE staging Supabase workspace `main`, reconcile its revision, IDs and service dependencies, then dry-run the source-bound page-001 batch against that same backend.
+
+## Previous checkpoint - H03 accepted locally, 9 December 2026
 
 H03 is complete within its planned local pilot scope. H00/H01/H02 remain accepted.
 Six linked pilots (001, 015, 018, 020, 039, 053) plus the approved Locations
@@ -989,12 +1011,12 @@ A saved block record or passing local build never implies complete implementatio
 | H01 | Canonical routes and safe migration/import foundation | H00 audit accepted | Complete — local foundation scope | H01-ACCEPTANCE.md; source/identity plans, eight import/rollback DB groups, current route/quote/media HTTP checks |
 | H02 | Required CMS blocks, templates and media support | H01 contracts | Complete locally — H02-ACCEPTANCE.md | Representative editor/save/preview/render/publication checks |
 | H03 | Complete end-of-lease pilot journey | Required H02 capabilities; H04/H05 for tool acceptance | Accepted locally; rollout H06 | Exact-copy/media/link comparison and reviewed mobile/desktop journey |
-| H04 | National suburb/postcode checker | H00 source; H01 identity/route mapping | Not started | Dataset reconciliation and Yes/Ask/no-match/ambiguous lookup/handoff checks |
+| H04 | National suburb/postcode checker | H00 source; H01 identity/route mapping | Accepted locally; rollout H06 | Dataset reconciliation and Yes/Ask/no-match/ambiguous lookup/handoff checks |
 | H05 | Reference estimator and lossless quote handoff | H00 pricing capture; H01 contracts; H02 B09 | Accepted locally; rollout H06 | Verified pricing matrix, tailored cases, all selection round trips |
-| H06 | All 61 pages migrated and reviewed | H03 pilot; applicable H04/H05 capabilities | Not started | 61-row tracker, exact copy/link/media/hold checks and reviewed layouts |
-| H07 | All 200 blog posts migrated and discoverable | H01/H02 editorial support; canonical service destinations | Not started | 200-row tracker, exact bodies/slugs/links, author and pagination checks |
-| H08 | Site-wide SEO, search and form delivery readiness | H06/H07; external delivery setup when authorized | Not started | Redirect crawl, schema/canonical/sitemap checks, real 404/search, delivery evidence |
-| H09 | Hosted acceptance, approved launch and operational handoff | H00-H08 required checks | Not started | Hosted QA, explicit launch approval, rollback/monitoring and post-launch checks |
+| H06 | All 61 pages migrated and reviewed | H03 pilot; applicable H04/H05 capabilities | 61 production drafts verified at revision 14, public release open | 61-row tracker, exact copy/link/media/hold checks and reviewed layouts |
+| H07 | All 200 blog posts migrated and discoverable | H01/H02 editorial support; canonical service destinations | 200 production drafts verified at revision 22, editorial release open | 200-row tracker, exact bodies/slugs/links, author and pagination checks |
+| H08 | Site-wide SEO, search and form delivery readiness | H06/H07; external delivery setup when authorized | Local SEO and form review implemented; hosted delivery open | Redirect crawl, schema/canonical/sitemap checks, real 404/search, delivery evidence |
+| H09 | Hosted acceptance, approved launch and operational handoff | H00-H08 required checks | Local inventory and crawl ready; hosted acceptance open | Hosted QA, explicit launch approval, rollback/monitoring and post-launch checks |
 
 Implementation may proceed on independent work while an external dependency is
 pending, but a phase cannot close with failed or unperformed required checks.
@@ -1237,11 +1259,13 @@ and documented during implementation; host timezone must not decide priority fee
 
 ## H06 — Page rollout
 
-- [ ] Migrate 001-017 service/directory/pricing pages, reusing pilot pages.
-- [ ] Migrate 018-036 city/service pages with canonical region relationships.
-- [ ] Migrate 037-048 home, locations, checklists and editorial hubs/articles.
-- [ ] Migrate 049-057 proof/About/partner/quote/contact/help pages.
-- [ ] Migrate 058-061 policies/accessibility/sitemap and exact policy clause contents.
+- [x] Verify private compositions and preview rendering for all 61 supplied pages.
+- [x] Upload and read back all 61 private CMS drafts. Production revision 14 retains existing published snapshots.
+- [ ] Review 001–017 service/directory/pricing drafts through the normal CMS workflow.
+- [ ] Review 018–036 city/service drafts and reconcile canonical region relationships.
+- [ ] Review and release 037–048 home, locations, checklists and editorial hubs and articles.
+- [ ] Review and release 049–057 proof, About, partner, quote, contact and help pages.
+- [ ] Review and release 058–061 policies, accessibility, sitemap and exact policy clause contents.
 - [ ] Populate header/footer/navigation and breadcrumbs from approved inventory;
   include full business name, correct phone, 24/7 and required ABN line.
 - [ ] For every page, verify exact copy/meta, field disposition, images/alt/crop,
@@ -1258,11 +1282,12 @@ Pending second-update material is an intentional hold, not fabricated completene
   headings, contents anchors, links, slugs, cluster and main-service relationships.
   docs/handoff-audit/blogs.json retains full metadata/structure; h02-rich/source-corpus.json
   verifies 200 exact source projections/validator round trips, 4,806 links and 2,170 anchors.
-  Parsing is complete; active blog import, publication and collection acceptance are not.
+  Parsing is complete.
+- [x] Verify all 200 exact source drafts and all eight private import batches offline. The same batches were verified against the actual production scope. [H07 rollout](H07-ROLLOUT.md)
 - [ ] Use April Soriano, Operations Manager. Record real dates without fabricating
   editorial review or substituting the older automation pilot author defaults.
-- [ ] Import private batches of 25 with stable source receipts, dry-run, conflict
-  protection and replay verification; review each batch before staging publication.
+- [x] Import and verify all eight private production batches of 25 with stable source receipts, conflict checks and read-back.
+- [ ] Review each batch and verify its publication dependencies.
 - [ ] Verify discovery/search/filtering, real pagination, canonical/Article metadata,
   author display, internal anchor links, service links and public-only results.
 
@@ -1273,22 +1298,20 @@ and paid-provider activation are unnecessary for this migration.
 
 ## H08 — SEO, search and forms
 
-- [ ] Implement the 24 supplied one-hop permanent redirects plus audited staging
-  route aliases; preserve applicable campaign parameters and avoid slash/host chains.
+- [x] Implement the 24 supplied one-hop permanent redirects and audited route aliases. Local checks verified campaign parameters and one-hop behavior. Actual redirects wait for eligible targets.
 - [x] Add proper 404 with supplied copy and search across eligible pages/posts;
   keep real 404 status, and noindex search results with no private content leakage.
   h02-recovery/source-verification.json and http-verification.json verify exact copy,
   GET/HEAD/dotted true 404, published-only search, escaping and noindex. Local implementation
-  complete; B39 browser acceptance, hosted verification and the latest build remain open.
-- [ ] Generate absolute canonicals and XML/HTML sitemaps from eligible published
+  and browser checks are complete locally. Hosted verification remains open.
+- [x] Generate absolute canonicals and XML/HTML sitemaps from eligible published
   routes. Keep quote steps/drafts/confirmations, search, 404 and ads pages excluded.
-- [ ] Keep staging noindex/robots restrictions. Maintain a separately controlled
-  production indexing gate; do not activate it during content publication.
-- [ ] Add visible-content-aligned Organization/LocalBusiness, Breadcrumb, Service,
+- [x] Implement noindex/robots restrictions and a separate production indexing gate that defaults to off.
+- [x] Add visible-content-aligned Organization, Breadcrumb, Service,
   FAQ and Article data. No invented office addresses, Review/AggregateRating,
   price/Offer or HowTo markup under this handoff.
-- [ ] Implement quote/contact/problem form UI and consent/recovery states; required
-  terms/privacy consent and separate optional marketing consent must be preserved.
+- [x] Verify the local quote consent and private report review, attachment, retry and recovery states. Preserve the supplied contact page without its omitted form.
+- [ ] Verify final public form eligibility, approved consent wording and the remaining report choices.
 - [ ] Configure authorized delivery with server-owned CRM defaults, spam controls,
   validation, idempotency, failure/retry handling and receipt verification. No hidden
   client-controlled Status/Origin/Type/Priority defaults. Verify photo uploads up to
@@ -1302,6 +1325,7 @@ missing provider access is explicit blocked delivery work, never a simulated suc
 
 ## H09 — Hosted verification and launch
 
+- [x] Build the reproducible 261-entry release inventory and crawl runner. [H09 release audit](H09-RELEASE-AUDIT.md)
 - [ ] Run appropriate lint/typecheck/build, meaningful CMS/import/content/tool/form
   checks and a crawl of every intended route, redirect and internal anchor.
 - [ ] Verify hosted storage, public/private media, auth expiry, rollback/backups,
@@ -1405,3 +1429,5 @@ Do not replace the exact next task with vague instructions such as "continue bui
 | 2026-12-05 | Session end — user requested stop/new chat | Saved H01.4 as not started; preserve all uncommitted code/source/evidence and current tracker | H01.3 quality receipt retained; first unchecked H01.4; 261 rows/20 bindings/72 holds confirmed at close | No new runtime/data work; H01 remains open; explicit launch approval and H01.5 apply gates retained | New chat: read current checkpoint/reports, refresh actual backend/revision and implement H01.4 validated importer code |
 
 | 2026-12-05 | Repository checkpoint — user-authorized commit/push | Save all current handoff source/audit/canonical/identity work to origin/main; H01.4 remains not started | Origin refreshed with zero divergence; pending-file credential-pattern scan clear; .env.local/private snapshots ignored; prior build/lint/type/HTTP/reconciliation receipts retained; diff check passed | Commit/push authorization only; no CMS apply, launch or delivery activation; preserve any later uncommitted work | Resume H01.4 importer implementation from current checkpoint; commit identity available in Git log |
+
+| 2026-12-09 | H06 local rollout preparation | 61 page packets, 532 private block operations and 24 reusable layouts; editor, media, navigation and import checks | [Implementation and results](H06-ROLLOUT.md) and [per-page reconciliation](h06/rollout.json) | Source checkout a01c341; no actual staging connection, revision, backup, apply or rollback. Local draft rehearsal only. | Capture the intended staging revision and scoped backup, reconcile page 001 and dry-run the first batch. |

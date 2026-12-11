@@ -1,5 +1,5 @@
 """Build private import evidence from preserved sources; no CMS writes."""
-import base64, csv, hashlib, io, json, re, zipfile
+import base64, csv, hashlib, io, json, os, re, tempfile, zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def sha(b): return hashlib.sha256(b).hexdigest()
@@ -91,6 +91,14 @@ def main():
  assert len(bindings)==20
  result=dict(schema=1,originalSha256=sha(raw),sources=sources,fields=fields,holds=policy,bindings=bindings,routes={r['item_id']:r['url'] for r in tracker})
  out=ROOT/'.data/handoff-imports/evidence.json';out.parent.mkdir(parents=True,exist_ok=True,mode=0o700)
- out.write_text(json.dumps(result,ensure_ascii=False)+'\n',encoding='utf-8');out.chmod(0o600)
+ # Concurrent verifiers must only ever read a complete evidence file.
+ temp_path=None
+ try:
+  with tempfile.NamedTemporaryFile(mode='w',encoding='utf-8',dir=out.parent,delete=False) as temp:
+   temp_path=Path(temp.name)
+   json.dump(result,temp,ensure_ascii=False);temp.write('\n')
+  os.replace(temp_path,out)
+ finally:
+  if temp_path is not None:temp_path.unlink(missing_ok=True)
  print(f'Import evidence verified: {len(fields)} exact fields including 200 full blog bodies, 72 original holds, {len(proof)} derived holds, 20 retained bindings.')
 if __name__=='__main__':main()

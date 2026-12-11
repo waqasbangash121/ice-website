@@ -1,0 +1,43 @@
+{
+  "scope": "Authenticated Next production server, disposable filesystem workspace and local Chromium",
+  "verifiedUtc": "2026-12-09T10:46:55.129250+00:00",
+  "nextVersion": "16.4.6",
+  "nextBuildId": "AFwMmL7MYD3b5FPUfk3CN",
+  "browser": "158.0.8127.0",
+  "activeApply": false,
+  "publication": false,
+  "deployment": false,
+  "anonymousPreviewRedirectedToLogin": true,
+  "fullyCheckedPages": 61,
+  "attemptedPages": 61,
+  "browserMutationAttempts": {
+    "/api/admin/auth": 1
+  },
+  "externalRequestsBlockedByType": {},
+  "sourceItems": [
+    "001–061"
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "privateViewportScreenshots": 122,
+  "blockedPageCommands": [],
+  "pageIssues": {},
+  "matchingSourceSectionTitlesAtEachWidth": 459,
+  "pagesWithExactH1AtBothWidths": 61,
+  "disabledOrUnboundPlacementMarkersCheckedAtEachWidth": 107,
+  "sydneyExactHelpersChecked": 4,
+  "sydneyHelperDestination": "/locations/#block-b04",
+  "navigatedToPrivateLocationsChecker": true,
+  "checkerKeyboardSelection": true,
+  "checkerResultShown": true,
+  "sourceMediaAttached": false,
+  "privateReportSha256": "9023bbe89ddb7c1b34a698ca56b17885bb3cac0e7a16a02d66cbafa24c8efbfe"
+}

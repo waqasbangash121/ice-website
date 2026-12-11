@@ -1,0 +1,1358 @@
+{
+  "schema": 1,
+  "sourceSha256": "8319a12eb2782a53fb87e7934a8d2747f34244d1f58b4b03a0db5c58d191fe75",
+  "sourceEvidenceHash": "8de044d37ec1f1f304d98c1c111a99a3dbbb94cbef85fb0941da4ba517cc3d58",
+  "scope": "Offline source preparation only. Block counts do not establish page approval or staging readiness.",
+  "preparedPages": 61,
+  "sourceCopyRows": 4918,
+  "blockOperations": 532,
+  "uniqueLayouts": 24,
+  "sourceBindings": 20,
+  "intentionalHolds": 90,
+  "activeBackendRevision": null,
+  "activeImports": 0,
+  "stagingVerified": 0,
+  "pages": [
+    {
+      "itemId": "page-001",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 123,
+      "draftBlocks": 12,
+      "sourceCopyRowsReferencedByBlockProjections": 108,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 5,
+      "sourceHolds": [
+        "D04:page-001"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-002",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 99,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 88,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 4,
+      "sourceHolds": [
+        "H001",
+        "H002",
+        "H003"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-003",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 96,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 85,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 3,
+      "sourceHolds": [
+        "H004",
+        "H005",
+        "H006"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-004",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 96,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 85,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 1,
+      "sourceHolds": [
+        "H007",
+        "H008",
+        "H009"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-005",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 96,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 85,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 1,
+      "sourceHolds": [
+        "H010",
+        "H011",
+        "H012"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-006",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 96,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 85,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "H013",
+        "H014",
+        "H015"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-007",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 96,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 85,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 3,
+      "sourceHolds": [
+        "H016",
+        "H017",
+        "H018"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-008",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 96,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 85,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 3,
+      "sourceHolds": [
+        "H019",
+        "H020",
+        "H021"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-009",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 96,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 85,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 1,
+      "sourceHolds": [
+        "H022",
+        "H023",
+        "H024"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-010",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 96,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 85,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 1,
+      "sourceHolds": [
+        "H025",
+        "H026",
+        "H027"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-011",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 96,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 85,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 1,
+      "sourceHolds": [
+        "H028",
+        "H029",
+        "H030"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-012",
+      "layout": "handoff-layout-a03-a7abbc1460cd7fce",
+      "sourceCopyRows": 96,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 85,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 1,
+      "sourceHolds": [
+        "H031",
+        "H032",
+        "H033"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-013",
+      "layout": "handoff-layout-a02-86c3ce00a459771a",
+      "sourceCopyRows": 107,
+      "draftBlocks": 8,
+      "sourceCopyRowsReferencedByBlockProjections": 104,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 13,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-014",
+      "layout": "handoff-layout-a07-0eb3bf5ed8702159",
+      "sourceCopyRows": 123,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 119,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "H034"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-015",
+      "layout": "handoff-layout-a07-0eb3bf5ed8702159",
+      "sourceCopyRows": 95,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 91,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B03"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 3,
+      "sourceHolds": [
+        "H035"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-016",
+      "layout": "handoff-layout-a07-0eb3bf5ed8702159",
+      "sourceCopyRows": 86,
+      "draftBlocks": 9,
+      "sourceCopyRowsReferencedByBlockProjections": 81,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B03",
+        "B09"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "H036",
+        "H037"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-017",
+      "layout": "handoff-layout-a07-0eb3bf5ed8702159",
+      "sourceCopyRows": 86,
+      "draftBlocks": 9,
+      "sourceCopyRowsReferencedByBlockProjections": 81,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B03",
+        "B09"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "H038",
+        "H039"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-018",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 4,
+      "sourceHolds": [
+        "D04:page-018"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-019",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 81,
+      "draftBlocks": 9,
+      "sourceCopyRowsReferencedByBlockProjections": 70,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "H040",
+        "H041",
+        "H042"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-020",
+      "layout": "handoff-layout-a05-79b9e64049a31dfb",
+      "sourceCopyRows": 89,
+      "draftBlocks": 8,
+      "sourceCopyRowsReferencedByBlockProjections": 76,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [
+        "A05: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-020"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-021",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-021"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-022",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 81,
+      "draftBlocks": 9,
+      "sourceCopyRowsReferencedByBlockProjections": 70,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 1,
+      "sourceHolds": [
+        "H043",
+        "H044",
+        "H045"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-023",
+      "layout": "handoff-layout-a05-79b9e64049a31dfb",
+      "sourceCopyRows": 87,
+      "draftBlocks": 8,
+      "sourceCopyRowsReferencedByBlockProjections": 76,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [
+        "A05: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "H046",
+        "D04:page-023"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-024",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-024"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-025",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 81,
+      "draftBlocks": 9,
+      "sourceCopyRowsReferencedByBlockProjections": 70,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B09",
+        "B11",
+        "B13",
+        "B18"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 1,
+      "sourceHolds": [
+        "H047",
+        "H048",
+        "H049"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-026",
+      "layout": "handoff-layout-a05-79b9e64049a31dfb",
+      "sourceCopyRows": 84,
+      "draftBlocks": 8,
+      "sourceCopyRowsReferencedByBlockProjections": 73,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [
+        "A05: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "H050",
+        "D04:page-026"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-027",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-027"
+      ],
+      "unresolvedBreadcrumbParents": [
+        "Melbourne"
+      ]
+    },
+    {
+      "itemId": "page-028",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-028"
+      ],
+      "unresolvedBreadcrumbParents": [
+        "Perth"
+      ]
+    },
+    {
+      "itemId": "page-029",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-029"
+      ],
+      "unresolvedBreadcrumbParents": [
+        "Adelaide"
+      ]
+    },
+    {
+      "itemId": "page-030",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-030"
+      ],
+      "unresolvedBreadcrumbParents": [
+        "Canberra"
+      ]
+    },
+    {
+      "itemId": "page-031",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-031"
+      ],
+      "unresolvedBreadcrumbParents": [
+        "Geelong"
+      ]
+    },
+    {
+      "itemId": "page-032",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-032"
+      ],
+      "unresolvedBreadcrumbParents": [
+        "Newcastle"
+      ]
+    },
+    {
+      "itemId": "page-033",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-033"
+      ],
+      "unresolvedBreadcrumbParents": [
+        "Hobart"
+      ]
+    },
+    {
+      "itemId": "page-034",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-034"
+      ],
+      "unresolvedBreadcrumbParents": [
+        "Wollongong"
+      ]
+    },
+    {
+      "itemId": "page-035",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-035"
+      ],
+      "unresolvedBreadcrumbParents": [
+        "Sunshine Coast"
+      ]
+    },
+    {
+      "itemId": "page-036",
+      "layout": "handoff-layout-a06-f14ac32dba3553d8",
+      "sourceCopyRows": 108,
+      "draftBlocks": 11,
+      "sourceCopyRowsReferencedByBlockProjections": 93,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-9",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "D04:page-036"
+      ],
+      "unresolvedBreadcrumbParents": [
+        "Darwin"
+      ]
+    },
+    {
+      "itemId": "page-037",
+      "layout": "handoff-layout-a01-c53b1bf757975b6f",
+      "sourceCopyRows": 107,
+      "draftBlocks": 8,
+      "sourceCopyRowsReferencedByBlockProjections": 92,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B11",
+        "B13"
+      ],
+      "templateApprovalIssues": [
+        "A01: its dedicated page-family renderer is not connected to the composer yet.",
+        "Required blocks need renderers: B31."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-3",
+          "type": "B31"
+        }
+      ],
+      "heldMediaRows": 5,
+      "sourceHolds": [
+        "D04:page-037"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-038",
+      "layout": "handoff-layout-a04-89d1caafdbcd9628",
+      "sourceCopyRows": 92,
+      "draftBlocks": 7,
+      "sourceCopyRowsReferencedByBlockProjections": 89,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [
+        "A04: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 1,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-039",
+      "layout": "handoff-layout-a08-2e021c96822aa979",
+      "sourceCopyRows": 84,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 75,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-5",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 6,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-040",
+      "layout": "handoff-layout-a08-62a0e4cdee9d5bd4",
+      "sourceCopyRows": 75,
+      "draftBlocks": 9,
+      "sourceCopyRowsReferencedByBlockProjections": 66,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 4,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-041",
+      "layout": "handoff-layout-a08-62a0e4cdee9d5bd4",
+      "sourceCopyRows": 74,
+      "draftBlocks": 9,
+      "sourceCopyRowsReferencedByBlockProjections": 65,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-042",
+      "layout": "handoff-layout-a09-fdeb48799fbb8537",
+      "sourceCopyRows": 40,
+      "draftBlocks": 6,
+      "sourceCopyRowsReferencedByBlockProjections": 37,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-043",
+      "layout": "handoff-layout-a09-1f58c8ecc80331fe",
+      "sourceCopyRows": 35,
+      "draftBlocks": 5,
+      "sourceCopyRowsReferencedByBlockProjections": 32,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-044",
+      "layout": "handoff-layout-a10-91b93241c7d03f66",
+      "sourceCopyRows": 75,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 68,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-045",
+      "layout": "handoff-layout-a10-91b93241c7d03f66",
+      "sourceCopyRows": 75,
+      "draftBlocks": 10,
+      "sourceCopyRowsReferencedByBlockProjections": 68,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-046",
+      "layout": "handoff-layout-a11-ae40762f9540870b",
+      "sourceCopyRows": 42,
+      "draftBlocks": 6,
+      "sourceCopyRowsReferencedByBlockProjections": 30,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 1,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-047",
+      "layout": "handoff-layout-a12-7902887d20375886",
+      "sourceCopyRows": 61,
+      "draftBlocks": 9,
+      "sourceCopyRowsReferencedByBlockProjections": 58,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-048",
+      "layout": "handoff-layout-a12-7902887d20375886",
+      "sourceCopyRows": 61,
+      "draftBlocks": 9,
+      "sourceCopyRowsReferencedByBlockProjections": 58,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-049",
+      "layout": "handoff-layout-a13-425e97c7598caa25",
+      "sourceCopyRows": 39,
+      "draftBlocks": 4,
+      "sourceCopyRowsReferencedByBlockProjections": 18,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B25",
+        "B26"
+      ],
+      "templateApprovalIssues": [
+        "A13: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [
+        {
+          "slot": "source-1",
+          "type": "B25"
+        },
+        {
+          "slot": "source-2",
+          "type": "B26"
+        }
+      ],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 7,
+      "sourceHolds": [
+        "H051",
+        "H052",
+        "H053",
+        "H054",
+        "H055",
+        "H056",
+        "H057",
+        "H058",
+        "H059"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-050",
+      "layout": "handoff-layout-a15-a1d3b36f01bb0043",
+      "sourceCopyRows": 56,
+      "draftBlocks": 6,
+      "sourceCopyRowsReferencedByBlockProjections": 26,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B25"
+      ],
+      "templateApprovalIssues": [
+        "A15: its dedicated page-family renderer is not connected to the composer yet.",
+        "Required blocks need renderers: B30, B13."
+      ],
+      "enabledUnboundSlots": [
+        {
+          "slot": "source-1",
+          "type": "B30"
+        },
+        {
+          "slot": "source-2",
+          "type": "B25"
+        },
+        {
+          "slot": "source-3",
+          "type": "B13"
+        }
+      ],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "H060"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-051",
+      "layout": "handoff-layout-a16-b9bcd40849e5d052",
+      "sourceCopyRows": 39,
+      "draftBlocks": 5,
+      "sourceCopyRowsReferencedByBlockProjections": 33,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B14"
+      ],
+      "templateApprovalIssues": [
+        "A16: its dedicated page-family renderer is not connected to the composer yet.",
+        "Required blocks need renderers: B31."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-1",
+          "type": "B31"
+        }
+      ],
+      "heldMediaRows": 3,
+      "sourceHolds": [
+        "H061",
+        "H062",
+        "H063"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-052",
+      "layout": "handoff-layout-a16-b174e37b15b43d78",
+      "sourceCopyRows": 36,
+      "draftBlocks": 6,
+      "sourceCopyRowsReferencedByBlockProjections": 32,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [
+        "A16: its dedicated page-family renderer is not connected to the composer yet.",
+        "Required blocks need renderers: B31."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-1",
+          "type": "B31"
+        },
+        {
+          "slot": "source-2",
+          "type": "B32"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [
+        "H064"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-053",
+      "layout": "handoff-layout-a17-3f4c8c5e085db866",
+      "sourceCopyRows": 49,
+      "draftBlocks": 8,
+      "sourceCopyRowsReferencedByBlockProjections": 44,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [
+        "A17: its dedicated page-family renderer is not connected to the composer yet.",
+        "Required blocks need renderers: B33, B18, B35."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-1",
+          "type": "B34"
+        },
+        {
+          "slot": "source-2",
+          "type": "B33"
+        },
+        {
+          "slot": "source-3",
+          "type": "B18"
+        },
+        {
+          "slot": "source-4",
+          "type": "B35"
+        }
+      ],
+      "heldMediaRows": 3,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-054",
+      "layout": "handoff-layout-a18-6cd476056e6b8cec",
+      "sourceCopyRows": 45,
+      "draftBlocks": 7,
+      "sourceCopyRowsReferencedByBlockProjections": 42,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [
+        "A18: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 1,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-055",
+      "layout": "handoff-layout-a18-6cd476056e6b8cec",
+      "sourceCopyRows": 60,
+      "draftBlocks": 7,
+      "sourceCopyRowsReferencedByBlockProjections": 57,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [
+        "A18: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 0,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-056",
+      "layout": "handoff-layout-a18-4bd27454c92849e9",
+      "sourceCopyRows": 49,
+      "draftBlocks": 7,
+      "sourceCopyRowsReferencedByBlockProjections": 46,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [
+        "A18: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-3",
+          "type": "B18"
+        }
+      ],
+      "heldMediaRows": 2,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-057",
+      "layout": "handoff-layout-a18-c5e5b2c9e852c1ac",
+      "sourceCopyRows": 43,
+      "draftBlocks": 6,
+      "sourceCopyRowsReferencedByBlockProjections": 40,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [
+        "A18: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 0,
+      "sourceHolds": [],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-058",
+      "layout": "handoff-layout-a19-76b58495854a1324",
+      "sourceCopyRows": 22,
+      "draftBlocks": 5,
+      "sourceCopyRowsReferencedByBlockProjections": 17,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [
+        "A19: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-2",
+          "type": "B37"
+        }
+      ],
+      "heldMediaRows": 0,
+      "sourceHolds": [
+        "H065",
+        "H066"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-059",
+      "layout": "handoff-layout-a19-76b58495854a1324",
+      "sourceCopyRows": 22,
+      "draftBlocks": 5,
+      "sourceCopyRowsReferencedByBlockProjections": 17,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [
+        "A19: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [
+        {
+          "slot": "source-2",
+          "type": "B37"
+        }
+      ],
+      "heldMediaRows": 0,
+      "sourceHolds": [
+        "H067",
+        "H068"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-060",
+      "layout": "handoff-layout-a19-76b58495854a1324",
+      "sourceCopyRows": 24,
+      "draftBlocks": 3,
+      "sourceCopyRowsReferencedByBlockProjections": 14,
+      "sourceSlotTypesWithoutDraftBlock": [
+        "B20",
+        "B37"
+      ],
+      "templateApprovalIssues": [
+        "A19: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 0,
+      "sourceHolds": [
+        "H069",
+        "H070",
+        "H071"
+      ],
+      "unresolvedBreadcrumbParents": []
+    },
+    {
+      "itemId": "page-061",
+      "layout": "handoff-layout-a19-3dc71d855d4a1668",
+      "sourceCopyRows": 27,
+      "draftBlocks": 3,
+      "sourceCopyRowsReferencedByBlockProjections": 24,
+      "sourceSlotTypesWithoutDraftBlock": [],
+      "templateApprovalIssues": [
+        "A19: its dedicated page-family renderer is not connected to the composer yet."
+      ],
+      "enabledUnboundSlots": [],
+      "enabledDraftOnlySlots": [],
+      "heldMediaRows": 0,
+      "sourceHolds": [
+        "H072"
+      ],
+      "unresolvedBreadcrumbParents": []
+    }
+  ]
+}

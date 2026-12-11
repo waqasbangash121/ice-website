@@ -1,0 +1,96 @@
+{
+  "originalSha256": "8319a12eb2782a53fb87e7934a8d2747f34244d1f58b4b03a0db5c58d191fe75",
+  "layoutId": "handoff-layout-a06-f14ac32dba3553d8",
+  "pages": [
+    {
+      "itemId": "page-019",
+      "path": "/locations/nsw/regions/sydney/carpet-cleaning/",
+      "serviceId": "carpet-cleaning",
+      "sha256": "060ede96ac30e9249d91dea9e16de00769ece949f841daaca2110e6722ba6c56"
+    },
+    {
+      "itemId": "page-021",
+      "path": "/locations/qld/regions/brisbane/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "f2b9283660f8cb3d534706f24cb93a1c2741cdfee82c232b9f4d0171b367074d"
+    },
+    {
+      "itemId": "page-022",
+      "path": "/locations/qld/regions/brisbane/carpet-cleaning/",
+      "serviceId": "carpet-cleaning",
+      "sha256": "f4f92548f5a88f1d8ce78de94317d1493e54236a16b7f9f655710374726568fb"
+    },
+    {
+      "itemId": "page-024",
+      "path": "/locations/qld/regions/gold-coast/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "8d2d25f4742ddc04196cb8cbe5c8bc97e81691f873bf1fb87caabb1862152067"
+    },
+    {
+      "itemId": "page-025",
+      "path": "/locations/qld/regions/gold-coast/carpet-cleaning/",
+      "serviceId": "carpet-cleaning",
+      "sha256": "81e35b05a3486734f91177aeaf7b0295a8a55ec55dd51dcdebf5829fa1ae21de"
+    },
+    {
+      "itemId": "page-027",
+      "path": "/locations/vic/regions/melbourne/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "6730abe7886e2abedfab7d9cfb03d84dcdadbf784026edc38c39dc308e48796e"
+    },
+    {
+      "itemId": "page-028",
+      "path": "/locations/wa/regions/perth/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "5374a0a0ea3efb4158059201ad27b23407b5800b57c243c887536413dd5fe9be"
+    },
+    {
+      "itemId": "page-029",
+      "path": "/locations/sa/regions/adelaide/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "5a3885916be3541f25b66d9726d520edac0f38ceb6e7ab1e7a3f3f1538ba7220"
+    },
+    {
+      "itemId": "page-030",
+      "path": "/locations/act/regions/canberra/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "8a05ce09e2ba83242cc260a97e28ab25e6a897e67d126d4ecbc747bb3ec9f7a6"
+    },
+    {
+      "itemId": "page-031",
+      "path": "/locations/vic/regions/geelong/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "309e3cf0f39b6773030e4cf1300cf7a4d63f72c43bc223dc7a7f33deefa26d36"
+    },
+    {
+      "itemId": "page-032",
+      "path": "/locations/nsw/regions/newcastle/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "6c7ce3c56dc450b079f1f771baa2ffb29f8e0cfd0f895e6367a3ba3bfd210426"
+    },
+    {
+      "itemId": "page-033",
+      "path": "/locations/tas/regions/hobart/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "2ce3aa0e6914c1998db4496261c1bae6cc4cba2a605e2516afc0d1de43757d6b"
+    },
+    {
+      "itemId": "page-034",
+      "path": "/locations/nsw/regions/wollongong/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "a980c604e6dd6108c3508e8c6867c7aa496673b7baca03e86ff626535193724b"
+    },
+    {
+      "itemId": "page-035",
+      "path": "/locations/qld/regions/sunshine-coast/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "da4d6d9ab8b37117106b30e8b4f2a65f896442f65c0dfefd6ab3125019ecbf58"
+    },
+    {
+      "itemId": "page-036",
+      "path": "/locations/nt/regions/darwin/end-of-lease-cleaning/",
+      "serviceId": "end-of-lease-cleaning",
+      "sha256": "c760e8a6d0d874c239851e6fafc2441ba24189009b1ea1f2aa1c094fff16a6c7"
+    }
+  ]
+}

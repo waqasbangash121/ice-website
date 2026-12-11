@@ -1,6 +1,7 @@
-import { canonicalPath, canonicalDestination, lookupPaths } from "@/lib/canonical-url";
+import { canonicalOrigin, canonicalPath, canonicalDestination } from "@/lib/canonical-url";
+import { historicalRedirect, legacyRequestUrl, sydneyHost } from "@/lib/historical-redirects";
+import { productionIndexingEnabled, publishedRouteIndex, requestCanBeIndexed } from "@/lib/public-routes";
 import { NextResponse, type NextRequest } from "next/server";
-import { knownLinks } from "@/lib/blocks/schema";
 import { readCompositions } from "@/lib/blocks/store";
 import { publicServices } from "@/lib/admin/content-store";
 import { publishedRecovery } from "@/lib/blocks/recovery";
@@ -15,36 +16,45 @@ import {signContentStamp} from "@/lib/content-analytics/stamp";
 // Private endpoints and static assets retain their existing handlers.
 export async function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
+  const publicRead = request.method === "GET" || request.method === "HEAD";
+  const external = legacyRequestUrl(request.url, request.headers.get("host"));
+  const legacyHost = external.hostname === sydneyHost;
+  if (pathname === "/robots.txt" && publicRead && productionIndexingEnabled(external.origin)) {
+    const content = "User-agent: *\nAllow: /\nAllow: /api/media/\nDisallow: /admin/\nDisallow: /api/\nSitemap: " + canonicalOrigin + "/sitemap.xml\n";
+    return new NextResponse(request.method === "HEAD" ? null : content, {
+      headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
+    });
+  }
   if (/^\/(admin|api|_next)(\/|$)/i.test(pathname) || /^\/(?:brand|images)\//.test(pathname) || /^\/(?:next|window|vercel|file|globe)\.svg$/.test(pathname) || /^\/(?:icon|apple-icon|favicon|robots|sitemap)\.[a-z0-9]+$/.test(pathname)) return NextResponse.next();
   const [store, services] = await Promise.all([readCompositions(), publicServices()]);
-  const index = publishedSearchIndex(store, services);
-  const recovery = publishedRecovery(store);
-  if (/^\/search\/?$/i.test(pathname)) {
-    if (!["GET", "HEAD"].includes(request.method)) return new NextResponse(null, {status:405,headers:{Allow:"GET, HEAD"}});
-    const target = canonicalDestination(request.url)!;
-    if (pathname !== target.pathname || target.origin !== request.nextUrl.origin) return NextResponse.redirect(target,301);
-    return new NextResponse(request.method === "HEAD" ? null : recoveryDocument(recovery,index,request.nextUrl.searchParams.get("q") || ""), {status:200,headers:{"Content-Type":"text/html; charset=utf-8","Cache-Control":"no-store","X-Robots-Tag":"noindex, follow"}});
+  if (!legacyHost && /^\/search\/?$/i.test(pathname)) {
+    if (!publicRead) return new NextResponse(null, {status:405,headers:{Allow:"GET, HEAD"}});
+    const target = canonicalDestination(external.href)!;
+    if (pathname !== target.pathname || target.origin !== external.origin) return NextResponse.redirect(target,301);
+    return new NextResponse(request.method === "HEAD" ? null : recoveryDocument(publishedRecovery(store), publishedSearchIndex(store, services), request.nextUrl.searchParams.get("q") || ""), {status:200,headers:{"Content-Type":"text/html; charset=utf-8","Cache-Control":"no-store","X-Robots-Tag":"noindex, follow"}});
   }
-  const candidates = lookupPaths(pathname);
-  if (candidates.length) {
-    const records = Object.values(store.pages).filter(record => record.publishedRevision > 0 && candidates.includes(record.published.path));
-    // Ambiguous ownership fails closed; never silently shadow an existing page.
-    const eligible = records.length === 1 ? records[0].published.path : records.length === 0 ? candidates.find(path =>
-      knownLinks.includes(path) || ["/guides", "/blog"].includes(path) || services.some(service => path === `/guides/${service.slug}` || path === `/services/${service.slug}`)
-    ) : undefined;
-    if (eligible && !candidates.includes("/404")) {
-      const canonical = canonicalPath(pathname)!;
-      const target = canonicalDestination(request.url)!;
-      if (["GET", "HEAD"].includes(request.method) && (pathname !== canonical || target.origin !== request.nextUrl.origin)) return NextResponse.redirect(target, 301);
-      const headers = new Headers(request.headers); headers.set("x-ice-public-path", canonical);
-      const internal = request.nextUrl.clone(); internal.pathname = eligible;
-      const response = pathname === eligible ? NextResponse.next({ request: { headers } }) : NextResponse.rewrite(internal, { request: { headers } });
-      response.headers.set("X-Robots-Tag", "noindex, nofollow");
+  const routes = publishedRouteIndex(store, services);
+  const historical = publicRead ? historicalRedirect(external, routes) : undefined;
+  if (historical) {
+    if (routes.get(historical.pathname)) return NextResponse.redirect(historical, 301);
+  } else if (!legacyHost) {
+    const canonical = canonicalPath(pathname);
+    const route = canonical && routes.get(canonical);
+    if (route) {
+      const target = canonicalDestination(external.href)!;
+      if (publicRead && (pathname !== canonical || target.origin !== external.origin)) return NextResponse.redirect(target, 301);
+      const indexable = publicRead && requestCanBeIndexed(external, route.path);
+      const headers = new Headers(request.headers);
+      headers.set("x-ice-public-path", route.path);
+      headers.set("x-ice-indexable", indexable ? "1" : "0");
+      const response = NextResponse.next({ request: { headers } });
+      if (!indexable) response.headers.set("X-Robots-Tag", "noindex, nofollow");
       return response;
     }
   }
+  const recovery = publishedRecovery(store);
   const collect = analyticsEnvironment() && request.method === "GET" && safeRecoveryPath(pathname) && !request.cookies.has("ice_staff") && request.cookies.get("ice_analytics_consent")?.value === "1" && !/bot|crawler|spider|headless/i.test(request.headers.get("user-agent") || "");
   const stamp = collect ? signContentStamp(pathname,createHash("sha256").update(JSON.stringify(recovery)).digest("hex"),"not-found") : undefined;
-  return new NextResponse(request.method === "HEAD" ? null : recoveryDocument(recovery,index,undefined,stamp?{path:pathname,stamp}:undefined), { status: 404, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex, follow" } });
+  return new NextResponse(request.method === "HEAD" ? null : recoveryDocument(recovery,publishedSearchIndex(store, services),undefined,stamp?{path:pathname,stamp}:undefined), { status: 404, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex, follow" } });
 }
 export const config = { matcher: ["/((?!_next/static|_next/image).*)"] };

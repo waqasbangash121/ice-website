@@ -3,6 +3,8 @@ import { canonicalPath } from "../canonical-url";
 import { applyCompositionCommand, publicLinks, type RecordKind } from "./commands";
 import { CompositionInputError, type CompositionStore } from "./schema";
 import { validateProjection, type ImportEvidence } from "./handoff-evidence";
+import { h06CompositionItems, validateH06MainBatch } from "./h06-draft-scope";
+import { validateH06SourcePage } from "./h06-page-source";
 
 /** Versioned source evidence stays in the authoritative workspace, never a public store. */
 export interface SourceReceipt { path: string; sha256: string; start: number; end: number }
@@ -12,7 +14,7 @@ export interface ImportOperation {
   compositionServiceId?: string;
   itemId: string;
   scopeSourceBlock?: "B19";
-  projections: { pointer: string; fieldId: string; transform?: {kind:"legal-source-v1"} | {kind:"markdown-v1";headingOffset:0|1|2} | {kind:"scope-status-v1"} | {kind:"source-href-v1";index:number} | {kind:"source-inline-v1";field:string;start:number;end:number;hrefFieldId:string;index:number} | {kind:"inline-link-v1";field:string;start:number;anchorFieldId:string;hrefFieldId:string} }[];
+  projections: { pointer: string; fieldId: string; transform?: {kind:"held-review-collection-v1"} | {kind:"blog-listing-controls-v1"} | {kind:"editorial-contents-v1"} | {kind:"editorial-structure-v1"} | {kind:"legal-source-v1"} | {kind:"markdown-v1";headingOffset:0|1|2} | {kind:"scope-status-v1"} | {kind:"action-secondary-v1"} | {kind:"source-href-v1";index:number} | {kind:"source-inline-v1"|"sydney-coverage-helper-v1";field:string;start:number;end:number;hrefFieldId:string;index:number} | {kind:"inline-link-v1";field:string;start:number;anchorFieldId:string;hrefFieldId:string} }[];
 }
 export interface HandoffImport {
   schema: 1; key: string; sourceVersion: string; baseline: string;
@@ -58,6 +60,8 @@ function reservations(store: CompositionStore, services: Services) {
 export function planHandoffImport(store: CompositionStore, batch: HandoffImport, services: Services, sources: ReadonlyMap<string, Uint8Array>, actor: string, evidence: ImportEvidence) {
   if (batch.schema !== 1 || !/^[a-z0-9][a-z0-9-]{7,79}$/.test(batch.key) || !batch.sourceVersion?.trim() || batch.sourceVersion.length > 100 || !actor.trim() || !Array.isArray(batch.operations) || !batch.operations.length || batch.operations.length > 250 || JSON.stringify(batch).length > 2000000) fail("Invalid import envelope.");
   const digest = importHash(batch);
+  const h06Pages = h06CompositionItems(batch.key);
+  if (h06Pages) validateH06MainBatch(batch);
   if (store.handoffRollbacks?.[batch.key]) fail("This import was rolled back; use a newly reviewed import identity.");
   if (evidence.schema !== 1 || batch.evidenceHash !== importHash(evidence) || new Set(evidence.fields.map(f => f.id)).size !== evidence.fields.length || new Set(evidence.holds.map(h => h.id)).size !== evidence.holds.length) fail("Source policy changed or contains duplicate identities.");
   if(batch.futureTargets!==undefined){if(!Array.isArray(batch.futureTargets)||batch.futureTargets.length>300)fail('Bound private future targets to source inventory.');const seen=new Set<string>();for(const target of batch.futureTargets){const key=target&&canonicalPath(target.path);if(!key||key!==canonicalPath(evidence.routes[target.itemId]||'')||seen.has(key))fail('Future target must identify its unique original source route.');seen.add(key!);}}
@@ -72,14 +76,21 @@ export function planHandoffImport(store: CompositionStore, batch: HandoffImport,
     const source = op.source, bytes = sources.get(source.path);
     if (!bytes || !/^[a-f0-9]{64}$/.test(source.sha256) || createHash("sha256").update(bytes).digest("hex") !== source.sha256 || !Number.isInteger(source.start) || !Number.isInteger(source.end) || source.start < 0 || source.end <= source.start || source.end > bytes.length) fail("Exact source receipt mismatch.");
   }
+  const plannedBlocks = new Map(batch.operations.filter(op => op.kind === "blocks").map(op => [op.id, op]));
+  const getDraftBlock = (id: string): unknown => plannedBlocks.get(id)?.content ?? store.blocks[id]?.draft;
+  const checkProjection = (op: ImportOperation, previous: unknown) => {
+    if (h06Pages && op.kind === "pages") {
+      validateH06SourcePage(op, store, services, evidence, sources, plannedBlocks, getDraftBlock);
+    } else validateProjection(op, previous, evidence, sources, getDraftBlock);
+  };
   const previous = store.handoffImports?.[batch.key];
   if (previous) {
     if (previous.digest !== digest) fail("Import key already contains different content.");
-    for (const op of batch.operations) validateProjection(op, op.content, evidence, sources);
+    for (const op of batch.operations) checkProjection(op, op.content);
     if (previous.outputs.some(o => importHash(store[o.kind][o.id]) !== o.hash)) fail("Imported records changed; replay cannot overwrite later edits.");
     return { replayed: true, digest, diff: [], next: structuredClone(store) };
   }
-  for (const op of batch.operations) validateProjection(op, store[op.kind]?.[op.id]?.draft, evidence, sources);
+  for (const op of batch.operations) checkProjection(op, store[op.kind]?.[op.id]?.draft);
   if (batch.baseline !== importBaseline(store, services)) fail("Workspace or dependency drift; prepare a fresh dry-run.");
   reservations(store, services);
   const next = structuredClone(store); const seen = new Set<string>();
@@ -112,12 +123,20 @@ export function planHandoffImport(store: CompositionStore, batch: HandoffImport,
     const servicePaths = services.filter(s => s.published).map(s => `/services/${s.published!.slug || s.published!.id}`);
     const allowed = [...publicLinks(next, servicePaths), ...plannedPaths];
     const canonicalLinks = allowed.map(p => canonicalPath(p)).filter((p): p is string => !!p);
-    applyCompositionCommand(next, op.kind, existing ? op.id : "new", form, actor, services, [...allowed, ...canonicalLinks]);
+    const draftPaths = [...allowed, ...canonicalLinks];
+    if (h06Pages && op.kind === "pages" && existing && next.pages[op.id].draft.template !== commandContent.template) {
+      form.set("action", "change-template");
+      form.set("template", String(commandContent.template));
+      applyCompositionCommand(next, "pages", op.id, form, actor, services, draftPaths);
+      form.set("action", "save");
+      form.set("version", String(next.pages[op.id].version));
+    }
+    applyCompositionCommand(next, op.kind, existing ? op.id : "new", form, actor, services, draftPaths);
     if (!existing && op.kind === "pages") {
       // Create establishes immutable context; save validates the authored placements/metadata.
       form.set("action", "save"); form.set("version", String(next.pages[op.id].version));
       form.set("content", JSON.stringify(commandContent));
-      applyCompositionCommand(next, "pages", op.id, form, actor, services, [...allowed, ...canonicalLinks]);
+      applyCompositionCommand(next, "pages", op.id, form, actor, services, draftPaths);
     }
     reservations(next, services);
     const output = next[op.kind][op.id];

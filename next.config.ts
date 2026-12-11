@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   skipTrailingSlashRedirect: true,
   cacheComponents: true,
   partialPrefetching: true,
+  outputFileTracingIncludes: {
+    "/admin/progress": ["./docs/HANDOFF-PLAN.md", "./docs/handoff-routes/manifest.json"],
+  },
   turbopack: {
     rules: {
       "*.css": {

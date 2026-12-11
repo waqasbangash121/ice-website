@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-// Development-only foundation. Revisit together with page approvals in Phase 6.
+// Default for unpublished environments and any host outside the production crawl gate.
 export default function robots(): MetadataRoute.Robots {
   return { rules: { userAgent: "*", disallow: "/" } };
 }

@@ -35,6 +35,28 @@ test('structured scope validates stable IDs/statuses/dates without trimming exac
  assert.throws(()=>validateBlock({...b,scope:{...b.scope,effectiveOn:''}},b),/scope field/);
  assert.throws(()=>validateBlock({...b,type:'B19'}, {...b,type:'B19'}),/belongs on B06/);
 });
+test('complete structured B06 review accepts no generic description without relaxing scope requirements', () => {
+  const store = seedCompositions();
+  const scope = scopeFixture();
+  scope.groups[0].tasks[0].text = '  Exact task text\nSecond line  ';
+  const complete = { ...baseBlock('structured-scope', 'B06'), body: '', items: [], scope };
+  scopeCommand(store, 'blocks', complete.id, 'create', complete);
+  const reviewed = scopeCommand(store, 'blocks', complete.id, 'review');
+  assert.equal(reviewed.status, 'review');
+  assert.equal(reviewed.publishedRevision, 0);
+  assert.equal(store.blocks[complete.id].draft.body, '');
+  assert.deepEqual(store.blocks[complete.id].draft.scope, scope);
+
+  const plain = { ...baseBlock('plain-scope', 'B06'), body: '' };
+  scopeCommand(store, 'blocks', plain.id, 'create', plain);
+  assert.throws(() => scopeCommand(store, 'blocks', plain.id, 'review'), /Description: enter text/);
+
+  const undated = { ...complete, id: 'undated-scope', scope: { ...scope, effectiveOn: '' } };
+  scopeCommand(store, 'blocks', undated.id, 'create', undated);
+  assert.throws(() => scopeCommand(store, 'blocks', undated.id, 'review'), /scope field within 10 characters/);
+  assert.equal(store.blocks[undated.id].status, 'draft');
+});
+
 test('B19 saves incomplete private drafts but review/approval reject missing or unpublished scopes',()=>{
  const store=seedCompositions();const b=baseBlock('checklist','B19');scopeCommand(store,'blocks',b.id,'create',b);assert.equal(store.blocks[b.id].publishedRevision,0);assert.throws(()=>scopeCommand(store,'blocks',b.id,'review'),/approved shared/);
  const scope={...baseBlock('scope','B06'),items:[],scope:scopeFixture()};scopeCommand(store,'blocks',scope.id,'create',scope);

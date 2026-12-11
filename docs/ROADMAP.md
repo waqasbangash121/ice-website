@@ -1,6 +1,32 @@
 # Implementation roadmap
 
-## Current checkpoint - H03 accepted locally, 9 December 2026
+## Current checkpoint - production draft rollout and publication readiness, 11 December 2026 Sydney
+
+H06 saved all 61 site page drafts at production revision 14. H07 saved all 200 article drafts by production revision 22. Both source imports and read-back checks passed with existing published content preserved. Public release remains open. The `/services/` publication rehearsal passed the current local workflow after the JSONB comparison fix, with hosted compatibility, 13 media holds and rollback verification still pending. [Project checkpoint](PROJECT-STATUS.md)
+
+## Previous checkpoint - full private review and first two production draft waves, 11 December 2026 Sydney
+
+All 61 H06 pages and 200 H07 articles can be reviewed in the isolated build. Production workspace `main` has the first 36 H06 drafts at revision 11. Automatic approval review blocked the next wave and the remaining drafts stay in rehearsal. H08 redirect, sitemap, crawl-control, structured-data and private form work is locally verified. H09 inventory and crawl are available, with hosted verification and release still open. [Current project checkpoint](PROJECT-STATUS.md)
+
+## Current checkpoint - H06 reporting and ordered composition, 10 December 2026
+
+The private 056 and 057 previews now exercise reporting and checklist navigation, both report-form jumps, and local field/photo validation. Exact policy links and D05 holds remain. All 61 compositions saved in the ordered rehearsal against the production backup with published snapshots preserved. Active rollout still depends on eligible authored routes, review metadata and the required layout, policy, pricing and media decisions. See the [project checkpoint](PROJECT-STATUS.md).
+
+## Previous checkpoint - H06 first-wave verification, 9 December 2026
+
+Production revision `9` supported read-only preflights for 001–017 with 168 proposed private blocks and no conflicts. All 61 local candidates replayed, with 122 desktop/mobile preview checks. The first-wave operator has a guarded draft-block write and rollback path. The next H06 gate is the exact page-001 review, including page 056 link eligibility and normal layout, block and media decisions. Active migration and hosted acceptance remain open. See the [project checkpoint](PROJECT-STATUS.md).
+
+## Previous checkpoint - H06 production page 001 dry run, 9 December 2026
+
+The production workspace `main` scoped backup and page-001 read-only dry run passed at actual revision `9`. Twelve block creations were proposed and no conflicts were detected. The next checkpoint is review of that receipt. H06 rollout acceptance remains open. See the [project checkpoint](PROJECT-STATUS.md).
+
+## Previous checkpoint - H06 local rollout preparation, 9 December 2026
+
+H06 is in progress. Source-derived draft candidates now exist for 001–017, 018–036, 037–048, 049–057 and 058–061. Global navigation, held media, editorial reading order and guarded page/layout imports have local verification. The current execution details, remaining page-specific dependencies and reproducible commands are in [H06 rollout and verification](H06-ROLLOUT.md).
+
+Page 001’s local source packet passed preparation. The owner confirmed production as the read-only target for this operator session. The Cloud runner lacks a PostgreSQL route to that project. Next, capture and verify a scoped backup of workspace `main` from an executor with authorized PostgreSQL access, then run the page-001 dry run against the same backend and record its revision and conflicts.
+
+## Previous checkpoint - H03 accepted locally, 9 December 2026
 
 H03 is complete within its planned local pilot scope. H00/H01/H02 remain accepted.
 Six linked pilots (001, 015, 018, 020, 039, 053) plus the approved Locations

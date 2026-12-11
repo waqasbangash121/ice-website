@@ -18,7 +18,32 @@ export function validatePolicyFields(type:string,input:Record<string,unknown>,pa
  if(input.reassurance!==undefined){if(type!=='B18'||!input.reassurance||typeof input.reassurance!=='object')throw new Error('Reassurance fields belong in B18.');const r=input.reassurance as Reassurance;if(r.schema!==1||!Number.isInteger(r.policyRevision)||r.policyRevision<0||(!incomplete&&!r.policyRevision))throw new Error('Pin an approved policy revision.');const policyId=text(r.policyId,80,incomplete);if(policyId&&!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(policyId))throw new Error('Choose a stable policy record ID.');const policyHref=text(r.policyHref,500,incomplete);if(policyHref&&(!canonicalPath(policyHref)||!paths.some(p=>canonicalPath(p)===canonicalPath(policyHref))))throw new Error('Full policy must have an eligible published destination.');out.reassurance={schema:1,policyId,policyRevision:r.policyRevision,policyHref,eligibility:text(r.eligibility,5000,incomplete),scope:text(r.scope,5000,incomplete),window:text(r.window,5000,incomplete),exclusions:text(r.exclusions,15000,incomplete),reporting:text(r.reporting,10000,incomplete)};
  }return out;
 }
-export function policyDependency(block:BlockContent,store:CompositionStore){const r=block.reassurance;if(!r)return null;const record=store.blocks[r.policyId];const page=Object.values(store.pages).find(p=>p.publishedRevision>0&&canonicalPath(p.published.path)===canonicalPath(r.policyHref)&&p.published.placements.some(s=>s.enabled&&s.ref===r.policyId));return[r.policyId,record?.publishedRevision||0,page?.publishedRevision||0];}
-export function policyReferenceIssue(block:BlockContent,store:CompositionStore){const r=block.reassurance;if(!r)return null;const record=store.blocks[r.policyId];const deps=policyDependency(block,store)!;return !record?.published.policy||record.publishedRevision!==r.policyRevision||!deps[2]?'Publish the exact referenced policy revision on its full policy page first.':null;}
+export function policyDependency(block: BlockContent, store: CompositionStore) {
+  const reassurance = block.reassurance;
+  if (!reassurance) return null;
+  const record = Object.hasOwn(store.blocks, reassurance.policyId) ? store.blocks[reassurance.policyId] : undefined;
+  const path = canonicalPath(reassurance.policyHref);
+  const page = path ? Object.values(store.pages).find(candidate =>
+    candidate.publishedRevision > 0 && canonicalPath(candidate.published.path) === path &&
+    candidate.published.placements.some(slot => slot.enabled && slot.type === "B37" && slot.ref === reassurance.policyId)) : undefined;
+  return [reassurance.policyId, record?.publishedRevision || 0, page?.publishedRevision || 0];
+}
+
+export function policyReferenceIssue(block: BlockContent, store: CompositionStore) {
+  const reassurance = block.reassurance;
+  if (!reassurance) return null;
+  const record = Object.hasOwn(store.blocks, reassurance.policyId) ? store.blocks[reassurance.policyId] : undefined;
+  const published = record?.published;
+  if (!record || !published?.policy || published.type !== "B37" || published.id !== reassurance.policyId ||
+      record.publishedRevision <= 0 || record.publishedRevision !== reassurance.policyRevision || !policyDependency(block, store)?.[2]) {
+    return "Publish the exact referenced policy revision on its full policy page first.";
+  }
+  try {
+    validatePolicyFields("B37", { policy: published.policy }, []);
+  } catch {
+    return "The exact referenced policy needs complete review metadata and legal content.";
+  }
+  return null;
+}
 
 export function policyContents(policy:PolicyDocument){return policy.sourceDocument?policy.sourceDocument.headings.map(h=>({id:h.id,heading:policy.sourceDocument!.text.slice(h.start,h.end)})):policy.clauses;}

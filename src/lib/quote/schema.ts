@@ -66,3 +66,8 @@ export function editableQuoteDetails(details:QuoteDetails):QuoteDetails {
  }
  return next;
 }
+export const quotePolicyPaths = {
+  terms: "/terms-and-conditions/",
+  privacy: "/privacy-policy/",
+  conditions: "/services/end-of-lease-cleaning/checklist/",
+} as const;

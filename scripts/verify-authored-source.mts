@@ -9,13 +9,17 @@ import {planHandoffImport,importBaseline,importHash,type ImportOperation,type Ha
 import {sourceHref} from '../src/lib/blocks/handoff-evidence';
 import {seedCompositions} from '../src/lib/blocks/seeds';
 import {renderToStaticMarkup} from 'react-dom/server';import {createElement} from 'react';import {AuthoredBlock} from '../src/components/content/authored-block';
-const {evidence,sources}=await loadHandoffEvidence();
+import type { ImportEvidence } from '../src/lib/blocks/handoff-evidence';
+import { pathToFileURL } from 'node:url';
+
+export async function projectAuthoredBlocks(evidence: ImportEvidence, sources: ReadonlyMap<string, Uint8Array>, items?: ReadonlySet<string>) {
 const operations:ImportOperation[]=[];
 const buttons=JSON.parse(await readFile('docs/handoff-conflicts/button-link-joins.json','utf8')) as {item_id:string;block:string;field:string;label:string;destinations:string[]}[];
 const sentences=JSON.parse(await readFile('docs/handoff-conflicts/sentence-link-joins.json','utf8')) as {row_id:string;item_id:string;block:string;field:string;anchor:string;destination:string}[];
 const checks=[];const held=[];const keys=[...new Set(evidence.fields.filter(f=>["B03","B05","B07","B08","B15","B16","B18","B24","B26","B36","B38","B40"].includes(f.block)&&!/:sentence-|:button-/.test(f.id)).map(f=>`${f.itemId}:${f.block}`))];
 const destination=(raw:string)=>{const block=raw.match(/^#(B\d{2})(?: \([^\r\n]*\))?$/);if(block)return '#block-'+block[1].toLowerCase();const fragment=raw.match(/^(#[a-z][a-z0-9-]*)(?: \([^\r\n]*\))?$/);return fragment?fragment[1]:raw;};
 for(const key of keys){
+ if(items && !items.has(key.split(":")[0])) continue;
  const [itemId,type]=key.split(':');const fields=evidence.fields.filter(f=>`${f.itemId}:${f.block}`===key&&!/:sentence-|:button-/.test(f.id)).sort((a,b)=>a.source.start-b.source.start);
  const holds=evidence.holds.filter(h=>h.itemId===itemId&&h.block===type);if(holds.length){held.push({itemId,type,holdIds:holds.map(h=>h.id),disposition:'retain exact source privately; whole block disabled by existing importer'});continue;}
  const block:BlockContent={id:`source-${itemId}-${type.toLowerCase()}`,type:type as BlockContent['type'],title:'',eyebrow:'',body:'',items:[],links:[],authored:{schema:1,groups:[]}};
@@ -60,6 +64,12 @@ for(const key of keys){
  const rendered=renderToStaticMarkup(createElement(AuthoredBlock,{block:valid,preview:true}));assert.ok(rendered.length>0);
  checks.push({itemId,type,sourceSha256:fields[0].source.sha256,exactFields:mappings.length,mappings,helperSentenceLinks:helperLinks,sourceSentenceLinks:sourceSpans.length,privateVariantValidated:true,activeApply:false});
 }
+return {operations, checks, held};
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const {evidence,sources}=await loadHandoffEvidence();
+const {operations, checks, held}=await projectAuthoredBlocks(evidence,sources);
 const capture=JSON.parse(await readFile('docs/handoff-inventory/capture.json','utf8'));const captured=await readFile(capture.private_snapshot_path);assert.equal(createHash('sha256').update(captured).digest('hex'),capture.private_snapshot_file_sha256);const snapshot=JSON.parse(captured.toString());const services=snapshot.services.map((s:{payload:{draft:{id:string;slug:string};published:{id:string;slug:string}}})=>({draft:s.payload.draft,published:s.payload.published}));const store=seedCompositions();
 const batch:HandoffImport={schema:1,key:'h02-authored-source-verification',sourceVersion:'2026-12-05',futureTargets:Object.entries(evidence.routes).map(([itemId,path])=>({itemId,path})),baseline:importBaseline(store,services),evidenceHash:importHash(evidence),operations};const before=importHash(store);const plan=planHandoffImport(store,batch,services,sources,'Isolated source verifier',evidence);assert.equal(importHash(store),before);assert.equal(plan.diff.length,operations.length);
 for(const op of operations){assert.equal(plan.next.blocks[op.id].publishedRevision,0);assert.deepEqual(plan.next.blocks[op.id].draft,op.content);}assert.ok(planHandoffImport(plan.next,batch,services,sources,'Isolated source verifier',evidence).replayed);
@@ -67,3 +77,4 @@ const tampered=structuredClone(batch);tampered.operations[0].content.title+=' ch
 await mkdir('.data/h02-source',{recursive:true,mode:0o700});await writeFile('.data/h02-source/authored-variants.json',JSON.stringify({schema:1,batch,workspace:plan.next},null,2)+'\n',{mode:0o600});
 await mkdir('docs/h02-authored',{recursive:true});await writeFile('docs/h02-authored/source-verification.json',JSON.stringify({schema:1,checks,held,exactFields:checks.reduce((n,c)=>n+c.exactFields,0),guardedImportChecks:operations.length,privateRoundTrips:operations.length,replayVerified:true,tamperRejected:true,activeApply:false,renderedSourceAcceptance:'individual authored blocks rendered privately; full-page/browser remains separate'},null,2)+'\n');
 console.log(JSON.stringify({variants:checks.length,exactFields:checks.reduce((n,c)=>n+c.exactFields,0),heldBlocks:held.length,activeApply:false}));
+}

@@ -5,6 +5,27 @@ import { emptyDetails } from '../src/lib/quote/schema';
 import type { PageComposition } from '../src/lib/blocks/schema';
 import { validatePage, supportsBlock, slotsFor, type CompositionStore } from '../src/lib/blocks/schema';
 import { ComposedServicePage } from '../src/components/content/block-renderer';
+import { emptyQuoteContact, QuoteContactFields } from '../src/components/quote/quote-contact-fields';
+import { quotePolicyPaths } from '../src/lib/quote/schema';
+import { canonicalPath } from '../src/lib/canonical-url';
+
+test("quote consent remains local, separates optional marketing and links only eligible policies", () => {
+  const render = (isEndOfLease: boolean, eligiblePolicyPaths: string[]) => renderToStaticMarkup(
+    <QuoteContactFields contact={emptyQuoteContact} onChange={() => {}} copy={defaultQuoteForm}
+      isEndOfLease={isEndOfLease} eligiblePolicyPaths={eligiblePolicyPaths} />,
+  );
+  const partial = render(true, [quotePolicyPaths.privacy]);
+  const checkboxes = partial.match(/<input type="checkbox"[^>]*>/g) ?? [];
+  assert.equal(checkboxes.length, 4);
+  assert.equal(checkboxes.filter(input => /\brequired=""/.test(input)).length, 3);
+  assert.equal(checkboxes.filter(input => /\bdisabled=""/.test(input)).length, 2);
+  assert.doesNotMatch(checkboxes[3], /required|disabled|checked/);
+  assert.deepEqual([...partial.matchAll(/href="([^"]+)"/g)].map(match => canonicalPath(match[1])), [quotePolicyPaths.privacy]);
+  assert.doesNotMatch(partial, /<form\b|<input[^>]*\bname=/i);
+  const house = render(false, Object.values(quotePolicyPaths));
+  assert.doesNotMatch(house, /End-of-Lease Cleaning Conditions/);
+  assert.equal(house.match(/type="checkbox" required=""/g)?.length, 2);
+});
 
 test('quote placements save privately while strict review/publication remains gated', () => {
   const form:BlockContent={id:'form',type:'B33',title:'Form',body:'',eyebrow:'',items:[],links:[],quoteForm:defaultQuoteForm};

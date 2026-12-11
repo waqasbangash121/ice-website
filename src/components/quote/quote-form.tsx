@@ -8,14 +8,15 @@ import Link from "@/components/ui/public-link";
 import type { Service } from "@/types/content";
 import { site } from "@/config/site";
 import { analyticsAction } from "@/components/content/analytics-consent";
+import { emptyQuoteContact, QuoteContactFields } from "./quote-contact-fields";
 import {
   emptyDetails, extraOptions, editableQuoteDetails, type QuoteDetails, type QuoteErrors, type SavedQuote,
 } from "@/lib/quote/schema";
 
 type SaveStatus = "loading" | "saving" | "saved" | "error";
-type Props = { services: Service[]; serviceId?: string; location?: string; sourcePath: string; copy?:QuoteExperienceFields; selectionKey?:string; preview?: boolean };
+type Props = { services: Service[]; serviceId?: string; location?: string; sourcePath: string; copy?:QuoteExperienceFields; selectionKey?:string; preview?: boolean; eligiblePolicyPaths?: readonly string[] };
 
-export function QuoteForm({ services, serviceId, location, sourcePath, copy={},selectionKey, preview=false }: Props) {
+export function QuoteForm({ services, serviceId, location, sourcePath, copy={},selectionKey, preview=false, eligiblePolicyPaths=[] }: Props) {
   const formCopy=copy.quoteForm||defaultQuoteForm,summaryCopy=copy.quoteSummary||defaultQuoteSummary,recoveryCopy=defaultQuoteRecovery;
   const entryKey = serviceId || location || selectionKey ? [sourcePath, serviceId || "", location || "",...(selectionKey?[selectionKey]:[])].join("|") : "";
   const [details, setDetails] = useState<QuoteDetails>({ ...emptyDetails, extras: [],...(preview?{...(serviceId==="end-of-lease-cleaning"?{frequency:"one-off",kitchens:"1",livingAreas:"1"}:{}),serviceId:serviceId||"",location:location||""}:{}) });
@@ -27,7 +28,7 @@ export function QuoteForm({ services, serviceId, location, sourcePath, copy={},s
   const [expiresAt, setExpiresAt] = useState("");
   const [busy, setBusy] = useState(false);
   const [conflict,setConflict]=useState(false);const conflictRef=useRef(false);
-  const [contact, setContact] = useState({ firstName: "", lastName: "", email: "", phone: "", business: "", consent: false });
+  const [contact, setContact] = useState(emptyQuoteContact);
   const version = useRef(0);
   const lastSaved = useRef("");
   const queue = useRef<Promise<SavedQuote | null>>(Promise.resolve(null));
@@ -169,7 +170,7 @@ export function QuoteForm({ services, serviceId, location, sourcePath, copy={},s
       version.current = 0; conflictRef.current=false;setConflict(false);lastSaved.current = JSON.stringify(emptyDetails);
       latest.current = { ...emptyDetails, extras: [] }; setDetails(latest.current);
       setExpiresAt(""); setErrors({}); setMessage(""); setStatus("saved"); setStep(1);
-      setContact({ firstName: "", lastName: "", email: "", phone: "", business: "", consent: false });
+      setContact(emptyQuoteContact);
       analyticsStarted.current = false; analyticsSource.current = sourcePath;
     } catch { setMessage("We couldn’t clear the draft. Please try again."); setStatus("error"); }
     finally { setBusy(false); setLoaded(true); }
@@ -215,14 +216,8 @@ export function QuoteForm({ services, serviceId, location, sourcePath, copy={},s
           <div className="actions"><button className="button button-primary" type="submit">{busy ? "Saving…" : formCopy.continueLabel}</button></div>
         </fieldset>
       </form> : <section className="quote-form" aria-labelledby="review-heading"><h2 id="review-heading" tabIndex={-1} ref={stepHeading}>{formCopy.step2Heading}</h2><p>{formCopy.step2Introduction}</p>
-        <form onSubmit={(e) => e.preventDefault()}><div className="form-grid">
-          <label className="field" htmlFor="firstName">First Name<input id="firstName" autoComplete="given-name" maxLength={80} value={contact.firstName} onChange={(e) => setContact({ ...contact, firstName: e.target.value })} /></label>
-          <label className="field" htmlFor="lastName">Last Name<input id="lastName" autoComplete="family-name" maxLength={80} value={contact.lastName} onChange={(e) => setContact({ ...contact, lastName: e.target.value })} /></label>
-          <label className="field" htmlFor="email">Email<input id="email" type="email" autoComplete="email" maxLength={254} value={contact.email} onChange={(e) => setContact({ ...contact, email: e.target.value })} /><small>{formCopy.emailHelp}</small></label>
-          <label className="field" htmlFor="phone">Contact Number<input id="phone" type="tel" autoComplete="tel" maxLength={30} value={contact.phone} onChange={(e) => setContact({ ...contact, phone: e.target.value })} /><small>{formCopy.phoneHelp}</small></label>
-          <label className="field full" htmlFor="business">Business Name <span>(optional)</span><input id="business" autoComplete="organization" maxLength={160} value={contact.business} onChange={(e) => setContact({ ...contact, business: e.target.value })} /></label>
-        </div><label className="check-field"><input type="checkbox" checked={contact.consent} onChange={(e) => setContact({ ...contact, consent: e.target.checked })} />I would like the team to contact me about this cleaning enquiry.</label><p className="field-hint">Proposed consent wording — no contact request is sent in this preview.</p>
-        <div className="actions"><button type="button" className="button button-secondary" onClick={() => { setStep(1); setErrors({}); }}>{summaryCopy.editLabel}</button><button className="button button-primary" type="submit" disabled aria-describedby="submission-status">{formCopy.submitLabel}</button></div><p id="submission-status" className="notice">Submission is disabled. No enquiry has been sent and no booking has been made.</p></form>
+        <QuoteContactFields contact={contact} onChange={setContact} copy={formCopy} isEndOfLease={isEndOfLease} eligiblePolicyPaths={eligiblePolicyPaths} />
+        <div className="actions"><button type="button" className="button button-secondary" onClick={() => { setStep(1); setErrors({}); }}>{summaryCopy.editLabel}</button><button className="button button-primary" type="button" disabled aria-describedby="submission-status">{formCopy.submitLabel}</button></div><p id="submission-status" className="notice">Submission is disabled. No enquiry has been sent and no booking has been made.</p>
       </section>}
       <div className="draft-controls"><button type="button" className="text-button" onClick={resetDraft} disabled={busy || !loaded}>Clear Draft and Start Again</button><span>Contact fields clear on refresh. Cleaning drafts expire after 24 hours.</span></div>
     </div>

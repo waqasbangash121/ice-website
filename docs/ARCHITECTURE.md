@@ -1,6 +1,42 @@
 # Architecture and implementation decisions
 
-## Current checkpoint - H03 accepted locally, 9 December 2026
+## Current checkpoint - scoped production imports and template review, 11 December 2026 Sydney
+
+The scoped production transport locked and verified the expected workspace and dependency fingerprints before each revision. Its transaction checked the relational CMS projections after each update. Final independent read-back verified revision 22, including 273 workspace page records, 833 blocks, 45 layouts and row-level access protections on eight CMS collections. The 261 imported or updated compositions remain private drafts. Existing published snapshots stayed identical.
+
+Template review now compares the validated ordered slots semantically. A PostgreSQL JSONB field ordering difference leaves an unchanged layout eligible for normal review. A real slot change still requires a structural edit. [Project checkpoint](PROJECT-STATUS.md)
+
+## Previous checkpoint - production draft transport and private review, 11 December 2026 Sydney
+
+The H06 native planner covers source-bound blocks, layouts and page drafts. The connector transport used a verified project-bound scope fingerprint, a serializable compare-and-swap write through the existing workspace document and in-transaction projection and dependency assertions. Production revision 11 matched the resulting native plans for 001–036 and retained the historic published snapshots. The remaining H06 production writes are blocked by automatic approval review.
+
+H07 stores each exact Markdown article in one B21 body with page-level source metadata. The compact shared layout fits the existing record limit. Blog collections paginate 25 items and retain authored overrides. Private handoff previews can include saved H07 drafts. The ordinary preview sends only the blocks used by its page, while the embedded composer retains the catalogue required for editing. The public resolver, redirects and sitemaps share the publication model. The production crawl gate defaults off. [Current project checkpoint](PROJECT-STATUS.md)
+
+## Current checkpoint - H06 reporting and ordered composition, 10 December 2026
+
+The A18 composer adds the report controls after the facts section of the authenticated `/report-a-problem/` draft. Local browser validation handles the six sourced reasons and 20 MB image boundary. Unnamed controls outside a form avoid native submission even before hydration. The public A18 and fragment gates continue to require a real public target, and production delivery remains disabled.
+
+Typed reassurance pins validate the exact published B37 content and enabled destination placement, including the policy's strict review metadata. Authored informational B18 retains its own source links and publication gate. Complete structured B06 scopes render their own copy and still require their existing eligibility fields and evidenced effective date.
+
+## Previous checkpoint - H06 first-wave verification, 9 December 2026
+
+The native first-wave operator limits active writes to source-bound create-only drafts for 001–017. It uses a project-bound backup and reviewed plan, repeats revision, service, geography and projection checks, and commits through the serializable source-document compare-and-swap. Rollback restores only receipt-owned records and checks incoming page, block and private navigation dependencies. Production execution still needs a matching native connection and explicit operation scope. Connector backups remain read-only planning evidence.
+
+Page review can validate an enabled private reassurance draft with a complete matching record and eligible links. Approval and publication retain the public renderer and policy checks. The H06 ledger derives publication support from the runtime predicate and records actual enabled unbound or draft-only slots.
+
+## Previous checkpoint - H06 production page 001 dry run, 9 December 2026
+
+The production backup used one read-only Supabase connector statement for the workspace, service, projection and geography rows. The repository's backup logic verified those rows and saved a private scoped artifact. A separate statement captured the live workspace and services for the same planner and matched revision `9`, the baseline and the proposed diff. See the [project checkpoint](PROJECT-STATUS.md).
+
+## Previous checkpoint - H06 local rollout preparation, 9 December 2026
+
+Keep the actual CMS as the sole staging authority. Build identical source slot contracts once, and bind every consuming page to its original source receipt. Read the full original page to validate source layout names, version intent, slot order and rules. The backup and planner use the active workspace and service versions; local seed versions have no role in active writes.
+
+Only the 15 specifically sourced regional-service drafts may be prepared without an invented locality. Gate their promotion on actual geographic dependencies. Preserve approved private proof/permission boundaries. Validate navigation on publication against public destinations, preserve list position through CMS save/render, and require source-layout action fragments to reach a rendered target. The exact decisions and limitations are documented in [H06 rollout and verification](H06-ROLLOUT.md).
+
+The owner confirmed production as the read-only target for the page-001 operator session. The scoped backup and dry run require an authorized PostgreSQL connection to the same project so the planner can verify the current `main` workspace and service baseline. The Cloud runner's PostgreSQL connection failed at DNS resolution. The resulting local page packet carries source evidence only. See the [current checkpoint](PROJECT-STATUS.md).
+
+## Previous checkpoint - H03 accepted locally, 9 December 2026
 
 H03 is complete within its planned local pilot scope. H00/H01/H02 remain accepted.
 Six linked pilots (001, 015, 018, 020, 039, 053) plus the approved Locations

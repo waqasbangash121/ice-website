@@ -15,7 +15,7 @@ import type { SiteSettings } from "@/lib/site-settings/schema";
 import { validatePresentation, type PresentationFields } from "./presentation";
 import contracts from "@/config/block-contracts.json";
 import type { PublicationStatus } from "@/types/content";
-import { validateArticle, validateEditorialFields, type ArticleMetadata, type EditorialFields } from "./editorial";
+import { handoffBlogBodyId, handoffBlogBodyMatches, handoffBlogPageId, handoffBlogSlot, handoffBlogTemplateId, validateArticle, validateEditorialFields, type ArticleMetadata, type EditorialFields } from "./editorial";
 import { itemBlockTypes, linkBlockTypes, validateStructuredFields, type StructuredFields } from "./structured";
 import { validateScopeFields, type ScopeFields } from "./scope";
 import { validateRichFields, type RichFields } from "./rich-content";
@@ -105,9 +105,12 @@ export function validateTemplate(input: unknown, previous: ManagedTemplate): Man
     seen.add(slot.id);
     return { id: slot.id as string, block: slot.block as string, rule: slot.rule as string, contract: text(slot.contract, "Slot guidance", 500, false) };
   });
-  if (value.referenceId === "A20" ? placements[0].block !== "B39" || placements[0].rule !== "R" : placements[0].block !== "B01" || placements[0].rule !== "R" || placements.filter((slot) => slot.block === "B01").length !== 1) fail("Start with exactly one required introduction (B01).");
+  const compactBlog = previous.id === handoffBlogTemplateId;
+  if (compactBlog) {
+    if (value.referenceId !== "A12" || placements.length !== 1 || Object.entries(handoffBlogSlot).some(([key, value]) => placements[0][key as keyof TemplateSlot] !== value)) fail("Keep the single source-body slot for a handoff Markdown article.");
+  } else if (value.referenceId === "A20" ? placements[0].block !== "B39" || placements[0].rule !== "R" : placements[0].block !== "B01" || placements[0].rule !== "R" || placements.filter((slot) => slot.block === "B01").length !== 1) fail("Start with exactly one required introduction (B01).");
   if (placements.filter((slot) => slot.block === "B17").length > 1 || placements.some((slot, index) => slot.block === "B17" && index !== placements.length - 1)) fail("Place a single conversion handoff at the end, if needed.");
-  if (value.referenceId) {
+  if (value.referenceId && !compactBlog) {
     const reference = templateContracts.find((t) => t.id === value.referenceId)!;
     for (const required of reference.placements.filter((s) => s.rule === "R")) {
       if (!placements.some((s) => s.block === required.block && s.rule === "R")) fail(`${reference.id} requires ${required.block}. Keep its required answer/function in the layout.`);
@@ -117,7 +120,7 @@ export function validateTemplate(input: unknown, previous: ManagedTemplate): Man
 }
 export function templatePublicationIssues(template: ManagedTemplate): string[] {
   const issues: string[] = [];
-  if (template.referenceId && !["A03", "A06", "A08", "A09", "A10", "A11", "A12"].includes(template.referenceId)) issues.push(`${template.referenceId}: its dedicated page-family renderer is not connected to the composer yet.`);
+  if (template.referenceId && !["A02", "A03", "A06", "A07", "A08", "A09", "A10", "A11", "A12"].includes(template.referenceId)) issues.push(`${template.referenceId}: its dedicated page-family renderer is not connected to the composer yet.`);
   const missing = [...new Set(template.placements.filter((slot) => slot.rule === "R" && !supportsBlock(slot.block)).map((slot) => slot.block))];
   if (missing.length) issues.push(`Required blocks need renderers: ${missing.join(", ")}.`);
   return issues;
@@ -132,16 +135,19 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   if (!input || typeof input !== "object") fail("Invalid block content.");
   const value = input as Record<string, unknown>;
   if (!isBlockType(value.type) || value.id !== previous.id || value.type !== previous.type) fail("Block identity and type cannot change.");
-  const title = text(value.title, "Heading", 150);
+  const title = text(value.title, "Heading", 150, !(previous.type === "B21" && Array.isArray(value.sections) && value.sections.length) && !(previous.type === "B27" && typeof value.body === "string" && value.body.trim()));
   const eyebrow = text(value.eyebrow, "Eyebrow", 100, false);
-  const body = text(value.body, "Description", 2500, !allowIncomplete && !value.policy && !value.reassurance && !value.quoteForm && !value.quoteSummary && !value.quoteRecovery && !value.recovery && !value.authored && !["B10", "B15", "B16", "B19", "B21", "B23", "B24", "B25", "B26"].includes(previous.type));
+  const hasStructuredScope = previous.type === "B06" && Boolean(value.scope);
+  const hasAuthoredContents = previous.type === "B20" && Array.isArray(value.contents) && value.contents.length > 0
+    && value.contents.every(entry => typeof entry?.label === "string" && entry.label.trim());
+  const body = text(value.body, "Description", 2500, !allowIncomplete && !hasAuthoredContents && !hasStructuredScope && !(previous.type === "B22" && value.comparison) && !value.policy && !value.reassurance && !value.quoteForm && !value.quoteSummary && !value.quoteRecovery && !value.recovery && !value.authored && !["B10", "B15", "B16", "B19", "B21", "B23", "B24", "B25", "B26"].includes(previous.type));
   if(previous.type==="B09"&&!allowIncomplete&&!value.estimator)fail("Complete the estimator copy before review.");
   if (!Array.isArray(value.items) || value.items.length > 30) fail("Use at most 30 items.");
   const items = value.items.map((item) => {
     if (!item || typeof item !== "object") fail("Invalid item.");
     return { title: text(item.title, "Item title", 200), text: text(item.text, "Item description", 1500) };
   });
-  if (["B06", "B07", "B10", "B15"].includes(previous.type) && !allowIncomplete && !items.length && !(previous.type === "B06" && value.scope) && !value.authored) fail("This block requires at least one item.");
+  if (["B06", "B07", "B10", "B15"].includes(previous.type) && !allowIncomplete && !items.length && !hasStructuredScope && !value.authored) fail("This block requires at least one item.");
   if (!itemBlockTypes.includes(previous.type) && items.length) fail("This block type does not support content items.");
   if (!Array.isArray(value.links) || value.links.length > 12) fail("Use at most 12 related links.");
   const links = value.links.map((link) => {
@@ -163,7 +169,7 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value), ...validateScopeFields(previous.type, value, publicLinks, allowIncomplete), ...validateRichFields(previous.type, value, publicLinks, allowIncomplete), ...validatePolicyFields(previous.type,value,publicLinks,allowIncomplete), ...validateEvidenceFields(previous.type,value,allowIncomplete), ...validateOrganisationFields(previous.type,value,publicLinks,allowIncomplete), ...validateQuoteExperience(previous.type,value), ...validateRecovery(previous.type,value), ...validateAuthored(previous.type,value,publicLinks,allowIncomplete), ...validateMediaSlots(value), ...validatePresentation(value, publicLinks), ...(value.listing !== undefined ? { listing: validateListing(value.listing) } : {}), ...(value.finder !== undefined ? { finder: validateFinder(value.finder) } : {}), ...(value.checker !== undefined ? {checker:validateCoverageCopy(value.checker)} : {}),...(value.estimator!==undefined?{estimator:validateEstimatorCopy(value.estimator,allowIncomplete)}:{}) }; }
   catch (error) { fail(error instanceof Error ? error.message : "Invalid editorial fields."); }
 }
-export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false, allowIncomplete = false, publicPaths = knownLinks): PageComposition {
+export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false, allowIncomplete = false, publicPaths = knownLinks, reviewPrivateReassurance = false): PageComposition {
   if (!input || typeof input !== "object") fail("Invalid page composition.");
   const value = input as Record<string, unknown>;
   if (value.id !== previous.id || value.template !== previous.template || value.path !== previous.path || value.serviceId !== previous.serviceId || value.listingServiceId !== previous.listingServiceId || value.localityId !== previous.localityId) fail("Page identity, route and context cannot change.");
@@ -179,11 +185,21 @@ export function validatePage(input: unknown, previous: PageComposition, blocks: 
     seen.add(slotId);
     if(placement.enabled&&placement.type==="B09"&&previous.serviceId!=="end-of-lease-cleaning")fail("The estimator is only available for end-of-lease cleaning.");
     if (slot.rule === "R" && !placement.enabled) fail(`${slot.block} is required by ${previous.template}.`);
-    if (placement.enabled && !(allowIncomplete && placement.ref === "") && (!(supportsBlock(placement.type) || (allowIncomplete && supportsDraftBlock(placement.type))) || !Object.hasOwn(blocks, placement.ref) || blocks[placement.ref].draft.type !== placement.type)) fail(`${placement.type}: choose a supported content record of the same type.`);
+    if (placement.enabled && !(allowIncomplete && placement.ref === "")) {
+      const privateReassurance = reviewPrivateReassurance && placement.type === "B18";
+      const supported = supportsBlock(placement.type) || (allowIncomplete && supportsDraftBlock(placement.type)) || privateReassurance;
+      if (!supported || !Object.hasOwn(blocks, placement.ref) || blocks[placement.ref].draft.type !== placement.type) fail(`${placement.type}: choose a supported content record of the same type.`);
+      if (privateReassurance) {
+        // Source copy can enter staff review while the public policy dependency stays gated.
+        const block = blocks[placement.ref].draft;
+        validateBlock(block, block, publicPaths);
+      }
+    }
     return { ...(placement.slot ? { slot: slot.id } : {}), type: placement.type as string, ref: placement.ref as string, enabled: placement.enabled as boolean };
   });
   const visible = placements.filter((p) => p.enabled);
-  if (visible[0]?.type !== "B01" || visible.some((slot, index) => slot.type === "B17" && index !== visible.length - 1)) fail("Keep the introduction first and any conversion handoff last.");
+  const compactBlog = previous.template === handoffBlogTemplateId;
+  if (visible[0]?.type !== (compactBlog ? "B21" : "B01") || visible.some((slot, index) => slot.type === "B17" && index !== visible.length - 1)) fail("Keep the introduction first and any conversion handoff last.");
   let breadcrumbParents = previous.breadcrumbParents;
   if (value.breadcrumbParents !== undefined) {
     if (!Array.isArray(value.breadcrumbParents) || value.breadcrumbParents.length > 5) fail("Use at most five parent breadcrumbs.");
@@ -195,5 +211,14 @@ export function validatePage(input: unknown, previous: PageComposition, blocks: 
   }
   let article: ArticleMetadata | undefined;
   try { article = value.article === undefined ? previous.article : validateArticle(value.article); } catch (error) { fail(error instanceof Error ? error.message : "Invalid article metadata."); }
+  const handoff = article?.handoff;
+  if (compactBlog) {
+    if (!handoff || previous.id !== handoffBlogPageId(handoff.postId) || Object.entries(handoff).some(([key, value]) => previous.article?.handoff?.[key as keyof typeof handoff] !== value)) fail("Keep the exact source article identity and byline metadata.");
+    const slot = visible[0];
+    if (slot.ref || !allowIncomplete) {
+      const block = blocks[slot.ref]?.draft;
+      if (slot.ref !== handoffBlogBodyId(handoff.postId) || !block?.richBody?.markdown || block.richBody.headingOffset !== 0 || !handoffBlogBodyMatches(block.richBody.markdown, handoff.title)) fail("Choose the source-bound article body with its original top-level headline.");
+    }
+  } else if (handoff) fail("Use the handoff Markdown layout for an original imported blog article.");
   return { ...previous, ...(breadcrumbParents ? { breadcrumbParents } : {}), ...(value.breadcrumbLabel !== undefined ? { breadcrumbLabel: text(value.breadcrumbLabel, "Breadcrumb label", 100) } : {}), title: text(value.title, "SEO title", 150), description: text(value.description, "Description", 320), intent: text(value.intent, "Canonical intent", 500), placements, ...(article ? { article } : {}) };
 }

@@ -1,6 +1,8 @@
 import { getStaff } from "@/lib/admin/auth";
 import { sameOrigin, boundedJson } from "@/lib/admin/json-request";
-import { studioPublicLinks, readCompositions, updateCompositions } from "@/lib/blocks/store";
+import { readCompositions, updateCompositions } from "@/lib/blocks/store";
+import { publicServices } from "@/lib/admin/content-store";
+import { siteSettingsLinks } from "@/lib/blocks/commands";
 import { updateSiteSettings } from "@/lib/site-settings/schema";
 export async function POST(request: Request) {
   if (!sameOrigin(request)) return Response.json({ error: "Forbidden" }, { status: 403 });
@@ -9,8 +11,11 @@ export async function POST(request: Request) {
   try {
     const input = await boundedJson(request, 24000);
     if (typeof input.action !== "string" || !Number.isInteger(input.version)) throw new Error("Invalid settings request.");
-    const paths = await studioPublicLinks(await readCompositions());
-    const record = await updateCompositions(store => updateSiteSettings(store, input as { action: string; version: number }, staff.username, paths));
+    const command = input as { action: string; version: number };
+    const publishedServicePaths = (await publicServices()).map(service => `/services/${service.slug}`);
+    const record = await updateCompositions(store =>
+      updateSiteSettings(store, command, staff.username, siteSettingsLinks(store, command.action, publishedServicePaths))
+    );
     return Response.json({ record }, { headers: { "Cache-Control": "no-store" } });
   } catch (error) { return Response.json({ error: error instanceof Error ? error.message : "Unable to save settings." }, { status: 400 }); }
 }

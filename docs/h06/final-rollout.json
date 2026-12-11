@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "originalSha256": "8319a12eb2782a53fb87e7934a8d2747f34244d1f58b4b03a0db5c58d191fe75",
+  "holdFingerprint": "a68d5b39fec5ca3ac33898cd3bbb2f45138c10612f77569344c9f72998957ee7",
+  "bindingFingerprint": "797f44614c565d8089a4cb03b6f3b1ab1f956266862d0307a90f4b29b4c428e4",
+  "privateInputs": ".data/h06/final-rollout-inputs.json",
+  "sourceFields": 650,
+  "sourceBlockOperations": 72,
+  "commandRoundTrips": 72,
+  "idempotentReplay": true,
+  "verificationTarget": "empty disposable workspace; original source evidence only",
+  "inputDigest": "85b9a7cbcf3c51e496aec08b03b67102f844a94da163f5274c8d217c76398a9c",
+  "pages": [
+    {
+      "itemId": "page-049",
+      "pageId": "h06-page-049",
+      "layout": "handoff-layout-a13-425e97c7598caa25",
+      "privatePageSchemaVerified": true,
+      "fields": 57,
+      "sourceFieldsInBlockOperations": 28,
+      "blockOperations": 4,
+      "heldInstructions": 9,
+      "deferredBlockTypes": [
+        "B25",
+        "B26"
+      ],
+      "policyContentsTargets": 0,
+      "mediaRows": 7
+    },
+    {
+      "itemId": "page-050",
+      "pageId": "h06-page-050",
+      "layout": "handoff-layout-a15-a1d3b36f01bb0043",
+      "privatePageSchemaVerified": true,
+      "fields": 73,
+      "sourceFieldsInBlockOperations": 57,
+      "blockOperations": 6,
+      "heldInstructions": 1,
+      "deferredBlockTypes": [
+        "B30",
+        "B25",
+        "B13"
+      ],
+      "policyContentsTargets": 0,
+      "mediaRows": 2
+    },
+    {
+      "itemId": "page-051",
+      "pageId": "h06-page-051",
+      "layout": "handoff-layout-a16-b9bcd40849e5d052",
+      "privatePageSchemaVerified": true,
+      "fields": 46,
+      "sourceFieldsInBlockOperations": 40,
+      "blockOperations": 5,
+      "heldInstructions": 3,
+      "deferredBlockTypes": [
+        "B14"
+      ],
+      "policyContentsTargets": 0,
+      "mediaRows": 3
+    },
+    {
+      "itemId": "page-052",
+      "pageId": "h06-page-052",
+      "layout": "handoff-layout-a16-b174e37b15b43d78",
+      "privatePageSchemaVerified": true,
+      "fields": 43,
+      "sourceFieldsInBlockOperations": 39,
+      "blockOperations": 6,
+      "heldInstructions": 1,
+      "deferredBlockTypes": [],
+      "policyContentsTargets": 0,
+      "mediaRows": 2
+    },
+    {
+      "itemId": "page-053",
+      "pageId": "h03-page-053",
+      "layout": "handoff-layout-a17-3f4c8c5e085db866",
+      "privatePageSchemaVerified": true,
+      "fields": 59,
+      "sourceFieldsInBlockOperations": 52,
+      "blockOperations": 8,
+      "heldInstructions": 0,
+      "deferredBlockTypes": [
+        "B13"
+      ],
+      "policyContentsTargets": 0,
+      "mediaRows": 3
+    },
+    {
+      "itemId": "page-054",
+      "pageId": "h06-page-054",
+      "layout": "handoff-layout-a18-6cd476056e6b8cec",
+      "privatePageSchemaVerified": true,
+      "fields": 58,
+      "sourceFieldsInBlockOperations": 55,
+      "blockOperations": 7,
+      "heldInstructions": 0,
+      "deferredBlockTypes": [],
+      "policyContentsTargets": 0,
+      "mediaRows": 1
+    },
+    {
+      "itemId": "page-055",
+      "pageId": "h06-page-055",
+      "layout": "handoff-layout-a18-6cd476056e6b8cec",
+      "privatePageSchemaVerified": true,
+      "fields": 77,
+      "sourceFieldsInBlockOperations": 74,
+      "blockOperations": 7,
+      "heldInstructions": 0,
+      "deferredBlockTypes": [],
+      "policyContentsTargets": 0,
+      "mediaRows": 1
+    },
+    {
+      "itemId": "page-056",
+      "pageId": "h06-page-056",
+      "layout": "handoff-layout-a18-4bd27454c92849e9",
+      "privatePageSchemaVerified": true,
+      "fields": 61,
+      "sourceFieldsInBlockOperations": 56,
+      "blockOperations": 7,
+      "heldInstructions": 0,
+      "deferredBlockTypes": [],
+      "policyContentsTargets": 0,
+      "mediaRows": 2
+    },
+    {
+      "itemId": "page-057",
+      "pageId": "h06-page-057",
+      "layout": "handoff-layout-a18-c5e5b2c9e852c1ac",
+      "privatePageSchemaVerified": true,
+      "fields": 54,
+      "sourceFieldsInBlockOperations": 51,
+      "blockOperations": 6,
+      "heldInstructions": 0,
+      "deferredBlockTypes": [],
+      "policyContentsTargets": 0,
+      "mediaRows": 1
+    },
+    {
+      "itemId": "page-058",
+      "pageId": "h06-page-058",
+      "layout": "handoff-layout-a19-76b58495854a1324",
+      "privatePageSchemaVerified": true,
+      "fields": 27,
+      "sourceFieldsInBlockOperations": 22,
+      "blockOperations": 5,
+      "heldInstructions": 2,
+      "deferredBlockTypes": [],
+      "policyContentsTargets": 21,
+      "mediaRows": 1
+    },
+    {
+      "itemId": "page-059",
+      "pageId": "h06-page-059",
+      "layout": "handoff-layout-a19-76b58495854a1324",
+      "privatePageSchemaVerified": true,
+      "fields": 29,
+      "sourceFieldsInBlockOperations": 24,
+      "blockOperations": 5,
+      "heldInstructions": 2,
+      "deferredBlockTypes": [],
+      "policyContentsTargets": 11,
+      "mediaRows": 1
+    },
+    {
+      "itemId": "page-060",
+      "pageId": "h06-page-060",
+      "layout": "handoff-layout-a19-76b58495854a1324",
+      "privatePageSchemaVerified": true,
+      "fields": 31,
+      "sourceFieldsInBlockOperations": 18,
+      "blockOperations": 3,
+      "heldInstructions": 3,
+      "deferredBlockTypes": [
+        "B20",
+        "B37"
+      ],
+      "policyContentsTargets": 0,
+      "mediaRows": 1
+    },
+    {
+      "itemId": "page-061",
+      "pageId": "h06-page-061",
+      "layout": "handoff-layout-a19-3dc71d855d4a1668",
+      "privatePageSchemaVerified": true,
+      "fields": 35,
+      "sourceFieldsInBlockOperations": 32,
+      "blockOperations": 3,
+      "heldInstructions": 1,
+      "deferredBlockTypes": [],
+      "policyContentsTargets": 0,
+      "mediaRows": 1
+    }
+  ],
+  "stagingReady": false,
+  "activeApply": false,
+  "next": "Reconcile actual record IDs and versions after fresh main backup. Resolve deferred placements, map media and complete each page’s editor and rendered review."
+}

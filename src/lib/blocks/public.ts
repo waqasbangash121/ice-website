@@ -8,12 +8,18 @@ import { readCompositions } from "./store";
 import type { CompositionStore } from "./schema";
 import type { ArticleCard } from "@/components/content/article-results";
 import { createHash } from "node:crypto";
-import { publicLinks } from "./commands";
 import { pageDependencies } from "./commands";
 import { signContentStamp } from "@/lib/content-analytics/stamp";
+import { canonicalPath } from "@/lib/canonical-url";
+import { isPublishedComposition, publishedRouteIndex, sitemapEntries } from "@/lib/public-routes";
 function contentStamp(record: CompositionStore["pages"][string], store: CompositionStore) { return signContentStamp(record.published.path, createHash("sha256").update(`${record.publishedRevision}:${pageDependencies(record.published, store)}`).digest("hex")); }
-export function articleCards(store: CompositionStore): ArticleCard[] {
-  return Object.values(store.pages).filter(record => record.publishedRevision > 0 && record.published.article).map(({ published: page }) => ({ id: page.id, path: page.path, title: page.title, description: page.description, serviceId: page.serviceId, kind: page.article!.kind, publishedOn: page.article!.publishedOn })).sort((a, b) => b.publishedOn.localeCompare(a.publishedOn));
+export function articleCards(store: CompositionStore, includeHandoffDrafts = false): ArticleCard[] {
+  return Object.values(store.pages).flatMap(record => {
+    const page = includeHandoffDrafts && record.draft.article?.handoff ? record.draft : record.publishedRevision > 0 ? record.published : null;
+    const article = page?.article;
+    return page && article ? [{ id: page.id, path: page.path, title: article.handoff?.title || page.title,
+      description: page.description, serviceId: page.serviceId, kind: article.kind, publishedOn: article.publishedOn, handoff: !!article.handoff }] : [];
+  }).sort((a, b) => b.publishedOn.localeCompare(a.publishedOn) || a.path.localeCompare(b.path));
 }
 export async function getPublishedArticles() { return articleCards(await publishedStore(process.env.ADMIN_DATA_DIR || "")); }
 // Request-local snapshot keeps metadata and body consistent. Publication must be
@@ -22,16 +28,28 @@ const publishedStore = cache(async (dataRoot: string) => {
   await connection();
   return readCompositions(dataRoot);
 });
+async function publicComposition(store: CompositionStore, record: CompositionStore["pages"][string]) {
+  const page = record.published;
+  const services = await getServices();
+  const routes = publishedRouteIndex(store, services);
+  const sitemap = canonicalPath(page.path) === "/sitemap/" ? sitemapEntries(routes) : undefined;
+  return {
+    page, services, sitemap, publicSeo: true as const, scopeSources: publishedScopeSources(store),
+    locationLabel: await localityLabel(page.localityId), family: store.templates[page.template]?.published.referenceId || page.template,
+    contentStamp: contentStamp(record, store), articles: articleCards(store),
+    publicPaths: [...routes.values()].flatMap(route => route ? [route.path] : []),
+    blocks: page.placements.filter((placement) => placement.enabled).map((placement) => store.blocks[placement.ref].published),
+  };
+}
 export async function getPublishedPage(id: string) {
   const store = await publishedStore(process.env.ADMIN_DATA_DIR || "");
-  if (!Object.hasOwn(store.pages, id)) throw new Error("Unknown composed page.");
-  const page = store.pages[id].published;
-  return { page, scopeSources: publishedScopeSources(store), locationLabel: await localityLabel(page.localityId), family: store.templates[page.template]?.published.referenceId || page.template, contentStamp: contentStamp(store.pages[id], store), articles: articleCards(store), publicPaths: publicLinks(store, (await getServices()).map(service => `/services/${service.slug}`)), services: await getServices(), blocks: page.placements.filter((p) => p.enabled).map((p) => store.blocks[p.ref].published) };
+  if (!Object.hasOwn(store.pages, id) || !isPublishedComposition(store.pages[id])) throw new Error("Unknown composed page.");
+  return publicComposition(store, store.pages[id]);
 }
 export async function getPublishedPageByPath(publicPath: string) {
+  const path = canonicalPath(publicPath);
+  if (!path) return null;
   const store = await publishedStore(process.env.ADMIN_DATA_DIR || "");
-  const record = Object.values(store.pages).find((record) => record.publishedRevision > 0 && record.published.path === publicPath);
-  if (!record) return null;
-  const page = record.published;
-  return { page, scopeSources: publishedScopeSources(store), locationLabel: await localityLabel(page.localityId), family: store.templates[page.template]?.published.referenceId || page.template, contentStamp: contentStamp(record, store), articles: articleCards(store), publicPaths: publicLinks(store, (await getServices()).map(service => `/services/${service.slug}`)), services: await getServices(), blocks: page.placements.filter((p) => p.enabled).map((p) => store.blocks[p.ref].published) };
+  const records = Object.values(store.pages).filter(record => isPublishedComposition(record) && canonicalPath(record.published.path) === path);
+  return records.length === 1 ? publicComposition(store, records[0]) : null;
 }

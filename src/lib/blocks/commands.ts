@@ -1,3 +1,6 @@
+import { isDeepStrictEqual } from "node:util";
+import regionDrafts from "@/data/handoff-region-service-drafts.json";
+import { sourceLayoutSignature } from "./handoff-layout";
 import {invalidateMediaReview} from "./media-slots";
 import {invalidateOrganisationReview}from "./organisation";
 import {evidenceCollectionIssues,evidenceSourceConflicts,evidenceContextIssue,invalidateChangedEvidence}from "./evidence";
@@ -5,9 +8,18 @@ import {policyDependency,policyReferenceIssue}from "./policy";
 import {richPageIssues,richLinkDependencies} from "./rich-publication";
 import { canonicalPath } from "../canonical-url";
 import { sydney } from "@/data/locations";
-import { editorialPublicationIssues, validateArticle } from "./editorial";
+import { editorialPublicationIssues, handoffBlogBodyMatches, handoffBlogPageId, handoffBlogServiceId, handoffBlogTemplateId, isHandoffBlogBody, validateArticle } from "./editorial";
 import { publishedScopeSources, resolveChecklist, scopeDependency } from "./scope";
 import { CompositionInputError, isReservedLayout, isBlockType, knownLinks, slotsFor, templatePublicationIssues, supportsBlock, templateContracts, validateBlock, validatePage, validatePublicPath, validateTemplate, type BlockContent, type CompositionStore, type ManagedTemplate, type PageComposition, type Revision } from "./schema";
+// These original A06 page identities can be reserved as private drafts before
+// region membership is sourced. The canonical route is never a locality ID.
+function sourceRegionDraft(id: string, path: string) {
+  const canonical = canonicalPath(path);
+  return regionDrafts.pages.find(page => "h06-" + page.itemId === id || page.path === canonical);
+}
+function pendingRegionDraft(id: string) {
+  return regionDrafts.pages.some(page => "h06-" + page.itemId === id);
+}
 export type RecordKind = "blocks" | "pages" | "templates";
 export function publicLinks(store: CompositionStore, additionalPaths: string[] = []) {
   const paths = [...new Set([...knownLinks, "/guides", "/blog", ...additionalPaths, ...Object.values(store.pages).filter((record) => record.publishedRevision > 0).map((record) => record.published.path)])];
@@ -15,6 +27,10 @@ export function publicLinks(store: CompositionStore, additionalPaths: string[] =
 }
 /** Reviewed source declarations are usable only by private saves and staff previews. */
 export function privateLinks(store:CompositionStore,additionalPaths:string[]=[]){return publicLinks(store,[...additionalPaths,...Object.values(store.handoffImports||{}).flatMap(receipt=>(receipt.futureTargets||[]).map(target=>target.path))]);}
+/** Resolve shell links against the workspace revision being saved or released. */
+export function siteSettingsLinks(store: CompositionStore, action: string, publishedServicePaths: string[]) {
+  return action === "publish" ? publicLinks(store, publishedServicePaths) : privateLinks(store, publishedServicePaths);
+}
 export function pageDependencies(page: PageComposition, store: CompositionStore) {
   const rich=richLinkDependencies(page,store);
   return JSON.stringify({ ...(rich.length?{rich}:{}), template: store.templates[page.template]?.publishedRevision || 0, blocks: page.placements.filter((p) => p.enabled).map((p) => { const block=store.blocks[p.ref]?.published,scope=block?scopeDependency(block,store):null; return [p.slot || p.type, p.ref, store.blocks[p.ref]?.publishedRevision,...(scope?[scope]:[]),...(block?.reassurance?[policyDependency(block,store)]:[])]; }) });
@@ -48,7 +64,7 @@ function inputFrom(form: FormData): Record<string, unknown> {
 function revision<T>(draft: T, actor: string): Revision<T> {
   return { draft, published: structuredClone(draft), publishedRevision: 0, status: "draft", version: 0, owner: actor, source: "", history: [] };
 }
-export function applyCompositionCommand(store: CompositionStore, kind: RecordKind, id: string, form: FormData, actor: string, services: { draft: { id: string }; published?: { id: string } }[], additionalPaths: string[] = []) {
+export function applyCompositionCommand(store: CompositionStore, kind: RecordKind, id: string, form: FormData, actor: string, services: { draft: { id: string; slug?: string }; published?: { id: string; slug?: string } }[], additionalPaths: string[] = []) {
     let creatingPage = false;
     if (id === "new") {
       const nextId = form.get("newId");
@@ -90,16 +106,31 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
         if (Object.values(store.pages).some((page) => canonicalPath(page.draft.path) === canonicalPath(publicPath) || canonicalPath(page.published.path) === canonicalPath(publicPath))) throw new CompositionInputError("This public URL is already reserved by another page.");
         const serviceId = typeof input.serviceId === "string" ? input.serviceId : "";
         const localityId = typeof input.localityId === "string" ? input.localityId : "";
+        const article = input.article ? validateArticle(input.article) : undefined;
+        const importedBlog = template === handoffBlogTemplateId;
+        if (importedBlog ? !article?.handoff || nextId !== handoffBlogPageId(article.handoff.postId) ||
+          handoffBlogServiceId(article.handoff.mainServicePath, services) !== serviceId : !!article?.handoff) {
+          throw new CompositionInputError("Bind the imported article to its exact handoff identity and main service destination.");
+        }
         if (serviceId && !services.some((service) => service.draft.id === serviceId)) throw new CompositionInputError("Choose an existing service.");
         if (localityId && localityId !== sydney.id) throw new CompositionInputError("Choose an existing locality.");
         const family = store.templates[template]?.draft.referenceId || template;
         if(family==="A17"&&publicPath!=="/get-a-free-quote")throw new CompositionInputError("Use the reserved quote entry for the quote layout.");
         if (["A03", "A06", "A08"].includes(family) && !serviceId) throw new CompositionInputError(`${family} needs a service context.`);
-        if (["A10", "A12"].includes(family) && (!serviceId || localityId)) throw new CompositionInputError("Editorial articles need a service and no locality in this release.");
-        if (family === "A06" && !localityId) throw new CompositionInputError("A06 needs a locality context.");
+        if (["A10", "A12"].includes(family) && ((!importedBlog && !serviceId) || localityId)) throw new CompositionInputError("Editorial articles need their source service context and no locality in this release.");
+        const regionSource = sourceRegionDraft(nextId, publicPath);
+        if (regionSource) {
+          const layout = store.templates[template]?.draft;
+          if ("h06-" + regionSource.itemId !== nextId || regionSource.path !== publicPath + "/"
+              || serviceId !== regionSource.serviceId || localityId || family !== "A06" || !layout
+              || layout.id !== regionDrafts.layoutId || template !== regionDrafts.layoutId
+              || "handoff-layout-a06-" + sourceLayoutSignature("A06", layout.placements) !== regionDrafts.layoutId) {
+            throw new CompositionInputError("Use the supplied A06 draft identity, region route, service and exact layout. Leave the locality unassigned.");
+          }
+        } else if (family === "A06" && !localityId) throw new CompositionInputError("A06 needs a locality context.");
         if (family === "A03" && localityId) throw new CompositionInputError("A03 is a national service family. Choose A06 for a local service page.");
         if ((family === "A10" && !publicPath.startsWith(`/guides/${serviceId}/`)) || (family === "A12" && !/^\/blog\/[^/]+$/.test(publicPath))) throw new CompositionInputError("Use /guides/{service}/{article} or /blog/{article} for editorial pages.");
-        const draft: PageComposition = { id: nextId, template, path: publicPath, serviceId, ...(localityId ? { localityId } : {}), title: required(input.title, "a page title", 150), description: required(input.description, "a meta description", 320), intent: required(input.intent, "the canonical intent", 500), ...(input.article ? { article: validateArticle(input.article) } : ["A10", "A12"].includes(family) ? { article: { kind: family === "A10" ? "guide" as const : "blog" as const, focusKeyword: String(input.title), publishedOn: "", updatedOn: "" } } : {}), placements: slotsFor(template, store.templates, false).map((slot) => ({ slot: slot.id, type: slot.block, ref: "", enabled: slot.rule === "R" })) };
+        const draft: PageComposition = { id: nextId, template, path: publicPath, serviceId, ...(localityId ? { localityId } : {}), title: required(input.title, "a page title", 150), description: required(input.description, "a meta description", 320), intent: required(input.intent, "the canonical intent", 500), ...(article ? { article } : ["A10", "A12"].includes(family) ? { article: { kind: family === "A10" ? "guide" as const : "blog" as const, focusKeyword: String(input.title), publishedOn: "", updatedOn: "" } } : {}), placements: slotsFor(template, store.templates, false).map((slot) => ({ slot: slot.id, type: slot.block, ref: "", enabled: slot.rule === "R" })) };
         store.pages[nextId] = revision(draft, actor);
         form.set("content", JSON.stringify(draft));
         creatingPage = true;
@@ -111,9 +142,24 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
     if (!Object.hasOwn(store[kind], id)) throw new CompositionInputError("Unknown content record.");
     const record: Revision<BlockContent | PageComposition | ManagedTemplate> = store[kind][id];
     if (!/^\d+$/.test(String(form.get("version"))) || Number(form.get("version")) !== record.version) throw new CompositionInputError("This record changed in another tab. Reload before editing.");
+    const action = form.get("action");
     const validate = (input: unknown, publishedTemplate = false, allowIncomplete = false) => {
       if (kind === "blocks") {
-        const valid=validateBlock(input, store.blocks[id].draft, (allowIncomplete?privateLinks:publicLinks)(store, additionalPaths), allowIncomplete);
+        const previous = store.blocks[id].draft;
+        const sourceArticle = isHandoffBlogBody(id);
+        const privateArticleReview = action === "review" && sourceArticle;
+        const valid=validateBlock(input, previous, (allowIncomplete || privateArticleReview ? privateLinks : publicLinks)(store, additionalPaths), allowIncomplete);
+        if (sourceArticle && previous.richBody) {
+          if (valid.title !== previous.title || !valid.richBody || valid.richBody.headingOffset !== 0 ||
+              !handoffBlogBodyMatches(valid.richBody.markdown, previous.title) || !valid.authorReview ||
+              valid.authorReview.author !== previous.authorReview?.author || valid.authorReview.authorRole !== previous.authorReview?.authorRole) {
+            throw new CompositionInputError("Keep the original article headline and byline.");
+          }
+          if (valid.richBody.markdown !== previous.richBody.markdown) {
+            Object.assign(valid.authorReview, { reviewer: "", reviewerRole: "", reviewedOn: "" });
+            for (const source of valid.sources ?? []) source.reviewed = false;
+          }
+        }
         if(allowIncomplete){invalidateChangedEvidence(store.blocks[id].draft.evidence,valid.evidence);invalidateOrganisationReview(store.blocks[id].draft,valid);invalidateMediaReview(store.blocks[id].draft.mediaSlots,valid.mediaSlots);}
         for(const group of valid.authored?.groups||[])for(const item of group.items)if(item.serviceId&&!services.some(s=>s.draft.id===item.serviceId))throw new CompositionInputError("Choose an existing service for authored cards.");
         for(const filter of valid.listing?.filters||[])for(const serviceId of filter.serviceIds)if(!services.some(s=>s.draft.id===serviceId))throw new CompositionInputError("Choose existing service IDs for filters.");
@@ -123,18 +169,25 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
         if(store.blocks[id].publishedRevision && published && valid.scope?.serviceId !== published.serviceId) throw new CompositionInputError("A published scope's service identity cannot change; create a new variant.");
         return valid;
       }
-      if (kind === "pages") return validatePage(input, store.pages[id].draft, store.blocks, store.templates, publishedTemplate, allowIncomplete, (allowIncomplete?privateLinks:publicLinks)(store, additionalPaths));
+      if (kind === "pages") {
+        const page = store.pages[id].draft;
+        const privateArticleReview = action === "review" && page.template === handoffBlogTemplateId;
+        return validatePage(input, page, store.blocks, store.templates, publishedTemplate, allowIncomplete, (allowIncomplete || privateArticleReview ? privateLinks : publicLinks)(store, additionalPaths), action === "review");
+      }
       const template = validateTemplate(input, store.templates[id].draft);
       const inUse = Object.values(store.pages).some((page) => page.draft.template === id || page.published.template === id);
-      if (inUse && JSON.stringify(template.placements) !== JSON.stringify(store.templates[id].published.placements)) throw new CompositionInputError("Pages use this template. Create a new template for structural changes; its name and description remain editable.");
+      if (inUse && !isDeepStrictEqual(template.placements, store.templates[id].published.placements)) throw new CompositionInputError("Pages use this template. Create a new template for structural changes; its name and description remain editable.");
       return template;
     };
-    const action = form.get("action");
     if(action==="change-template"){
       if(kind!=="pages")throw new CompositionInputError("Layout changes belong to pages.");
       const target=String(form.get("template")||"");
       if(!templateContracts.some(t=>t.id===target)&&!Object.hasOwn(store.templates,target))throw new CompositionInputError("Choose a registered page family or saved template.");
       const previous=store.pages[id].draft;
+      if (previous.template === handoffBlogTemplateId || target === handoffBlogTemplateId) throw new CompositionInputError("Keep imported Markdown in its source-bound layout.");
+      if (pendingRegionDraft(previous.id)) {
+        throw new CompositionInputError("Retain the source layout while the region relationship is pending.");
+      }
       if(isReservedLayout(target))throw new CompositionInputError("Choose a saved variant instead of a reserved layout.");
       if(target===previous.template)throw new CompositionInputError("Choose a different layout.");
       const family=store.templates[target]?.draft.referenceId||target;
@@ -166,6 +219,15 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
       const transition = transitions[action as keyof typeof transitions];
       if (record.status !== transition[0]) throw new CompositionInputError("Invalid workflow transition.");
       if (!record.owner || !record.source || !record.version) throw new CompositionInputError("Save an owner, source and content before requesting review.");
+      if (kind === "pages" && (action === "approve" || action === "publish")) {
+        const page = store.pages[id].draft;
+        if (pendingRegionDraft(page.id)) {
+          throw new CompositionInputError("Verify and bind the actual region relationship before approving or publishing this service page.");
+        }
+        if (page.article?.handoff && !publicLinks(store, additionalPaths).includes(page.article.handoff.mainServicePath)) {
+          throw new CompositionInputError("Publish the article's exact supplied main destination first.");
+        }
+      }
       validate(record.draft, action === "approve" || action === "publish");
       if (kind === "templates" && (action === "approve" || action === "publish")) {
         const issues = templatePublicationIssues(store.templates[id].draft);

@@ -1,6 +1,10 @@
 # H01.1 canonical URL foundation
 
-5 December 2026. H01.1 implemented locally; H01 remains in progress.
+## Current public routing
+
+The proxy verifies one eligible canonical owner before a redirect. The published resolver reads the canonical route directly. A route with only a private draft stays unavailable. The two existing end-of-lease pilot URLs keep their historical public snapshots. The 24 supplied redirects preserve campaign parameters and wait for eligible destinations. `ICE_PRODUCTION_INDEXING=1` opens crawling only at the exact HTTPS canonical origin. The flag defaults off.
+
+## Historical H01.1 checkpoint, 5 December 2026
 
 The runtime uses lowercase public paths with trailing slashes and absolute HTTPS/www
 canonical metadata. Four exact aliases resolve to the existing published records:

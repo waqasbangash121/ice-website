@@ -1,4 +1,8 @@
-## Current checkpoint — H02 accepted locally, 8 December 2026
+## Current checkpoint · 9 December 2026
+
+Resume **H06** from [the project checkpoint](PROJECT-STATUS.md) and [rollout handoff](H06-ROLLOUT.md). The verified Git base is `a01c341`. The H06 work is local and uncommitted. Preserve the worktree or apply its patch to that base before resuming. All 61 drafts have been rehearsed in disposable storage. The active staging revision, scoped backup and first actual source-bound draft import are still pending. Keep original holds, staging noindex and lead delivery settings in place.
+
+## Historical checkpoint — H02 accepted locally, 8 December 2026
 
 H00/H01/H02 are accepted locally. H02 has 35 verified checked tasks and no open
 plan tasks. See `docs/H02-ACCEPTANCE.md` for acceptance scope and linked receipts.

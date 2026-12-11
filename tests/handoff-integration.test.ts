@@ -5,6 +5,8 @@ import { applyCompositionCommand } from "../src/lib/blocks/commands";
 import { applyHandoffImportIsolated, importHash, planHandoffImport } from "../src/lib/blocks/handoff-import";
 import { planHandoffRollback } from "../src/lib/blocks/handoff-storage";
 import { syntheticBatch, cycleFixture } from "./handoff-fixtures";
+import { baseBlock, scopeCommand } from "./scope-fixtures";
+import { settingsRecord } from "../src/lib/site-settings/schema";
 const services = [{ draft: { id: "end-of-lease-cleaning" } }];
 test("same-batch canonical private cycles import without publishing; normal review still rejects private targets", () => {
   const store = seedCompositions(); const f = cycleFixture(store, services);
@@ -74,4 +76,39 @@ test("rollback rejects a tampered backup even when current owned records are unt
  applyHandoffImportIsolated(store,f.batch,services,f.sources,'QA',f.evidence);
  before.blocks[id].draft.body='Tampered restore payload';
  assert.throws(()=>planHandoffRollback(store,before,f.batch.key),/original record/);
+});
+
+test("rollback preserves a scope referenced by a later standalone checklist draft", () => {
+  const store = seedCompositions();
+  const before = structuredClone(store);
+  const scope = baseBlock("qa-imported-scope", "B06");
+  const fixture = syntheticBatch(store, services, [
+    { kind: "blocks", id: scope.id, version: null, itemId: "page-test", content: { ...scope } },
+  ]);
+  applyHandoffImportIsolated(store, fixture.batch, services, fixture.sources, "QA", fixture.evidence);
+  const checklist = {
+    ...baseBlock("qa-later-checklist", "B19"),
+    checklist: { scopeId: scope.id, scopeRevision: 0, printLabel: "Print", resetLabel: "Reset", selectionNote: "Synthetic selection" },
+  };
+  scopeCommand(store, "blocks", checklist.id, "create", checklist);
+  assert.throws(() => planHandoffRollback(store, before, fixture.batch.key), /checklist scope dependency/);
+});
+
+test("rollback retains the last private route declaration used by later navigation", () => {
+  const store = seedCompositions();
+  const before = structuredClone(store);
+  const block = baseBlock("qa-imported-draft", "B01");
+  const fixture = syntheticBatch(store, services, [
+    { kind: "blocks", id: block.id, version: null, itemId: "page-test", content: { ...block } },
+  ]);
+  const target = { itemId: "page-future", path: "/synthetic-future-page/" };
+  fixture.evidence.routes[target.itemId] = target.path;
+  fixture.batch.futureTargets = [target];
+  fixture.batch.evidenceHash = importHash(fixture.evidence);
+  applyHandoffImportIsolated(store, fixture.batch, services, fixture.sources, "QA", fixture.evidence);
+  store.siteSettings = settingsRecord(store);
+  store.siteSettings.draft.headerAction = { label: "Future page", href: `/synthetic-future-page?draft=1#details` };
+  assert.throws(() => planHandoffRollback(store, before, fixture.batch.key), /withdraw a private link destination/);
+  delete store.siteSettings;
+  assert.equal(planHandoffRollback(store, before, fixture.batch.key).blocks[block.id], undefined);
 });
