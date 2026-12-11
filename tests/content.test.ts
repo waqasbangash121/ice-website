@@ -32,12 +32,20 @@ test("refresh rejects stale page/block revisions and preserves identity", () => 
   store.blocks[record.draft.placements[0].ref].version++;
   assert.throws(() => applyDraftBundle(store, fresh, "QA", services), /changed/);
 });
-test("article publication requires actual review, sources and dates rather than padded structure", () => {
+test("article publication requires genuine review and sources dated by the Sydney calendar", (t) => {
+  t.mock.timers.enable({ apis: ["Date"], now: new Date("2026-12-11T13:10:00Z") });
   const bundle = bundleFixture(); assert.ok(editorialPublicationIssues(bundle.page, bundle.blocks).length >= 3);
-  const today = new Date().toISOString().slice(0, 10); bundle.page.article.publishedOn = today; bundle.page.article.updatedOn = today;
-  bundle.blocks.find(b => b.type === "B23")!.authorReview = { author: "QA", authorRole: "Synthetic role", reviewer: "QA", reviewerRole: "Synthetic role", reviewedOn: today };
+  const today = "2026-12-12"; bundle.page.article.publishedOn = today; bundle.page.article.updatedOn = today;
+  const reviewer = { author: "QA", authorRole: "Synthetic role", reviewer: "QA", reviewerRole: "Synthetic role", reviewedOn: today };
+  bundle.blocks.find(b => b.type === "B23")!.authorReview = reviewer;
   bundle.blocks.find(b => b.type === "B24")!.sources!.forEach(source => { source.reviewed = true; source.retrievedOn = today; });
   assert.deepEqual(editorialPublicationIssues(bundle.page, bundle.blocks), []);
+
+  reviewer.reviewedOn = "2026-12-11";
+  assert.match(editorialPublicationIssues(bundle.page, bundle.blocks).join(" "), /must review the current article/);
+  reviewer.reviewedOn = today;
+  bundle.page.article.updatedOn = "2026-12-13";
+  assert.match(editorialPublicationIssues(bundle.page, bundle.blocks).join(" "), /publication\/update dates/);
 });
 test("editorial parser preserves old text and rejects unsafe/unpublished links and markup", () => {
   const block: BlockContent = { id: "qa-body", type: "B21", title: "Body", eyebrow: "", body: "Legacy plain text", items: [], links: [] };

@@ -1,5 +1,12 @@
 /** Stand-off heading ranges preserve supplied legal text, whitespace and characters. */
 export interface LegalSourceDocument {schema:1;text:string;headings:{id:string;start:number;end:number;level:3|4|5}[]}
+export function sameLegalSource(original: LegalSourceDocument, candidate?: LegalSourceDocument) {
+  return !!candidate && original.schema === candidate.schema && original.text === candidate.text &&
+    original.headings.length === candidate.headings.length && original.headings.every((heading, index) => {
+      const other = candidate.headings[index];
+      return heading.id === other.id && heading.start === other.start && heading.end === other.end && heading.level === other.level;
+    });
+}
 const terms=new Set(['Terms and Conditions','Interpretation','Inappropriate Behaviour','Pricing','Access','Job Postponements','Cancellations / Refunds','Payment','Bond Return Guarantee','Claims','Complaints']);
 export function projectLegalSource(text:string,itemId:string):LegalSourceDocument{
  if(!['page-058','page-059'].includes(itemId))throw new Error('No approved legal source mapping for this identity.');

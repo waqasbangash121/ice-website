@@ -1,4 +1,5 @@
 import { canonicalPath } from "../canonical-url";
+import { serviceDate } from "../quote/service-date";
 import { markdownText, parseMarkdown } from "./rich-content";
 
 /** Bounded, data-only editorial contracts. Plain sections remain data-only; the separate rich-body contract parses Markdown without HTML. */
@@ -98,7 +99,8 @@ export function editorialPublicationIssues(page: { template: string; article?: A
   const imported = page.template === handoffBlogTemplateId;
   if (imported) family = "A12";
   if (!["A10", "A12"].includes(family)) return [];
-  const issues: string[] = []; const today = new Date().toISOString().slice(0, 10);
+  const issues: string[] = [];
+  const today = serviceDate();
   if (!page.article || page.article.kind !== (family === "A10" ? "guide" : "blog")) issues.push("Article metadata must match its page family.");
   if (!page.article?.publishedOn || !page.article.updatedOn || page.article.publishedOn > page.article.updatedOn || page.article.updatedOn > today) issues.push("Enter genuine publication/update dates in chronological order.");
   const compactBody = imported ? blocks.find(b => b.type === "B21") : undefined;

@@ -6,4 +6,21 @@ test('policy renderer escapes source text and generated contents follows actual 
 test('reassurance renderer retains all limitations and full terms destination',()=>{const b:BlockContent={...block,type:'B18',policy:undefined,reassurance:{schema:1,policyId:'qa-policy',policyRevision:4,policyHref:'/qa-policy/',eligibility:'Eligible source cases',scope:'Limited scope',window:'Source time window',exclusions:'Exact exclusions',reporting:'Exact reporting steps'}};const html=renderToStaticMarkup(<PolicyBlock block={b}/>);for(const value of ['Eligible source cases','Limited scope','Source time window','Exact exclusions','Exact reporting steps','Read the full policy'])assert.ok(html.includes(value));assert.ok(renderToStaticMarkup(<PolicyFieldsEditor block={b} change={()=>{}}/>).includes('Approved policy revision'));});
 
 import{projectLegalSource,validateLegalSource}from '../src/lib/blocks/legal-source';
+import { ComposedServicePage } from '../src/components/content/block-renderer';
 test('source-backed legal rendering retains exact text and nested heading levels without duplicate clauses',()=>{const sourceDocument=projectLegalSource('PURPOSE\r\n\r\nExact source.\r\n\r\nRESPONSIBILITY\r\n\r\n1. Privacy Act\r\n\r\n3.1 Collection\r\n\r\nOriginal numbered wording.\r\n','page-058');validateLegalSource(sourceDocument);const b={...block,policy:{...block.policy!,clauses:[],sourceDocument}};assert.deepEqual(validateBlock(b,b).policy!.sourceDocument,sourceDocument);const html=renderToStaticMarkup(<PolicyBlock block={b}/>);assert.match(html,/<h3 id="policy-058-1">PURPOSE/);assert.match(html,/<h5 id="policy-058-4">3.1 Collection/);assert.ok(html.includes('Original numbered wording.'));assert.throws(()=>validateBlock({...b,policy:{...b.policy,clauses:block.policy!.clauses}},b),/duplicate/);const bad=structuredClone(sourceDocument);bad.headings[1].start=0;assert.throws(()=>validateLegalSource(bad),/range/);});
+
+test('the public A19 composer renders the source heading text and matching generated links', () => {
+  const sourceDocument = projectLegalSource('PURPOSE\n\n  Exact supplied clause.  \n\nRESPONSIBILITY\n\nOriginal numbered wording.\n', 'page-058');
+  const document: BlockContent = { ...block, policy: { ...block.policy!, clauses: [], sourceDocument } };
+  const intro: BlockContent = { ...block, id: 'intro', type: 'B01', title: 'Privacy policy fixture', policy: undefined };
+  const contents: BlockContent = { ...block, id: 'contents', type: 'B20', title: 'Contents', policy: undefined };
+  const page = { id: 'qa-legal-page', template: 'qa-policy-layout', path: '/qa-legal', title: intro.title, description: '', intent: '', serviceId: '', placements: [] };
+  const html = renderToStaticMarkup(<ComposedServicePage family="A19" page={page} blocks={[intro, contents, document]} />);
+  assert.match(html, /href="#policy-058-1">PURPOSE/);
+  assert.match(html, /id="policy-058-1">PURPOSE/);
+  assert.match(html, /href="#policy-058-2">RESPONSIBILITY/);
+  assert.match(html, /id="policy-058-2">RESPONSIBILITY/);
+  assert.ok(html.includes('  Exact supplied clause.  '));
+  assert.ok(html.includes('Original numbered wording.'));
+  assert.doesNotMatch(html, /Private policy preview/);
+});

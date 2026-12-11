@@ -259,9 +259,10 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
         }
         // Validate all affected rich compositions, including incoming fragment links.
         const candidate=structuredClone(store);candidate.blocks[id].published=structuredClone(block);
+        const candidatePublicPaths = publicLinks(candidate, additionalPaths);
         for(const r of Object.values(candidate.pages).filter(r=>r.publishedRevision>0)){
           const bs=r.published.placements.filter(p=>p.enabled).map(p=>candidate.blocks[p.ref].published);
-          const problems=richPageIssues(r.published,bs,candidate,publicLinks(candidate));
+          const problems=richPageIssues(r.published,bs,candidate,candidatePublicPaths);
           if(problems.length)throw new CompositionInputError(`Shared edit invalidates ${r.published.path}: ${problems.join(' ')}`);
         }
         if (!supportsBlock(store.blocks[id].draft.type)) throw new CompositionInputError("This block has an editable draft, but its renderer is not connected to the page composer. Publication remains unavailable.");
@@ -282,15 +283,16 @@ export function applyCompositionCommand(store: CompositionStore, kind: RecordKin
         if (action === "approve" || action === "publish") {
           const family = store.templates[page.template]?.published.referenceId || page.template;
           const publishedBlocks=page.placements.filter(p=>p.enabled).map(p=>store.blocks[p.ref].published);
-          const issues = [...editorialPublicationIssues(page,publishedBlocks,family),...richPageIssues(page,publishedBlocks,store,publicLinks(store))];
+          const issues = [...editorialPublicationIssues(page,publishedBlocks,family),...richPageIssues(page,publishedBlocks,store,publicLinks(store, additionalPaths))];
           if (issues.length) throw new CompositionInputError(issues.join(" "));
           const candidate=structuredClone(store);candidate.pages[id].published=structuredClone(page);candidate.pages[id].publishedRevision=record.version+1;
           for(const r of Object.values(candidate.blocks).filter(r=>r.publishedRevision>0&&r.published.reassurance)){
             const issue=policyReferenceIssue(r.published,candidate);if(issue)throw new CompositionInputError('Page edit would orphan a published policy reference.');
           }
+          const candidatePublicPaths = publicLinks(candidate, additionalPaths);
           for(const incoming of Object.values(candidate.pages).filter(r=>r.publishedRevision>0)){
             const bs=incoming.published.placements.filter(p=>p.enabled).map(p=>candidate.blocks[p.ref].published);
-            const problems=richPageIssues(incoming.published,bs,candidate,publicLinks(candidate));
+            const problems=richPageIssues(incoming.published,bs,candidate,candidatePublicPaths);
             if(problems.length)throw new CompositionInputError(`Page edit invalidates ${incoming.published.path}: ${problems.join(' ')}`);
           }
         }

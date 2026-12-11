@@ -1,5 +1,11 @@
 # H06 page rollout
 
+## Source check for the 24-hour and 72-hour wording
+
+The original `1-pages/059_policy-text.md` requires written complaints within 24 hours of service and damage claims within 24 hours of completion. The original `1-pages/056_services_end-of-lease-cleaning_rectification.md` says “Deadline: report within 72 hours” and repeats the deadline in the report steps. It describes eligibility and evidence for a re-clean. It gives no deadline for completing the re-clean.
+
+The report after 24 hours and before 72 hours can fall under both texts. The supplied copy gives no precedence, no explicit exception for eligible end-of-lease rectification in the general complaints clause, and no start point for the 72-hour clock. The general complaints and end-of-lease workflows also give different email addresses. Preserve the wording during review and keep the public cross-policy interpretation held.
+
 ## 11 December 2026 Sydney · verified production private drafts
 
 Production Supabase workspace `main` reached revision `14` after all five source-bound H06 draft batches. Independent production reads matched each planned workspace revision and its page, block, layout, placement, slot and history projections. The table counts page drafts saved, including updates to existing pages, and newly created draft blocks and layouts.

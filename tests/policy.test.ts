@@ -1,10 +1,70 @@
-import test from 'node:test';import assert from 'node:assert/strict';import{validatePolicyFields,policyReferenceIssue,policyDependency}from'../src/lib/blocks/policy';import{seedCompositions}from'../src/lib/blocks/seeds';import type{BlockContent}from'../src/lib/blocks/schema';
+import test from 'node:test';import assert from 'node:assert/strict';import{validatePolicyFields,policyReferenceIssue,policyDependency}from'../src/lib/blocks/policy';import{seedCompositions}from'../src/lib/blocks/seeds';import { slotsFor, templatePublicationIssues, type BlockContent, type ManagedTemplate, type PageComposition } from '../src/lib/blocks/schema';
+import { projectLegalSource } from '../src/lib/blocks/legal-source';
+import { baseBlock, publishScopeRecord } from './scope-fixtures';
 const policy={schema:1 as const,owner:'Synthetic owner',effectiveOn:'2026-12-06',reviewedOn:'2026-12-06',reviewedBy:'Synthetic reviewer',version:'qa-1',contactHref:'mailto:qa@example.org',clauses:[{id:'policy-eligibility',heading:'Exact heading',paragraphs:['  Exact original clause.  ']}]};
 test('policy clauses retain exact copy and reject missing dates/duplicate anchors',()=>{assert.equal(validatePolicyFields('B37',{policy},[]).policy!.clauses[0].paragraphs[0],policy.clauses[0].paragraphs[0]);assert.throws(()=>validatePolicyFields('B18',{policy},[]),/B37/);assert.throws(()=>validatePolicyFields('B37',{policy:{...policy,effectiveOn:''}},[]),/dates/);assert.throws(()=>validatePolicyFields('B37',{policy:{...policy,clauses:[...policy.clauses,...policy.clauses]}},[]),/unique/);});
 test('reassurance requires every qualification, eligible route and published policy dependency',()=>{const reassurance={schema:1,policyId:'qa-policy',policyRevision:4,policyHref:'/policy',eligibility:'Eligible cases',scope:'Limited scope',window:'Source time window',exclusions:'Source exclusions',reporting:'Source reporting steps'};assert.ok(validatePolicyFields('B18',{reassurance},['/policy']).reassurance);assert.throws(()=>validatePolicyFields('B18',{reassurance:{...reassurance,exclusions:''}},['/policy']),/Complete/);assert.throws(()=>validatePolicyFields('B18',{reassurance},[]),/published/);const b={id:'qa',type:'B18',title:'QA',eyebrow:'',body:'',items:[],links:[],reassurance}as BlockContent;assert.match(policyReferenceIssue(b,seedCompositions())!,/exact referenced/);});
 
 import{scopeCommand}from './scope-fixtures';import{syntheticBatch}from './handoff-fixtures';import{applyHandoffImportIsolated}from '../src/lib/blocks/handoff-import';import{planHandoffRollback}from '../src/lib/blocks/handoff-storage';
-test('policy draft command roundtrip is exact, premature approval fail',()=>{const store=seedCompositions();const content={id:'qa-policy',type:'B37' as const,title:'Synthetic policy',body:'',eyebrow:'',items:[],links:[],policy};scopeCommand(store,'blocks',content.id,'create',content);assert.deepEqual(store.blocks[content.id].draft.policy,policy);scopeCommand(store,'blocks',content.id,'review');assert.throws(()=>scopeCommand(store,'blocks',content.id,'approve'),/renderer/);assert.equal(store.blocks[content.id].publishedRevision,0);});
+test('source-backed policies keep exact bytes and need complete metadata before review', () => {
+  const store = seedCompositions();
+  const sourceDocument = projectLegalSource('PURPOSE\r\n\r\n  Synthetic source clause.  \r\n', 'page-058');
+  const block = { ...baseBlock('qa-policy', 'B37'), body: '', policy: { ...policy, clauses: [], sourceDocument, effectiveOn: '', reviewedOn: '', reviewedBy: '', version: '', contactHref: '' } };
+  scopeCommand(store, 'blocks', block.id, 'create', block);
+  assert.deepEqual(store.blocks[block.id].draft.policy, block.policy);
+  assert.throws(() => scopeCommand(store, 'blocks', block.id, 'review'), /evidenced policy dates/);
+  assert.throws(() => scopeCommand(store, 'blocks', block.id, 'save', { ...block, policy: { ...block.policy, sourceDocument: { ...sourceDocument, text: sourceDocument.text + 'Changed.' } } }), /exact source-backed legal/);
+
+  const completed = { ...block, policy: { ...policy, clauses: [], sourceDocument } };
+  scopeCommand(store, 'blocks', block.id, 'save', { ...completed, policy: { ...completed.policy, reviewedBy: '' } });
+  assert.throws(() => scopeCommand(store, 'blocks', block.id, 'review'), /Complete the policy fields/);
+  scopeCommand(store, 'blocks', block.id, 'save', completed);
+  assert.throws(() => scopeCommand(store, 'blocks', block.id, 'publish'), /Invalid workflow transition/);
+  publishScopeRecord(store, 'blocks', block.id);
+  assert.deepEqual(store.blocks[block.id].published.policy, completed.policy);
+});
+
+test('A19 policy pages need a real published B37 and leave the sitemap variant held', () => {
+  const store = seedCompositions();
+  const layout: ManagedTemplate = { id: 'qa-policy-layout', referenceId: 'A19', name: 'Policy layout', description: 'Synthetic policy verification', placements: slotsFor('A19').filter(slot => slot.block !== 'B38').map(slot => ({ ...slot, id: slot.id.toLowerCase() })) };
+  const sitemap = { ...layout, placements: slotsFor('A19').filter(slot => slot.block !== 'B37') };
+  assert.deepEqual(templatePublicationIssues(layout), []);
+  assert.match(templatePublicationIssues(sitemap).join(' '), /not connected/);
+  scopeCommand(store, 'templates', layout.id, 'create', layout);
+  publishScopeRecord(store, 'templates', layout.id);
+
+  const page: PageComposition = { id: 'qa-policy-page', path: '/qa-policy', template: layout.id, serviceId: '', title: 'Synthetic policy', description: 'Synthetic policy verification', intent: 'Verify policy publication', placements: [] };
+  for (const slot of layout.placements) {
+    const type = slot.block as BlockContent['type'];
+    if (type === 'B24') {
+      page.placements.push({ slot: slot.id, type, enabled: false, ref: '' });
+      continue;
+    }
+    const block = baseBlock('qa-policy-' + type.toLowerCase(), type);
+    if (type === 'B36') block.links = [{ label: 'Contact', href: '/services' }];
+    if (type === 'B37') block.body = 'Plain body cannot stand in for the policy';
+    scopeCommand(store, 'blocks', block.id, 'create', block);
+    if (type === 'B37') assert.throws(() => scopeCommand(store, 'blocks', block.id, 'review'), /versioned policy document/);
+    else publishScopeRecord(store, 'blocks', block.id);
+    page.placements.push({ slot: slot.id, type, enabled: type !== 'B37', ref: type === 'B37' ? '' : block.id });
+  }
+  scopeCommand(store, 'pages', page.id, 'create', page);
+  scopeCommand(store, 'pages', page.id, 'save', page);
+  scopeCommand(store, 'pages', page.id, 'review');
+  assert.throws(() => scopeCommand(store, 'pages', page.id, 'approve'), /one policy document/);
+
+  const policyRecord = store.blocks['qa-policy-b37'];
+  scopeCommand(store, 'blocks', policyRecord.draft.id, 'save', { ...policyRecord.draft, body: '', policy });
+  page.placements.find(slot => slot.type === 'B37')!.enabled = true;
+  page.placements.find(slot => slot.type === 'B37')!.ref = policyRecord.draft.id;
+  scopeCommand(store, 'pages', page.id, 'save', page);
+  scopeCommand(store, 'pages', page.id, 'review');
+  assert.throws(() => scopeCommand(store, 'pages', page.id, 'approve'), /publish the shared record/i);
+  publishScopeRecord(store, 'blocks', policyRecord.draft.id);
+  scopeCommand(store, 'pages', page.id, 'approve');
+  scopeCommand(store, 'pages', page.id, 'publish');
+  assert.ok(store.pages[page.id].publishedRevision > 0);
+});
 test('scoped rollback refuses a new indirect reassurance pin outside import ownership',()=>{const store=seedCompositions(),before=structuredClone(store),services=[{draft:{id:'end-of-lease-cleaning'}}];const content={id:'qa-policy',type:'B37' as const,title:'Synthetic policy',body:'',eyebrow:'',items:[],links:[],policy};const f=syntheticBatch(store,services,[{kind:'blocks',id:content.id,itemId:'qa-policy-source',version:null,content}]);applyHandoffImportIsolated(store,f.batch,services,f.sources,'QA',f.evidence);const unrelated=Object.values(store.blocks).find(r=>r.draft.id!==content.id)!;unrelated.draft.reassurance={schema:1,policyId:content.id,policyRevision:4,policyHref:'/qa-policy',eligibility:'QA',scope:'QA',window:'QA',exclusions:'QA',reporting:'QA'};assert.throws(()=>planHandoffRollback(store,before,f.batch.key),/policy dependency/);});
 
 import{applyCompositionCommand,pageDependencies,usageOf}from '../src/lib/blocks/commands';

@@ -1,5 +1,11 @@
 # H07 source articles
 
+## Release validation follow-up
+
+The exact supplied corpus cites 17 distinct external URLs across 82 articles. The other 118 supply no external URL. The inventory preserves those citations with the original body hashes. It records source presence only. Actual editorial review must tie current reference evidence to the relevant claims in each article. The owner-only source inventory is under `.data/h07/editorial-verification/`.
+
+The validation follow-up uses Sydney publication, review and source dates, and recognizes eligible published service catalogue links when approving pages and shared blocks. Draft route reservations remain private. Neither change fills missing editorial evidence or changes the dependency between the two linked article groups.
+
 ## Production draft checkpoint, 11 December 2026 Sydney
 
 All 200 original articles were saved as private production drafts in eight approved batches of 25. The draft-only transactions advanced production Supabase `main` from revision 14 to 22 and preserved all prior published snapshots. Read-back verified 200 private articles at revision 22 and matched the exact scoped rehearsal. The revision-11 plan below was an earlier offline proof.

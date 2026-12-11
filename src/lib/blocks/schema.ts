@@ -8,6 +8,7 @@ import { isQuoteBlock } from "./quote-composition";
 import {validateOrganisationFields,type OrganisationFields}from "./organisation";
 import {validateEvidenceFields,type EvidenceFields}from "./evidence";
 import {validatePolicyFields,type PolicyFields}from "./policy";
+import { sameLegalSource } from "./legal-source";
 import { validateListing, type ListingContent } from "./listing";
 import {validateCoverageCopy,type CoverageCopy} from "@/lib/geography/coverage-model";
 import { validateFinder, type FinderContent } from "@/lib/geography/model";
@@ -19,7 +20,7 @@ import { handoffBlogBodyId, handoffBlogBodyMatches, handoffBlogPageId, handoffBl
 import { itemBlockTypes, linkBlockTypes, validateStructuredFields, type StructuredFields } from "./structured";
 import { validateScopeFields, type ScopeFields } from "./scope";
 import { validateRichFields, type RichFields } from "./rich-content";
-export const supportedBlocks = ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08", "B09", "B10", "B15", "B16", "B17", "B19", "B20", "B21", "B22", "B23", "B24", "B25", "B26", "B27", "B36", "B38", "B40"] as const;
+export const supportedBlocks = ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08", "B09", "B10", "B15", "B16", "B17", "B19", "B20", "B21", "B22", "B23", "B24", "B25", "B26", "B27", "B36", "B37", "B38", "B40"] as const;
 export type SupportedBlock = typeof supportedBlocks[number];
 export type BlockType = `G0${1 | 2 | 3 | 4}` | `B${"01" | "02" | "03" | "04" | "05" | "06" | "07" | "08" | "09" | "10" | "11" | "12" | "13" | "14" | "15" | "16" | "17" | "18" | "19" | "20" | "21" | "22" | "23" | "24" | "25" | "26" | "27" | "28" | "29" | "30" | "31" | "32" | "33" | "34" | "35" | "36" | "37" | "38" | "39" | "40"}`;
 export const isBlockType = (type: unknown): type is BlockType => typeof type === "string" && contracts.blocks.some(block => block.id === type);
@@ -80,7 +81,7 @@ export const templateContracts = contracts.templates;
 export const supportsBlock = (type: string): type is SupportedBlock => (supportedBlocks as readonly string[]).includes(type)&&(type!=="B09"||pricing.complete);
 // Private composition authoring is separate from approval/publication capability.
 export const isReservedLayout=(id:string)=>["homepage-layout","services-directory-layout"].includes(id)||/^locations-(directory|nsw|sydney)-layout$/.test(id)||/^guides-index.*-layout$|^blog-index-layout$/.test(id);
-export const supportsDraftBlock = (type: string) => supportsBlock(type) || isQuoteBlock(type) || ["B09","B11","B13","B14","B18","B30","B31","B32","B37","B39"].includes(type);
+export const supportsDraftBlock = (type: string) => supportsBlock(type) || isQuoteBlock(type) || ["B09","B11","B13","B14","B18","B30","B31","B32","B39"].includes(type);
 export const knownLinks = ["/", "/services", "/services/end-of-lease-cleaning", "/locations", "/locations/nsw", "/locations/nsw/suburbs/sydney", "/locations/nsw/suburbs/sydney/end-of-lease-cleaning", "/get-a-free-quote"];
 export function slotsFor(id: string, templates: CompositionStore["templates"] = {}, published = false): TemplateSlot[] {
   const builtIn = templateContracts.find((template) => template.id === id);
@@ -120,7 +121,8 @@ export function validateTemplate(input: unknown, previous: ManagedTemplate): Man
 }
 export function templatePublicationIssues(template: ManagedTemplate): string[] {
   const issues: string[] = [];
-  if (template.referenceId && !["A02", "A03", "A06", "A07", "A08", "A09", "A10", "A11", "A12"].includes(template.referenceId)) issues.push(`${template.referenceId}: its dedicated page-family renderer is not connected to the composer yet.`);
+  const legalLayout = template.referenceId === "A19" && template.placements.filter(slot => slot.block === "B37").length === 1 && !template.placements.some(slot => slot.block === "B38");
+  if (template.referenceId && !legalLayout && !["A02", "A03", "A06", "A07", "A08", "A09", "A10", "A11", "A12"].includes(template.referenceId)) issues.push(`${template.referenceId}: its dedicated page-family renderer is not connected to the composer yet.`);
   const missing = [...new Set(template.placements.filter((slot) => slot.rule === "R" && !supportsBlock(slot.block)).map((slot) => slot.block))];
   if (missing.length) issues.push(`Required blocks need renderers: ${missing.join(", ")}.`);
   return issues;
@@ -138,6 +140,7 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   const title = text(value.title, "Heading", 150, !(previous.type === "B21" && Array.isArray(value.sections) && value.sections.length) && !(previous.type === "B27" && typeof value.body === "string" && value.body.trim()));
   const eyebrow = text(value.eyebrow, "Eyebrow", 100, false);
   const hasStructuredScope = previous.type === "B06" && Boolean(value.scope);
+  if (previous.type === "B37" && !allowIncomplete && !value.policy) fail("Add a versioned policy document before review.");
   const hasAuthoredContents = previous.type === "B20" && Array.isArray(value.contents) && value.contents.length > 0
     && value.contents.every(entry => typeof entry?.label === "string" && entry.label.trim());
   const body = text(value.body, "Description", 2500, !allowIncomplete && !hasAuthoredContents && !hasStructuredScope && !(previous.type === "B22" && value.comparison) && !value.policy && !value.reassurance && !value.quoteForm && !value.quoteSummary && !value.quoteRecovery && !value.recovery && !value.authored && !["B10", "B15", "B16", "B19", "B21", "B23", "B24", "B25", "B26"].includes(previous.type));
@@ -166,7 +169,10 @@ export function validateBlock(input: unknown, previous: BlockContent, publicLink
   if(value.estimator!==undefined&&previous.type!=="B09")fail("Estimator fields belong in B09.");
   if (value.checker !== undefined && previous.type !== "B04") fail("National checker fields belong in B04.");
   if (value.finder !== undefined && previous.type !== "B04") fail("Location search fields belong in B04.");
-  try { return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value), ...validateScopeFields(previous.type, value, publicLinks, allowIncomplete), ...validateRichFields(previous.type, value, publicLinks, allowIncomplete), ...validatePolicyFields(previous.type,value,publicLinks,allowIncomplete), ...validateEvidenceFields(previous.type,value,allowIncomplete), ...validateOrganisationFields(previous.type,value,publicLinks,allowIncomplete), ...validateQuoteExperience(previous.type,value), ...validateRecovery(previous.type,value), ...validateAuthored(previous.type,value,publicLinks,allowIncomplete), ...validateMediaSlots(value), ...validatePresentation(value, publicLinks), ...(value.listing !== undefined ? { listing: validateListing(value.listing) } : {}), ...(value.finder !== undefined ? { finder: validateFinder(value.finder) } : {}), ...(value.checker !== undefined ? {checker:validateCoverageCopy(value.checker)} : {}),...(value.estimator!==undefined?{estimator:validateEstimatorCopy(value.estimator,allowIncomplete)}:{}) }; }
+  try {
+    const policy = validatePolicyFields(previous.type, value, publicLinks, allowIncomplete);
+    if (previous.policy?.sourceDocument && !sameLegalSource(previous.policy.sourceDocument, policy.policy?.sourceDocument)) fail("Keep the exact source-backed legal document. Use a new record for a separately reviewed source revision.");
+    return { id: previous.id, type: previous.type, title, eyebrow, body, items, links, ...validateEditorialFields(previous.type, value, publicLinks), ...validateStructuredFields(previous.type, value), ...validateScopeFields(previous.type, value, publicLinks, allowIncomplete), ...validateRichFields(previous.type, value, publicLinks, allowIncomplete), ...policy, ...validateEvidenceFields(previous.type,value,allowIncomplete), ...validateOrganisationFields(previous.type,value,publicLinks,allowIncomplete), ...validateQuoteExperience(previous.type,value), ...validateRecovery(previous.type,value), ...validateAuthored(previous.type,value,publicLinks,allowIncomplete), ...validateMediaSlots(value), ...validatePresentation(value, publicLinks), ...(value.listing !== undefined ? { listing: validateListing(value.listing) } : {}), ...(value.finder !== undefined ? { finder: validateFinder(value.finder) } : {}), ...(value.checker !== undefined ? {checker:validateCoverageCopy(value.checker)} : {}),...(value.estimator!==undefined?{estimator:validateEstimatorCopy(value.estimator,allowIncomplete)}:{}) }; }
   catch (error) { fail(error instanceof Error ? error.message : "Invalid editorial fields."); }
 }
 export function validatePage(input: unknown, previous: PageComposition, blocks: CompositionStore["blocks"], templates: CompositionStore["templates"] = {}, publishedTemplate = false, allowIncomplete = false, publicPaths = knownLinks, reviewPrivateReassurance = false): PageComposition {
@@ -198,6 +204,15 @@ export function validatePage(input: unknown, previous: PageComposition, blocks: 
     return { ...(placement.slot ? { slot: slot.id } : {}), type: placement.type as string, ref: placement.ref as string, enabled: placement.enabled as boolean };
   });
   const visible = placements.filter((p) => p.enabled);
+  if (publishedTemplate) {
+    const family = templates[previous.template]?.published.referenceId || previous.template;
+    const policies = visible.filter(slot => slot.type === "B37");
+    if (family === "A19") {
+      if (policies.length !== 1 || visible.some(slot => slot.type === "B38")) fail("An A19 legal page needs one policy document and no sitemap block before publication.");
+      const record = blocks[policies[0].ref];
+      if (record.publishedRevision > 0) validateBlock(record.published, record.published, publicPaths);
+    } else if (policies.length) fail("Publish policy documents on an A19 legal page.");
+  }
   const compactBlog = previous.template === handoffBlogTemplateId;
   if (visible[0]?.type !== (compactBlog ? "B21" : "B01") || visible.some((slot, index) => slot.type === "B17" && index !== visible.length - 1)) fail("Keep the introduction first and any conversion handoff last.");
   let breadcrumbParents = previous.breadcrumbParents;

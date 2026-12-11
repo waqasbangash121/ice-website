@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "decisionId": "D05",
+  "decidedOn": "2026-12-11",
+  "timeZone": "Australia/Sydney",
+  "scope": "Eligible Instant Cleaning Experts end-of-lease rectification",
+  "report": {
+    "withinHours": 24,
+    "startsAt": "service completion"
+  },
+  "resolution": {
+    "withinHours": 72,
+    "startsAt": "receipt of the report"
+  },
+  "retainedConditions": [
+    "The missed item is in the agreed cleaning scope.",
+    "Supply the formal inspection report and photos.",
+    "The property remains vacant.",
+    "The remedy is a re-clean of eligible items at no additional cleaning cost."
+  ]
+}
