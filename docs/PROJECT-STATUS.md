@@ -1,5 +1,15 @@
 # Project checkpoint
 
+## Production migration history repaired · 11 December 2026 Sydney
+
+The owner approved the Supabase fix, the existing Netlify deployment and publication of all 261 entries with live lead delivery disabled. Production had the application schema from all eight tracked migrations and an empty migration ledger. An isolated PostgreSQL 17.12 and PGMQ 1.5.1 rebuild matched catalog structure and backfill. The known differences were the provider's existing service-role defaults, its `pgmq.drop_queue` patch and a line ending in one application function. All were preserved.
+
+The production connector ran a serializable, guarded history repair from the exact Supabase CLI 2.72.7 records. It recorded eight versions and 199 statements in `supabase_migrations.schema_migrations`. Independent SQL and the provider's migration list verified the ledger. The scoped workspace and service content matched its previous digest at revision 23, and the catalog digest matched. The tracked migrations remain unchanged. The private receipt is `.data/h09/migration-history-2026-12-11/receipt.json`.
+
+The private release rehearsal checked the complete 261-entry version-pinned inventory. Page 013 passed normal CMS commands on a copy while its 13 managed media slots still need an eligible hosted attachment. The full release selection still has missing fragments, held media and proof, region and scope requirements, and editorial evidence requirements. The private problem-report preview now shows the source-backed manual email option and the 24-hour reporting window next to its disabled form. The optimized build, TypeScript, ESLint and all 204 unit and integration tests passed.
+
+Cloud rejected adding access to Netlify and the existing public origin because the published environment configuration disallows those destinations. The GitHub integration could not inspect repository hooks, and no Netlify credential or deployment receipt was available. The next hosted step is to verify a deploy on `ice-website-live` from GitHub `main`, then confirm delivery stays off and follow the normal guarded CMS release and crawl. [H09 release audit](H09-RELEASE-AUDIT.md)
+
 ## Release follow-up · 11 December 2026 Sydney
 
 The production read matched the verified revision-23 workspace hash. All 61 page drafts and 200 blog drafts matched their canonical source inventory, including the four legacy aliases. None of the supplied revisions had been published. The owner's approval covers deployment and publication of all 261 entries with live lead delivery disabled. The progress checklist now gives completed local and private work its own checks, keeps hosted verification open, and records future CRM and report delivery outside this release scope.

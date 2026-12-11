@@ -1327,7 +1327,8 @@ Lead-disabled release acceptance requires hosted crawl, schema, search and form 
 
 - [x] Build the reproducible 261-entry release inventory and crawl runner.
 - [x] Run the version-pinned link and fragment audit on the verified revision-23 backup. Record the release groups and outstanding links for CMS review.
-- [x] Pass local lint, TypeScript, the optimized Next.js build, 199 unit and integration tests, five admin/builder smoke checks and four quote API cases.
+- [x] Reconcile all eight production migration history records with a guarded repair. Verify unchanged schema and scoped content after read-back.
+- [x] Pass local lint, TypeScript, the optimized Next.js build and 204 unit and integration tests. Admin/builder smoke and isolated quote API cases are also verified.
 - [x] Pass the local published-baseline crawl with 630 checks across 275 paths and 332 distinct rendered links and fragments. Verify the historical redirects separately on loopback with their source hostnames and eligible test destinations.
 - [x] Pass 522 local desktop and mobile preview checks across all 261 supplied private drafts.
 - [x] Verify scoped production backup and projection read-back. Rehearse first-wave draft rollback in disposable storage and confirm that unrelated edits survive.

@@ -1,5 +1,11 @@
 # Architecture and implementation decisions
 
+## Production migration history and release rehearsal · 11 December 2026 Sydney
+
+The existing production schema was reconstructed from the eight tracked files in isolation with the same PostgreSQL and PGMQ versions. Production backfill and projections matched. Reconciliation inserted only the exact Supabase CLI migration records into the existing history table, with a serializable check of the raw schema, scoped content and empty history. Independent read-back confirmed the application schema and workspace data stayed identical.
+
+The release rehearsal constructs a private prospective dependency view from a verified backup and expected record versions. It identifies blockers and checks existing incoming links. The normal individual CMS transition runs on a separate copy. The rehearsal returns evidence only and has no write or public routing interface. [Release audit](H09-RELEASE-AUDIT.md)
+
 ## Release follow-up · 11 December 2026 Sydney
 
 The public Locations family uses the shared block-section identifier on the real finder section. The same fragment works in source layouts and seeded public Locations pages. A19 sitemap layouts use the existing published-only route inventory at `/sitemap/`, with an enabled B38 and no policy document. Legal A19 layouts still require valid B37 review and publication. The dependency planner accepts a verified owner-only backup and produces an offline target-first group order. It cannot publish content or change route eligibility. [Release audit](H09-RELEASE-AUDIT.md)

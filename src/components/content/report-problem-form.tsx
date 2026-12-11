@@ -3,6 +3,7 @@
 import { useId, useRef, useState } from "react";
 import { site } from "@/config/site";
 import { reportPhotoError, reportProblemReasons, reportSuggestedReasons } from "@/lib/report-problem";
+import rectificationTiming from "../../../source-data/handoff/2026-12-11/rectification-timing.json";
 
 const supportEmail = "support@instantcleaningexperts.com.au";
 const contactFields = [
@@ -87,6 +88,7 @@ export function ReportProblemForm({ showSuggestedReasons = false }: { showSugges
     <div className="quote-form" role="group" aria-labelledby={headingId}>
       <h2 id={headingId}>Report a Problem Form</h2>
       <p id={deliveryId} className="notice">Form delivery is disabled. Details and photos stay in this open form until you clear it or leave the page.</p>
+      <p>Report end-of-lease rectification issues within {rectificationTiming.report.withinHours} hours of {rectificationTiming.report.startsAt}. Email <a className="[overflow-wrap:anywhere]" href={`mailto:${supportEmail}`}>{supportEmail}</a> with the formal inspection report and photos.</p>
       <fieldset ref={fields} hidden={review !== null} aria-describedby={deliveryId} onInput={() => setMessage("")}>
         <legend className="sr-only">Problem report details</legend>
         <div className="form-grid">
@@ -158,7 +160,7 @@ export function ReportProblemForm({ showSuggestedReasons = false }: { showSugges
         <button type="button" className="button button-primary" aria-describedby={deliveryId} disabled>Send report</button>
       </div>
       <p className="save-status" role="status">{message}</p>
-      <p>For an urgent health or safety matter, call <a href={site.phoneHref}>{site.phone}</a>. For everyday questions, email <a className="[overflow-wrap:anywhere]" href={`mailto:${supportEmail}`}>{supportEmail}</a>.</p>
+      <p>For an urgent health or safety matter, call <a href={site.phoneHref}>{site.phone}</a>.</p>
     </div>
   );
 }

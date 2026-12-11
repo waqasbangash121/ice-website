@@ -18,6 +18,8 @@ test("the private report preview offers the exact sourced choices and contact de
   ]);
   assert.match(html, /href="tel:1800934009">1800 934 009</);
   assert.match(html, /href="mailto:support@instantcleaningexperts\.com\.au">support@instantcleaningexperts\.com\.au</);
+  assert.match(html, /Form delivery is disabled[^]*within 24 hours of service completion[^]*mailto:support@instantcleaningexperts\.com\.au[^]*formal inspection report and photos\.<\/p><fieldset/);
+  assert.doesNotMatch(html, /href="mailto:[^"]+\?/);
   assert.equal(reportProblemPath, "/report-a-problem/");
   assert.equal(reportFormId, "report-form");
   assert.doesNotMatch(html, /id="report-form"/, "the renderer owns the fragment ID");
