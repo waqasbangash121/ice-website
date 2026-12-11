@@ -49,7 +49,7 @@ Keep ICE_STORAGE_SCOPE unset for normal operation; it is an integration-test sco
 
 ## Migration and rollback
 
-`supabase/migrations/20261126_private_storage.sql` creates the private table/grants.
+`supabase/migrations/20261126000000_private_storage.sql` creates the private table/grants. The SQL bytes are unchanged from the original `20261126` migration. The 14-digit timestamp sorts before the three same-day migrations in both filename and database version order.
 Initial import is `pnpm migrate:supabase`, requiring the local credential variables
 and a reachable Postgres URI. It backs up the source records under ignored private
 `.data/backups`, imports atomically and refuses to replace differing database data.

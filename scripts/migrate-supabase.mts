@@ -39,7 +39,7 @@ await writeFile(backup, JSON.stringify(records), { mode: 0o600, flag: "wx" });
 const sql = postgres(uri, { ssl: "require", max: 1, connect_timeout: 15, prepare: false });
 try {
   await sql.begin(async (tx) => {
-    await tx.unsafe(await readFile("supabase/migrations/20261126_private_storage.sql", "utf8"));
+    await tx.unsafe(await readFile("supabase/migrations/20261126000000_private_storage.sql", "utf8"));
     for (const record of records) {
       const existing = await tx`select payload from public.ice_documents where namespace=${record.namespace} and id=${record.id}`;
       if (existing.length) {
